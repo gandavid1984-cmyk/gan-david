@@ -42,7 +42,115 @@
    ],
    "verified": true,
    "date": "2026-11-29",
-   "ts": 1795906201
+   "ts": 1795906201,
+   "tr": {
+    "en": {
+     "title": "A dog infected with rabies was found in the village of Magar in the Galilee",
+     "easy": "The Ministry of Health received a report about a sick dog.\nThe dog was infected with rabies.\nThis was a pet dog in the village of Magar in the Galilee.\nTen people were exposed to it.\nThey were referred for preventive treatment.\nAnyone who was in contact with the dog needs to contact the health bureau.",
+     "medium": "The Ministry of Health received a report about a pet dog found infected with rabies. This is a white Jack Russell terrier found in the village of Magar in the Lower Galilee. Ten people who were exposed to the dog were referred for preventive treatment against the disease. Rabies is a disease that passes from animals to humans, and therefore it is important to seek treatment in time. The epidemiological investigation, which checks who was exposed to the disease, is still ongoing. Anyone who was in contact with the dog, its animals, or a stray animal in the area is asked to contact the health bureau urgently. There is no need to schedule an appointment in advance.",
+     "hard": "The Ministry of Health announced on Friday, November 27, 2026, that it had received a report about a pet dog infected with rabies. The dog, a white Jack Russell terrier, was found in the village of Magar in the Lower Galilee. Ten people who were exposed to it were referred for preventive treatment against the disease. Rabies is a disease that passes from animals to humans, and therefore the preventive treatment is given to people who were exposed to the sick animal. According to the report, the epidemiological investigation, which checks who was exposed and when, is still ongoing. The ministry asks anyone who was in contact with the dog, the animals in its possession, or a stray animal in the area, between November 11 and a few days before the report, to contact the health bureau urgently. It is possible to contact the Kinneret Health Bureau at 1 Yehuda HaLevi Street in Tiberias, or the health bureau closest to the place of residence. The bureau will check if there is a need for preventive treatment, and there is no need to schedule an appointment in advance. Anyone who was not in contact with the dog or with animals in the area is not required to take action. The report was published in the flash news channel of the ynet website on Friday evening. Rabies is known as a disease that can be prevented, and therefore it is important not to delay contacting the bureau.",
+     "questions": [
+      "Did you have dogs or cats at home? How did you care for them?",
+      "What do you think: why is it important to seek help quickly when there is a suspicion of exposure?",
+      "What advice would you give to neighbors on maintaining the health of animals?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was the dog infected with rabies?",
+       "Was the dog in the village of Magar or in Haifa?",
+       "Were ten people referred for preventive treatment?"
+      ],
+      "medium": [
+       "Which dog was found infected, and of what breed?",
+       "Where was the dog found?",
+       "Where should someone who was in contact with the dog turn?"
+      ],
+      "hard": [
+       "How many people were referred for preventive treatment?",
+       "From which date are people who were in contact asked to turn to the bureau?",
+       "In which city is the Kinneret Health Bureau located, and on which street?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "В деревне Марар в Галилее найден собака, больная бешенством",
+     "easy": "Министерство здравоохранения получило сообщение о больной собаке.\nСобака была больна бешенством.\nЭто была домашняя собака в деревне Марар в Галилее.\nДесять человек подверглись воздействию.\nОни были направлены на профилактическое лечение.\nТот, кто контактировал с собакой, должен обратиться в бюро здравоохранения.",
+     "medium": "Министерство здравоохранения получило сообщение о домашней собаке, у которой было обнаружено бешенство. Речь идет о собаке породы белый джек-рассел, которая была найдена в деревне Марар в Нижней Галилее. Десять человек, которые контактировали с собакой, были направлены на профилактическое лечение против болезни. Бешенство — это болезнь, которая передается от животных к людям, и поэтому важно вовремя обратиться за лечением. Эпидемиологическое расследование, которое проверяет, кто подвергся воздействию болезни, все еще продолжается. Тот, кто контактировал с собакой, с ее животными или со бродячим животным в этом районе, просит срочно обратиться в бюро здравоохранения. Нет необходимости записываться на прием заранее.",
+     "hard": "Министерство здравоохранения сообщило в пятницу, 27 ноября 2026 года, что к нему поступило сообщение о домашней собаке, больной бешенством. Собака породы белый джек-рассел была найдена в деревне Марар в Нижней Галилее. Десять человек, которые контактировали с ней, были направлены на профилактическое лечение против болезни. Бешенство — это болезнь, которая передается от животных к людям, и поэтому профилактическое лечение предоставляется людям, которые контактировали с больным животным. Согласно сообщению, эпидемиологическое расследование, которое проверяет, кто и когда подвергся воздействию, все еще продолжается. Министерство просит всех, кто контактировал с собакой, с имеющимися у нее животными или со бродячим животным в этом районе в период с 11 ноября и до нескольких дней до сообщения, срочно обратиться в бюро здравоохранения. Можно обратиться в бюро здравоохранения Кинерет на улице Иегуда а-Леви 1 в Тверии или в ближайшее к месту жительства бюро здравоохранения. Бюро проверит, есть ли необходимость в профилактическом лечении, и нет необходимости записываться на прием заранее. Тот, кто не контактировал с собакой или с животными в этом районе, не обязан предпринимать какие-либо действия. Сообщение было опубликовано в новостной ленте сайта ynet вечером в пятницу. Бешенство известно как болезнь, которую можно предотвратить, и поэтому важно не откладывать обращение в бюро.",
+     "questions": [
+      "Были ли у вас дома собаки или кошки? Как вы за ними ухаживали?",
+      "Как вы думаете: почему важно быстро обращаться при подозрении на воздействие?",
+      "Какой совет вы бы дали соседям по поводу сохранения здоровья животных?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Была ли собака больна бешенством?",
+       "Была ли собака в деревне Марар или в Хайфе?",
+       "Были ли десять человек направлены на профилактическое лечение?"
+      ],
+      "medium": [
+       "Какая собака была найдена больной и какой она породы?",
+       "Где была найдена собака?",
+       "Куда должен обратиться тот, кто контактировал с собакой?"
+      ],
+      "hard": [
+       "Сколько человек были направлены на профилактическое лечение?",
+       "С какой даты просят обратиться тех, кто контактировал?",
+       "В каком городе находится бюро здравоохранения Кинерет и на какой улице?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Se encontró un perro infectado de rabia en la localidad de Deir Hanna, en Galilea",
+     "easy": "El Ministerio de Salud recibió un aviso sobre un perro enfermo.\nEl perro estaba infectado de rabia.\nEra un perro doméstico en la localidad de Deir Hanna, en Galilea.\nDiez personas estuvieron expuestas a él.\nFueron derivadas a tratamiento preventivo.\nQuien haya estado en contacto con el perro debe dirigirse a la oficina de salud.",
+     "medium": "El Ministerio de Salud recibió un informe sobre un perro doméstico que fue encontrado infectado de rabia. Se trata de un perro de raza Jack Russell de color blanco, que fue encontrado en la localidad de Deir Hanna, en la Baja Galilea. Diez personas que estuvieron expuestas al perro fueron derivadas a tratamiento preventivo contra la enfermedad. La rabia es una enfermedad que se transmite de los animales a los seres humanos, por lo que es importante acudir a recibir tratamiento a tiempo. La investigación epidemiológica, que examina quién estuvo expuesto a la enfermedad, aún continúa. Se solicita a cualquiera que haya estado en contacto con el perro, con sus animales o con un animal callejero en la zona, que se comunique con urgencia con la oficina de salud. No es necesario coordinar una cita con anticipación.",
+     "hard": "El Ministerio de Salud anunció el viernes 27 de noviembre de 2026 que recibió un informe sobre un perro doméstico infectado de rabia. El perro, de raza Jack Russell blanco, fue encontrado en la localidad de Deir Hanna, en la Baja Galilea. Diez personas que estuvieron expuestas a él fueron derivadas a tratamiento preventivo contra la enfermedad. La rabia es una enfermedad que se transmite de los animales a los seres humanos, por lo que el tratamiento preventivo se administra a las personas que estuvieron expuestas al animal enfermo. Según el informe, la investigación epidemiológica, que examina quién estuvo expuesto y cuándo, aún continúa. El ministerio pide a todos los que hayan estado en contacto con el perro, con los animales bajo su cuidado o con un animal callejero en la zona, entre el 11 de noviembre y unos días antes del informe, que se comuniquen con urgencia con la oficina de salud. Es posible dirigirse a la oficina de salud Kineret, situada en la calle Yehuda HaLevi 1 en Tiberíades, o a la oficina de salud más cercana al lugar de residencia. La oficina comprobará si es necesario un tratamiento preventivo, y no hace falta coordinar una cita con anticipación. A quienes no hayan estado en contacto con el perro o con animales en la zona no se les exige ninguna acción. El informe fue publicado en el canal de noticias de última hora del sitio ynet el viernes por la tarde. La rabia se conoce como una enfermedad que se puede prevenir, por lo que es importante no retrasar el acercamiento a la oficina.",
+     "questions": [
+      "¿Tuvieron perros o gatos en casa? ¿Cómo los cuidaban?",
+      "¿Qué piensan: por qué es importante acudir rápido cuando hay sospecha de exposición?",
+      "¿Qué consejo le darían a los vecinos sobre el cuidado de la salud de los animales?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿El perro estaba infectado de rabia?",
+       "¿El perro estaba en Deir Hanna o en Haifa?",
+       "¿Diez personas fueron derivadas a tratamiento preventivo?"
+      ],
+      "medium": [
+       "¿Qué perro fue encontrado infectado y de qué raza?",
+       "¿Dónde fue encontrado el perro?",
+       "¿A dónde debe dirigirse quien haya estado en contacto con el perro?"
+      ],
+      "hard": [
+       "¿Cuántas personas fueron derivadas a tratamiento preventivo?",
+       "¿Desde qué fecha se pide que se comunique quien haya estado en contacto?",
+       "¿En qué ciudad se encuentra la oficina de salud Kineret y en qué calle?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-11-29-israel-2",
@@ -81,7 +189,114 @@
    ],
    "verified": true,
    "date": "2026-11-29",
-   "ts": 1795906200
+   "ts": 1795906200,
+   "tr": {
+    "en": {
+     "title": "Ministry of Health: Preparing for a possible cyberattack on the healthcare system",
+     "easy": "The Ministry of Health announced a state of alert.\nThere are signs of organization for a computer attack.\nThe attack might be against the healthcare system.\nThe ministry asked medical institutions to be vigilant.\nOne health maintenance organization disconnected its connection from abroad.\nThe article did not state that the attack has already happened.",
+     "medium": "The cyber unit of the Ministry of Health announced that a report was received from several sources about signs of organization for a broad attack against the healthcare system in Israel. According to the announcement, it is still unclear in what way the attack will be carried out. The ministry called on medical institutions to increase vigilance ahead of the weekend and to report anything unusual. The health maintenance organizations prepared for this: the technology unit of one of the organizations announced to employees that they had to disconnect the connection to the organization's systems from abroad. A cyberattack is an attempt to damage computers and information via the network. The article did not state that the attack has already happened.",
+     "hard": "On Friday, 27 November 2026, it was published that the Ministry of Health's cyber unit distributed a message to medical institutions. According to the message, a report was received from several sources about signs of organization for a wide-scale attack against the healthcare system in Israel. A cyberattack is an attempt to harm computers and information through the network. The ministry stated that it is not yet clear in what way the attack will be carried out, and therefore asked to convey the message to the teams as soon as possible. As part of the alert, the ministry called on medical institutions to increase vigilance ahead of the weekend and report any irregularity, so that the teams would prepare before the weekend. In addition, the technology unit of one of the health funds updated the employees that the fund was forced to disconnect its systems from abroad. The article does not detail which health fund is involved, and does not report that the attack has already occurred or that patient services or information were harmed. Therefore, this is a preliminary preparation, and not an event that actually took place. The ministry did not detail who is behind the organization, nor who the sources reporting it are. The article does not include a special instruction for the general public, and it is worthwhile to continue following the announcements of the Ministry of Health and the health fund, and therefore it is important to stay updated on official announcements.",
+     "questions": [
+      "Have you ever encountered a suspicious message on your phone or computer? What did you do?",
+      "What do you think: why is it important for medical institutions to prepare in advance?",
+      "How do you keep your personal information safe?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did the Ministry of Health announce an alert?",
+       "Did one health fund disconnect its connection from abroad?",
+       "Was it said that the attack has already happened?"
+      ],
+      "medium": [
+       "Who distributed the message?",
+       "Why did the ministry call on medical institutions to be vigilant?",
+       "What did one of the health funds do?"
+      ],
+      "hard": [
+       "What is the explanation in the passage for the concept of a cyberattack?",
+       "What is still unclear regarding the attack?",
+       "Ahead of what time were the institutions called to increase vigilance?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Министерство здравоохранения: идет подготовка к возможной кибератаке на систему здравоохранения",
+     "easy": "Министерство здравоохранения объявило о повышенной готовности.\nЕсть признаки подготовки к компьютерной атаке.\nАтака, возможно, будет направлена против системы здравоохранения.\nМинистерство попросило медицинские учреждения проявить бдительность.\nОдна больничная касса отключила подключение из-за границы.\nВ статье не говорится, что атака уже произошла.",
+     "medium": "Киберподразделение Министерства здравоохранения сообщило, что из нескольких источников поступило сообщение о признаках подготовки к масштабной атаке на систему здравоохранения в Израиле. Согласно сообщению, пока неясно, каким образом будет осуществляться атака. Министерство призвело медицинские учреждения повысить бдительность в преддверии конца недели и сообщать о любом необычном происшествии. В больничных кассах подготовились к этому: технологическое подразделение одной из касс сообщило сотрудникам, что они были вынуждены отключить подключение к системам кассы из-за границы. Кибератака — это попытка нанести ущерб компьютерам и информации через сеть. В статье не говорится, что атака уже произошла.",
+     "hard": "В пятницу, 27 ноября 2026 года, было опубликовано, что киберподразделение Министерства здравоохранения разослало сообщение медицинским учреждениям. Согласно сообщению, из нескольких источников поступили сообщения о признаках подготовки к масштабной атаке на систему здравоохранения в Израиле. Кибератака — это попытка нанести ущерб компьютерам и информации посредством сети. В министерстве сообщили, что пока неясно, каким образом будет осуществляться атака, и поэтому попросили передать это послание бригадам в кратчайшие сроки. В рамках готовности министерство призвало медицинские учреждения проявить бдительность в преддверии выходных и сообщать о любых отклонениях от нормы, чтобы бригады подготовились до конца недели. Кроме того, технологическое подразделение одной из больничных касс проинформировало сотрудников о том, что касса была вынуждена отключить подключение к своим системам из-за рубежа. В статье не уточняется, о какой именно кассе идет речь, и не сообщается, что атака уже произошла или что пострадали услуги или информация пациентов. Таким образом, речь идет о заблаговременной подготовке, а не о происшедшем на самом деле инциденте. Министерство не уточнило, кто стоит за этой подготовкой и кто является источниками, сообщившими о ней. Статья не содержит специальных указаний для широкой общественности, и стоит продолжать следить за сообщениями Министерства здравоохранения и больничной кассы, поэтому важно оставаться в курсе официальных объявлений.",
+     "questions": [
+      "Сталкивались ли вы когда-нибудь с подозрительным сообщением на телефоне или компьютере? Что вы сделали?",
+      "Как вы думаете: почему важно, чтобы медицинские учреждения готовились заранее?",
+      "Как вы оберегаете свою личную информацию?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Объявило ли Министерство здравоохранения о повышенной готовности?",
+       "Отключила ли одна из больничных касс подключение из-за рубежа?",
+       "Было ли сказано, что атака уже произошла?"
+      ],
+      "medium": [
+       "Кто распространил сообщение?",
+       "Почему министерство призвало медицинские учреждения быть бдительными?",
+       "Что сделала одна из касс?"
+      ],
+      "hard": [
+       "Какое объяснение термина «кибератака» приводится в отрывке?",
+       "Что все еще неясно по поводу атаки?",
+       "К какому времени учреждения были призваны проявить бдительность?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Ministerio de Salud: se preparan ante un posible ciberataque al sistema de salud",
+     "easy": "El Ministerio de Salud anunció estado de alerta.\nHay indicios de preparativos para un ataque informático.\nEl ataque quizás sea contra el sistema de salud.\nEl ministerio pidió a las instituciones médicas estar alerta.\nUna caja de salud desconectó la conexión desde el extranjero.\nEn el artículo no se dice que el ataque ya haya ocurrido.",
+     "medium": "La unidad cibernética del Ministerio de Salud informó que se recibieron avisos de varias fuentes sobre indicios de preparativos para un ataque amplio contra el sistema de salud en Israel. Según el comunicado, todavía no está claro de qué manera se llevará a cabo el ataque. El ministerio llamó a las instituciones médicas a incrementar la vigilancia de cara al fin de semana y a informar sobre cualquier cosa inusual. En las cajas de salud se prepararon para ello: la unidad de tecnología de una de las cajas informó a los empleados que se vieron obligados a desconectar la conexión con los sistemas de la caja desde el extranjero. Un ciberataque es un intento de dañar las computadoras y la información a través de la red. En el artículo no se dice que el ataque ya haya ocurrido.",
+     "hard": "El viernes, 27 de noviembre de 2026, se publicó que la unidad cibernética del Ministerio de Salud envió un mensaje a las instituciones médicas. Según el mensaje, se recibió un reporte de varias fuentes sobre indicios de preparativos para un ataque amplio contra el sistema de salud en Israel. Un ciberataque es un intento de dañar computadoras e información a través de la red. El ministerio indicó que aún no está claro de qué manera se llevará a cabo el ataque, por lo que pidió transmitir el mensaje a los equipos lo antes posible. Como parte de la alerta, el ministerio llamó a las instituciones médicas a aumentar la vigilancia de cara al fin de semana y a informar sobre cualquier anomalía, para que los equipos se preparen antes del fin de semana. Además, la unidad de tecnología de una de las cajas de enfermo actualizó a los empleados que la caja se vio obligada a desconectar su conexión con sus sistemas desde el extranjero. La noticia no detalla de qué caja se trata, y no informa que el ataque ya haya ocurrido ni que se hayan dañado servicios o información de pacientes. Se trata, por lo tanto, de una preparación previa y no de un evento ocurrido en la práctica. El ministerio no detalló quién está detrás de los preparativos, ni quiénes son las fuentes que informaron sobre ellos. La noticia no incluye ninguna directriz especial para el público en general, y conviene seguir de cerca los comunicados del Ministerio de Salud y de la caja de enfermo, por lo que es importante mantenerse actualizado con los anuncios oficiales.",
+     "questions": [
+      "¿Alguna vez se han encontrado con un mensaje sospechoso en el teléfono o en la computadora? ¿Qué hicieron?",
+      "¿Qué piensan ustedes: por qué es importante que las instituciones médicas se preparen con anticipación?",
+      "¿Cómo protegen ustedes su información personal?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Anunció el Ministerio de Salud un estado de alerta?",
+       "¿Desconectó una caja de enfermo la conexión desde el extranjero?",
+       "¿Se dijo que el ataque ya ocurrió?"
+      ],
+      "medium": [
+       "¿Quién difundió el mensaje?",
+       "¿Por qué llamó el ministerio a las instituciones médicas a estar vigilantes?",
+       "¿Qué hizo una de las cajas?"
+      ],
+      "hard": [
+       "¿Cuál es la explicación en el fragmento para el concepto ciberataque?",
+       "¿Qué aún no está claro sobre el ataque?",
+       "¿De cara a qué momento se llamó a las instituciones a aumentar la vigilancia?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-11-29-world-1",
@@ -120,7 +335,113 @@
    ],
    "verified": true,
    "date": "2026-11-29",
-   "ts": 1795906199
+   "ts": 1795906199,
+   "tr": {
+    "en": {
+     "title": "An Alzheimer's patient disappeared from his home and was located 160 km away, playing the piano",
+     "easy": "Frank Gru, 78, lives in Maryland in the United States.\nHe has Alzheimer's disease.\nHe took his daughter's car and drove.\nThat same day they found him in Philadelphia, far from home.\nHe sat by an old piano in the yard and played.\nIn the evening he returned home.",
+     "medium": "Frank Gru, 78, has had Alzheimer's disease for about six years. He lives in the town of Bowie in Maryland in the United States. Last week he took the car of his daughter, Maggie, and drove to look for his childhood home in Norristown in Pennsylvania. The daughter called the police, and helicopters helped in the search. In the end he was found in Philadelphia, more than 160 kilometers from home. A person who returned to his home there saw him, called the daughter, and waited with him. While waiting, Gru sat next to an old piano that stood outside the house, and began to play. His father did not remember what happened. In the evening he was returned to his home.",
+     "hard": "Frank Gru, 78, has had Alzheimer's disease for about six years. According to his daughter, Maggie Henkin, he has not driven a car since the diagnosis, but has been playing the piano for decades and continues to play every day. Last week, when the daughter left the house for a few minutes, Gru took her car and disappeared from his home in the town of Bowie in Maryland. The daughter remembered that her father repeatedly asked to return to Norristown in Pennsylvania, the town where he grew up, and called the police. An alert for a missing elderly person was activated, and helicopters assisted in the search. At the end of the day Gru was located in Philadelphia, more than 160 kilometers from home. Angelo Torres, 65, saw him near his home, found an invoice with a phone number in the car and called it. While they waited, Gru sat down next to an old piano that the neighbor placed outside the house, and began to play. Torres said he was completely surprised, and took a video of him and called out to him: \"Bravo, Frank!\". In the evening Gru's sister returned him home. The daughter said it was \"pure muscle memory\". According to the daughter, her father did not remember what happened, and was surprised to hear that he reached as far as Philadelphia. The story was published in many media outlets in the United States.",
+     "questions": [
+      "Do you play a musical instrument or sing? Which song do you particularly like?",
+      "What do you think: why does music stay in the memory even when other things are forgotten?",
+      "What would you do if you found a confused person on the street?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Does Frank Gru have Alzheimer's disease?",
+       "Was he found in Philadelphia or in Haifa?",
+       "Did he play the piano?"
+      ],
+      "medium": [
+       "How old is Frank Gru?",
+       "Which car did he take, and whose was it?",
+       "Where was he located?"
+      ],
+      "hard": [
+       "Who found Gero, and how old is he?",
+       "How did the man manage to know who to call?",
+       "Who brought Gero back home in the evening?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Больной болезнью Альцгеймера пропал из дома и был найден в 160 км от него играющим на фортепиано",
+     "easy": "Франку Гру 78 лет, он живет в штате Мэриленд в США.\nОн болен болезнью Альцгеймера.\nОн взял машину своей дочери и уехал.\nВ тот же день его нашли в Филадельфии, далеко от дома.\nОн сидел у старого фортепиано во дворе и играл.\nВечером он вернулся домой.",
+     "medium": "Франк Гру, 78 лет, болеет болезнью Альцгеймера уже около шести лет. Он живет в городке Боуи в штате Мэриленд в США. На прошлой неделе он взял машину своей дочери Мэгги и поехал искать дом своего детства в Норристауне в штате Пенсильвания. Дочь подняла тревогу в полиции, и в поисках помогали вертолеты. В конце концов его нашли в Филадельфии, более чем в 160 километрах от дома. Человек, вернувшийся домой там, увидел его, позвонил дочери и ждал вместе с ним. Во время ожидания Гру сел у старого фортепиано, стоявшего снаружи дома, и начал играть. Отец не помнил, что произошло. Вечером его вернули домой.",
+     "hard": "Франк Гру, 78 лет, болеет болезнью Альцгеймера около шести лет. По словам его дочери Мэгги Хенкин, он не водил машину с момента постановки диагноза, но играет на фортепиано уже десятки лет и продолжает играть каждый день. На прошлой неделе, когда дочь вышла из дома на несколько минут, Гру взял ее машину и исчез из своего дома в городке Боуи в штате Мэриленд. Дочь вспомнила, что отец неоднократно просил вернуться в Норристаун в Пенсильвании — городок, где он вырос, — и вызвала полицию. Было объявлено оповещение о пропавшем пожилом человеке, и в поисках помогали вертолеты. В конце дня Гру обнаружили в Филадельфии, более чем в 160 километрах от дома. Анджело Торрес, 65 лет, увидел его возле своего дома, нашел в машине квитанцию с номером телефона и позвонил по нему. Пока они ждали, Гру уселся возле старого фортепиано, которое сосед поставил снаружи дома, и начал играть. Торрес рассказал, что был совершенно удивлен, снял его на видео и крикнул ему: «Браво, Франк!». Вечером сестра Гру вернула его домой. Дочь сказала, что это была «чистая мышечная память». По словам дочери, отец не помнил, что произошло, и был удивлен, узнав, что добрался до самой Филадельфии. История была опубликована во многих средствах массовой информации в США.",
+     "questions": [
+      "Играете ли вы на каком-либо музыкальном инструменте или поете? Какую песню вы особенно любите?",
+      "Как вы думаете: почему музыка остается в памяти даже тогда, когда другие вещи забываются?",
+      "Что бы вы сделали, если бы нашли растерянного человека на улице?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Болен ли Франк Гру болезнью Альцгеймера?",
+       "Его нашли в Филадельфии или в Хайфе?",
+       "Играл ли он на фортепиано?"
+      ],
+      "medium": [
+       "Сколько лет Франку Гру?",
+       "Какую машину он взял и чью?",
+       "Где он был обнаружен?"
+      ],
+      "hard": [
+       "Кто нашел Гро и сколько ему лет?",
+       "Как этот человек смог узнать, кому позвонить?",
+       "Кто вернул Гро домой вечером?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Un enfermo de Alzheimer desapareció de su casa y fue localizado a 160 kilómetros de allí, tocando el piano",
+     "easy": "Frank Grasso, de 78 años, vive en Maryland, en Estados Unidos.\nÉl padece de Alzheimer.\nTomó el auto de su hija y condujo.\nEse día lo encontraron en Filadelfia, lejos de casa.\nEstaba sentado junto a un viejo piano en el patio y tocaba.\nPor la tarde regresó a casa.",
+     "medium": "Frank Grasso, de 78 años, padece de Alzheimer desde hace unos 6 años. Vive en la localidad de Bowie, en Maryland, en Estados Unidos. La semana pasada tomó el auto de su hija, Meg, y condujo a buscar la casa de su infancia en Norristown, en Pensilvania. La hija alertó a la policía, y los helicópteros ayudaron en la búsqueda. Al final fue encontrado en Filadelfia, a más de 160 kilómetros de casa. Una persona que regresaba a su casa allí lo vio, llamó a la hija y esperó con él. Durante la espera, Grasso se sentó junto a un viejo piano que estaba fuera de la casa y comenzó a tocar. Su padre no recordaba lo que pasó. Por la tarde fue devuelto a su casa.",
+     "hard": "Frank Grasso, de 78 años, padece de Alzheimer desde hace unos 6 años. Según su hija, Meg Henkin, él no había conducido un vehículo desde el diagnóstico, pero toca el piano desde hace décadas y continúa tocando todos los días. La semana pasada, cuando la hija salió de casa por unos minutos, Grasso tomó su vehículo y desapareció de su casa en la localidad de Bowie, en Maryland. La hija recordó que su padre había pedido una y otra vez regresar a Norristown, en Pensilvania, la localidad donde creció, y alertó a la policía. Se activó una alerta por un anciano desaparecido, y los helicópteros ayudaron en la búsqueda. Al final del día, Grasso fue localizado en Filadelfia, a más de 160 kilómetros de casa. Angelo Torres, de 65 años, lo vio cerca de su casa, encontró en el auto una factura con un número de teléfono y llamó a este. Mientras esperaban, Grasso se sentó junto a un viejo piano que el vecino había colocado fuera de la casa y comenzó a tocar. Torres contó que estaba completamente sorprendido, lo filmó en video y le gritó: «¡Bravo, Frank!». Por la tarde, la hermana de Grasso lo devolvió a casa. La hija dijo que esto fue «memoria muscular pura». Según la hija, su padre no recordaba lo que pasó y se sorprendió al enterarse de que había llegado hasta Filadelfia. La historia fue publicada en numerosos medios de comunicación en Estados Unidos.",
+     "questions": [
+      "¿Toca usted algún instrumento musical o canta? ¿Qué canción le gusta especialmente?",
+      "¿Qué piensa usted: por qué la música permanece en la memoria incluso cuando otras cosas se olvidan?",
+      "¿Qué haría usted si encontrara a una persona desorientada en la calle?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Tiene Frank Grasso Alzheimer?",
+       "¿Lo encontraron en Filadelfia o en Haifa?",
+       "¿Tocó el piano?"
+      ],
+      "medium": [
+       "¿Cuántos años tiene Frank Grasso?",
+       "¿Qué vehículo tomó, y de quién era?",
+       "¿Dónde fue localizado?"
+      ],
+      "hard": [
+       "¿Quién encontró a Gru, y cuántos años tiene?",
+       "¿Cómo logró el hombre saber a quién llamar?",
+       "¿Quién devolvió a Gru a casa por la noche?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-11-29-onthisday-1",
@@ -159,7 +480,114 @@
    ],
    "verified": true,
    "date": "2026-11-29",
-   "ts": 1795906198
+   "ts": 1795906198,
+   "tr": {
+    "en": {
+     "title": "Today in History: November 29, 1947 – how they celebrated in Tel Aviv",
+     "easy": "On November 29, 1947, a decision was adopted at the UN.\nIt spoke about two states in the Land of Israel.\nPeople heard the vote on the radio.\nIn the streets of Tel Aviv they danced all night.\nIn cafes, festive cakes were displayed.\nThe whole city filled with flags.",
+     "medium": "On November 29, 1947, 79 years ago, the United Nations General Assembly decided on the end of the British Mandate and the establishment of two states in the Land of Israel, a Jewish state and an Arab state. The residents of the Hebrew Yishuv listened to the vote on the radio, and loudspeakers were set up in the city squares. When the decision was announced, the crowd broke into cheers, and the celebration in Tel Aviv lasted all night. Free refreshments were distributed, and the display windows were decorated. In one cafe, a cake in the shape of a map of the country was displayed. Levi Eshkol and David Remez spoke before the crowd near the house of the Executive Committee of the Histadrut.",
+     "hard": "On November 29, 1947, November 29, which is 17 Kislev 5708, 79 years ago, the United Nations General Assembly decided on the end of the British Mandate in Israel and the establishment of two independent states: a Jewish state and an Arab state. According to documentation in the National Library, the vote counting ceremony was broadcast on the radio, and loudspeakers were set up in city squares so that members of the Hebrew Yishuv would hear. The moment the decision was announced, the crowd broke into cheers, and a spontaneous celebration began in Tel Aviv that lasted all night. Free refreshments were distributed, and shop display windows were decorated. In Nitza Cafe, a cake with a map of the country was displayed, and in Kapulsky Cafe, a tiered cake with the inscription \"If you will it, it is no dream\" was displayed. A perfume shop on Allenby Street sprayed perfume on the celebrating crowd. Near the house of the Executive Committee of the Histadrut spoke Levi Shkolnik, who was later called Levi Eshkol, and David Remez. Dr. Avner Shargil wrote that in Tel Aviv the whole city was flooded with blue-and-white flags. The celebration was spontaneous, without prior planning, and continued until the early morning hours. The documentation from that night is kept in the Meitar Collection of the National Library.",
+     "questions": [
+      "Where were you on November 29, 1947, or what did you hear about it from your parents?",
+      "What do you remember from celebrations in the street on joyful days in the country?",
+      "What do you think the people who heard the vote on the radio felt?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was the vote broadcast on the radio?",
+       "Did they celebrate in Tel Aviv or in Haifa?",
+       "Did the celebration last all night?"
+      ],
+      "medium": [
+       "What did the United Nations General Assembly decide?",
+       "How did people hear the vote?",
+       "What cake was displayed in Nitza Cafe?"
+      ],
+      "hard": [
+       "Who spoke near the house of the Executive Committee of the Histadrut?",
+       "What inscription was on the tiered cake at Kapulsky Cafe?",
+       "What did the perfume shop on Allenby Street do?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Сегодня в истории: 29 ноября 1947 года – как праздновали в Тель-Авиве",
+     "easy": "29 ноября 1947 года было принято решение в ООН.\nВ нем говорилось о двух государствах в Стране Израиля.\nЛюди слушали голосование по радио.\nНа улицах Тель-Авива танцевали всю ночь.\nВ кафе выставляли праздничные торты.\nВесь город наполнился флагами.",
+     "medium": "29 ноября 1947 года, 79 лет назад, Генеральная Ассамблея Организации Объединенных Наций приняла решение о прекращении британского мандата и о создании двух государств в Стране Израиля, еврейского государства и арабского государства. Жители евского ишува слушали трансляцию голосования по радио, а на городских площадях были установлены громкоговорители. Когда было объявлено о решении, толпа разразилась ликованием, и праздник в Тель-Авиве продолжался всю ночь. Раздавали бесплатное угощение, а витрины были украшены. В одном из кафе был выставлен торт в форме карты страны. Леви Эшколь и Давид Ремез выступали с речами перед толпой возле здания Исполнительного комитета Гистадрута.",
+     "hard": "29 ноября 1947 года, 29 ноября, что соответствует 17 кислева 5708 года, 79 лет назад, Генеральная Ассамблея Организации Объединенных Наций приняла решение о прекращении британского мандата в Стране Израиля и о создании двух независимых государств: еврейского государства и арабского государства. Согласно документам в Национальной библиотеке, процедура подсчета голосов транслировалась по радио, и на городских площадях были установлены громкоговорители, чтобы жители еврейского ишува могли слышать. Как только решение было объявлено, толпа разразилась ликованием, и в Тель-Авиве началась спонтанная праздничная ночь, которая продолжалась всю ночь. Раздавалось бесплатное угощение, а витрины магазинов были украшены. В кафе «Ница» был выставлен торт с картой страны, а в кафе «Капульски» был выставлен многоярусный торт с надписью «Если захотите, это не сказка». Парфюмерный магазин на улице Алленби разбрызгивал духи на празднующую толпу. Возле здания Исполнительного комитета Гистадрута выступали Леви Школьник, которого позже стали звать Леви Эшколь, и Давид Ремез. Доктор Авнер Шаргиль писал, что в Тель-Авиве весь город был залит бело-голубыми флагами. Праздник был спонтанным, без предварительного планирования, и продолжался до ранних утренних часов. Документы о той ночи хранятся в коллекции «Мейтар» Национальной библиотеки.",
+     "questions": [
+      "Где вы были 29 ноября 1947 года или что вы слышали об этом от родителей?",
+      "Что вы помните из уличных празднований в радостные дни в стране?",
+      "Как, по вашему мнению, чувствовали себя люди, которые слышали голосование по радио?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Транслировалось ли голосование по радио?",
+       "Праздновали ли в Тель-Авиве или в Хайфе?",
+       "Продолжался ли праздник всю ночь?"
+      ],
+      "medium": [
+       "Что решила Генеральная Ассамблея Организации Объединенных Наций?",
+       "Как люди услышали голосование?",
+       "Какой торт был выставлен в кафе «Ница»?"
+      ],
+      "hard": [
+       "Кто выступал с речью возле здания Исполнительного комитета Гистадрута?",
+       "Какая надпись была на многоярусном торте в кафе «Капульски»?",
+       "Что сделал парфюмерный магазин на улице Алленби?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Hoy en la historia: 29 de noviembre de 1947 – Cómo se celebró en Tel Aviv",
+     "easy": "El 29 de noviembre de 1947 se adoptó una decisión en la ONU.\nTrataba sobre dos estados en la Tierra de Israel.\nLa gente escuchó la votación por la radio.\nEn las calles de Tel Aviv bailaron toda la noche.\nEn los cafés se exhibieron pasteles festivos.\nToda la ciudad se llenó de banderas.",
+     "medium": "El 29 de noviembre de 1947, hace 79 años, la Asamblea General de las Naciones Unidas decidió el fin del mandato británico y el establecimiento de dos estados en la Tierra de Israel, un estado judío y un estado árabe. Los residentes del Yishuv judío escucharon la votación por la radio, y en las plazas de las ciudades se instalaron altavoces. Cuando se anunció la decisión, el público estalló en aplausos, y la celebración en Tel Aviv continuó toda la noche. Se repartió refrigerio gratis y se decoraron los escaparates. En un café se exhibió un pastel con la forma del mapa del país. Levi Eshkol y David Remez discursearon ante la multitud junto a la sede del Comité Ejecutivo de la Histadrut.",
+     "hard": "El 29 de noviembre de 1947, el 29 de Noviembre, que es el 17 de Kislev de 5708, hace 79 años, la Asamblea General de las Naciones Unidas decidió el fin del mandato británico en la Tierra de Israel y el establecimiento de dos estados independientes: un estado judío y un estado árabe. Según la documentación en la Biblioteca Nacional, el proceso de conteo de votos se transmitió por la radio, y se instalaron altavoces en las plazas de las ciudades para que los miembros del Yishuv judío escucharan. En el momento en que se anunció la decisión, el público estalló en aplausos, y en Tel Aviv comenzó una celebración espontánea que continuó toda la noche. Se repartió refrigerio gratis, y los escaparates de las tiendas fueron decorados. En el café Niza se exhibió un pastel con el mapa del país, y en el café Kapulsky se exhibió un pastel de pisos con la inscripción \"Si lo queréis, no es una leyenda\". Una tienda de perfumes en la calle Allenby roció agua de perfume sobre la multitud que celebraba. Junto a la sede del Comité Ejecutivo de la Histadrut discursearon Levi Shkolnik, llamado más tarde Levi Eshkol, y David Remez. El doctor Avner Shargil escribió que en Tel Aviv toda la ciudad estaba inundada de banderas celestes y blancas. La celebración fue espontánea, sin planificación previa, y continuó hasta las primeras horas de la mañana. La documentación de esa noche se guarda en la colección Meitar de la Biblioteca Nacional.",
+     "questions": [
+      "¿Dónde estaban ustedes el 29 de noviembre de 1947, o qué escucharon al respecto de sus padres?",
+      "¿Qué recuerdan ustedes de las celebraciones en la calle en días alegres en el país?",
+      "¿Qué creen ustedes que sintieron las personas que escucharon la votación por la radio?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se transmitió la votación por la radio?",
+       "¿Se celebró en Tel Aviv o en Haifa?",
+       "¿Continuó la celebración toda la noche?"
+      ],
+      "medium": [
+       "¿Qué decidió la Asamblea General de las Naciones Unidas?",
+       "¿Cómo escuchó la gente la votación?",
+       "¿Qué pastel se exhibió en el café Niza?"
+      ],
+      "hard": [
+       "¿Quién discurseó junto a la sede del Comité Ejecutivo de la Histadrut?",
+       "¿Qué inscripción había en el pastel de pisos en el café Kapulsky?",
+       "¿Qué hizo la tienda de perfumes en la calle Allenby?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-11-29-birthdays-1",
@@ -201,7 +629,115 @@
    "people": [
     "סי. אס. לואיס"
    ],
-   "ts": 1795906197
+   "ts": 1795906197,
+   "tr": {
+    "en": {
+     "title": "Born on this day: C. S. Lewis, author of the Narnia book series",
+     "easy": "C. S. Lewis was born on November 29, 1898.\nHe was born in Belfast.\nBelfast is located today in Northern Ireland.\nHe was an author and literary researcher.\nHe wrote the Narnia book series.\nHe passed away in the year 1963.",
+     "medium": "Clive Staples Lewis, known as C. S. Lewis, was born on November 29, 1898 in Belfast, which was then in Ireland and today is in Northern Ireland. He was a literary researcher and author. He wrote about 40 books, and many of them deal with subjects of faith. Seven of his children's books, the Narnia series, are considered a classic of fantasy literature. Among his well-known books are also \"The Screwtape Letters\" and \"Mere Christianity\". His father was a lawyer, and in the family home reading and education were greatly valued. He passed away in the city of Oxford in England on November 22, 1963. Today marks 128 years since his birth.",
+     "hard": "Clive Staples Lewis, known as C. S. Lewis, was born on November 29, 1898 in Belfast, which was then part of Ireland and today is the capital of Northern Ireland. The article about him in Britannica was written by Peter Schakel. According to Encyclopædia Britannica, he was an Irish-born literary scholar and author, and wrote about 40 books, many of which deal with the defense and explanation of Christianity. His father, Albert, was a lawyer, and his mother, Florence Hamilton Lewis, was an educated woman. In the family home, reading and education were highly valued. The books that brought him the most fame are the seven children's books in the Narnia series, which are considered classics of fantasy literature. The concept of defense of faith, in foreign terms apologetics, describes writing that explains and defends faith. Oxford is a city in England known for its university. Among his other books are The Screwtape Letters and Mere Christianity, books dealing with matters of faith. He wrote his books in English, including both children's books and books for adult readers. After a life of writing and studying, he passed away in Oxford, England on November 22, 1963, a week before his 65th birthday. Today, November 29, 2026, marks 128 years since his birth.",
+     "questions": [
+      "Did you read or tell fantasy stories to children or grandchildren? Which ones?",
+      "What is your favorite book from childhood?",
+      "What in your opinion makes a children's book beloved for many years?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was Lewis born in 1898?",
+       "Was he born in Belfast or in Paris?",
+       "Did he write the Narnia series?"
+      ],
+      "medium": [
+       "Where was C. S. Lewis born?",
+       "How many books did he write, approximately?",
+       "How many books are there in the Narnia series?"
+      ],
+      "hard": [
+       "What was the profession of Lewis's father?",
+       "Where and when did Lewis pass away?",
+       "What are two additional books he wrote, besides Narnia?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Родились в этот день: К. С. Льюис, автор серии книг «Нарния»",
+     "easy": "К. С. Льюис родился 29 ноября 1898 года.\nОн родился в Белфасте.\nБелфаст находится сегодня в Северной Ирландии.\nОн был писателем и литературоведом.\nОн написал серию книг «Нарния».\nОн скончался в 1963 году.",
+     "medium": "Клайв Стейплз Льюис, известный как К. С. Льюис, родился 29 ноября 1898 года в Белфасте, который тогда находился в Ирландии, а сегодня находится в Северной Ирландии. Он был литературоведом и писателем. Он написал около 40 книг, и многие из них посвящены вопросам веры. Семь его детских книг, серия «Нарния», считаются классикой литературы фэнтези. Среди его известных книг также «Письма Баламута» и «Просто христианство». Его отец был адвокатом, и в семье очень ценили чтение и образование. Он скончался в городе Оксфорд в Англии 22 ноября 1963 года. Сегодня исполняется 128 лет со дня его рождения.",
+     "hard": "Клайв Стейплз Льюис, известный как К. С. Льюис, родился 29 ноября 1898 года в Белфасте, который тогда был частью Ирландии, а сегодня является столицей Северной Ирландии. Статья о нем в Бриттанике написана Питером Шеклом. Согласно энциклопедии «Британника», он был литературоведом и писателем ирландского происхождения и написал около 40 книг, многие из которых посвящены защите христианства и его объяснению. Его отец, Альберт, был адвокатом, а мать, Флоренс Гамильтон Льюис, была образованной женщиной. В доме семьи очень ценили чтение и образование. Книги, принесшие ему наибольшую славу — это семь детских книг из серии о Нарнии, которые считаются классикой литературы фэнтези. Понятие защиты веры, на иностранный лад апологетика, описывает сочинения, которые объясняют веру и защищают ее. Оксфорд — это город в Англии, известный своим университетом. Среди других его книг — «Письма Баламута» и «Просто христианство», книги, посвященные вопросам веры. Он писал свои книги на английском языке, среди них есть как детские книги, так и книги для взрослых читателей. После жизни, полной писательства и учебы, он скончался в Оксфорде, Англия, 22 ноября 1963 года, за неделю до своего 65-го дня рождения. Сегодня, 29 ноября 2026 года, исполняется 128 лет со дня его рождения.",
+     "questions": [
+      "Читали ли вы или рассказывали детям или внукам истории в жанре фэнтези? Какие?",
+      "Какая ваша любимая книга с детства?",
+      "Что, по вашему мнению, делает детскую книгу любимой на протяжении многих лет?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Льюис родился в 1898 году?",
+       "Он родился в Белфасте или в Париже?",
+       "Он написал серию о Нарнии?"
+      ],
+      "medium": [
+       "Где родился К. С. Льюис?",
+       "Сколько книг он написал, примерно?",
+       "Сколько книг в серии о Нарнии?"
+      ],
+      "hard": [
+       "Кем работал отец Льюиса?",
+       "Где и когда скончался Льюис?",
+       "Каковы две другие книги, которые он написал, кроме Нарнии?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Nacidos en este día: C. S. Lewis, autor de la serie de libros Las Crónicas de Narnia",
+     "easy": "C. S. Lewis nació el 29 de noviembre de 1898.\nNació en Belfast.\nBelfast se encuentra hoy en Irlanda del Norte.\nFue escritor e investigador literario.\nEscribió la serie de libros Las Crónicas de Narnia.\nFalleció en el año 1963.",
+     "medium": "Clive Staples Lewis, conocido como C. S. Lewis, nació el 29 de noviembre de 1898 en Belfast, que entonces estaba en Irlanda y hoy está en Irlanda del Norte. Fue investigador literario y escritor. Escribió unos 40 libros, y muchos de ellos tratan temas de fe. Siete de sus libros infantiles, la serie de Narnia, se consideran un clásico de la literatura fantástica. Entre sus libros conocidos están también Cartas del diablo a su sobrino y Mero cristianismo. Su padre era abogado, y en la casa familiar se valoraba mucho la lectura y la educación. Falleció en la ciudad de Oxford en Inglaterra el 22 de noviembre de 1963. Hoy se cumplen 128 años de su nacimiento.",
+     "hard": "Clive Staples Lewis, conocido como C. S. Lewis, nació el 29 de noviembre de 1898 en Belfast, que entonces era parte de Irlanda y hoy es la capital de Irlanda del Norte. Su artículo en la Británica fue escrito por Peter Schakel. Según la Enciclopedia Británica, fue un investigador literario y escritor nacido en Irlanda, y escribió cerca de 40 libros, muchos de los cuales tratan sobre la defensa del cristianismo y su explicación. Su padre, Albert, era abogado, y su madre, Florence Hamilton Lewis, era una mujer culta. En el hogar familiar se valoraban mucho la lectura y la educación. Los libros que le otorgaron la mayor fama son los siete libros infantiles de la serie de Las Crónicas de Narnia, que son considerados un clásico de la literatura fantástica. El concepto de defensa de la fe, en lengua extranjera apologética, describe una escritura que explica y defiende la fe. Oxford es una ciudad en Inglaterra conocida por su universidad. Entre sus otros libros se encuentran \"Cartas del diablo a su sobrino\" y \"Mero cristianismo\", libros que tratan sobre temas de fe. Escribió sus libros en inglés, incluyendo tanto libros infantiles como libros para lectores adultos. Tras una vida de escritura y estudio, falleció en Oxford, Inglaterra, el 22 de noviembre de 1963, una semana antes de su cumpleaños número 65. Hoy, 29 de noviembre de 2026, se cumplen 128 años de su nacimiento.",
+     "questions": [
+      "¿Leyeron o les contaron a niños o nietos historias de fantasía? ¿Cuáles?",
+      "¿Cuál es su libro favorito de la infancia?",
+      "¿Qué creen que hace que un libro infantil sea querido durante muchos años?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Nació Lewis en 1898?",
+       "¿Nació en Belfast o en París?",
+       "¿Escribió la serie de Las Crónicas de Narnia?"
+      ],
+      "medium": [
+       "¿Dónde nació C. S. Lewis?",
+       "¿Cuántos libros escribió, más o menos?",
+       "¿Cuántos libros hay en la serie de Las Crónicas de Narnia?"
+      ],
+      "hard": [
+       "¿Cuál era la profesión del padre de Lewis?",
+       "¿Dónde y cuándo falleció Lewis?",
+       "¿Cuáles son otros dos libros que escribió, además de Las Crónicas de Narnia?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-11-29-parasha-1",
@@ -245,7 +781,114 @@
    "verified": true,
    "date": "2026-11-29",
    "shabbat": "2026-12-05",
-   "ts": 1795906196
+   "ts": 1795906196,
+   "tr": {
+    "en": {
+     "title": "Parashat Vayeshev: Joseph, the tunic of many colors and the dreams",
+     "easy": "The Torah portion is read on Saturday, December 5, 2026.\nJacob dwelt in the land of Canaan.\nJacob loved Joseph and bought him a tunic of many colors.\nThe brothers were jealous of Joseph.\nJoseph dreamed two dreams.\nIn the dreams everyone bowed down to Joseph.",
+     "medium": "Parashat Vayeshev is read this coming Saturday, December 5, 2026. It begins with Jacob dwelling in the land of Canaan. Joseph told his father about bad deeds of his brothers, and they hated him. Jacob loved Joseph more than all his sons and made him a tunic of many colors, and therefore the brothers were jealous. Joseph dreamed two dreams: in one the brothers' sheaves bowed down to his sheaf, and in the second the sun, the moon and eleven stars bowed down to him. Jacob understood that there was something important in the dreams and kept the matter in his heart. Later in the portion, the sale of Joseph, the story of Potiphar's wife and Joseph in prison are told. Group conversation: How does sibling rivalry affect a family?",
+     "hard": "Parashat Vayeshev is the Torah portion read this coming Saturday, Kislev 25, December 5, 2026. On the evening before, on Friday, the first candle of Chanukah is lit. The portion opens with Jacob dwelling in the land of Canaan, where his father lived. Joseph, who was then a teenager, reported to his father about bad deeds of his brothers, and the brothers hated him. Jacob loved Joseph more than all his sons and made him a tunic of many colors, a special colorful coat, and this too intensified the jealousy. Joseph dreamed two dreams. In the first dream the sheaves, the bundles of grain of the brothers, bowed down to his sheaf. In the second dream the sun, the moon and eleven stars bowed down to him. Jacob understood that perhaps the dreams held an important message and kept the matter in his heart. Later in the portion, the sale of Joseph, the story of Potiphar's wife and the dreams in prison are told. The expression \"tunic of many colors\" entered the Hebrew language, and it is used when speaking about a special gift that creates jealousy. The story reminds us that sometimes special treatment by a parent can cause pain among siblings. The portion is read in the synagogues on Saturday morning, and this year it is read close to Chanukah.",
+     "questions": [
+      "Were you brothers or sisters in a large family? What was the atmosphere like?",
+      "What do you think: Should parents treat all children in the same way?",
+      "What do you remember from a dream that influenced you?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did Jacob love Joseph?",
+       "Did he make Joseph a tunic of many colors or a hat?",
+       "Did Joseph dream two dreams?"
+      ],
+      "medium": [
+       "Where did Jacob dwell?",
+       "What did Jacob make for Joseph?",
+       "Who bowed down in the second dream?"
+      ],
+      "hard": [
+       "What was in Joseph's first dream?",
+       "What is the expression that entered the language, and what does it mean?",
+       "Which events are described in the rest of the portion?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Недельная глава Ваешев: Иосиф, разноцветная одежда и сны",
+     "easy": "Глава читается в субботу, 5 декабря 2026 года.\nИаков жил в земле Ханаан.\nИаков любил Иосифа и купил ему разноцветную одежду.\nБратья завидовали Иосифу.\nИосиф увидел во сне два сна.\nВо снах все кланялись Иосифу.",
+     "medium": "Недельная глава Ваешев читается в ближайшую субботу, 5 декабря 2026 года. Она начинается с того, что Иаков жил в земле Ханаан. Иосиф рассказал своему отцу о нехороших поступках своих братьев, и они возненавидели его. Иаков любил Иосифа больше всех своих сыновей и сделал ему разноцветную одежду, поэтому братья завидовали. Иосиф увидел во сне два сна: в одном снопы братьев поклонились его снопу, а во втором солнце, луна и одиннадцать звезд поклонились ему. Иаков понял, что в снах есть что-то важное, и сохранил это в своем сердце. В дальнейшем продолжении главы рассказывается о продаже Иосифа, о навете жены Потифара и об Иосифе в темнице. Беседа в группе: как зависть между братьями и сестрами влияет на семью?",
+     "hard": "Недельная глава Ваешев — это глава, которая читается в ближайшую субботу, 25 кислева, 5 декабря 2026 года. Вечером накануне, в пятницу, зажигают первую свечу Хануки. Глава открывается тем, что Иаков жил в земле Ханаан, где жил его отец. Иосиф, который был тогда юношей, доложил своему отцу о нехороших поступках своих братьев, и братья возненавидели его. Иаков любил Иосифа больше всех своих сыновей и сделал ему разноцветную одежду, особый цветной плащ, и это тоже усилило зависть. Иосиф увидел во сне два сна. В первом сне снопы, вязанки колосьев братьев, поклонились его снопу. Во втором сне солнце, луна и одиннадцать звезд поклонились ему. Иаков понял, что в снах, возможно, есть важное послание, и сохранил это в своем сердце. В дальнейшем продолжении главы рассказывается о продаже Иосифа, о навете жены Потифара и о снах в темнице. Выражение «разноцветная одежда» вошло в еврейский язык, и его используют, когда говорят об особом подарке, который вызывает зависть. Эта история напоминает, что иногда особое отношение к одному родителю может причинять боль между братьями. Эту главу читают в синагогах в субботу утром, и в этом году она читается близко к Хануке.",
+     "questions": [
+      "Были ли вы братьями или сестрами в большой семье? Какой была атмосфера?",
+      "Как вы думаете: должны ли родители относиться ко всем детям одинаково?",
+      "Что вы помните из сна, который повлиял на вас?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Иаков любил Иосифа?",
+       "Он сделал Иосифу разноцветную одежду или шляпу?",
+       "Иосиф видел во сне два сна?"
+      ],
+      "medium": [
+       "Где жил Иаков?",
+       "Что Иаков сделал для Иосифа?",
+       "Кто поклонился во втором сне?"
+      ],
+      "hard": [
+       "Что было в первом сне Иосифа?",
+       "Какое выражение вошло в язык и что оно означает?",
+       "О каких событиях рассказывается в продолжении статьи?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Porción Viejéb: José, la túnica de colores y los sueños",
+     "easy": "La porción se lee el sábado 5 de diciembre de 2026.\nJacob habitaba en la tierra de Canaán.\nJacob amaba a José y le compró una túnica de colores.\nLos hermanos tenían envidia de José.\nJosé soñó dos sueños.\nEn los sueños todos se inclinaban ante José.",
+     "medium": "La porción Viejéb se lee este próximo sábado, 5 de diciembre de 2026. Comienza con que Jacob habitaba en la tierra de Canaán. José le contó a su padre sobre malas acciones de sus hermanos, y ellos lo odiaban. Jacob amaba a José más que a todos sus hijos y le hizo una túnica de colores, y por eso los hermanos tenían envidia. José soñó dos sueños: en uno las gavillas de los hermanos se inclinaban ante su gavilla, y en el otro el sol, la luna y once estrellas se inclinaban ante él. Jacob entendió que había algo importante en los sueños y guardó el asunto en su corazón. Más adelante en la porción se cuenta sobre la venta de José, sobre la trama de la esposa de Potifar y sobre José en la cárcel. Conversación en grupo: ¿Cómo afecta la envidia entre hermanos a una familia?",
+     "hard": "La porción Viejéb es la porción que se lee este próximo sábado, 25 de Kislev, 5 de diciembre de 2026. En la víspera anterior, el viernes, se enciende la primera vela de Hanukkah. La porción abre con que Jacob habitaba en la tierra de Canaán, donde vivía su padre. José, que entonces era un muchacho, informó a su padre sobre malas acciones de sus hermanos, y los hermanos lo odiaban. Jacob amaba a José más que a todos sus hijos y le hizo una túnica de colores, un abrigo colorido especial, y también eso intensificó la envidia. José soñó dos sueños. En el primer sueño las gavillas, los manojos de espigas de los hermanos, se inclinaban ante su gavilla. En el segundo sueño el sol, la luna y once estrellas se inclinaban ante él. Jacob entendió que tal vez había en los sueños un mensaje importante y guardó el asunto en su corazón. Más adelante en la porción se cuenta sobre la venta de José, sobre la trama de la esposa de Potifar y sobre los sueños en la cárcel. La expresión \"túnica de colores\" ingresó a la lengua hebrea, y se la utiliza cuando se habla de un regalo especial que genera envidia. El relato recuerda que a veces un trato especial hacia un progenitor puede causar dolor entre hermanos. La porción se lee en las sinagogas el sábado por a la mañana, y este año se lee cerca de Hanukkah.",
+     "questions": [
+      "¿Fueron hermanos o hermanas en una familia grande? ¿Cómo era el ambiente?",
+      "¿Qué piensan: deben los padres tratar a todos los hijos de la misma manera?",
+      "¿Qué recuerdan de un sueño que les haya afectado?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Amaba Jacob a José?",
+       "¿Le hizo a José una túnica de colores o un sombrero?",
+       "¿Soñó José dos sueños?"
+      ],
+      "medium": [
+       "¿Dónde habitaba Jacob?",
+       "¿Qué le hizo Jacob a José?",
+       "¿Quién se inclinó en el segundo sueño?"
+      ],
+      "hard": [
+       "¿Qué hubo en el primer sueño de José?",
+       "¿Cuál es la expresión que ingresó al idioma y cuál es su significado?",
+       "¿De qué acontecimientos se habla en la continuación de la parábola?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-11-29-economy-1",
@@ -284,7 +927,114 @@
    ],
    "verified": true,
    "date": "2026-11-29",
-   "ts": 1795906195
+   "ts": 1795906195,
+   "tr": {
+    "en": {
+     "title": "Black Friday: Israelis' spending increased by 5.2%",
+     "easy": "On Friday it was Black Friday.\nThis is a day of discounts in stores.\nIsraelis bought a lot.\nIn three hours in the morning they spent hundreds of millions of shekels.\nThis is more than last year.\nThe increase was 5.2 percent.",
+     "medium": "On Friday, November 27, 2026, Black Friday took place, a day of sales and big discounts in stores and on internet websites. According to data from the Sheva company, which operates the national payment system for charge cards, in the first three hours, between 8:00 and 11:00 in the morning, Israelis spent about 438.5 million shekels. This is an increase of 5.2 percent compared to the same hours last year. This is a moderate increase, and not a big jump. It is worth remembering that the figure refers to only three hours of the day, and not the whole day. Spending was measured according to payments by charge cards.",
+     "hard": "On Friday, November 27, 2026, Black Friday took place in Israel, a day of sales and big discounts in stores and on internet websites. According to data from the Sheva company, which manages and develops the national payment system for charge cards and therefore has a lot of payment data in its possession, at the beginning of the day, between 8:00 and 11:00 in the morning, the Israeli public spent about 438.54 million shekels. This is an increase of 5.2 percent in the scope of spending compared to the same hours last year. It is important to understand that the figure refers to only three hours out of the day, and therefore it shows the pace at the beginning of the day and not the final summary. This is a preliminary figure, which may change during the day. The spending amounts include payments by charge cards, and therefore they do not show purchasing in cash. Whoever wants to buy on such a day should check the regular price of the product before the discount, in order to know if the discount is real, and should read the return and cancellation terms before payment. Black Friday is a shopping day whose origin is in the United States, and it takes place on the day after Thanksgiving. This year American Thanksgiving fell on November 26, and therefore Black Friday was on Friday, November 27.",
+     "questions": [
+      "Do you like to buy on sales? What did you buy recently?",
+      "What do you think: Do sales really save money?",
+      "How do you check that a price is good before you buy?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was there Black Friday on Friday?",
+       "Did spending increase or decrease compared to last year?",
+       "Is Black Friday a day of discounts?"
+      ],
+      "medium": [
+       "Who operates the national payment system for charge cards?",
+       "At what time in the morning was the spending measured?",
+       "By how many percent did spending increase?"
+      ],
+      "hard": [
+       "How many million shekels did Israelis spend in the first three hours?",
+       "What does the figure show, and what does it not show?",
+       "What information is worthwhile to check before buying on sale?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Черная пятница: расходы израильтян выросли на 5.2%",
+     "easy": "В пятницу была Черная пятница.\nЭто день скидок в магазинах.\nИзраильтяне много покупали.\nЗа три часа утром они потратили сотни миллионов шекелей.\nЭто больше, чем в прошлом году.\nРост составил 5.2 процента.",
+     "medium": "В пятницу, 27 ноября 2026 года, прошла Черная пятница, день распродаж и больших скидок в магазинах и на интернет-сайтах. По данным компании Шева, управляющей национальной платежной системой дебетовых карт, за первые три часа, с 8:00 до 11:00 утра, израильтяне потратили около 438.5 миллионов шекелей. Это на 5.2 процента больше по сравнению с теми же часами в прошлом году. Речь идет об умеренном росте, а не о большом скачке. Стоит помнить, что данные относятся только к трем часам дня, а не ко всему дню. Расходы измерялись по платежам с помощью дебетовых карт.",
+     "hard": "В пятницу, 27 ноября 2026 года, в Израиле прошла Черная пятница, день распродаж и больших скидок в магазинах и на интернет-сайтах. По данным компании Шева, которая управляет и развивает национальную платежную систему дебетовых карт и поэтому располагает множеством данных о платежах, в начале дня, с 8:00 до 11:00 утра, израильская общественность потратила около 438.54 миллионов шекелей. Речь идет о росте объема расходов на 5.2 процента по сравнению с теми же часами в прошлом году. Важно понимать, что эти данные относятся только к трем часам дня и поэтому показывают темпы в начале дня, а не окончательный итог. Это предварительные данные, которые могут измениться в течение дня. Суммы расходов включают в себя платежи по дебетовым картам и поэтому не отражают покупки за наличные. Тому, кто хочет делать покупки в такой день, стоит проверить обычную цену товара до скидки, чтобы узнать, является ли скидка настоящей, и прочитать условия возврата и отмены перед оплатой. Черная пятница — это день покупок, который берет свое начало в Соединенных Штатах и проходит на следующий день после Дня благодарения. В этом году американский День благодарения пришелся на 26 ноября, поэтому Черная пятница была в пятницу, 27 ноября.",
+     "questions": [
+      "Любите ли вы делать покупки на распродажах? Что вы покупали в последнее время?",
+      "Как вы думаете: действительно ли распродажи экономят деньги?",
+      "Как вы проверяете, что цена хорошая, прежде чем сделать покупку?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Была ли Черная пятница в пятницу?",
+       "Выросли или снизились расходы по сравнению с прошлым годом?",
+       "Является ли Черная пятница днем скидок?"
+      ],
+      "medium": [
+       "Кто управляет национальной платежной системой дебетовых карт?",
+       "В какое время утром измерялись расходы?",
+       "На сколько процентов выросли расходы?"
+      ],
+      "hard": [
+       "Сколько миллионов шекелей израильтяне потратили за первые три часа?",
+       "Что показывают эти данные и чего они не показывают?",
+       "Какую информацию стоит проверить перед покупкой на распродаже?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Black Friday: los gastos de los israelíes aumentaron un 5.2%",
+     "easy": "El viernes fue Black Friday.\nEs un día de descuentos en las tiendas.\nLos israelíes compraron mucho.\nEn tres horas por la mañana gastaron cientos de millones de séquels.\nEsto es más que el año pasado.\nEl aumento fue del 5.2 por ciento.",
+     "medium": "El viernes 27 de noviembre de 2026 se celebró el Black Friday, un día de grandes rebajas y descuentos en tiendas y sitios web de internet. Según datos de la empresa Sheba, que opera el sistema nacional de pagos con tarjetas de débito y crédito, en las primeras tres horas, entre las 8:00 y las 11:00 de la mañana, los israelíes gastaron unos 438.5 millones de séquels. Esto supone un aumento del 5.2 por ciento en comparación con las mismas horas del año pasado. Se trata de un aumento moderado y no de un gran salto. Conviene recordar que el dato se refiere solo a tres horas del día y no a todo el día. Los gastos se midieron según los pagos con tarjetas de débito y crédito.",
+     "hard": "El viernes 27 de noviembre de 2026 se celebró en Israel el Black Friday, un día de grandes rebajas y descuentos en las tiendas y en los sitios web de internet. Según los datos de la empresa Sheba, que administra y desarrolla el sistema nacional de pagos con tarjetas de débito y crédito y, por lo tanto, dispone de muchos datos de pagos, al principio del día, entre las 8:00 y las 11:00 de la mañana, el público israelí gastó unos 438.54 millones de séquels. Se trata de un aumento del 5.2 por ciento en el volumen de gastos en comparación con esas mismas horas del año pasado. Es importante entender que el dato se refiere solo a tres horas del día y, por lo tanto, muestra el ritmo al principio del día y no el resumen final. Se trata de un dato preliminar que puede cambiar durante el día. Las sumas de gasto incluyen pagos con tarjetas de débito y crédito, por lo que no muestran las compras en efectivo. Quien quiera comprar en un día así haría bien en comprobar el precio normal del producto antes del descuento para saber si el descuento es real, y leer las condiciones de devolución y anulación antes del pago. El Black Friday es un día de compras que tiene su origen en Estados Unidos y se celebra el día después de Acción de Gracias. Este año el Día de Acción de Gracias estadounidense cayó el 26 de noviembre, por lo que el Black Friday fue el viernes 27 de noviembre.",
+     "questions": [
+      "¿Les gusta a ustedes comprar en rebajas? ¿Qué compraron ustedes últimamente?",
+      "¿Qué piensan ustedes: las rebajas de verdad ahorran dinero?",
+      "¿Cómo comprueban ustedes que un precio es bueno antes de comprar?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Hubo Black Friday el viernes?",
+       "¿Los gastos aumentaron o bajaron en comparación con el año pasado?",
+       "¿Es el Black Friday un día de descuentos?"
+      ],
+      "medium": [
+       "¿Quién opera el sistema nacional de pagos con tarjetas de débito y crédito?",
+       "¿A qué hora de la mañana se midieron los gastos?",
+       "¿En cuántos por ciento aumentaron los gastos?"
+      ],
+      "hard": [
+       "¿Cuántos millones de séquels gastaron los israelíes en las primeras tres horas?",
+       "¿Qué muestra el dato y qué es lo que no muestra?",
+       "¿Qué información conviene comprobar antes de comprar en rebajas?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-11-29-nature-1",
@@ -323,7 +1073,113 @@
    ],
    "verified": true,
    "date": "2026-11-29",
-   "ts": 1795906194
+   "ts": 1795906194,
+   "tr": {
+    "en": {
+     "title": "The migration season: This is how the birds arrive in Israel",
+     "easy": "Every year about half a billion birds pass through Israel.\nThey migrate from Europe to Africa.\nIn the north it is dark and cold.\nCranes and ducks also stay for the winter.\nThey stay until early March.\nWhere there is water there are birds.",
+     "medium": "Every year about half a billion birds pass through Israel on their way between Europe and Africa. They migrate in the autumn because in the north the days are short and dark, temperatures drop, and snow and ice make it difficult to find insects and food. Some of the birds stay in Israel for the winter: the cranes stay until early March, and water birds like cormorants and ducks also stay for the winter. The first point where the birds meet water on the way south is the Hula Valley. According to an ecologist from the Nature and Parks Authority, this period, until early March, is the period when there are the most birds in Israel. It is worthwhile to visit nature reserves to see them.",
+     "hard": "According to a 2021 ynet article featuring experts from the Israel Nature and Parks Authority, about half a billion birds pass through Israel every year. In their autumn migration, they arrive from the north, Europe, and the east on their way to Africa. According to Dotan Rotem, an ecologist at the Israel Nature and Parks Authority, the birds migrate because in the northern hemisphere there is a lot of darkness, temperatures drop, and snow and ice prevent them from finding insects and food. Some species stay in Israel for the winter: cranes stay until early March, and water birds like cormorants and ducks also stay for the winter. The Hula Valley is the first place the birds encounter when they arrive from the north, and they can be seen in water reservoirs all over the country. As Yoram Malka, a ranger at the Hula Nature Reserve, said: \"Wherever there is water, there are birds.\" The birds are harmed by colliding with power lines, so the Israel Nature and Parks Authority is working with the Israel Electric Corporation to mark the lines. According to the experts, global warming is also having an effect: European storks are staying in Europe and not migrating. In Israel there are also species that do not migrate at all, for example mallards, herons, and small songbirds. Anyone who wants to see the migration should visit the sites in the early morning hours.",
+     "questions": [
+      "Have you ever seen flocks of migrating birds? Where?",
+      "Which bird do you know from the garden or the balcony?",
+      "What do you think: how do birds know where to migrate?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Do many birds pass through Israel?",
+       "Do birds migrate from Europe to Africa?",
+       "Are there birds wherever there is water?"
+      ],
+      "medium": [
+       "Why do birds migrate from the north?",
+       "Which area do the birds encounter first when they arrive from the north?",
+       "Until when do the cranes stay?"
+      ],
+      "hard": [
+       "About how many birds pass through Israel every year?",
+       "What did Yoram Malka say about water and birds?",
+       "How is the Israel Nature and Parks Authority trying to prevent harm to birds from power lines?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Сезон миграции: как птицы прилетают в Израиль",
+     "easy": "Каждый год через Израиль пролетает около полумиллиарда птиц.\nОни мигрируют из Европы в Африку.\nНа севере темно и холодно.\nЖуравли и утки тоже остаются на зиму.\nОни остаются до начала марта.\nТам, где есть вода, есть птицы.",
+     "medium": "Каждый год через Израиль проходит примерно полмиллиарда птиц по пути из Европы в Африку. Они мигрируют осенью, потому что на севере дни становятся короткими и темными, температуры падают, а снег и лед затрудняют поиск насекомых и еды. Часть птиц остается в Израиле на зиму: журавли остаются до начала марта, а водоплавающие птицы, такие как бакланы и утки, тоже остаются на зиму. Первым местом, где птицы находят воду по дороге на юг, является долина Хула. По словам эколога Управления природы и парков, этот период, вплоть до начала марта, — время, когда в Израиле больше всего птиц. Стоит посетить природные заповедники, чтобы увидеть их.",
+     "hard": "Согласно статье в газете ynet от 2021 года, в которой выступали эксперты Управления природы и парков, каждый год через Израиль пролетает около полумиллиарда птиц. Во время осенней миграции они прибывают с севера, из Европы и с востока, направляясь в Африку. По словам Дотана Ротема, эколога Управления природы и парков, птицы мигрируют, потому что в северном полушарии становится очень темно, температуры падают, а снег и лед мешают им находить насекомых и пищу. Некоторые виды остаются в Израиле на зиму: журавли остаются до начала марта, а водно-болотные птицы, такие как бакланы и утки, тоже остаются зимой. Долина Хула — это первое место, которое птицы встречают, когда прибывают с севера, и их можно увидеть на водохранилищах по всей стране. Как сказал Йорам Малка, инспектор заповедника Хула: «Где есть вода, там есть птицы». Птицы страдают от столкновений с линиями электропередач, поэтому Управление природы и парков работает вместе с Электрической компанией над маркировкой линий. По словам экспертов, глобальное потепление тоже влияет: европейские аисты остаются в Европе и не мигрируют. В Израиле есть и виды, которые вообще не мигрируют, например, кряквы, цапли и мелкие певчие птицы. Тот, кто хочет увидеть миграцию, должен посетить эти места рано утром.",
+     "questions": [
+      "Вы видели когда-нибудь стаи перелетных птиц? Где?",
+      "Какую птицу вы знаете из сада или с балкона?",
+      "Как вы думаете: как птицы знают, куда лететь?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Через Израиль пролетает много птиц?",
+       "Птицы мигрируют из Европы в Африку?",
+       "Есть ли птицы там, где есть вода?"
+      ],
+      "medium": [
+       "Почему птицы мигрируют с севера?",
+       "Какой район птицы встречают первыми, когда прибывают с севера?",
+       "До каких пор остаются журавли?"
+      ],
+      "hard": [
+       "Сколько примерно птиц пролетает через Израиль каждый год?",
+       "Что сказал Йорам Малка о воде и птицах?",
+       "Как Управление природы и парков пытается предотвратить вред птицам от линий электропередач?"
+      ]
+     }
+    },
+    "es": {
+     "title": "La temporada de migración: así es como llegan las aves a Israel",
+     "easy": "Cada año pasan por Israel unos quinientos millones de aves.\nMigran de Europa a África.\nEn el norte está oscuro y hace frío.\nTambién las grullas y los patos se quedan en invierno.\nSe quedan hasta principios de marzo.\nDonde hay agua hay aves.",
+     "medium": "Cada año pasan por Israel aproximadamente quinientos millones de aves en su camino entre Europa y África. Migran en otoño porque en el norte los días son cortos y oscuros, las temperaturas bajan, y la nieve y el hielo dificultan encontrar insectos y comida. Algunas de las aves se quedan en Israel para el invierno: las grullas se quedan hasta principios de marzo, y también aves acuáticas como los cormoranes y los patos se quedan para el invierno. El primer punto en el que las aves se encuentran con agua en el camino hacia el sur es el valle de Hula. Según un ecólogo de la Autoridad de Naturaleza y Parques, este período, hasta principios de marzo, es la época en la que hay más aves en Israel. Conviene visitar las reservas naturales para verlas.",
+     "hard": "Según un artículo del periódico ynet de 2021, en el que hablaron expertos de la Autoridad de la Naturaleza y de los Parques, cada año pasan por Israel cerca de medio billón de aves. En su migración de otoño llegan desde el norte, desde Europa y desde dirección este, en su camino hacia África. Según Dotan Rotem, ecólogo de la Autoridad de la Naturaleza y de los Parques, las aves migran porque en el norte de la Tierra hay mucha oscuridad, las temperaturas bajan, y la nieve y el hielo les impiden encontrar insectos y alimento. Parte de las especies se quedan en Israel para el invierno: las grullas se quedan hasta principios de marzo, y también aves acuáticas como los cormoranes y los patos se quedan en el invierno. El valle de Hula es el primer lugar con el que las aves se encuentran cuando llegan desde el norte, y en los 121 de agua de todas partes del país se las puede ver. Tal como dijo Yoram Malka, inspector en la reserva de Hula: \"Donde hay agua hay aves\". Las aves sufren por chocar contra cables eléctricos, por lo que la Autoridad de la Naturaleza y de los Parques trabaja con la Compañía Eléctrica para marcar los cables. Según los expertos, también el calentamiento global influye: las cigüeñas europeas se quedan en Europa y no migran. En Israel también hay especies que no migran en absoluto, por ejemplo los ánades reales, las garzas y pequeñas aves cantoras. Quien quiera ver la migración es recomendable que visite los lugares en las primeras horas de la mañana.",
+     "questions": [
+      "¿Alguna vez vieron bandadas de aves migratorias? ¿Dónde?",
+      "¿Qué ave conocen del jardín o de la terraza?",
+      "¿Qué piensan: cómo saben las aves hacia dónde migrar?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Pasan muchas aves por Israel?",
+       "¿Migran las aves de Europa a África?",
+       "¿Hay aves donde hay agua?"
+      ],
+      "medium": [
+       "¿Por qué migran las aves desde el norte?",
+       "¿Qué zona se encuentran las aves primero, cuando llegan desde el norte?",
+       "¿Hasta cuándo se quedan las grullas?"
+      ],
+      "hard": [
+       "¿Cuántas aves pasan por Israel cada año, aproximadamente?",
+       "¿Qué dijo Yoram Malka sobre el agua y las aves?",
+       "¿Cómo intenta la Autoridad de la Naturaleza y de los Parques prevenir daños a las aves en los cables eléctricos?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-11-29-holidays-1",
@@ -362,7 +1218,115 @@
    ],
    "verified": true,
    "date": "2026-11-29",
-   "ts": 1795906193
+   "ts": 1795906193,
+   "tr": {
+    "en": {
+     "title": "Hanukkah is approaching: when do we light [candles] and what are the customs",
+     "easy": "Hanukkah starts on Friday, December 4.\nOne candle is lit on the first evening.\nEvery evening another candle is added.\nSfanjot [doughnuts] are eaten and people play with a dreidel.\nThe holiday lasts eight days.\nIt ends on December 12.",
+     "medium": "Hanukkah 2026 starts on Friday, December 4, in the evening, and lasts eight days. The holiday commemorates the miracle of the oil flask and the war of the Maccabees against the Greeks. Every evening one additional candle is lit on the menorah, along with a helper candle called a shamash. On the first evening three blessings are recited, and on the following evenings two. On Friday evening Hanukkah candles are lit before the Shabbat candles, and at the end of Shabbat people wait until Shabbat goes out. It is customary to sit by the candles, sing Hanukkah songs, eat sfanjot, play with dreidels, and tell Hanukkah stories. The candles are meant to publicize the miracle.",
+     "hard": "Hanukkah 2026 starts on Friday, December 4, in the evening, on 25 Kislev, and lasts eight days. The first candle is lit at dusk, before lighting the Shabbat candles. On Saturday, December 5, people wait until Shabbat goes out and only then light two candles. The eighth candle is lit on Friday, December 11, and the holiday ends on Saturday night, December 12. The holiday commemorates the miracle of the oil flask and the war of the Maccabees against the Greeks. Every evening a candle called a shamash is lit, a blessing is recited, and with its help the rest of the candles on the menorah are lit. On the first evening three blessings are recited, and on every other evening two. It is forbidden to use the Hanukkah candles for any other purpose, and they are only to be looked at. It is customary to sit by the candles, sing Hanukkah songs, eat sfanjot, and play with dreidels. In the morning Hallel is recited, and people do not fast on the holiday. It is also customary to give Hanukkah gelt to children, except on Shabbat. In prayer and Birkat Hamazon [Grace after Meals] \"Al HaNisim\" is added, and it is customary to hold joint family meals. The last day of the holiday is called Zot Hanukkah. Anyone who did not light on the first evening recites Shehecheyanu the first time they light during the holiday. The candles are meant to publicize the miracle to everyone who sees them.",
+     "questions": [
+      "How did you celebrate Hanukkah in your childhood? What do you remember?",
+      "What is the food or song you love most on Hanukkah?",
+      "How do you celebrate today with the family?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Does Hanukkah start on a Friday?",
+       "Is one candle lit on the first evening?",
+       "Does the holiday last eight days?"
+      ],
+      "medium": [
+       "What is the name of the candle used to light the rest of the candles?",
+       "How many blessings are recited on the first evening?",
+       "What do people eat on Hanukkah?"
+      ],
+      "hard": [
+       "On what date is the eighth candle lit?",
+       "When are the Hanukkah candles lit on Friday eve?",
+       "What must be watched out for with Hanukkah candles after they are lit?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Приближается Ханука: когда зажигают и как принято",
+     "easy": "Ханука начинается в пятницу, 4 декабря.\nЗажигают одну свечу в первый вечер.\nКаждый вечер добавляют еще одну свечу.\nЕдят пончики и играют в волчок.\nПраздник длится восемь дней.\nОн заканчивается 12 декабря.",
+     "medium": "Ханука 2026 начинается в пятницу, 4 декабря, вечером и длится восемь дней. Праздник напоминает о чуде с кувшинком масла и о войне Маккавеев с греками. Каждый вечер в ханукальной меноре зажигают одну дополнительную свечу вместе со вспомогательной свечой, которая называется шамаш. В первый вечер произносят три благословения, а в последующие вечера — два. В вечер субботы ханукальные свечи зажигают перед субботними свечами, а на исходе субботы ждут, пока суббота закончится. Принято сидеть возле свечей, петь ханукальные песни, есть пончики, играть в волчки и рассказывать ханукальные истории. Свечи призваны возвестить о чуде.",
+     "hard": "Ханука 2026 начинается в пятницу, 4 декабря, вечером, 25 кислева, и длится восемь дней. Первую свечу зажигают перед сумерками, до зажигания субботних свечей. В субботу, 5 декабря, ждут, пока суббота закончится, и только после этого зажигают две свечи. Восьмую свечу зажигают в пятницу, 11 декабря, а праздник заканчивается на исходе субботы, 12 декабря. Праздник напоминает о чуде с кувшинком масла и о войне Маккавеев с греками. Каждый вечер зажигают свечу, которая называется шамаш, произносят благословение, и с ее помощью зажигают остальные свечи в ханукальной меноре. В первый вечер произносят три благословения, а в любой другой вечер — два. Запрещено использовать ханукальные свечи для других целей, на них можно только смотреть. Принято сидеть возле свечей, петь ханукальные песни, есть пончики и играть в волчки. Утром произносят галель, и в праздник не постятся. Также принято давать детям ханукальные деньги, за исключением дней субботы. В молитве и благословении после еды добавляют «Аль а-нисим», и принято устраивать совместные семейные трапезы. Последний день праздника называется «Зот Ханука». Тот, кто не зажег в первый вечер, произносит благословение «Шехеяну» в первый раз, когда он зажигает во время праздника. Свечи призваны возвестить о чуде всем, кто их видит.",
+     "questions": [
+      "Как вы праздновали Хануку в своем детстве? Что вы помните?",
+      "Какое блюдо или какую песню вы больше всего любите на Хануку?",
+      "Как вы празднуете сегодня с семьей?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Ханука начинается в пятницу?",
+       "Зажигают ли одну свечу в первый вечер?",
+       "Праздник длится восемь дней?"
+      ],
+      "medium": [
+       "Как называется свеча, с помощью которой зажигают остальные свечи?",
+       "Сколько благословений произносят в первый вечер?",
+       "Что едят на Хануку?"
+      ],
+      "hard": [
+       "Какого числа зажигают восьмую свечу?",
+       "Когда зажигают ханукальные свечи в вечер пятницы?",
+       "Чего опасаются в отношении ханукальных свечей после того, как они горят?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Janucá se acerca: cuándo se enciende y qué se acostumbra",
+     "easy": "Janucá empieza el viernes, 4 de diciembre.\nSe enciende una vela en la primera noche.\nCada noche se añade otra vela.\nSe comen sufganiot y se juega al sevivón.\nLa fiesta dura ocho días.\nTermina el 12 de diciembre.",
+     "medium": "Janucá 2026 empieza el viernes, 4 de diciembre, por la noche, y dura ocho días. La festividad recuerda el milagro de la vasija de aceite y la guerra de los macabeos contra los griegos. Cada noche se enciende una vela adicional en la menorá, con una vela auxiliar llamada shamash. En la primera noche se recitan tres bendiciones, y en las noches siguientes dos. En la víspera de Shabat se encienden las velas de Janucá antes de las velas de Shabat, y al salir Shabat se espera hasta que sale Shabat. Se acostumbra sentarse junto a las velas, cantar canciones de Janucá, comer sufganiot, jugar a los sevivones y contar historias de Janucá. Las velas están destinadas a publicitar el milagro.",
+     "hard": "Janucá 2026 empieza el viernes, 4 de diciembre, por la noche, en el 25 de Kislev, y dura ocho días. La primera vela se enciende al atardecer, antes del encendido de las velas de Shabat. En Shabat, 5 de diciembre, se espera hasta que sale Shabat y solo después se encienden dos velas. La octava vela se enciende el viernes, 11 de diciembre, y la festividad termina al salir Shabat, 12 de diciembre. La festividad recuerda el milagro de la vasija de aceite y la guerra de los macabeos contra los griegos. Cada noche se enciende una vela llamada shamash, se bendice, y con su ayuda se encienden el resto de las velas en la menorá. En la primera noche se recitan tres bendiciones, y en cualquier otra noche dos. Está prohibido usar las velas de Janucá para otro fin, y solo se las ve. Se acostumbra sentarse junto a las velas, cantar canciones de Janucá, comer sufganiot y jugar a los sevivones. Por la mañana se dice el Hilel, y no se ayuna en la festividad. También se acostumbra dar dinero de Janucá a los niños, excepto en los días de Shabat. En la plegaria y en la bendición de los alimentos se añade \"Ve-al ha-nisim\", y se acostumbra celebrar comidas familiares conjuntas. El último día de la festividad se llama Zot Janucá. Quien no encendió en la primera noche bendice Shehejeianu la primera vez que enciende durante la festividad. Las velas están destinadas a publicitar el milagro a todo aquel que las ve.",
+     "questions": [
+      "¿Cómo celebraban Janucá en su infancia? ¿Qué recuerdan?",
+      "¿Cuál es la comida o la canción que más les gusta en Janucá?",
+      "¿Cómo celebran hoy con la familia?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Janucá empieza el viernes?",
+       "¿Se enciende una vela en la primera noche?",
+       "¿La festividad dura ocho días?"
+      ],
+      "medium": [
+       "¿Cómo se llama la vela con la que se encienden las demás velas?",
+       "¿Cuántas bendiciones se recitan en la primera noche?",
+       "¿Qué se come en Janucá?"
+      ],
+      "hard": [
+       "¿En qué fecha se enciende la octava vela?",
+       "¿Cuándo se encienden las velas de Hanukkah en la víspera de Shabat?",
+       "¿De qué hay que cuidarse con las velas de Hanukkah después de que están encendidas?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-11-27-israel-1",
@@ -555,11 +1519,6 @@
      "easy": "The Tel Aviv Municipality announced a change.\nIn January they will begin to dismantle a bridge.\nThis is the western bridge at the Central Bus Station.\nThe work will continue until April 2027.\nLater they will also dismantle additional bridges.\nThere will be temporary traffic blockages.",
      "medium": "The Tel Aviv Municipality announced that in January the dismantling of the western arm of the bridges at the Central Bus Station will begin. According to the municipality, the works will continue from January to April 2027, and later the northern and southern arms will also be dismantled. The municipality stated that the bridges have become over the years an environmental and planning nuisance, among other things because of noise and air pollution. The work will include sawing, gradual dismantling and setting up temporary protections. The municipality also stated that during the works temporary traffic blockages are expected. In parallel, the replanning of HaHeres Street will be promoted, which is supposed to turn from an operational street into an urban street.",
      "hard": "The Tel Aviv-Yafo Municipality announced on November 26, 2026, that in the month of January the dismantling of the western arm of the bridges at the Central Bus Station will begin. According to the municipality, the works to dismantle the western bridge will take place between January and April 2027, and later the northern and southern arms will also be dismantled, but dates for this were not provided. The municipality said that the bridges \"have over the years become an environmental and planning hazard\", among other things due to noise and air pollution. At the same time, the redesign of HaHeres Street will be promoted, which is supposed to turn from an operational street into an urban street, as part of the continuation of the HaKirya Boulevard. The work method includes sawing, gradual dismantling, the establishment of temporary protection systems and the use of heavy mechanical equipment. According to the municipality, temporary traffic blockades are expected during the works. Details on traffic routes and public transportation were not provided in the announcement. The news was published in the flash news section of the ynet website on November 26, 2026, and was written by Sivan Hilai. The report features only the municipality's position, and not responses from other parties, such as government ministries, residents or drivers. Also, the cost of the project and the exact number of bridges were not detailed. Anyone planning a trip in the area in the coming months should follow the municipality's announcements regarding traffic blockades.",
-     "questions": [
-      "Do you remember the Central Bus Station in Tel Aviv? What do you remember from it?",
-      "Do you think it is important to dismantle old buildings? Explain.",
-      "How did you used to travel on public transportation, and where to?"
-     ],
      "qlevels": {
       "easy": [
        "Will the dismantling begin in January?",
@@ -576,18 +1535,18 @@
        "Which arms will be dismantled later?",
        "What will be redesigned at the same time, and what is supposed to happen to this street?"
       ]
-     }
+     },
+     "questions": [
+      "Do you remember the Central Bus Station in Tel Aviv? What do you remember from it?",
+      "Do you think it is important to dismantle old buildings? Explain.",
+      "How did you used to travel on public transportation, and where to?"
+     ]
     },
     "ru": {
      "title": "Тель-Авив: в январе начнется демонтаж западного моста на Центральной автостанции",
      "easy": "Мэрия Тель-Авива объявила об изменении.\nВ январе начнется демонтаж моста.\nЭто западный мост на Центральной автостанции.\nРабота продлится до апреля 2027 года.\nВ дальнейшем демонтируют и другие мосты.\nБудут временные перекрытия движения.",
      "medium": "Мэрия Тель-Авива объявила, что в январе начнется демонтаж западного ответвления мостов на Центральной автостанции. По данным мэрии, работы продлятся с января по апрель 2027 года, а в дальнейшем будут демонтированы также северное и южное ответвления. Мэрия сообщила, что с годами мосты превратились в экологическую и градостроительную проблему, в том числе из-за шума и загрязнения воздуха. Работа будет включать распиловку, поэтапный демонтаж и возведение временных защитных сооружений. Мэрия также сообщила, что во время работ ожидаются временные перекрытия движения. Параллельно будет продвигаться перепланировка улицы Ха-Хереш, которая должна превратиться из технической улицы в городскую.",
      "hard": "Муниципалитет Тель-Авив-Яффо сообщил 26 ноября 2026 года, что в январе начнется демонтаж западной ветки мостов на Центральной станции. По данным муниципалитета, работы по демонтажу западного моста пройдут в период с января по апрель 2027 года, а в дальнейшем будут демонтированы также северная и южная ветки, однако сроки для этого не сообщались. В муниципалитете заявили, что мосты «за прошедшие годы превратились в экологическую и градостроительную помеху», в том числе из-за шума и загрязнения воздуха. Параллельно будет продвигаться перепланировка улицы Ха-Хереш, которая должна превратиться из технической улицы в городскую, как часть продолжения бульвара Ха-Кирия. Метод работы включает распиливание, постепенный демонтаж, возведение временных защитных сооружений и использование тяжелой механической техники. По сообщению муниципалитета, во время работ ожидаются временные перекрытия движения. Подробности о маршрутах движения и общественного транспорта в сообщении не приводились. Заметка была опубликована на странице срочных новостей сайта ynet 26 ноября 2026 года, ее автор — Сиван Хилай. В заметке приводится только позиция муниципалитета, а не мнения других сторон, таких как министерства правительства, жители или водители. Стоимость проекта и точное количество мостов также не детализировались. Те, кто планирует поездку в этот район в ближайшие месяцы, должны следить за сообщениями муниципалитета о перекрытиях движения.",
-     "questions": [
-      "Помните ли вы Центральную станцию в Тель-Авиве? Что вам из нее запомнилось?",
-      "Считаете ли вы важным демонтировать старые здания? Обоснуйте.",
-      "Как вы ездили раньше на общественном транспорте и куда?"
-     ],
      "qlevels": {
       "easy": [
        "Начнется ли демонтаж в январе?",
@@ -604,18 +1563,18 @@
        "Какие ветки будут демонтированы позднее?",
        "Что будет перепланировано параллельно и что должно произойти с этой улицей?"
       ]
-     }
+     },
+     "questions": [
+      "Помните ли вы Центральную станцию в Тель-Авиве? Что вам из неё запомнилось?",
+      "Как вы думаете, важно ли разбирать старые здания? Обоснуйте.",
+      "Как вы раньше ездили на общественном транспорте и куда?"
+     ]
     },
     "es": {
      "title": "Tel Aviv: en enero comenzará el desmantelamiento del puente occidental en la Estación Central",
      "easy": "La Municipalidad de Tel Aviv anunció un cambio.\nEn enero comenzarán a desmantelar un puente.\nEste es el puente occidental en la Estación Central.\nEl trabajo continuará hasta abril de 2027.\nMás adelante también desmantelarán puentes adicionales.\nHabrá cortes de tráfico temporales.",
      "medium": "La Municipalidad de Tel Aviv anunció que en enero comenzará el desmantelamiento del brazo occidental de los puentes en la Estación Central. Según la municipalidad, las obras continuarán desde enero hasta abril de 2027, y más adelante también se desmantelarán los brazos norte y sur. La municipalidad informó que los puentes se convirtieron con los años en un perjuicio ambiental y de planificación, entre otras cosas debido al ruido y la contaminación del aire. El trabajo incluirá corte, desmantelamiento gradual y el establecimiento de protecciones temporales. La municipalidad también informó que durante los trabajos se esperan cortes de tráfico temporales. Al mismo tiempo, se promoverá una nueva planificación de la calle HaHeres, que se supone que pasará de ser una calle operativa a una calle urbana.",
      "hard": "El Ayuntamiento de Tel Aviv-Yafo anunció el 26 de noviembre de 2026 que en el mes de enero comenzará el desmantelamiento del brazo occidental de los puentes en la Estación Central. Según el ayuntamiento, las obras para desmontar el puente occidental se llevarán a cabo entre enero y abril de 2027, y más adelante también se desmontarán los brazos norte y sur, pero no se dieron fechas para ello. En el ayuntamiento dijeron que los puentes \"se han convertido a lo largo de los años en una molestia ambiental y de planificación\", entre otras cosas debido al ruido y la contaminación del aire. En paralelo, se impulsará una nueva planificación de la calle HaHeres, que debe pasar de ser una calle operativa a una calle urbana, como parte de la continuación del bulevar HaKiriya. El método de trabajo incluye corte con sierra, desmantelamiento gradual, establecimiento de sistemas de protección temporales y uso de equipo mecánico pesado. Según el ayuntamiento, durante las obras se esperan cortes de tráfico temporales. En el anuncio no se dieron detalles sobre las rutas de tránsito y el transporte público. La noticia fue publicada en la página de noticias de última hora del sitio ynet el 26 de noviembre de 2026, y fue escrita por Sivan Hilai. En la noticia aparece únicamente la postura del ayuntamiento, y no reacciones de otras partes, como ministerios gubernamentales, residentes o conductores. Tampoco se detallaron el costo del proyecto ni el número exacto de puentes. Quien planee viajar por la zona en los próximos meses debe seguir los anuncios del ayuntamiento sobre los cortes de tráfico.",
-     "questions": [
-      "¿Recuerdan ustedes la Estación Central en Tel Aviv? ¿Qué recuerdan ustedes de ella?",
-      "¿Piensan ustedes que es importante desmontar edificios viejos? Expliquen su respuesta.",
-      "¿Cómo viajaban ustedes antes en transporte público, y a dónde?"
-     ],
      "qlevels": {
       "easy": [
        "¿El desmantelamiento empezará en enero?",
@@ -632,7 +1591,12 @@
        "¿Qué brazos serán desmontados más adelante?",
        "¿Qué se planificará de nuevo en paralelo, y qué se supone que ocurra con esta calle?"
       ]
-     }
+     },
+     "questions": [
+      "¿Ustedes recuerdan la Estación Central de Tel Aviv? ¿Qué recuerdan de ella?",
+      "¿Ustedes piensan que es importante desmontar edificios viejos? Expliquen su respuesta.",
+      "¿Cómo viajaban antes en transporte público, y a dónde?"
+     ]
     }
    },
    "audio": [
@@ -1146,11 +2110,6 @@
      "easy": "On November 29, 1947, they voted at the UN.\nThey voted on the partition of the Land of Israel.\n33 countries were in favor.\n13 countries were against.\nIn Tel Aviv they celebrated in the streets.\nToday marks 79 years since that day.",
      "medium": "On November 29, 1947, the United Nations Assembly approved the Partition Plan, Resolution 181, by a majority of 33 votes against 13. The resolution dealt with the division of the Land of Israel into two states, Jewish and Arab. The idea first came up for discussion in the 1930s, in the proposals of the Peel Commission. According to the resolution, the British mandate would end by May 1, 1948. In Tel Aviv, they danced and sang in the streets, and a journalist described it this way: the city \"was Victory Drunkenness\". On Sunday, November 29, 2026, it will be 79 years since the decision. The vote was held at the UN General Assembly.",
      "hard": "On November 29, 1947, the 29th of November, the United Nations Assembly approved by a majority of 33 votes against 13 the partition plan, known as Resolution 181. The resolution dealt with the division of the Land of Israel into two states, Jewish and Arab, according to the distribution of the population in different places. The idea of ​​partition first came up for serious international discussion in the 1930s, in the recommendations of the Peel Commission. After World War II, when Britain decided to give up the mandate, the UN established a special committee, UNESCO, on the basis of whose recommendations the decision was made. According to the decision, the British mandate will end by May 1, 1948, and Britain will complete the withdrawal of its forces within another three months. Reporter David Giladi from \"Yediot Ahronoth\" described the celebrations in Tel Aviv: dancing, singing, raising flags and thousands going around in carts. This coming Sunday, November 29, 2026, it will be 79 years since the decision. The article was published on November 29, 2013, sixty-six years after the vote. According to the article, the celebrations in the Land of Israel did not last long. The journalist described that \"Tel Aviv did not let its eyes sleep\" that night, and thus one of the key days on the way to the establishment of the state was celebrated. This is a day etched in historical memory.",
-     "questions": [
-      "Where were you on the day the state was established, or what did they tell you about it?",
-      "What do you remember from big celebrations in the street?",
-      "What is important for the younger generation to know about that period, in your opinion? Explain."
-     ],
      "qlevels": {
       "easy": [
        "Were 33 countries in favor of the decision?",
@@ -1167,18 +2126,18 @@
        "Which committee was established by the UN before the resolution?",
        "By when was the British Mandate supposed to end according to the resolution?"
       ]
-     }
+     },
+     "questions": [
+      "Where were you on the day the state was established, or what were you told about it?",
+      "What do you remember from big street celebrations?",
+      "What is important for the younger generation to know about that period, in your opinion? Explain."
+     ]
     },
     "ru": {
      "title": "Через два дня: 79 лет со дня решения ООН о разделе Эрец-Исраэль",
      "easy": "29 ноября 1947 года в ООН прошло голосование.\nОни голосовали за раздел Эрец-Исраэль.\n33 государства были за.\n13 государств были против.\nВ Тель-Авиве праздновали на улицах.\nСегодня отмечается 79 лет со дня того дня.",
      "medium": "29 ноября 1947 года Генеральная Ассамблея ООН большинством в 33 голоса против 13 утвердила план раздела, резолюцию 181. Резолюция касалась раздела Эрец-Исраэль на два государства, еврейское и арабское. Эта идея впервые поднялась на обсуждение в 30-х годах в предложениях комиссии Пиля. Согласно резолюции, британский мандат завершился бы к 1 мая 1948 года. В Тель-Авиве танцевали и пели на улицах, а один журналист описал это так: город «был пьян от победы». В воскресенье, 29 ноября 2026 года, исполнится 79 лет со дня принятия резолюции. Голосование состоялось на Генеральной Ассамблее ООН.",
      "hard": "29 ноября 1947 года, 29 кислева, Генеральная Ассамблея ООН большинством в 33 голоса против 13 утвердила план раздела, известный как резолюция 181. Резолюция касалась раздела Эрец-Исраэль на два государства, еврейское и арабское, в соответствии с распределением населения в разных местах. Идея раздела впервые поднялась для серьезного международного обсуждения в 30-х годах в рекомендациях комиссии Пиля. После Второй мировой войны, когда Великобритания решила отказаться от мандата, ООН создала специальную комиссию UNSCOP, на основе рекомендаций которой и было принято решение. Согласно резолюции, британский мандат должен был завершиться к 1 мая 1948 года, а Великобритания завершить вывод своих сил в течение трех дополнительных месяцев. Корреспондент Давид Гилади из «Едиот ахронот» описал празднования в Тель-Авиве: танцы, пение, поднятие флагов и тысячи людей, ходивших кругами. В ближайшее воскресенье, 29 ноября 2026 года, исполнится 79 лет со дня принятия резолюции. Статья была опубликована 29 ноября 2013 года, через шестьдесят шесть лет после голосования. Согласно статье, празднования в Эрец-Исраэль продолжались недолго. Журналист описал, что «Тель-Авив не сомкнул глаз» в ту ночь, и так праздновался один из главных дней на пути к созданию государства. Это день, который запечатлелся в исторической памяти.",
-     "questions": [
-      "Где вы были в день, когда было создано государство, или что вам о нем рассказывали?",
-      "Что вам запомнилось из больших празднований на улице?",
-      "Что, по вашему мнению, важно знать молодому поколению о той эпохе? Обоснуйте."
-     ],
      "qlevels": {
       "easy": [
        "Было ли 33 государства за резолюцию?",
@@ -1195,18 +2154,18 @@
        "Какая комиссия была создана ООН до принятия резолюции?",
        "До какого момента должен был завершиться британский мандат согласно резолюции?"
       ]
-     }
+     },
+     "questions": [
+      "Где вы были в день создания государства или что вам о нём рассказывали?",
+      "Что вам запомнилось из больших празднеств на улице?",
+      "Что, по вашему мнению, важно знать молодому поколению о той эпохе? Обоснуйте."
+     ]
     },
     "es": {
      "title": "En dos días: 79 años de la decisión de la ONU sobre la partición de la Tierra de Israel",
      "easy": "El 29 de noviembre de 1947 votaron en la ONU.\nVotaron sobre la partición de la Tierra de Israel.\n33 países estuvieron a favor.\n13 países estuvieron en contra.\nEn Tel Aviv celebraron en las calles.\nHoy se conmemoran 79 años de aquel día.",
      "medium": "El 29 de noviembre de 1947 aprobó la Asamblea de la ONU por una mayoría de 33 votos contra 13 el plan de partición, la resolución 181. La resolución trató sobre la partición de la Tierra de Israel en dos Estados, uno judío y uno árabe. La idea surgió por primera vez para debate en los años 30, en las propuestas de la comisión Peel. Según la resolución, el Mandato británico terminará antes del 1 de mayo de 1948. En Tel Aviv bailaron y cantaron en las calles, y un periodista lo describió así: la ciudad \"estaba ebria de victoria\". El domingo 29 de noviembre de 2026 se cumplirán 79 años de la resolución. La votación se llevó a cabo en la Asamblea General de la ONU.",
      "hard": "El 29 de noviembre de 1947, Jet zei b'Noviembre, aprobó la Asamblea de la ONU por una mayoría de 33 votos contra 13 el plan de partición, conocido como la resolución 181. La resolución trató sobre la partición de la Tierra de Israel en dos Estados, uno judío y uno árabe, según la distribución de la población en distintos lugares. La idea de una partición surgió por primera vez para debate internacional serio en los años 30, en las recomendaciones de la comisión Peel. Después de la Segunda Guerra Mundial, cuando Gran Bretaña decidió renunciar al Mandato, la ONU estableció una comisión especial, UNSCOP, sobre cuya base de recomendaciones se adoptó la resolución. Según la resolución, el Mandato británico terminará antes del 1 de mayo de 1948, y Gran Bretaña completará la evacuación de sus fuerzas dentro de otros tres meses. El corresponsal David Giladi de \"Yedioth Ahronoth\" describió las celebraciones en Tel Aviv: bailes, cantos, izamiento de banderas y miles que rondaban en círculos. El próximo domingo, 29 de noviembre de 2026, se cumplirán 79 años de la resolución. El reportaje fue publicado el 29 de noviembre de 2013, sesenta y seis años después de la votación. Según el reportaje, las celebraciones en la Tierra de Israel no duraron mucho tiempo. El periodista describió que \"Tel Aviv no dio sueño a sus ojos\" en aquella noche, y así se celebró uno de los días centrales en el camino hacia el establecimiento del Estado. Este es un día que quedó grabado en la memoria histórica.",
-     "questions": [
-      "¿Dónde estuvieron ustedes en el día en que se estableció el Estado, o qué les contaron sobre él?",
-      "¿Qué recuerdan ustedes de grandes celebraciones en la calle?",
-      "¿Qué es importante que la joven generación sepa sobre aquella época, según la opinión de ustedes? Justifiquen."
-     ],
      "qlevels": {
       "easy": [
        "¿Estuvieron 33 países a favor de la resolución?",
@@ -1223,7 +2182,12 @@
        "¿Qué comisión fue creada por la ONU antes de la resolución?",
        "¿Hasta cuándo se suponía que terminaría el Mandato británico según la resolución?"
       ]
-     }
+     },
+     "questions": [
+      "¿Dónde estaban el día en que se fundó el Estado, o qué les contaron sobre él?",
+      "¿Qué recuerdan de las grandes celebraciones en la calle?",
+      "¿Qué es importante que la generación joven sepa sobre aquella época, según ustedes? Expliquen su respuesta."
+     ]
     }
    },
    "audio": [
@@ -4273,7 +5237,7 @@
      "questions": [
       "Do you remember a period when different parties sat together in the same government? Tell what you remember.",
       "In your opinion, what is important so that people with different opinions succeed in working together? Explain.",
-      "How would you describe to your grandchildren what a government is and what it does?"
+      "How would you describe to the grandchildren what a government is and what it does?"
      ]
     },
     "ru": {
@@ -4300,8 +5264,8 @@
      },
      "questions": [
       "Помните ли вы период, когда разные партии заседали вместе в одном правительстве? Расскажите, что вам запомнилось.",
-      "Как вы думаете, что важно для того, чтобы люди с разными взглядами смогли работать вместе? Обоснуйте.",
-      "Как бы вы описали внукам, что такое правительство и чем оно занимается?"
+      "По вашему мнению, что важно для того, чтобы люди с разными мнениями смогли работать вместе? Обоснуйте.",
+      "Как бы вы описали внукам, что такое правительство и что оно делает?"
      ]
     },
     "es": {
@@ -4327,9 +5291,9 @@
       ]
      },
      "questions": [
-      "¿Recuerdan una época en la que diferentes partidos sentaron juntos en el mismo gobierno? Cuéntennos qué recuerdan.",
-      "En su opinión, ¿qué es importante para que personas con diferentes opiniones logren trabajar juntas? Justifiquen.",
-      "¿Cómo le describirían a sus nietos qué es un gobierno y qué hace?"
+      "¿Ustedes recuerdan una época en la que diferentes partidos sentaban juntos en el mismo gobierno? Cuenten qué recuerdan.",
+      "A su entender, ¿qué es importante para que personas con diferentes opiniones logren trabajar juntas? Expliquen su respuesta.",
+      "¿Cómo les describirían a los nietos qué es un gobierno y qué hace?"
      ]
     }
    },
@@ -4420,7 +5384,7 @@
      "questions": [
       "Do you remember an important exam you took in your life? How did you feel?",
       "What is your opinion: how is it possible to maintain fairness in exams? Explain.",
-      "How in your opinion is technology changing studies and exams nowadays?"
+      "How do you think technology is changing studies and exams nowadays?"
      ]
     },
     "ru": {
@@ -4447,8 +5411,8 @@
      },
      "questions": [
       "Помните ли вы важный экзамен, который вы сдавали в своей жизни? Что вы чувствовали?",
-      "Каково ваше мнение: как можно сохранять честность на экзаменах? Обоснуйте.",
-      "Как, по вашему мнению, технологии меняют учебу и экзамены в наши дни?"
+      "Каково ваше мнение: как можно сохранить честность на экзаменах? Обоснуйте.",
+      "Как, по вашему мнению, технологии меняют учёбу и экзамены в наши дни?"
      ]
     },
     "es": {
@@ -4474,8 +5438,8 @@
       ]
      },
      "questions": [
-      "¿Recuerdan un examen importante que pasaron en sus vidas? ¿Cómo se sintieron?",
-      "¿Qué opinan: cómo se puede mantener la justicia en los exámenes? Justifiquen.",
+      "¿Ustedes recuerdan un examen importante que pasaron en su vida? ¿Cómo se sintieron?",
+      "¿Qué opinan: cómo se puede mantener la honestidad en los exámenes? Expliquen su respuesta.",
       "¿Cómo creen que la tecnología está cambiando los estudios y los exámenes hoy en día?"
      ]
     }
@@ -4712,9 +5676,9 @@
       ]
      },
      "questions": [
-      "Did you ever fly to the United States or abroad? Tell how it was.",
-      "What in your opinion is the advantage in two airlines cooperating? Explain.",
-      "To which destination in the world would you want to fly if you could choose?"
+      "Have you ever flown to the United States or abroad? Tell how it was.",
+      "What do you think is the advantage of two airlines cooperating? Explain.",
+      "To what destination in the world would you want to fly if you could choose?"
      ]
     },
     "ru": {
@@ -4741,8 +5705,8 @@
      },
      "questions": [
       "Летали ли вы когда-нибудь в Соединенные Штаты или за границу? Расскажите, как это было.",
-      "В чем, по вашему мнению, преимущество сотрудничества двух авиакомпаний? Обоснуйте.",
-      "В какое направление в мире вы бы хотели полететь, если бы могли выбирать?"
+      "В чём, по вашему мнению, преимущество того, что две авиакомпании сотрудничают? Обоснуйте.",
+      "В какой пункт назначения в мире вы хотели бы полететь, если бы могли выбирать?"
      ]
     },
     "es": {
@@ -4768,8 +5732,8 @@
       ]
      },
      "questions": [
-      "¿Alguna vez volaron a Estados Unidos o al extranjero? Cuéntennos cómo fue.",
-      "¿Cuál creen que es la ventaja de que dos aerolíneas cooperen? Justifiquen.",
+      "¿Alguna vez volaron a Estados Unidos o al extranjero? Cuenten cómo fue.",
+      "¿Cuál creen que es la ventaja de que dos aerolíneas cooperen? Expliquen su respuesta.",
       "¿A qué destino en el mundo les gustaría volar si pudieran elegir?"
      ]
     }
@@ -4859,8 +5823,8 @@
       ]
      },
      "questions": [
-      "Did you ever buy a product and notice there is a problem in it? Tell what happened.",
-      "Why in your opinion is it important that companies publish a recall quickly? Explain.",
+      "Have you ever bought a product and noticed there is a problem in it? Tell what happened.",
+      "Why do you think it is important for companies to issue a recall quickly? Explain.",
       "What do you check on the packaging before you buy a food product?"
      ]
     },
@@ -4887,9 +5851,9 @@
       ]
      },
      "questions": [
-      "Покупали ли вы когда-нибудь товар и замечали в нем проблему? Расскажите, что произошло.",
-      "Почему, по вашему мнению, компаниям важно быстро объявлять от отзыве товара? Обоснуйте.",
-      "Что вы проверяете на упаковке перед покупкой пищевого продукта?"
+      "Покупали ли вы когда-нибудь товар и замечали ли, что с ним есть проблема? Расскажите, что произошло.",
+      "Почему, по вашему мнению, важно, чтобы компании быстро объявляли от отзыве товара? Обоснуйте.",
+      "Что вы проверяете на упаковке перед тем, как купить продукт питания?"
      ]
     },
     "es": {
@@ -4915,8 +5879,8 @@
       ]
      },
      "questions": [
-      "¿Alguna vez compraron un producto y notaron que tenía un problema? Cuéntennos qué pasó.",
-      "¿Por qué creen que es importante que las empresas publiquen un retiro del mercado rápido? Justifiquen.",
+      "¿Alguna vez compraron un producto y notaron que tenía un problema? Cuenten qué pasó.",
+      "¿Por qué creen que es importante que las empresas publiquen un retiro del mercado rápidamente? Expliquen su respuesta.",
       "¿Qué revisan en el envase antes de comprar un producto alimenticio?"
      ]
     }
@@ -5007,8 +5971,8 @@
      },
      "questions": [
       "Would you dare to ride in such an air taxi? Explain.",
-      "How in your opinion will cities change in the future because of new transportation?",
-      "What is the most special trip you traveled on in your life?"
+      "How do you think cities will change in the future because of new transportation?",
+      "What is the most special ride you traveled in during your life?"
      ]
     },
     "ru": {
@@ -5034,7 +5998,7 @@
       ]
      },
      "questions": [
-      "Осмелились ли вы бы проехаться на таком летающем такси? Обоснуйте.",
+      "Осмелились ли вы бы проехаться в таком аэротакси? Обоснуйте.",
       "Как, по вашему мнению, изменятся города в будущем из-за нового транспорта?",
       "Какая поездка была самой особенной в вашей жизни?"
      ]
@@ -5062,9 +6026,9 @@
       ]
      },
      "questions": [
-      "¿Se atreverían a viajar en un taxi aéreo así? Justifiquen.",
+      "¿Ustedes se atreverían a viajar en un taxi aéreo así? Expliquen su respuesta.",
       "¿Cómo creen que cambiarán las ciudades en el futuro debido al nuevo transporte?",
-      "¿Cuál es el viaje más especial en el que viajaron en sus vidas?"
+      "¿Cuál es el viaje más especial que hicieron en su vida?"
      ]
     }
    },
@@ -5154,7 +6118,7 @@
      },
      "questions": [
       "How do you like the weather in the autumn? Tell.",
-      "Why in your opinion is it important to check a forecast before leaving the house? Explain.",
+      "Why do you think it is important to check a forecast before leaving the house? Explain.",
       "What clothes do you wear on such an autumn day?"
      ]
     },
@@ -5181,7 +6145,7 @@
       ]
      },
      "questions": [
-      "Какая осенняя погода вам нравится? Расскажите.",
+      "Какая погода осенью вам нравится? Расскажите.",
       "Почему, по вашему мнению, важно проверять прогноз погоды перед выходом из дома? Обоснуйте.",
       "Какую одежду вы носите в такой осенний день?"
      ]
@@ -5209,9 +6173,9 @@
       ]
      },
      "questions": [
-      "¿Cómo les gusta el clima en otoño? Cuéntennos.",
-      "¿Por qué creen que es importante revisar el pronóstico antes de salir de casa? Justifiquen.",
-      "¿Qué ropa se ponen en un día otoñal así?"
+      "¿Cómo les gusta el clima en otoño? Cuenten.",
+      "¿Por qué creen que es importante revisar el pronóstico antes de salir de casa? Expliquen su respuesta.",
+      "¿Qué ropa se ponen en un día de otoño así?"
      ]
     }
    },
@@ -5300,8 +6264,8 @@
       ]
      },
      "questions": [
-      "What is your favorite sufganiya? Tell what filling you like.",
-      "Why in your opinion are sufganiyot prices so different between one store and another? Explain.",
+      "What is your favorite sufganiyah? Tell what filling you like.",
+      "Why do you think sufganiyot prices are so different from store to store? Explain.",
       "How would you celebrate Hanukkah when you were young?"
      ]
     },
@@ -5328,9 +6292,9 @@
       ]
      },
      "questions": [
-      "Какой ваш любимый пончик? Расскажите, какую начинку вы любите.",
+      "Какой пончик ваш любимый? Расскажите, какую начинку вы любите.",
       "Почему, по вашему мнению, цены на пончики так сильно отличаются от магазина к магазину? Обоснуйте.",
-      "Как вы праздновали Хануку, когда были молоды?"
+      "Как вы праздновали Хануку, когда были молодыми?"
      ]
     },
     "es": {
@@ -5356,9 +6320,9 @@
       ]
      },
      "questions": [
-      "¿Cuál es su sufganiyá favorita? Cuéntennos qué relleno les gusta.",
-      "¿Por qué creen que los precios de las sufganiot son tan diferentes entre una tienda y otra? Justifiquen.",
-      "¿Cómo celebraban Janucá cuando eran jóvenes?"
+      "¿Cuál es su sufganiyah favorita? Cuenten qué relleno les gusta.",
+      "¿Por qué creen que los precios de las sufganiyot varían tanto de una tienda a otra? Expliquen su respuesta.",
+      "¿Cómo celebraban Hanukkah cuando eran jóvenes?"
      ]
     }
    },
@@ -5452,7 +6416,7 @@
      },
      "questions": [
       "Do you like to travel in nature? Tell about a place you loved.",
-      "What in your opinion can be done so that the trip will be pleasant even when there are many people? Explain.",
+      "What do you think can be done so that the trip will be pleasant even when there are many people? Explain.",
       "Which place in the country would you want to visit again?"
      ]
     },
@@ -5479,9 +6443,9 @@
       ]
      },
      "questions": [
-      "Любите ли вы гулять на природе? Расскажите о месте, которое вам понравилось.",
-      "Что, по вашему мнению, можно сделать, чтобы прогулка была приятной даже при большом скоплении людей? Обоснуйте.",
-      "Какое место в стране вы бы хотели посетить снова?"
+      "Любите ли вы путешествовать на природе? Расскажите о месте, которое вам понравилось.",
+      "Что, по вашему мнению, можно сделать, чтобы поездка была приятной даже тогда, когда много людей? Обоснуйте.",
+      "Какое место в стране вы хотели бы посетить снова?"
      ]
     },
     "es": {
@@ -5507,8 +6471,8 @@
       ]
      },
      "questions": [
-      "¿Les gusta pasear por la naturaleza? Cuéntennos sobre un lugar que les gustó.",
-      "¿Qué creen que se puede hacer para que el paseo sea agradable también cuando hay mucha gente? Justifiquen.",
+      "¿Ustedes disfrutan de pasear por la naturaleza? Cuenten sobre un lugar que les haya gustado.",
+      "¿Qué creen que se puede hacer para que el paseo sea agradable incluso cuando hay mucha gente? Expliquen su respuesta.",
       "¿Qué lugar del país les gustaría visitar de nuevo?"
      ]
     }
@@ -5598,9 +6562,9 @@
       ]
      },
      "questions": [
-      "How did you celebrate Hanukkah when you were children? Tell about a beloved memory.",
-      "Which Hanukkah food do you like the most: a sufganiya or a leviva? Explain.",
-      "What is the meaning of light and of candles in your eyes?"
+      "How did you celebrate Hanukkah when you were children? Tell about a cherished memory.",
+      "Which Hanukkah food do you like the most: sufganiyah or levivah? Explain.",
+      "What is the meaning of light and candles in your eyes?"
      ]
     },
     "ru": {
@@ -5626,7 +6590,7 @@
       ]
      },
      "questions": [
-      "Как вы праздновали Хануку в детстве? Расскажите о любимом воспоминании.",
+      "Как вы праздновали Хануку, когда были детьми? Расскажите о любимом воспоминании.",
       "Какое ханукальное блюдо вы любите больше всего: пончик или латке? Обоснуйте.",
       "Каково значение света и свечей по вашему мнению?"
      ]
@@ -5654,9 +6618,9 @@
       ]
      },
      "questions": [
-      "¿Cómo celebraban Janucá cuando eran niños? Cuéntennos sobre un recuerdo querido.",
-      "¿Qué comida de Janucá les gusta más: sufganiyá o levivá? Justifiquen.",
-      "¿Cuál es el significado de la luz y de las velas en su opinión?"
+      "¿Cómo celebraban Hanukkah cuando eran niños? Cuenten sobre un recuerdo querido.",
+      "¿Qué comida de Hanukkah les gusta más: la sufganiyah o la levivah? Expliquen su respuesta.",
+      "¿Cuál es el significado de la luz y de las velas según ustedes?"
      ]
     }
    },
@@ -5746,8 +6710,8 @@
      },
      "questions": [
       "Have you ever visited Morocco or known someone who comes from there? Tell.",
-      "What in your opinion is important to check before buying a flight ticket? Explain.",
-      "What do you most like to see or eat when traveling abroad?"
+      "What do you think is important to check before buying a flight ticket? Explain.",
+      "What do you like most to see or eat when traveling abroad?"
      ]
     },
     "ru": {
@@ -5773,9 +6737,9 @@
       ]
      },
      "questions": [
-      "Бывали ли вы когда-нибудь в Марокко или знали кого-то оттуда? Расскажите.",
+      "Бывали ли вы когда-нибудь в Марокко или знали кого-то, кто оттуда родом? Расскажите.",
       "Что, по вашему мнению, важно проверить перед покупкой авиабилета? Обоснуйте.",
-      "Что вы больше всего любите видеть или есть во время поездок за границу?"
+      "Что вы больше всего любите видеть или есть, когда путешествуете за границей?"
      ]
     },
     "es": {
@@ -5801,8 +6765,8 @@
       ]
      },
      "questions": [
-      "¿Alguna vez visitaron Marruecos o conocieron a alguien que viene de allí? Cuéntennos.",
-      "¿Qué creen que es importante revisar antes de comprar un boleto de avión? Justifiquen.",
+      "¿Alguna vez visitaron Marruecos o conocieron a alguien que viene de allí? Cuenten.",
+      "¿Qué creen que es importante revisar antes de comprar un billete de avión? Expliquen su respuesta.",
       "¿Qué es lo que más les gusta ver o comer cuando viajan al extranjero?"
      ]
     }
@@ -5812,602 +6776,6 @@
     "medium",
     "hard"
    ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-21-israel-1",
-   "topic": "israel",
-   "title": "נחתמה סולחה בין שתי משפחות מרמלה אחרי סכסוך ארוך",
-   "easy": "נחתמה סולחה בין שתי משפחות מרמלה.\nהמשפחות הן ג'רושי ושמאלי.\nהסולחה נערכה ביום שבת.\nהיא נערכה בבית משפחה בלוד.\nבני המשפחות התחבקו ולחצו ידיים.\nהם אמרו שהסכסוך הסתיים.",
-   "medium": "ביום שבת, 21 בנובמבר, נחתמה סולחה בין משפחת ג'רושי למשפחת שמאלי מרמלה. הסולחה נערכה בבית משפחת זבארקה בלוד. בני שתי המשפחות התחבקו, לחצו ידיים והודיעו לנוכחים שהסכסוך הסתיים. לפי ynet, במהלך הסכסוך נהרגו יותר מ-40 בני אדם. תושבים רבים הגיעו למעמד. אחד מבני המשפחות אמר שאי אפשר להחזיר את היקרים להם, אבל הם לא רוצים שאחרים יכירו את אותו כאב. הכתבה מתארת את הסולחה כנקודת מפנה, אחרי סכסוך קשה וממושך. תנאי הסולחה לא פורטו.",
-   "hard": "ביום שבת, 21 בנובמבר 2026, נחתמה סולחה בין משפחת ג'רושי למשפחת שמאלי מהעיר רמלה, בבית משפחת זבארקה בלוד. הסולחה מסיימת סכסוך דמים ארוך וקשה, שבמהלכו נהרגו, לפי ynet, יותר מ-40 בני אדם והותיר משפחות רבות שכולות.\n\nבמעמד התחבקו בני שתי המשפחות, לחצו ידיים והודיעו לנוכחים שהסכסוך הסתיים. תושבים רבים הגיעו לאירוע, בהם תושבי רמלה. הכתבה מצטטת כמה מהנוכחים. בן משפחה שאיבד קרוב אמר שאיש אינו יכול להחזיר את יקיריהם, אך הם לא רוצים שאחרים יחוו את אותו כאב, ושהסולחה צריכה למנוע קורבן נוסף. תושב רמלה אמר שהגיע הזמן לעצור את מעגל הדמים ושהוא רוצה לחיות בשקט ובביטחון. גבר אחר תיאר התרגשות ואמר שזה יום שחיכו לו שנים.\n\nהכתבה מתארת את הסולחה כנקודת מפנה וכדף חדש, ומספרת על שנים ארוכות של ציפייה ותקווה של התושבים. תנאי הסולחה לא פורטו, וגם לא נמסר מי תיווך בין המשפחות. הכתבה מלווה בתיעוד וידאו מהמעמד. חלק מהנוכחים הביעו תקווה שהסולחה תמנע קורבנות נוספים ותאפשר לתושבים לחיות בשקט.",
-   "questions": [
-    "האם הייתם פעם עדים לפיוס בין שכנים או בני משפחה? ספרו.",
-    "מה לדעתכם עוזר לשני צדדים בסכסוך לעשות שלום? נמקו.",
-    "איך אפשר למנוע מריבות בין שכנים ובין משפחות?"
-   ],
-   "sources": [
-    {
-     "title": "ynet, חסן שעלאן, 21.11.2026: אחרי יותר מ-40 נרצחים: הסולחה הגדולה בין החמולות ברמלה",
-     "url": "https://www.ynet.co.il/news/article/s1sorr0azg"
-    },
-    {
-     "title": "ynet, 21.11.2026: אחרי יותר מ-40 נרצחים: סולחה היסטורית בין המשפחות ג'רושי ושמאלי מרמלה",
-     "url": "https://www.ynet.co.il/news/article/syr9er0agx"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-21",
-   "ts": 1795270251,
-   "qlevels": {
-    "easy": [
-     "האם הסולחה נערכה ביום שבת?",
-     "האם הסולחה נערכה בלוד או בחיפה?",
-     "האם בני המשפחות התחבקו?"
-    ],
-    "medium": [
-     "מה שמות שתי המשפחות?",
-     "איפה נערכה הסולחה?",
-     "כמה בני אדם נהרגו בסכסוך, לפי ynet?"
-    ],
-    "hard": [
-     "בבית של איזו משפחה נערכה הסולחה?",
-     "מה אמר תושב רמלה על מעגל הדמים?",
-     "מה אמר בן המשפחה שאיבד קרוב על היקרים לו?"
-    ]
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "tr": {
-    "en": {
-     "title": "A reconciliation was signed between two families from Ramla after a long conflict",
-     "easy": "A reconciliation was signed between two families from Ramla.\nThe families are Jarouchi and Shamali.\nThe reconciliation took place on Saturday.\nIt took place in a family home in Lod.\nFamily members hugged and shook hands.\nThey said the conflict had ended.",
-     "medium": "On Saturday, November 21, a reconciliation was signed between the Jarouchi family and the Shamali family from Ramla. The reconciliation took place in the home of the Zabarka family in Lod. Members of both families hugged, shook hands, and announced to those present that the conflict had ended. According to ynet, more than 40 people were killed during the conflict. Many residents came to the event. One of the family members said that it is impossible to bring back their loved ones, but they do not want others to know the same pain. The article describes the reconciliation as a turning point, after a harsh and prolonged conflict. The terms of the reconciliation were not detailed.",
-     "hard": "On Saturday, November 21, 2026, a reconciliation was signed between the Jarouchi family and the Shamali family from the city of Ramla, in the home of the Zabarka family in Lod. The reconciliation ends a long and difficult blood feud, during which, according to ynet, more than 40 people were killed and left many families bereaved.\n\nAt the event, members of both families hugged, shook hands, and announced to those present that the conflict had ended. Many residents came to the event, including residents of Ramla. The article quotes some of those present. A family member who lost a relative said that no one can bring back their loved ones, but they do not want others to experience the same pain, and that the reconciliation should prevent another victim. A Ramla resident said that the time has come to stop the cycle of blood and that he wants to live in quiet and safety. Another man described emotion and said that this is a day they waited for years.\n\nThe article describes the reconciliation as a turning point and a new page, and tells of many years of anticipation and hope by the residents. The terms of the reconciliation were not detailed, and it was also not reported who mediated between the families. The article is accompanied by video footage from the event. Some of those present expressed hope that the reconciliation will prevent further victims and allow residents to live in quiet.",
-     "qlevels": {
-      "easy": [
-       "Was the reconciliation held on Saturday?",
-       "Was the reconciliation held in Lod or in Haifa?",
-       "Did the family members hug?"
-      ],
-      "medium": [
-       "What are the names of the two families?",
-       "Where was the reconciliation held?",
-       "How many people were killed in the conflict, according to ynet?"
-      ],
-      "hard": [
-       "In the home of which family was the reconciliation held?",
-       "What did the Ramla resident say about the cycle of blood?",
-       "What did the family member who lost a relative say about his loved ones?"
-      ]
-     },
-     "questions": [
-      "Were you ever witness to a reconciliation between neighbors or family members? Tell.",
-      "What in your opinion helps two sides in a conflict to make peace? Explain.",
-      "How is it possible to prevent fights between neighbors and between families?"
-     ]
-    },
-    "ru": {
-     "title": "Подписано примирение между двумя семьями из Рамлы после долгого конфликта",
-     "easy": "Подписано примирение между двумя семьями из Рамлы.\nЭти семьи — Джаруши и Шамали.\nПримирение состоялось в субботу.\nОно прошло в доме семьи в Лоде.\nЧлены семей обнялись и пожали друг другу руки.\nОни сказали, что конфликт завершился.",
-     "medium": "В субботу, 21 ноября, было подписано примирение между семьей Джаруши и семьей Шамали из Рамлы. Примирение состоялось в доме семьи Забарка в Лоде. Члены обеих семей обнялись, пожали друг другу руки и объявили присутствующим, что конфликт закончен. Согласно ynet, в ходе конфликта погибли более 40 человек. Множество жителей прибыли на церемонию. Один из членов семей сказал, что вернуть дорогих им людей невозможно, но они не хотят, чтобы другие узнали ту же боль. В статье описывается примирение как поворотный пункт после тяжелого и затяжного конфликта. Условия примирения не уточнялись.",
-     "hard": "В субботу, 21 ноября 2026 года, было подписано примирение между семьей Джаруши и семьей Шамали из города Рамла, в доме семьи Забарка в Лоде. Примирение завершает долгий и тяжелый кровный конфликт, в ходе которого, согласно ynet, погибли более 40 человек, оставив множество семей в трауре.\n\nНа церемонии члены обеих семей обнялись, пожали друг другу руки и объявили присутствующим, что конфликт закончен. Множество жителей прибыли на мероприятие, в том числе жители Рамлы. Статья цитирует некоторых присутствующих. Член семьи, потерявший близкого, сказал, что никто не может вернуть их близких, но они не хотят, чтобы другие пережили ту же боль, и что примирение должно предотвратить новые жертвы. Житель Рамлы сказал, что пришло время остановить кровавый круг и что он хочет жить в тишине и безопасности. Другой мужчина описал волнение и сказал, что это день, которого ждали годами.\n\nСтатья описывает примирение как поворотный пункт и новую страницу, а также рассказывает о долгих годах ожидания и надежды жителей. Условия примирения не уточнялись, и также не сообщалось, кто выступал посредником между семьями. Статья сопровождается видеозаписью с церемонии. Некоторые из присутствующих выразили надежду, что примирение предотвратит новые жертвы и позволит жителям жить в тишине.",
-     "qlevels": {
-      "easy": [
-       "Состоялось ли примирение в субботу?",
-       "Состоялось ли примирение в Лоде или в Хайфе?",
-       "Обнялись ли члены семей?"
-      ],
-      "medium": [
-       "Как зовут обе семьи?",
-       "Где состоялось примирение?",
-       "Сколько человек погибло в конфликте, согласно ynet?"
-      ],
-      "hard": [
-       "В доме какой семьи состоялось примирение?",
-       "Что сказал житель Рамлы о кровавом круге?",
-       "Что сказал член семьи, потерявший близкого, о дорогих ему людях?"
-      ]
-     },
-     "questions": [
-      "Были ли вы когда-нибудь свидетелем примирения между соседями или членами семьи? Расскажите.",
-      "Что, по вашему мнению, помогает двум сторонам конфликта заключить мир? Обоснуйте.",
-      "Как можно предотвратить ссоры между соседями и между семьями?"
-     ]
-    },
-    "es": {
-     "title": "Se firmó una reconciliación («sulja») entre dos familias de Ramla tras un largo conflicto",
-     "easy": "Se firmó una reconciliación entre dos familias de Ramla.\nLas familias son Yarush y Shamali.\nLa reconciliación se llevó a cabo el sábado.\nSe celebró en la casa de una familia en Lod.\nLos miembros de las familias se abrazaron y se estrecharon las manos.\nDijeron que el conflicto terminó.",
-     "medium": "El sábado 21 de noviembre se firmó una reconciliación entre la familia Yarush y la familia Shamali de Ramla. La reconciliación se celebró en la casa de la familia Zabarka en Lod. Los miembros de ambas familias se abrazaron, se estrecharon las manos y anunciaron a los presentes que el conflicto había terminado. Según ynet, durante el conflicto murieron más de 40 personas. Muchos residentes acudieron al acto. Uno de los miembros de las familias dijo que es imposible devolver a sus seres queridos, pero que no quieren que otros conozcan el mismo dolor. El artículo describe la reconciliación como un punto de inflexión, tras un conflicto difícil y prolongado. No se detallaron las condiciones de la reconciliación.",
-     "hard": "El sábado 21 de noviembre de 2026 se firmó una reconciliación entre la familia Yarush y la familia Shamali de la ciudad de Ramla, en la casa de la familia Zabarka en Lod. La reconciliación pone fin a un largo y difícil conflicto de sangre durante el cual, según ynet, murieron más de 40 personas y dejó a muchas familias de luto.\n\nEn el acto, los miembros de ambas familias se abrazaron, se estrecharon las manos y anunciaron a los presentes que el conflicto había terminado. Muchos residentes acudieron al evento, entre ellos residentes de Ramla. El artículo cita a varios de los presentes. Un miembro de la familia que perdió a un pariente dijo que nadie puede devolver a sus seres queridos, pero que no quieren que otros experimenten el mismo dolor, y que la reconciliación debe evitar otra víctima. Un residente de Ramla dijo que ha llegado el momento de detener el ciclo de sangre y que quiere vivir en paz y seguridad. Otro hombre describió emoción y dijo que este es un día que esperaban desde hace años.\n\nEl artículo describe la reconciliación como un punto de inflexión y una nueva página, y habla de los largos años de expectación y esperanza de los residentes. No se detallaron las condiciones de la reconciliación ni se informó quién medió entre las familias. El artículo está acompañado de un registro en video del acto. Algunos de los presentes expresaron la esperanza de que la reconciliación evite más víctimas y permita a los residentes vivir en paz.",
-     "qlevels": {
-      "easy": [
-       "¿La reconciliación se celebró el sábado?",
-       "¿La reconciliación se celebró en Lod o en Haifa?",
-       "¿Los miembros de las familias se abrazaron?"
-      ],
-      "medium": [
-       "¿Cuáles son los nombres de las dos familias?",
-       "¿Dónde se celebró la reconciliación?",
-       "¿Cuántas personas murieron en el conflicto, según ynet?"
-      ],
-      "hard": [
-       "¿En la casa de qué familia se celebró la reconciliación?",
-       "¿Qué dijo el residente de Ramla sobre el ciclo de sangre?",
-       "¿Qué dijo el miembro de la familia que perdió a un pariente sobre sus seres queridos?"
-      ]
-     },
-     "questions": [
-      "¿Alguna vez fueron testigos de una reconciliación entre vecinos o miembros de la familia? Cuéntennos.",
-      "¿Qué creen que ayuda a dos partes en un conflicto a hacer la paz? Justifiquen.",
-      "¿Cómo se pueden prevenir las peleas entre vecinos y entre familias?"
-     ]
-    }
-   },
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-21-israel-2",
-   "topic": "israel",
-   "title": "שתי מדליות כסף לישראל באליפות העולם בטאקוונדו פראלימפי",
-   "easy": "באליפות העולם בטאקוונדו היו מדליות לישראל.\nהאליפות נערכה בדרום קוריאה.\nאסף יסעור זכה במדליית כסף.\nעדנאן מילאד זכה גם הוא בכסף.\nהם הפסידו רק בקרב הגמר.\nזה הישג גדול לישראל.",
-   "medium": "באליפות העולם בטאקוונדו פראלימפי, שנערכה במוג'ו שבדרום קוריאה, זכו שני ישראלים במדליית כסף. אסף יסעור, במשקל עד 58 ק\"ג, הפסיד בגמר לסביר זיינלוב מאזרבייג'ן. עדנאן מילאד, במשקל עד 63 ק\"ג, הפסיד בגמר 0:2 למחמוט בוזטקה מטורקיה. זו המדליה הראשונה של מילאד באליפות העולם, והוא הישראלי השני שזוכה בה. יסעור זכה בעבר באליפויות עולם וגם במדליית זהב פראלימפית בפריז 2024. בנבחרת התחרה גם עדנאן ג'רושי, שהופיע לראשונה באליפות העולם, והפסיד בקרבו הראשון.",
-   "hard": "באליפות העולם בטאקוונדו פראלימפי, שנערכה במוג'ו שבדרום קוריאה, זכו שני ישראלים במדליית כסף, ב-20 וב-21 בנובמבר 2026.\n\nאסף יסעור, במשקל עד 58 ק\"ג, הגיע לגמר אחרי ניצחון על הלוחם המקומי לי פייוגנג בחצי הגמר, בתום מאבק צמוד. בגמר הפסיד לסביר זיינלוב מאזרבייג'ן, שדורג שני בתחרות, ב-2:1 בסיבובים. יסעור מדורג ראשון בעולם כבר יותר משלוש שנים, זכה בעבר באליפויות עולם בשנים 2021 ו-2023, ובמדליית זהב במשחקים הפראלימפיים בפריז ב-2024.\n\nעדנאן מילאד, במשקל עד 63 ק\"ג, ניצח בדרך לגמר את אמין אלייב מאזרבייג'ן 0:2, את קודרטג'ון חיידרוב מאוזבקיסטן 2:1 ואת איוב אדוויש ממרוקו 2:1. בגמר הפסיד 0:2 למחמוט בוזטקה מטורקיה, אלוף פריז והמדורג הראשון בעולם. זו המדליה הראשונה של מילאד באליפות העולם, והוא הישראלי השני שמגיע להישג כזה אחרי יסעור. המאמן הלאומי הוא יחיעם שרעבי. יסעור הוא גם אלוף אירופה המכהן. בנבחרת התחרה גם עדנאן ג'רושי, במשקל עד 70 ק\"ג, שהפסיד בקרבו הראשון ללוחם ממונגוליה. עומר בר-אל, במשקל מעל 80 ק\"ג, אמור היה לעלות למזרן ביום ראשון.",
-   "questions": [
-    "האם עסקתם פעם בספורט? באיזה ענף וכמה זמן?",
-    "מה לדעתכם נותן לספורטאי כוח להתמיד? נמקו.",
-    "איזה ספורטאי ישראלי זכור לכם, ולמה?"
-   ],
-   "sources": [
-    {
-     "title": "ynet, 20.11.2026: נעצר בגמר: אסף יסעור - סגן אלוף העולם בטאקוונדו פראלימפי",
-     "url": "https://www.ynet.co.il/sport/article/sj5mpj3azg"
-    },
-    {
-     "title": "ynet, אברהם תשובה, 21.11.2026: עדנאן מילאד זכה במדליית הכסף באליפות העולם בטאקוונדו פראלימפי",
-     "url": "https://www.ynet.co.il/sport/article/syuakkjjql"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-21",
-   "ts": 1795270251,
-   "qlevels": {
-    "easy": [
-     "האם האליפות נערכה בדרום קוריאה?",
-     "האם יסעור זכה בכסף או בזהב באליפות הזו?",
-     "האם מילאד הפסיד בקרב הגמר?"
-    ],
-    "medium": [
-     "באיזה משקל התחרה אסף יסעור?",
-     "מי ניצח את מילאד בגמר?",
-     "איפה נערכה האליפות?"
-    ],
-    "hard": [
-     "את מי ניצח מילאד בחצי הגמר?",
-     "באיזו שנה ובאיזו עיר זכה יסעור בזהב פראלימפי?",
-     "מי המאמן הלאומי של הנבחרת?"
-    ]
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "tr": {
-    "en": {
-     "title": "Two silver medals for Israel at the World Para Taekwondo Championships",
-     "easy": "At the World Taekwondo Championships there were medals for Israel.\nThe championships were held in South Korea.\nAsaf Yasur won a silver medal.\nAdnan Milad also won silver.\nThey lost only in the final match.\nThis is a great achievement for Israel.",
-     "medium": "At the World Para Taekwondo Championships, held in Muju, South Korea, two Israelis won a silver medal. Asaf Yasur, in the up to 58 kg weight class, lost in the final to Sabir Zeynalov of Azerbaijan. Adnan Milad, in the up to 63 kg weight class, lost 0:2 in the final to Mahmut Bozteke of Turkey. This is Milad's first medal at the World Championships, and he is the second Israeli to win it. Yasur has previously won world championships and also a Paralympic gold medal in Paris 2024. Adnan Jarouchi also competed in the national team, making his first appearance at the World Championships, and lost his first match.",
-     "hard": "At the World Para Taekwondo Championship, held in Muju, South Korea, two Israelis won a silver medal, on November 20 and November 21, 2026.\n\nAsef Yasur, in the up to 58 kg weight category, reached the final after a win over local fighter Lee Pyeongang in the semifinal, at the end of a close struggle. In the final, he lost to Sabir Zeynalov from Azerbaijan, who was ranked second in the competition, by 2:1 in rounds. Yasur has been ranked first in the world for already more than three years, previously won world championships in the years 2021 and 2023, and a gold medal at the Paralympic Games in Paris in 2024.\n\nAdnan Milad, in the up to 63 kg weight category, won on the way to the final against Amin Aliyev from Azerbaijan 0:2, against Kodratjon Haydarov from Uzbekistan 2:1 and against Ayoub Adouich from Morocco 2:1. In the final, he lost 0:2 to Mahmut Bozteke from Turkey, the champion of Paris and the world's top-ranked fighter. This is Milad's first medal at the world championship, and he is the second Israeli to achieve such an achievement after Yasur. The national coach is Yechiam Sharabi. Yasur is also the reigning European champion. Also competing in the team was Adnan Jroushi, in the up to 70 kg weight category, who lost in his first match to a fighter from Mongolia. Omer Bar-El, in the over 80 kg weight category, was supposed to step onto the mat on Sunday.",
-     "qlevels": {
-      "easy": [
-       "Was the championship held in South Korea?",
-       "Did Yasur win silver or gold in this championship?",
-       "Did Milad lose the final match?"
-      ],
-      "medium": [
-       "In which weight category did Asef Yasur compete?",
-       "Who beat Milad in the final?",
-       "Where was the championship held?"
-      ],
-      "hard": [
-       "Who did Milad beat in the semifinal?",
-       "In which year and in which city did Yasur win Paralympic gold?",
-       "Who is the national coach of the team?"
-      ]
-     },
-     "questions": [
-      "Did you ever engage in sports? In which branch and how long?",
-      "What in your opinion gives an athlete strength to persevere? Explain.",
-      "Which Israeli athlete do you remember, and why?"
-     ]
-    },
-    "ru": {
-     "title": "Две серебряные медали у Израиля на чемпионате мира по паралимпийскому тхэквондо",
-     "easy": "На чемпионате мира по тхэквондо у Израиля были медали.\nЧемпионат проходил в Южной Корее.\nАсаф Ясур завоевал серебряную медаль.\nАднан Милад также завоевал серебро.\nОни проиграли только в финальном бою.\nЭто большое достижение для Израиля.",
-     "medium": "На чемпионате мира по паралимпийскому тхэквондо, проходившем в Муджу в Южной Корее, два израильтянина завоевали серебряные медали. Асаф Ясур в весовой категории до 58 кг проиграл в финале Сабиру Зейналову из Азербайджана. Аднан Милад в весовой категории до 63 кг проиграл в финале со счетом 0:2 Махмуту Бозтепе из Турции. Это первая медаль Милада на чемпионате мира, и он стал вторым израильтянином, завоевавшим ее. Ясур ранее побеждал на чемпионатах мира, а также завоевал золотую паралимпийскую медаль в Париже в 2024 году. В составе сборной также выступал Аднан Джаруши, который впервые участвовал в чемпионате мира и проиграл в своем первом бою.",
-     "hard": "На чемпионате мира по паралимпийскому тхэквондо, проходившем в Муджу в Южной Корее, двое израильтян завоевали серебряные медали, 20 и 21 ноября 2026 года.\n\nАסף Ясур в весовой категории до 58 кг вышел в финал после победы над местным бойцом Ли Пхё Гонгом в полуфинале в ходе упорной борьбы. В финале он уступил Сабиру Зейналову из Азербайджана, занявшему второе место на соревнованиях, со счетом 2:1 по раундам. Ясур удерживает первое место в мировом рейтинге уже более трех лет, ранее завоевывал звания чемпиона мира в 2021 и 2023 годах, а также золотую медаль на Паралимпийских играх в Париже в 2024 году.\n\nАднан Милад в весовой категории до 63 кг победил на пути к финалу Амина Алиева из Азербайджана со счетом 2:0, Кудратжона Хайдарова из Узбекистана со счетом 2:1 и Аюба Адтуиша из Марокко со счетом 2:1. В финале он уступил со счетом 0:2 Махмуту Бозтепе из Турции, чемпиону Парижа и первому номеру мирового рейтинга. Это первая медаль Милада на чемпионате мира, и он стал вторым израильтянином, достигшим такого успеха после Ясура. Национальным тренером является Йехиам Шараби. Ясур также является действующим чемпионом Европы. В сборной также выступал Аднан Джуруши в весовой категории до 70 кг, уступивший в своем первом поединке бойцу из Монголии. Омер Бар-Эль в весовой категории свыше 80 кг должен был выйти на татами в воскресенье.",
-     "qlevels": {
-      "easy": [
-       "Проходил ли чемпионат в Южной Корее?",
-       "Завоевал ли Ясур серебряную или золотую медаль на этом чемпионате?",
-       "Проиграл ли Милад в финальном поединке?"
-      ],
-      "medium": [
-       "В какой весовой категории соревновался Асаф Ясур?",
-       "Кто победил Милада в финале?",
-       "Где проходил чемпионат?"
-      ],
-      "hard": [
-       "Ково победил Милад в полуфинале?",
-       "В каком году и в каком городе Ясур завоевал паралимпийское золото?",
-       "Кто является национальным тренером сборной?"
-      ]
-     },
-     "questions": [
-      "Занимались ли вы когда-нибудь спортом? В каком виде спорта и как долго?",
-      "Что, по вашему мнению, дает спортсмену силы упорствовать? Обоснуйте.",
-      "Какой израильский спортсмен вам запомнился и почему?"
-     ]
-    },
-    "es": {
-     "title": "Dos medallas de plata para Israel en el Campeonato Mundial de Parataekwondo",
-     "easy": "En el campeonato mundial de taekwondo hubo medallas para Israel.\nEl campeonato se celebró en Corea del Sud.\nAsaf Yasur ganó una medalla de plata.\nAdnan Milad también ganó plata.\nPerdieron únicamente en el combate de la final.\nEste es un gran logro para Israel.",
-     "medium": "En el Campeonato Mundial de Parataekwondo, celebrado en Muju (Corea del Sur), dos israelíes ganaron una medalla de plata. Asaf Yasur, en la categoría de hasta 58 kg, perdió en la final ante Sabir Zeynalov, de Azerbaiyán. Adnan Milad, en la categoría de hasta 63 kg, perdió en la final por 0:2 ante Mahmut Bozteke, de Turquía. Esta es la primera medalla de Milad en un campeonato mundial, y es el segundo israelí en ganarla. Yasur ha ganado anteriormente campeonatos mundiales y también una medalla de oro paralímpica en París 2024. En la selección también compitió Adnan Yarush, quien apareció por primera vez en un campeonato mundial y perdió en su primer combate.",
-     "hard": "En el Campeonato Mundial de Taekwondo Paralímpico, celebrado en Muju, en Corea del Sur, dos israelíes ganaron una medalla de plata, los días 20 y 21 de noviembre de 2026.\n\nAsaf Yasur, en la categoría de hasta 58 kg, llegó a la final tras vencer al luchador local Lee Pyeongang en las semifinales, al término de un combate muy reñido. En la final perdió ante Sabir Zeynalov, de Azerbaiyán, quien ocupaba el segundo puesto del torneo, por 2:1 en rondas. Yasur ocupa el primer puesto del mundo desde hace más de tres años, ganó anteriormente campeonatos mundiales en los años 2021 y 2023, y una medalla de oro en los Juegos Paralímpicos de París en 2024.\n\nAdnan Milad, en la categoría de hasta 63 kg, venció en su camino a la final a Amin Aliyev, de Azerbaiyán, por 0:2, a Kudratjon Haydarov, de Uzbekistán, por 2:1, y a Ayoub Adwiche, de Marruecos, por 2:1. En la final perdió por 0:2 ante Mahmut Bozteke, de Turquía, campeón de París y número uno del mundo. Esta es la primera medalla de Milad en un campeonato mundial, y es el segundo israelí en alcanzar tal logro después de Yasur. El entrenador nacional es Yechiam Sharabi. Yasur también es el actual campeón de Europa. En la selección también compitió Adnan Jerushi, en la categoría de hasta 70 kg, quien perdió su primer combate ante un luchador de Mongolia. Omer Bar-El, en la categoría de más de 80 kg, debía subir al tatami el domingo.",
-     "qlevels": {
-      "easy": [
-       "¿El campeonato se celebró en Corea del Sur?",
-       "¿Yasur ganó plata u oro en este campeonato?",
-       "¿Milad perdió el combate de la final?"
-      ],
-      "medium": [
-       "¿En qué peso compitió Asaf Yasur?",
-       "¿Quién le ganó a Milad en la final?",
-       "¿Dónde se celebró el campeonato?"
-      ],
-      "hard": [
-       "¿A quién le ganó Milad en las semifinales?",
-       "¿En qué año y en qué ciudad ganó Yasur el oro paralímpico?",
-       "¿Quién es el entrenador nacional de la selección?"
-      ]
-     },
-     "questions": [
-      "¿Alguna vez practicaron deporte? ¿En qué disciplina y cuánto tiempo?",
-      "¿Qué creen que le da a un deportista la fuerza para perseverar? Justifiquen.",
-      "¿Qué deportista israelí recuerdan y por qué?"
-     ]
-    }
-   },
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-21-world-1",
-   "topic": "world",
-   "title": "בדובאי אושרה התחנה הראשונה למוניות אוויריות",
-   "easy": "בדובאי הוקמה תחנה למוניות מעופפות.\nהמוניות חשמליות ויטוסו באוויר.\nהטיסה תימשך פחות מעשר דקות.\nבמכונית הנסיעה נמשכת כשלושים וחמש דקות.\nאובר תשיק את השירות.\nעדיין אין תאריך להתחלת הטיסות.",
-   "medium": "בדובאי ניתן האישור הרשמי הראשון לתחנה למוניות אוויריות. את התחנה, במרינה של דובאי, תפעיל חברת Skyports Infrastructure, בשיתוף רשות הדרכים והתחבורה של דובאי. האישור ניתן מהרשות הכללית לתעופה אזרחית. את הטיסות יפעילו כלי טיס חשמליים של חברת Joby Aviation, ואת השירות תשיק חברת אובר בשם \"אובר אייר\". לפי הכתבה, הטיסה בין התחנה במרינה לתחנה ליד נמל התעופה הבינלאומי תימשך פחות מ-10 דקות, לעומת כ-35 דקות בנסיעה ברכב. הפעילות המסחרית תתחיל אחרי קבלת כל האישורים התפעוליים.",
-   "hard": "בדובאי ניתן האישור הרשמי הראשון להפעלת תחנת מוניות אוויריות. לפי דיווח של סוכנות הידיעות הרשמית של איחוד האמירויות, כפי שהובא ב-ynet ב-18 בנובמבר, האישור ניתן מהרשות הכללית לתעופה אזרחית לחברת Skyports Infrastructure, שמתמחה בפיתוח ובהפעלה של תחנות להמראה ולנחיתה אנכית. התחנה נמצאת במרינה של דובאי, ובשיתוף רשות הדרכים והתחבורה של דובאי.\n\nהאישור מאפשר הפעלה מסחרית של כלי טיס חשמליים להמראה ולנחיתה אנכית, בנתיב קבוע בין שתי תחנות: התחנה במרינה והתחנה הראשית שתוקם ליד נמל התעופה הבינלאומי של דובאי. הטיסה צפויה להימשך פחות מ-10 דקות, לעומת כ-35 דקות בנסיעה ברכב. התחנה תוכל לשרת כ-84 אלף נוסעים בשנה, עם עד כ-21 אלף נחיתות. היא תכלול טרמינל נוסעים, עמדת טעינה, אזור להמראה ולנחיתה וחניה לכלי הטיס. בהמשך מתוכננות שתי תחנות נוספות, במרכז דובאי ובפאלם ג'ומיירה.\n\nאת הטיסות יפעילו כלי טיס של חברת Joby Aviation, ללא פליטת מזהמים, ברעש נמוך ובמהירות של עד כ-320 קמ\"ש. אובר הודיעה בפברואר שתשיק את השירות בשם \"אובר אייר\", עם הזמנה באפליקציה, עד סוף השנה. לפי הכתבה, הפעילות המסחרית תתחיל רק אחרי קבלת כל האישורים התפעוליים, ותאריך מדויק לא נמסר.",
-   "questions": [
-    "באיזה כלי תחבורה נסעתם הכי הרבה בצעירותכם? ספרו.",
-    "האם הייתם עולים על מונית מעופפת? למה?",
-    "איך לדעתכם ייראו כלי התחבורה בעוד חמישים שנה?"
-   ],
-   "sources": [
-    {
-     "title": "ynet, ליאור בן ארי, 18.11.2026: \"אובר אייר\" כבר כאן: תחנת המוניות האוויריות הראשונה הוקמה בדובאי",
-     "url": "https://www.ynet.co.il/news/article/bkpjbuorze"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-21",
-   "ts": 1795270251,
-   "qlevels": {
-    "easy": [
-     "האם המוניות החדשות הן חשמליות?",
-     "האם התחנה הוקמה בדובאי או בטבריה?",
-     "האם הטיסה תימשך פחות מעשר דקות?"
-    ],
-    "medium": [
-     "איזו חברה תפעיל את התחנה במרינה?",
-     "כמה זמן צפויה להימשך הטיסה?",
-     "איזו חברה תשיק את השירות בשם \"אובר אייר\"?"
-    ],
-    "hard": [
-     "כמה נוסעים בשנה התחנה מתוכננת לשרת?",
-     "אילו שתי תחנות נוספות מתוכננות בהמשך?",
-     "מהי המהירות המרבית של כלי הטיס?"
-    ]
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "tr": {
-    "en": {
-     "qlevels": {
-      "medium": [
-       "Which company will operate the station at the marina?",
-       "How long is the flight expected to last?",
-       "Which company will launch the service under the name \"Uber Air\"?"
-      ],
-      "hard": [
-       "How many passengers a year is the station planned to serve?",
-       "Which two additional stations are planned later?",
-       "What is the maximum speed of the aircraft?"
-      ],
-      "easy": [
-       "Are the new taxis electric?",
-       "Was the station established in Dubai or in Tiberias?",
-       "Will the flight last less than 10 minutes?"
-      ]
-     },
-     "title": "The first station for air taxis has been approved in Dubai",
-     "easy": "A station for flying taxis has been established in Dubai.\nThe taxis are electric and will fly in the air.\nThe flight will last less than ten minutes.\nIn a car, the journey takes about thirty-five minutes.\nUber will launch the service.\nThere is no date yet for the start of the flights.",
-     "medium": "The first official approval for an air taxi station has been granted in Dubai. The station, in the Dubai Marina, will be operated by Skyports Infrastructure, in cooperation with Dubai's Roads and Transport Authority. The approval was granted by the General Civil Aviation Authority. The flights will be operated by electric aircraft from Joby Aviation, and the service will be launched by Uber under the name \"Uber Air\". According to the report, the flight between the marina station and the station near the international airport will last less than 10 minutes, compared to about 35 minutes by car. Commercial operations will begin after receiving all operational approvals.",
-     "hard": "The first official approval to operate an air taxi station has been granted in Dubai. According to a report by the official UAE news agency, as brought by ynet on November 18, the approval was granted by the General Civil Aviation Authority to Skyports Infrastructure, which specializes in the development and operation of vertiports. The station is located in the Dubai Marina, in cooperation with Dubai's Roads and Transport Authority.\n\nThe approval allows commercial operation of electric vertical takeoff and landing aircraft, on a fixed route between two stations: the station at the marina and the main station to be established near Dubai International Airport. The flight is expected to last less than 10 minutes, compared to about 35 minutes by car. The station will be able to serve about 84 thousand passengers a year, with up to about 21 thousand landings. It will include a passenger terminal, a charging station, a takeoff and landing area, and parking for the aircraft. Two additional stations are planned later, in downtown Dubai and on the Palm Jumeirah.\n\nThe flights will be operated by aircraft from Joby Aviation, with zero pollutant emissions, low noise, and at a speed of up to about 320 km/h. Uber announced in February that it would launch the service under the name \"Uber Air\", with booking via an app, by the end of the year. According to the report, commercial operations will begin only after receiving all operational approvals, and an exact date was not provided.",
-     "questions": [
-      "What means of transport did you travel in the most in your youth? Tell us about it.",
-      "Would you get into a flying taxi? Why?",
-      "What do you think vehicles will look like in 50 years?"
-     ]
-    },
-    "ru": {
-     "title": "В Дубае одобрена первая станция для воздушных такси",
-     "easy": "В Дубае создана станция для летающих такси.\nТакси будут электрическими и станут летать по воздуху.\nПолет продлится меньше десяти минут.\nНа автомобиле поездка занимает около тридцати пяти минут.\nUber запустит эту услугу.\nТочной даты начала полетов пока нет.",
-     "medium": "В Дубае выдано первое официальное разрешение на станцию воздушных такси. Станцию в районе Дубай Марина будет обслуживать компания Skyports Infrastructure в сотрудничестве с Управлением по дорогам и транспорту Дубая. Разрешение выдано Главным управлением гражданской авиации. Полеты будут осуществляться на электрических летательных аппаратах компании Joby Aviation, а услугу запустит компания Uber под названием «Uber Air». Согласно репортажу, полет между станцией в Марине и станцией у международного аэропорта займет менее 10 минут по сравнению с примерно 35 минутами в поездке на автомобиле. Коммерческая деятельность начнется после получения всех эксплуатационных разрешений.",
-     "hard": "В Дубае выдано первое официальное разрешение на эксплуатацию станции воздушных такси. Согласно сообщению официального информагентства Объединенных Арабских Эмиратов, переданному на Ynet 18 ноября, разрешение было выдано Главным управлением гражданской авиации компании Skyports Infrastructure, специализирующейся на разработке и эксплуатации станций вертикального взлета и посадки. Станция находится в районе Дубай Марина и создана в сотрудничестве с Управлением по дорогам и транспорту Дубая.\n\nРазрешение позволяет осуществлять коммерческую эксплуатацию электрических летательных аппаратов с вертикальным взлетом и посадкой по фиксированному маршруту между двумя станциями: станцией в Марине и главной станцией, которая будет построена возле международного аэропорта Дубая. Ожидается, что полет займет менее 10 минут по сравнению с примерно 35 минутами поездки на автомобиле. Станция сможет обслуживать около 84 тысяч пассажиров в год, обеспечивая до 21 тысячи посадок. Она будет включать пассажирский терминал, зарядную станцию, зону взлета и посадки, а также стоянку для летательных аппаратов. В дальнейшем планируется построить еще две станции: в центре Дубая и на Пальме Джумейра.\n\nПолеты будут выполняться на аппаратах компании Joby Aviation без вредных выбросов, с низким уровнем шума и со скоростью до 320 км/ч. В феврале компания Uber объявила, что запустит эту услугу под названием «Uber Air» с заказом через приложение до конца года. Согласно репортажу, коммерческая деятельность начнется только после получения всех эксплуатационных разрешений, а точная дата пока не названа.",
-     "questions": [
-      "На каком виде транспорта вы больше всего ездили в молодости? Расскажите.",
-      "Сели ли бы вы в летающее такси? Почему?",
-      "Каким, по вашему мнению, будет транспорт через пятьдесят лет?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Являются ли новые такси электрическими?",
-       "Станция была создана в Дубае или в Тверии?",
-       "Полет продлится меньше десяти минут?"
-      ],
-      "medium": [
-       "Какая компания будет управлять станцией в марине?",
-       "Сколько времени, как ожидается, продлится полет?",
-       "Какая компания запустит услугу под названием «Убер Эйр»?"
-      ],
-      "hard": [
-       "Какое количество пассажиров в год станция планирует обслуживать?",
-       "Какие две дополнительные станции планируются в дальнейшем?",
-       "Какова максимальная скорость летательного аппарата?"
-      ]
-     }
-    },
-    "es": {
-     "title": "En Dubái se aprobó la primera estación de taxis aéreos",
-     "easy": "En Dubái se estableció una estación de taxis voladores.\nLos taxis son eléctricos y volarán por el aire.\nEl vuelo durará menos de diez minutos.\nEn automóvil el trayecto dura unos treinta y cinco minutos.\nUber lanzará el servicio.\nAún no hay fecha para el inicio de los vuelos.",
-     "medium": "En Dubái se otorgó la primera autorización oficial para una estación de taxis aéreos. La estación, en el puerto deportivo (Marina) de Dubái, será operada por la empresa Skyports Infrastructure, en colaboración con la Autoridad de Carreteras y Transportes de Dubái. La aprobación fue concedida por la Autoridad General de Aviación Civil. Los vuelos serán operados por aeronaves eléctricas de la empresa Joby Aviation, y el servicio será lanzado por la empresa Uber bajo el nombre «Uber Air». Según el artículo, el vuelo entre la estación en el puerto deportivo y la estación junto al aeropuerto internacional durará menos de 10 minutos, en comparación con unos 35 minutos en un viaje en coche. La actividad comercial comenzará tras la obtención de todas las aprobaciones operativas.",
-     "hard": "En Dubái se otorgó la primera aprobación oficial para la operación de una estación de taxis aéreos. Según un informe de la agencia de noticias oficial de los Emiratos Árabes Unidos, tal como fue publicado en Ynet el 18 de noviembre, la aprobación fue concedida por la Autoridad General de Aviación Civil a la empresa Skyports Infrastructure, especializada en el desarrollo y la operación de estaciones de despegue y aterrizaje vertical. La estación se encuentra en el puerto deportivo de Dubái, en colaboración con la Autoridad de Carreteras y Transportes de Dubái.\n\nLa aprobación permite la operación comercial de aeronaves eléctricas de despegue y aterrizaje vertical en una ruta fija entre dos estaciones: la estación en el puerto deportivo y la estación principal que se establecerá junto al aeropuerto internacional de Dubái. Se espera que el vuelo dure menos de 10 minutos, frente a unos 35 minutos de viaje en coche. La estación podrá dar servicio a unos 84 mil pasajeros al año, con hasta unos 21 mil aterrizajes. Incluirá una terminal de pasajeros, un puesto de carga, un área de despegue y aterrizaje, y estacionamiento para las aeronaves. Más adelante se planean dos estaciones adicionales, en el centro de Dubái y en Palm Jumeirah.\n\nLos vuelos serán operados por aeronaves de la empresa Joby Aviation, sin emisiones contaminantes, con bajo ruido y a una velocidad de hasta unos 320 km/h. Uber anunció en febrero que lanzará el servicio bajo el nombre «Uber Air», con reserva mediante aplicación, para finales de año. Según el artículo, la actividad comercial comenzará solo después de obtener todas las aprobaciones operativas, y no se proporcionó una fecha exacta.",
-     "questions": [
-      "¿En qué medio de transporte viajaron más en su juventud? Cuéntennos.",
-      "¿Se subirían a un taxi volador? ¿Por qué?",
-      "¿Cómo creen que serán los medios de transporte dentro de cincuenta años?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Los nuevos taxis son eléctricos?",
-       "¿Se estableció la estación en Dubái o en Tiberíades?",
-       "¿El vuelo durará menos de diez minutos?"
-      ],
-      "medium": [
-       "¿Qué empresa operará la estación en el puerto deportivo?",
-       "¿Cuánto tiempo se espera que dure el vuelo?",
-       "¿Qué empresa lanzará el servicio bajo el nombre «Uber Air»?"
-      ],
-      "hard": [
-       "¿A cuántos pasajeros al año está previsto que sirva la estación?",
-       "¿Qué otras dos estaciones están previstas más adelante?",
-       "¿Cuál es la velocidad máxima de la aeronave?"
-      ]
-     }
-    }
-   },
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-21-weather-1",
-   "topic": "weather",
-   "title": "מזג האוויר לשבת: חם מהרגיל לעונה, ושינוי בתחילת השבוע",
-   "easy": "היום שבת, 21 בנובמבר.\nמעונן חלקית וחם מהרגיל.\nבתל אביב 15 עד 24 מעלות.\nבירושלים 15 עד 22 מעלות.\nבאילת 20 עד 31 מעלות.\nבתל אביב אין גשם היום.",
-   "medium": "ביום שבת, 21 בנובמבר, מזג האוויר מעונן חלקית וחם מהרגיל לעונה, לפי אתר ynet. בתל אביב הטמפרטורות 15 עד 24 מעלות, בחיפה 18 עד 23, בירושלים 15 עד 22, בבאר שבע 14 עד 26 ובאילת 20 עד 31. בתל אביב אין גשם. הרוח מדרום-מערב עד צפון-מערב, במהירות של 15 עד 25 קמ\"ש, והגלים בים בגובה 40 עד 80 סנטימטרים. לפי הדיווח באתר, בתחילת השבוע הבא צפויה התקררות קלה, וייתכנו אף טפטופים.",
-   "hard": "ביום שבת, 21 בנובמבר 2026, מזג האוויר מעונן חלקית וחם מהרגיל לעונה, לפי אתר ynet. הטמפרטורות גבוהות מהרגיל ברוב חלקי הארץ. בתל אביב אין גשם והלחות 70 אחוז.\n\nהטמפרטורות הצפויות היום: בתל אביב 15 עד 24 מעלות, בחיפה 18 עד 23, בירושלים 15 עד 22, בצפת 15 עד 21, בטבריה 17 עד 26, בבית שאן 16 עד 27, בבאר שבע 14 עד 26, במצפה רמון 16 עד 26, בעין גדי 15 עד 24 ובאילת 20 עד 31.\n\nהרוח מדרום-מערב עד צפון-מערב, במהירות של 15 עד 25 קמ\"ש. בים הגלים בגובה 40 עד 80 סנטימטרים, וטמפרטורת המים 24 מעלות. בתל אביב השמש זורחת ב-6:15 ושוקעת ב-16:38.\n\nבימים הקרובים בתל אביב: ביום ראשון 17 עד 23 מעלות, ביום שני 16 עד 23 וביום שלישי 14 עד 23. לפי תקציר באתר, בתחילת השבוע הבא צפויה התקררות קלה, וייתכנו טפטופים. הטמפרטורות מוצגות באתר כטווח לכל עיר. העדכון האחרון של התחזית באתר היה בשעה 6:08 בבוקר, ולכן כדאי לבדוק עדכונים במהלך היום.",
-   "questions": [
-    "איזו עונה בשנה אהובה עליכם? ספרו.",
-    "האם לדעתכם חם מדי לעונה? נמקו.",
-    "מה אתם אוהבים לעשות ביום נעים בסוף נובמבר?"
-   ],
-   "sources": [
-    {
-     "title": "ynet, 21.11.2026: תחזית מזג אוויר יומית בתל אביב - יפו",
-     "url": "https://www.ynet.co.il/weather"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-21",
-   "ts": 1795270251,
-   "qlevels": {
-    "easy": [
-     "האם היום שבת?",
-     "האם באילת חם יותר מבירושלים?",
-     "האם יש היום גשם בתל אביב?"
-    ],
-    "medium": [
-     "כמה מעלות צפויות בתל אביב?",
-     "כמה מעלות צפויות בבאר שבע?",
-     "מה גובה הגלים בים?"
-    ],
-    "hard": [
-     "מה טמפרטורת המים בים?",
-     "באיזו שעה שוקעת השמש בתל אביב?",
-     "מה צפוי בתל אביב ביום שני?"
-    ]
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "tr": {
-    "en": {
-     "title": "Weather for Saturday: warmer than usual for the season, and a change at the beginning of the week",
-     "easy": "Today is Saturday, November 21.\nPartly cloudy and warmer than usual.\nIn Tel Aviv 15 to 24 degrees.\nIn Jerusalem 15 to 22 degrees.\nIn Eilat 20 to 31 degrees.\nIn Tel Aviv there is no rain today.",
-     "medium": "On Saturday, November 21, the weather is partly cloudy and warmer than usual for the season, according to the ynet website. In Tel Aviv temperatures are 15 to 24 degrees, in Haifa 18 to 23, in Jerusalem 15 to 22, in Beersheba 14 to 26 and in Eilat 20 to 31. In Tel Aviv there is no rain. The wind is from southwest to northwest, at a speed of 15 to 25 kilometers per hour, and the waves in the sea are at a height of 40 to 80 centimeters. According to the report on the website, a slight cooling is expected at the beginning of next week, and there may even be drizzles.",
-     "hard": "On Saturday, November 21, 2026, the weather is partly cloudy and warmer than usual for the season, according to the ynet website. The temperatures are higher than usual in most parts of the country. In Tel Aviv there is no rain and the humidity is 70 percent.\n\nThe expected temperatures today: in Tel Aviv 15 to 24 degrees, in Haifa 18 to 23, in Jerusalem 15 to 22, in Safed 15 to 21, in Tiberias 17 to 26, in Beit She'an 16 to 27, in Beersheba 14 to 26, in Mitzpe Ramon 16 to 26, in Ein Gedi 15 to 24 and in Eilat 20 to 31.\n\nThe wind is from southwest to northwest, at a speed of 15 to 25 kilometers per hour. In the sea the waves are at a height of 40 to 80 centimeters, and the water temperature is 24 degrees. In Tel Aviv the sun rises at 6:15 and sets at 16:38.\n\nIn the coming days in Tel Aviv: on Sunday 17 to 23 degrees, on Monday 16 to 23 and on Tuesday 14 to 23. According to the summary on the website, a slight cooling is expected at the beginning of next week, and drizzles are possible. The temperatures are presented on the website as a range for each city. The last update of the forecast on the website was at 6:08 in the morning, and therefore it is worthwhile to check updates during the day.",
-     "qlevels": {
-      "easy": [
-       "Is today Saturday?",
-       "Is it warmer in Eilat than in Jerusalem?",
-       "Is there rain today in Tel Aviv?"
-      ],
-      "medium": [
-       "How many degrees are expected in Tel Aviv?",
-       "How many degrees are expected in Beersheba?",
-       "What is the height of the waves in the sea?"
-      ],
-      "hard": [
-       "What is the water temperature in the sea?",
-       "At what time does the sun set in Tel Aviv?",
-       "What is expected in Tel Aviv on Monday?"
-      ]
-     },
-     "questions": [
-      "Which season of the year is your favorite? Tell us.",
-      "Do you think it is too hot for the season? Explain.",
-      "What do you like to do on a pleasant day at the end of November?"
-     ]
-    },
-    "ru": {
-     "title": "Погода на субботу: теплее обычного для этого сезона, и изменение в начале недели",
-     "easy": "Сегодня суббота, 21 ноября.\nПеременная облачность и теплее обычного.\nВ Тель-Авиве от 15 до 24 градусов.\nВ Иерусалиме от 15 до 22 градусов.\nВ Эйлате от 20 до 31 градуса.\nВ Тель-Авиве сегодня нет дождя.",
-     "medium": "В субботу, 21 ноября, погода облачная с прояснениями и теплее обычного для этого сезона, согласно сайту ynet. В Тель-Авиве температуры составляют от 15 до 24 градусов, в Хайфе — от 18 до 23, в Иерусалиме — от 15 до 22, в Беэр-Шеве — от 14 до 26 и в Эйлате — от 20 до 31. В Тель-Авиве нет дождя. Ветер от юго-западного до северо-западного, со скоростью от 15 до 25 километров в час, а волны на море высотой от 40 до 80 сантиметров. Согласно сообщению на сайте, в начале следующей недели ожидается небольшое похолодание, и даже возможны моросящие осадки.",
-     "hard": "В субботу, 21 ноября 2026 года, погода облачная с прояснениями и теплее обычного для этого сезона, согласно сайту ynet. Температуры выше обычного в большинстве частей страны. В Тель-Авиве нет дождя, а влажность составляет 70 процентов.\n\nОжидаемые сегодня температуры: в Тель-Авиве — от 15 до 24 градусов, в Хайфе — от 18 до 23, в Иерусалиме — от 15 до 22, в Цфате — от 15 до 21, в Тверии — от 17 до 26, в Бейт-Шеане — от 16 до 27, в Беэр-Шеве — от 14 до 26, в Мицпе-Рамоне — от 16 до 26, в Эйн-Геди — от 15 до 24 и в Эйлате — от 20 до 31.\n\nВетер от юго-западного до северо-западного, со скоростью от 15 до 25 километров в час. На море волны высотой от 40 до 80 сантиметров, а температура воды — 24 градуса. В Тель-Авиве солнце встает в 6:15 и заходит в 16:38.\n\nВ ближайшие дни в Тель-Авиве: в воскресенье — от 17 до 23 градусов, в понедельник — от 16 до 23 и во вторник — от 14 до 23. Согласно краткой сводке на сайте, в начале следующей недели ожидается небольшое похолодание, и возможны моросящие осадки. Температуры представлены на сайте как диапазон для каждого города. Последнее обновление прогноза на сайте было в 6:08 утра, поэтому стоит проверять обновления в течение дня.",
-     "qlevels": {
-      "easy": [
-       "Сегодня суббота?",
-       "В Эйлате теплее, чем в Иерусалиме?",
-       "Идет ли сегодня дождь в Тель-Авиве?"
-      ],
-      "medium": [
-       "Сколько градусов ожидается в Тель-Авиве?",
-       "Сколько градусов ожидается в Беэр-Шеве?",
-       "Какова высота волн на море?"
-      ],
-      "hard": [
-       "Какова температура воды в море?",
-       "В каком часу заходит солнце в Тель-Авиве?",
-       "Что ожидается в Тель-Авиве в понедельник?"
-      ]
-     },
-     "questions": [
-      "Какое время года вы любите? Расскажите.",
-      "По вашему мнению, сейчас слишком жаркая погода для этого сезона? Объясните.",
-      "Что вы любите делать в приятный день в конце ноября?"
-     ]
-    },
-    "es": {
-     "title": "El tiempo para el sábado: más cálido de lo habitual para la temporada, y un cambio a principios de semana",
-     "easy": "Hoy es sábado, 21 de noviembre.\nParcialmente nublado y más cálido de lo habitual.\nEn Tel Aviv, de 15 a 24 grados.\nEn Jerusalén, de 15 a 22 grados.\nEn Eilat, de 20 a 31 grados.\nEn Tel Aviv no llueve hoy.",
-     "medium": "El sábado 21 de noviembre, el tiempo está parcialmente nublado y más cálido de lo habitual para la temporada, según el sitio web ynet. En Tel Aviv las temperaturas son de 15 a 24 grados, en Haifa de 18 a 23, en Jerusalén de 15 a 22, en Beerseba de 14 a 26 y en Eilat de 20 a 31. En Tel Aviv no llueve. El viento es de suroeste a noroeste, a una velocidad de 15 a 25 kilómetros por hora, y las olas en el mar tienen una altura de 40 a 80 centímetros. Según el informe en el sitio web, a principios de la próxima semana se espera un ligero enfriamiento y es posible que incluso haya lloviznas.",
-     "hard": "El sábado 21 de noviembre de 2026, el tiempo está parcialmente nublado y más cálido de lo habitual para la temporada, según el sitio web ynet. Las temperaturas son más altas de lo habitual en la mayor parte del país. En Tel Aviv no llueve y la humedad es del 70 por ciento.\n\nLas temperaturas previstas para hoy: en Tel Aviv de 15 a 24 grados, en Haifa de 18 a 23, en Jerusalén de 15 a 22, en Safed de 15 a 21, en Tiberíades de 17 a 26, en Beit Sheán de 16 a 27, en Beerseba de 14 a 26, en מצפה רמון de 16 a 26, en Ein Gedi de 15 a 24 y en Eilat de 20 a 31.\n\nEl viento es de suroeste a noroeste, a una velocidad de 15 a 25 kilómetros por hora. En el mar, las olas tienen una altura de 40 a 80 centímetros, y la temperatura del agua es de 24 grados. En Tel Aviv el sol sale a las 6:15 y se pone a las 16:38.\n\nEn los próximos días en Tel Aviv: el domingo de 17 a 23 grados, el lunes de 16 a 23 y el martes de 14 a 23. Según el resumen en el sitio web, a principios de la próxima semana se espera un ligero enfriamiento y puede haber lloviznas. Las temperaturas se muestran en el sitio web como un rango para cada ciudad. La última actualización del pronóstico en el sitio web fue a las 6:08 de la mañana, por lo que conviene revisar las actualizaciones durante el día.",
-     "qlevels": {
-      "easy": [
-       "¿Hoy es sábado?",
-       "¿Hace más calor en Eilat que en Jerusalén?",
-       "¿Llueve hoy en Tel Aviv?"
-      ],
-      "medium": [
-       "¿Cuántos grados se esperan en Tel Aviv?",
-       "¿Cuántos grados se esperan en Beerseba?",
-       "¿Cuál es la altura de las olas en el mar?"
-      ],
-      "hard": [
-       "¿Cuál es la temperatura del agua en el mar?",
-       "¿A qué hora se pone el sol en Tel Aviv?",
-       "¿Qué se espera en Tel Aviv el lunes?"
-      ]
-     },
-     "questions": [
-      "¿Qué estación del año es su favorita? Cuéntennos.",
-      "¿Creen que hace demasiado calor para la temporada? Expliquen su respuesta.",
-      "¿Qué les gusta hacer en un día agradable a finales de noviembre?"
-     ]
-    }
-   },
    "audioTr": {
     "en": [
      "easy",
