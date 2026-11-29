@@ -42,7 +42,115 @@
    ],
    "verified": true,
    "date": "2026-11-30",
-   "ts": 1795992044
+   "ts": 1795992044,
+   "tr": {
+    "en": {
+     "title": "The gas price is dropping by 24 agorot",
+     "easy": "The gas price will drop slightly.\nThis will happen at midnight, between Monday and Tuesday.\nA liter of 95 octane gasoline will cost 7.61 shekels.\nUntil now it cost 7.85 shekels.\nThis is 24 agorot less.\nThe Ministry of Energy announced this.",
+     "medium": "The Ministry of Energy and Infrastructure announced that the gasoline price will drop at midnight between Monday and Tuesday, by 24 agorot per liter. The maximum price for a liter of 95 octane gasoline at a self-service station will be 7.61 shekels, after standing at 7.85 shekels since November 5. The price includes VAT. Those who refuel at full-service will pay another 26 agorot per liter. The drop comes against the backdrop of a drop in the price of gasoline worldwide. This will also be the case in Eilat, where the price is without VAT and it will drop by 20 agorot. This is how the regulated price is determined every month.",
+     "hard": "The Ministry of Energy and Infrastructure announced on Sunday that the gas price will drop at midnight between Monday and Tuesday, December 1, by 24 agorot per liter. The maximum price for a liter of 95 octane gasoline at self-service, including VAT, will be 7.61 shekels, compared to 7.85 shekels it stood at since November 5. Those who refuel at full-service will pay another 26 agorot per liter. In Eilat, where the price is set without VAT, it will drop by 20 agorot and stand at 6.45 shekels. The drop comes even though a temporary order that reduced the blue tax on gasoline expired, and the blue tax returned to its full rate. According to the Ministry of Energy, the return of the blue tax raises the price by about 50 agorot per liter. On the other hand, the price of gasoline in the international market dropped, while the dollar exchange rate rose by about 5% and offset part of the drop. The regulated price is determined according to the average price of gas in the Mediterranean basin, plus marketing expenses, blue tax and VAT, and according to the dollar exchange rate, and is published toward the beginning of each month. Every month the Ministry of Energy publishes the updated maximum price. The Ministry of Energy is the one that delivered the update about the new change, and the article quotes Bat-Sheva Abuchatzeira, manager of the Fuel and Gas Administration at the ministry. At the beginning of November the price stood for a short time at 7.35 shekels, before half of the blue tax reduction was returned.",
+     "questions": [
+      "What vehicle or transportation did you used to have, and where would you refuel?",
+      "How do you think it is best to save on travel expenses?",
+      "What do you remember about gas or transportation prices in the early years of the state?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Will the gas price drop?",
+       "Is the drop by 24 agorot?",
+       "Did the liter cost 7.85 shekels or 7.61 shekels until now?"
+      ],
+      "medium": [
+       "Who announced the price drop?",
+       "When will the change take effect?",
+       "By how many agorot will the price per liter drop?"
+      ],
+      "hard": [
+       "What will be the new price per liter of 95 octane gasoline at self-service, and by how much did it drop?",
+       "Which temporary order expired, and by how many agorot does it raise the price according to the Ministry of Energy?",
+       "What offset part of the drop in the price of gasoline worldwide?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Цена на бензин снижается на 24 агоры",
+     "easy": "Цена на бензин немного снизится.\nЭто произойдет в полночь, с понедельника на вторник.\nЛитр бензина 95 будет стоить 7.61 шекеля.\nДо сих пор он стоил 7.85 шекелей.\nЭто меньше на 24 агоры.\nМинистерство энергетики сообщило об этом.",
+     "medium": "Министерство энергетики и инфраструктуры сообщило, что цена на бензин снизится в полночь с понедельника на вторник на 24 агоры за литр. Максимальная цена за литр бензина 95 на станции самообслуживания составит 7.61 шекеля по сравнению с 7.85 шекеля, начиная с 5 ноября. Цена включает НДС. Тот, кто заправляется при полном обслуживании, заплатит еще 26 агор за литр. Снижение происходит на фоне падения цен на бензин в мире. Так будет и в Эйлате, где цена указана без НДС, и она снизилась на 20 агор. Так устанавливается регулируемая цена каждый месяц.",
+     "hard": "Министерство энергетики и инфраструктуры сообщило в воскресенье, что цена на бензин снизится в полночь с понедельника на вторник, 1 декабря, на 24 агоры за литр. Максимальная цена за литр бензина 95 при самообслуживании, включая НДС, составит 7.61 шекеля по сравнению с 7.85 шекеля, державшейся с 5 ноября. Тот, кто заправляется при полном обслуживании, заплатит еще 26 агор за литр. В Эйлате, где цена устанавливается без НДС, она снизилась на 20 агор и составит 6.45 шекеля. Снижение происходит несмотря на то, что временное распоряжение, снижающее налог на топливо (блю) на бензин, истекло, и налог вернулся к своей полной ставке. По данным министерства энергетики, возвращение налога повышает цену примерно на 50 агор за литр. С другой стороны, цена на бензин на мировом рынке снизилась, в то время как курс доллара вырос примерно на 5% и компенсировал часть падения. Регулируемая цена определяется на основе средней цены на топливо в бассейне Средиземного моря с добавлением маркетинговых расходов, налога на топливо (блю) и НДС, а также в соответствии с курсом доллара, и публикуется ближе к началу каждого месяца. Каждый месяц министерство энергетики публикует обновленную максимальную цену. Именно министерство энергетики передало обновление о новом изменении, и в статье цитируется Бат-Шева Абухацира, директор управления топлива и газа в министерстве. В начале ноября цена некоторое время держалась на уровне 7.35 шекеля, прежде чем была возвращена половина снижения налога на топливо (блю).",
+     "questions": [
+      "Какая машина или транспортное средство были у вас раньше, и где вы заправлялись?",
+      "Как, по вашему мнению, стоит экономить на транспортных расходах?",
+      "Что вы помните о ценах на бензин или транспорт в первые годы существования государства?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Снизится ли цена на бензин?",
+       "Составляет ли снижение 24 агоры?",
+       "Стоил ли литр до сих пор 7.85 шекеля или 7.61 шекеля?"
+      ],
+      "medium": [
+       "Кто сообщил о снижении цены?",
+       "Когда изменение вступит в силу?",
+       "На сколько агор снизилась цена за литр?"
+      ],
+      "hard": [
+       "Какова будет новая цена за литр бензина 95 при самообслуживании и на сколько она снизилась?",
+       "Какое временное распоряжение истекло и на сколько агор оно повышает цену по данным министерства энергетики?",
+       "Что компенсировало часть падения цены на бензин в мире?"
+      ]
+     }
+    },
+    "es": {
+     "title": "El precio de la gasolina baja 24 agorot",
+     "easy": "El precio de la gasolina bajará un poco.\nEsto sucederá a la medianoche, entre el lunes y el martes.\nEl litro de gasolina 95 costará 7.61 shekels.\nHasta ahora costaba 7.85 shekels.\nEsto es 24 agorot menos.\nEl Ministerio de Energía lo anunció.",
+     "medium": "El Ministerio de Energía e Infraestructura anunció que el precio de la gasolina bajará a la medianoche entre el lunes y el martes, en 24 agorot por litro. El precio máximo por litro de gasolina 95 en una estación de autoservicio será de 7.61 shekels, después de haber estado en 7.85 shekels desde el 5 de noviembre. El precio incluye IVA. Quien repueste en servicio completo pagará otros 26 agorot por litro. La baja se produce en el contexto de una disminución en el precio de la gasolina en el mundo. Así será también en Eilat, donde el precio es sin IVA y bajará 20 agorot. Así se determina el precio regulado cada mes.",
+     "hard": "El Ministerio de Energía e Infraestructura anunció el domingo que el precio de la gasolina bajará a la medianoche entre el lunes y el martes, 1 de diciembre, en 24 agorot por litro. El precio máximo por litro de gasolina 95 en autoservicio, incluido el IVA, será de 7.61 shekels, en comparación con los 7.85 shekels en los que estuvo desde el 5 de noviembre. Quien repueste en servicio completo pagará otros 26 agorot por litro. En Eilat, donde el precio se fija sin IVA, bajará 20 agorot y será de 6.45 shekels. La baja llega a pesar de que expiró una hora temportal que reducía el impuesto al bló sobre la gasolina, y el bló volvió a su tasa completa. Según el Ministerio de Energía, el regreso del bló eleva el precio en unos 50 agorot por litro. Por otro lado, el precio de la gasolina en el mercado internacional bajó, mientras que el tipo de cambio del dólar subió en un 5% aproximadamente y compensó parte de la baja. El precio regulado se determina según el promedio de los precios de la gasolina en la cuenca del Mediterráneo, con la adición de gastos de mercadeo, impuesto al bló e IVA, y según el tipo de cambio del dólar, y se publica hacia el comienzo de cada mes. Cada mes, el Ministerio de Energía publica el precio máximo actualizado. El Ministerio de Energía es el que entregó la actualización sobre el nuevo cambio, y en el artículo se cita a Bat-Sheva Abuchatsira, directora de la administración de combustibles y gas del ministerio. A principios de noviembre, el precio estuvo brevemente en 7.35 shekels, antes de que se devolviera la mitad de la reducción del bló.",
+     "questions": [
+      "¿Qué coche o vehículo tenían antes, y dónde solían repostar?",
+      "¿Cómo consideran que conviene ahorrar en gastos de transporte?",
+      "¿Qué recuerdan de los precios de la gasolina o del transporte en los primeros años del Estado?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Bajará el precio de la gasolina?",
+       "¿La baja es de 24 agorot?",
+       "¿El litro costaba hasta ahora 7.85 shekels o 7.61 shekels?"
+      ],
+      "medium": [
+       "¿Quién anunció la baja de precio?",
+       "¿Cuándo entrará en vigor el cambio?",
+       "¿En cuántos agorot bajará el precio por litro?"
+      ],
+      "hard": [
+       "¿Cuál será el nuevo precio por litro de gasolina 95 en autoservicio, y en cuánto bajó?",
+       "¿Qué hora temporal expiró, y en cuántos agorot eleva el precio según el Ministerio de Energía?",
+       "¿Qué compensó parte de la baja en el precio de la gasolina en el mundo?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-11-30-israel-2",
@@ -81,7 +189,115 @@
    ],
    "verified": true,
    "date": "2026-11-30",
-   "ts": 1795992044
+   "ts": 1795992044,
+   "tr": {
+    "en": {
+     "title": "TOGO shoe chain is closing after 24 years",
+     "easy": "The TOGO shoe chain is closing.\nIt operated for 24 years.\nIt has 34 branches left.\nAt its peak it had 70 branches.\nNow there is a clearance sale in it.\nThe owner said they will pay all debts.",
+     "medium": "The TOGO shoe chain announced that it is stopping operations after 24 years. It has 34 branches left, and at its peak it had 70. Currently, a clearance sale is taking place in the branches. According to the article, the reasons for the closure are competition from shopping websites abroad, fashion chains that added shoes to their collections, and a rise in rent and wage costs. The owner, Meir Nagibi, said the decision was made after careful consideration, and that the chain is paying all obligations to suppliers, employees and malls. The brand and customer club remain in his ownership. The chain was founded in 2002 in Tel Aviv. The article was published on Sunday.",
+     "hard": "The TOGO shoe chain is stopping operations after 24 years. Its last 34 branches will close, and at its peak the chain had 70 branches. Right now, a liquidation sale is taking place in the branches, for example two pairs for 50 shekels. The chain was founded in 2002 by Meir Najibi, his father-in-law Yehuda Nisani and the Rahmani brothers, immigrants from Iran, and its first branch was on Allenby Street in Tel Aviv. Its slogan was \"One is not enough for you?\". According to the article, the reasons for the closure are competition from cheap shopping sites abroad, fashion chains that added shoes to collections, a drop in sales since COVID-19, and a rise in rent, operation and wage costs. Three months ago, the chain sold the lease rights in 10 branches, and they became Fox Group stores. The owner said that the decision is informed, that the chain will pay all commitments to suppliers, employees and malls, and that no debt will remain for anyone. He added that the brand and customer club remain in his ownership. The owner stated that he is considering ways to reactivate the customer club, and perhaps also establish a new fashion brand. In the past, the chain also tried to expand into the textile field, with a comfort clothing collection. At the beginning of its path, it was hard for the chain to get spaces in malls, because the malls feared discount businesses.",
+     "questions": [
+      "Where did you buy shoes in your childhood or youth?",
+      "What is important to you when buying comfortable shoes?",
+      "Which store or chain that you loved closed over the years?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is TOGO a shoe chain?",
+       "Did it have 70 branches at its peak?",
+       "Did 34 branches or 70 branches remain in it?"
+      ],
+      "medium": [
+       "How many years did the chain operate?",
+       "How many branches remained?",
+       "What is taking place now in the branches?"
+      ],
+      "hard": [
+       "In what year was the chain founded, and where was the first branch?",
+       "What were the reasons for the closure according to the article?",
+       "What did the owner say about the chain's debts?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Сеть обувных магазинов Togo закрывается после 24 лет работы",
+     "easy": "Сеть обувных магазинов Togo закрывается.\nОна проработала 24 года.\nВ ней осталось 34 филиала.\nНа пике у нее было 70 филиалов.\nСейчас в ней проходит тотальная распродажа.\nВладелец сообщил, что все долги будут выплачены.",
+     "medium": "Сеть обувных магазинов Togo объявила, что прекращает свою деятельность после 24 лет работы. В ней осталось 34 филиала, а на пике было 70. В настоящее время в филиалах проходит тотальная распродажа. Согласно статье, причинами закрытия являются конкуренция со стороны зарубежных сайтов покупок, модных сетей, добавивших обувь в свои коллекции, а также рост расходов на аренду и зарплату. Владелец Меир Наджиби заявил, что решение было принято после тщательного обдумывания и что сеть выплачивает все обязательства поставщикам, сотрудникам и торговым центрам. Бренд и клуб клиентов остаются в его собственности. Сеть была основана в 2002 году в Тель-Авиве. Статья была опубликована в воскресенье.",
+     "hard": "Сеть обувных магазинов «Тогу» прекращает работу спустя 24 года. 34 ее последних филиала будут закрыты, а в период расцвета сеть насчитывала 70 филиалов. В эти дни в филиалах проходит ликвидационная распродажа, например две пары за 50 шекелей. Сеть была основана в 2002 году Меиром Наджиби, его тестьем Иехудой Нисани и братьями Рахмани, репатриантами из Ирана, и ее первый филиал находился на улице Алленби в Тель-Авиве. Ее девизом было «Одного тебе мало?». Согласно статье, причинами закрытия являются конкуренция со стороны дешевых сайтов покупок за рубежом, модных сетей, добавивших обувь в свои коллекции, падение продаж со времен коронавируса и рост расходов на аренду, эксплуатацию и зарплату. Три месяца назад сеть продала права на аренду 10 филиалов, и они превратились в магазины группы «Фокс». Владелец заявил, что решение было обдуманным, что сеть выплатит все обязательства поставщикам, сотрудникам и торговым центрам и что ни за кем не останется долгов. Он добавил, что бренд и клуб клиентов остаются в его собственности. Владелец сообщил, что рассматривает способы возобновить работу клуба клиентов, а возможно, и создать новый модный бренд. В прошлом сеть также пыталась расшириться в сферу текстиля с коллекцией удобной одежды. В начале своего пути сети было трудно получить площади в торговых центрах, поскольку торговые центры опасались дискаунт-бизнеса.",
+     "questions": [
+      "Где вы покупали обувь в своем детстве или юности?",
+      "Что для вас важно при покупке удобной обуви?",
+      "Какая любимая вами магазин или сеть закрылись с течением лет?"
+     ],
+     "qlevels": {
+      "easy": [
+       "«Тогу» — это обувная сеть?",
+       "Было ли у нее в период расцвета 70 филиалов?",
+       "В ней осталось 34 филиала или 70 филиалов?"
+      ],
+      "medium": [
+       "Сколько лет проработала сеть?",
+       "Сколько филиалов осталось?",
+       "Что происходит сейчас в филиалах?"
+      ],
+      "hard": [
+       "В каком году была основана сеть и где находился первый филиал?",
+       "Каковы были причины закрытия согласно статье?",
+       "Что сказал владелец о долгах сети?"
+      ]
+     }
+    },
+    "es": {
+     "title": "La cadena de calzado Togo cierra después de 24 años",
+     "easy": "La cadena de calzado Togo cierra.\nFuncionó durante 24 años.\nLe quedan 34 sucursales.\nEn su apogeo tuvo 70 sucursales.\nAhora hay en ella una venta de liquidación.\nEl propietario dijo que pagarán todas las deudas.",
+     "medium": "La cadena de calzado Togo anunció que deja de operar después de 24 años. Le quedan 34 sucursales, y en su apogeo tuvo 70. Actualmente se está realizando una venta de liquidación en las sucursales. Según el artículo, las razones del cierre son la competencia de sitios de compras en el extranjero, cadenas de moda que agregaron calzado a sus colecciones, y un aumento en los costos de alquiler y salarios. El propietario, Meir Nagivi, dijo que la decisión se tomó después de una cuidadosa consideración, y que la cadena está pagando todas las obligaciones con proveedores, empleados y centros comerciales. La marca y el club de clientes se quedan bajo su propiedad. La cadena fue fundada en 2002 en Tel Aviv. El artículo fue publicado el domingo.",
+     "hard": "La cadena de calzado Togo deja de operar después de 24 años. Sus 34 sucursales restantes van a cerrar, y en su apogeo la cadena contaba con 70 sucursales. En estos días se lleva a cabo en las sucursales una venta de liquidación, por ejemplo dos pares por 50 shekels. La cadena fue fundada en 2002 por Meir Naghibi, su suegro Yehuda Nisani y los hermanos Rahmani, inmigrantes de Irán, y su primera sucursal estuvo en la calle Allenby en Tel Aviv. Su eslogan era \"¿Uno no te basta?\". Según el artículo, los motivos del cierre son la competencia de sitios de compras baratos en el extranjero, cadenas de moda que agregaron zapatos a sus colecciones, una caída en las ventas desde el coronavirus y un aumento en los costos de alquiler, operación y sueldos. Hace tres meses la cadena vendió los derechos de alquiler de 10 sucursales, y estas se convirtieron en tiendas del grupo Fox. El propietario dijo que la decisión es meditada, que la cadena pagará todas las obligaciones con los proveedores, los empleados y los centros comerciales, y que no quedará ninguna deuda con nadie. Agregó que la marca y el club de clientes siguen siendo de su propiedad. El propietario comunicó que está evaluando maneras de volver a operar el club de clientes, y tal vez también crear una nueva marca de moda. En el pasado la cadena también intentó expandirse al ámbito textil, con una colección de ropa de comodidad. Al principio de su trayectoria a la cadena le costó conseguir espacios en los centros comerciales, porque los centros comerciales temían a los negocios de descuento.",
+     "questions": [
+      "¿Dónde compraban zapatos en su infancia o en su juventud?",
+      "¿Qué es importante para ustedes cuando compran zapatos cómodos?",
+      "¿Qué tienda o cadena que les gustaba cerró con el paso de los años?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Es Togo una cadena de calzado?",
+       "¿Tuvo en su apogeo 70 sucursales?",
+       "¿Quedaron en ella 34 sucursales o 70 sucursales?"
+      ],
+      "medium": [
+       "¿Cuántos años operó la cadena?",
+       "¿Cuántas sucursales quedaron?",
+       "¿Qué se está llevando a cabo ahora en las sucursales?"
+      ],
+      "hard": [
+       "¿En qué año fue fundada la cadena y dónde estuvo la primera sucursal?",
+       "¿Cuáles fueron los motivos del cierre según el artículo?",
+       "¿Qué dijo el propietario sobre las deudas de la cadena?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-11-30-world-1",
@@ -120,7 +336,115 @@
    ],
    "verified": true,
    "date": "2026-11-30",
-   "ts": 1795992044
+   "ts": 1795992044,
+   "tr": {
+    "en": {
+     "title": "Switzerland eased restrictions on arms export",
+     "easy": "In Switzerland there was a referendum.\nCitizens voted on arms export.\nAbout 55% said yes.\nSwitzerland has been neutral for almost 200 years.\nThe new law eases arms export.\nExport to countries at war remains forbidden.",
+     "medium": "In Switzerland, a referendum took place on a bill that eases restrictions on arms export. About 55% of voters supported the proposal, and the government supported it as well. Switzerland has been neutral for almost 200 years. According to the new law, countries that buy Swiss weapons will be able to transfer them onward to a third party, and the government will be able to approve export to about 36 friendly countries, like Germany, France and Britain. Direct export to countries that are in a war remains forbidden. The supporters said this will strengthen the Swiss industry. The opponents feared this will harm neutrality.",
+     "hard": "In Switzerland, a referendum took place on Sunday on a bill that eases restrictions on arms export, in which about 55% of voters supported. The federal government supported the proposal. Switzerland has been neutral since the Congress of Vienna in 1815, is not a member of NATO or the European Union, and joined the UN in 2002 following a referendum. According to the new law, countries that buy Swiss weapons will be able to transfer them onward to third countries without a prior commitment being required in each transaction, and the government will be able to approve export to about 36 friendly countries, among them the United States, Germany, France, Britain, Italy, Canada and Japan. Direct export to countries at war, like Ukraine, remains forbidden. Last year, Switzerland's arms export jumped by about 43%, to almost 950 million francs, and the industry employs about 14 thousand workers. The supporters claimed that the easings will strengthen the industry and army of Switzerland. The opponents claimed they will harm neutrality and increase the risk that Swiss weapons will reach dangerous places. Switzerland holds up to four referendums a year, and this referendum was considered especially tense. At the end of September, about 70% of voters rejected an initiative to anchor even stricter neutrality in the constitution. The decision is considered a significant change.",
+     "questions": [
+      "What do you know about Switzerland, and if you visited it or heard about it?",
+      "In your opinion, should a neutral country sell weapons? Explain.",
+      "Which Swiss product do you know?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was there a referendum in Switzerland?",
+       "Did about 55% say yes?",
+       "Has Switzerland been neutral for almost 200 years?"
+      ],
+      "medium": [
+       "What did they vote on in Switzerland?",
+       "What percentage supported the proposal?",
+       "Which export remains forbidden?"
+      ],
+      "hard": [
+       "From which year has Switzerland been neutral, and when did it join the UN?",
+       "To how many friendly countries will the government be able to approve exports under the new law?",
+       "What did the supporters claim and what did the opponents claim?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Швейцария смягчила ограничения на экспорт оружия",
+     "easy": "В Швейцарии прошел референдум.\nГраждане голосовали по поводу экспорта оружия.\nОколо 55% сказали «да».\nШвейцария является нейтральной уже почти 200 лет.\nНовый закон смягчает экспорт оружия.\nЭкспорт в страны, находящиеся в состоянии войны, остается запрещенным.",
+     "medium": "В Швейцарии прошел референдум по законопроекту, смягчающему ограничения на экспорт оружия. Около 55% избирателей поддержали предложение, и правительство также поддержало его. Швейцария сохраняет нейтралитет уже почти 200 лет. Согласно новому закону, страны, покупающие швейцарское оружие, смогут передавать его дальше третьей стороне, и правительство сможет разрешить экспорт примерно в 36 дружественных стран, таких как Германия, Франция и Великобритания. Прямой экспорт в страны, находящиеся в состоянии войны, остается запрещенным. Сторонники заявили, что это укрепит швейцарскую промышленность. Противники опасались, что это навредит нейтралитету.",
+     "hard": "В Швейцарии в воскресенье прошел референдум по законопроекту, смягчающему ограничения на экспорт оружия, на котором около 55% избирателей поддержали его. Федеральный совет поддержал предложение. Швейцария сохраняет нейтралитет со времен Венского конгресса в 1815 году, не является членом НАТО или Европейского союза и присоединилась к ООН в 2002 году после референдума. Согласно новому закону, страны, покупающие швейцарское оружие, смогут передавать его дальше третьим странам без требования предварительного обязательства в каждой сделке, и правительство сможет разрешить экспорт примерно в 36 дружественных стран, среди которых США, Германия, Франция, Великобритания, Италия, Канада и Япония. Прямой экспорт в страны, находящиеся в состоянии войны, такие как Украина, остается запрещенным. В прошлом году экспорт оружия из Швейцарии подскочил примерно на 43%, почти до 950 миллионов франков, и в промышленности занято около 14 тысяч работников. Сторонники утверждали, что смягчения укрепят промышленность и армию Швейцарии. Противники утверждали, что они навредят нейтралитету и увеличат риск того, что швейцарское оружие попадет в опасные места. Швейцария проводит до четырех референдумов в год, и этот референдум считается особенно напряженным. В конце сентября около 70% избирателей отклонили инициативу закрепить в конституции еще более жесткий нейтралитет. Это решение считается значительным изменением.",
+     "questions": [
+      "Что вы знаете о Швейцарии и бывали ли вы в ней или слышали о ней?",
+      "Должна ли, по вашему мнению, нейтральная страна продавать оружие? Обоснуйте.",
+      "Какой швейцарский продукт вы знаете?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Был ли в Швейцарии референдум?",
+       "Сказали ли около 55% «да»?",
+       "Является ли Швейцария нейтральной уже почти 200 лет?"
+      ],
+      "medium": [
+       "По поводу чего голосовали в Швейцарии?",
+       "Сколько процентов поддержали предложение?",
+       "Какой экспорт остается запрещенным?"
+      ],
+      "hard": [
+       "С какого года Швейцария является нейтральной и когда она присоединилась к ООН?",
+       "Сколькому количеству дружественных стран правительство сможет разрешить экспорт по новому закону?",
+       "Что утверждали сторонники и что утверждали противники?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Suiza relajó las restricciones a la exportación de armas",
+     "easy": "En Suiza hubo un referéndum.\nLos ciudadanos votaron sobre la exportación de armas.\nCerca del 55% dijo que sí.\nSuiza es neutral desde hace casi 200 años.\nLa nueva ley facilita la exportación de armas.\nLa exportación a países en guerra sigue estando prohibida.",
+     "medium": "En Suiza se llevó a cabo un referéndum sobre una propuesta de ley que facilita las restricciones a la exportación de armas. Alrededor del 55% de los votantes apoyó la propuesta, y el gobierno la apoyó también. Suiza es neutral desde hace casi 200 años. Según la nueva ley, los países que compran armas suizas podrán transferirlas a un tercero, y el gobierno podrá aprobar la exportación a unos 36 países amigos, como Alemania, Francia y Reino Unido. La exportación directa a países que se encuentran en guerra sigue estando prohibida. Los partidarios dijeron que esto fortalecerá la industria suiza. Los opositores temieron que esto perjudique la neutralidad.",
+     "hard": "En Suiza se llevó a cabo el domingo un referéndum sobre una propuesta de ley que facilita las restricciones a la exportación de armas, y en este apoyaron cerca del 55% de los votantes. El gobierno federal apoyó la propuesta. Suiza es neutral desde el Congreso de Viena en 1815, no es miembro de la OTAN ni de la Unión Europea, y se unió a la ONU en 2002 tras un referéndum. Según la nueva ley, los países que compran armas suizas podrán transferirlas a terceros países sin que se requiera en cada transacción un compromiso previo, y el gobierno podrá aprobar la exportación a unos 36 países amigos, entre ellos Estados Unidos, Alemania, Francia, Reino Unido, Italia, Canadá y Japón. La exportación directa a países en guerra, como Ucrania, sigue estando prohibida. El año pasado se disparó la exportación de armas de Suiza en cerca de un 43%, hasta casi 950 millones de francos, y la industria emplea a unos 14 mil trabajadores. Los partidarios argumentaron que las flexibilizaciones fortalecerán la industria y el ejército de Suiza. Los opositores argumentaron que perjudicarán la neutralidad y aumentarán el riesgo de que las armas suizas lleguen a lugares peligrosos. Suiza celebra hasta cuatro referéndums al año, y este referéndum fue considerado especialmente tenso. A finales de septiembre cerca del 70% de los votantes rechazó una iniciativa para consagrar en la constitución una neutralidad aún más estricta. La decisión es considerada un cambio significativo.",
+     "questions": [
+      "¿Qué saben sobre Suiza y si la han visitado o han oído hablar de ella?",
+      "¿Piensan que un país neutral debe vender armas? Justifiquen.",
+      "¿Qué producto suizo conocen?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Hubo en Suiza un referéndum?",
+       "¿Cerca del 55% dijo que sí?",
+       "¿Es Suiza neutral desde hace casi 200 años?"
+      ],
+      "medium": [
+       "¿Sobre qué votaron en Suiza?",
+       "¿Qué porcentaje apoyó la propuesta?",
+       "¿Qué exportación sigue estando prohibida?"
+      ],
+      "hard": [
+       "¿Desde qué año es neutral Suiza y cuándo se unió a la ONU?",
+       "¿A cuántos países amigos podrá autorizar el Gobierno a exportar según la nueva ley?",
+       "¿Qué argumentaron los partidarios y qué argumentaron los opositores?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-11-30-tech-1",
@@ -159,7 +483,115 @@
    ],
    "verified": true,
    "date": "2026-11-30",
-   "ts": 1795992044
+   "ts": 1795992044,
+   "tr": {
+    "en": {
+     "title": "Samsung will unveil humanoid robots",
+     "easy": "Samsung is building a humanoid robot.\nIt is 1.76 meters tall.\nIts weight is 75 kilos.\nIt can lift up to 5 kilos.\nSamsung will present it in January.\nIt will be at an exhibition in Las Vegas.",
+     "medium": "According to reports, Samsung presented a prototype of a humanoid robot to its board of directors. The robot is 176 centimeters tall and weighs 75 kilograms, and it can lift up to 5 kilograms. Each hand has five fingers and touch sensors, which help it grasp objects gently. According to reports, Samsung will present two robot models in January 2027 at an exhibition in Las Vegas, and it plans to test them in its factories. Samsung itself did not respond to the report, so it is not known when and for how much the robots will be sold.",
+     "hard": "In an article on ynet, based on reports from the Reuters news agency and a Korean newspaper, it was reported that Samsung presented a prototype of a humanoid robot to board members last weekend at its research and development center in Seoul. Samsung declined to comment. According to the reports, it will unveil two models in January 2027 at the CES exhibition in Las Vegas. The first model, HR, is 176 centimeters tall and weighs 75 kilograms, is capable of lifting up to 5 kilograms, and has five fingers on its hands and touch sensors that regulate the gripping force. The second model, HE, is shorter and lighter: 138 centimeters and 45 kilograms, and is intended mainly for research and entertainment. According to Korean media, 20 tiny motors are integrated into each hand of the robot. Samsung plans to start testing the first model in its electronics factories in the second half of 2027, and even establish a production line in the city of Gumi in South Korea. In the long run, it also aims for home robots that will assist, among other things, the elderly. It is not known when the robots will be sold and for how much. According to the article, one of the biggest challenges is delicate movements, like lifting a glass cup without breaking it. Samsung says that a production line requires an accuracy of 99.99%, and not just 99%.",
+     "questions": [
+      "Would you want a robot to help you at home? With what?",
+      "What do you think this robot will be able to do in a nursing home?",
+      "Which machine that entered our lives surprised you the most?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is the robot similar to a human?",
+       "Is its weight 75 kilos?",
+       "Will Samsung present it in January?"
+      ],
+      "medium": [
+       "Which company is building the robot?",
+       "What is the height of the robot?",
+       "Where will the exhibition take place?"
+      ],
+      "hard": [
+       "How many models is Samsung expected to present, and at which exhibition?",
+       "What are the height and weight of the first model, and how much can it lift?",
+       "When does Samsung plan to test the robot in its factories?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Samsung представит человекоподобных роботов",
+     "easy": "Samsung строит человекоподобного робота.\nЕго рост 1.76 метра.\nЕго вес 75 килограммов.\nОн может поднимать до 5 килограммов.\nSamsung покажет его в январе.\nЭто будет на выставке в Лас-Вегасе.",
+     "medium": "Согласно сообщениям, компания Samsung представила членам своего совета директоров прототип человекоподобного робота. Робот ростом 176 сантиметров и весом 75 килограммов, и он может поднимать до 5 килограммов. На каждой кисти руки у него есть пять пальцев и датчики касания, которые помогают ему аккуратно брать предметы. Согласно сообщениям, Samsung представит в январе 2027 года на выставке в Лас-Вегасе две модели роботов, и она планирует испытать их на своих заводах. Сама компания Samsung не прокомментировала сообщение, поэтому неизвестно, когда и по какой цене будут продаваться роботы.",
+     "hard": "В статье на ynet, основанной на сообщениях агентства Reuters и корейской газеты, сообщается, что в минувшие выходные компания Samsung представила в своем научно-исследовательском центре в Сеуле прототип человекоподобного робота членам совета директоров. Samsung отказалась от комментариев. Согласно сообщениям, в январе 2027 года на выставке CES в Лас-Вегасе она представит две модели. Первая модель, HR, ростом 176 сантиметров и весом 75 килограммов, способна поднимать до 5 килограммов, а на ее руках имеются пять пальцев и датчики касания, регулирующие силу захвата. Вторая модель, HE, ниже и легче: 138 сантиметров и 45 килограммов, и она предназначена главным образом для исследований и развлечений. По данным корейских СМИ, в каждую кисть руки робота встроено 20 крошечных моторов. Samsung планирует начать испытания первой модели на своих заводах электроники во второй половине 2027 года и даже создать производственную линию в городе Гуми в Южной Корее. В долгосрочной перспективе она также нацелена на домашних роботов, которые будут помогать пожилым людям, среди прочего. Неизвестно, когда роботы поступят в продажу и по какой цене. Согласно статье, одной из самых больших задач являются деликатные движения, такие как поднятие стеклянного стакана без его разбивания. В Samsung говорят, что на производственной линии требуется точность 99.99%, а не только 99%.",
+     "questions": [
+      "Хотели бы вы, чтобы робот помогал вам дома? В чем?",
+      "Что, по вашему мнению, этот робот сможет делать в доме престарелых?",
+      "Какая машина, вошедшая в нашу жизнь, удивила вас больше всего?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Похож ли робот на человека?",
+       "Составляет ли его вес 75 килограммов?",
+       "Представит ли его Samsung в январе?"
+      ],
+      "medium": [
+       "Какая компания строит робота?",
+       "Каков рост робота?",
+       "Где пройдет выставка?"
+      ],
+      "hard": [
+       "Сколько моделей планирует представить Samsung и на какой выставке?",
+       "Каковы рост и вес первой модели и сколько она может поднимать?",
+       "Когда Samsung планирует испытать робота на своих заводах?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Samsung revelará robots humanoides",
+     "easy": "Samsung está construyendo un robot humanoide.\nMide 1.76 metros de altura.\nSu peso es de 75 kilos.\nPuede levantar hasta 5 kilos.\nSamsung lo presentará en enero.\nSerá en una exposición en Las Vegas.",
+     "medium": "Según informes, la empresa Samsung presentó a los miembros de su junta directiva un prototipo de robot humanoide. El robot mide 176 centímetros de altura y pesa 75 kilogramos, y puede levantar hasta 5 kilogramos. En cada mano tiene cinco dedos y sensores táctiles, que le ayudan a sujetar objetos con delicadeza. Según los informes, Samsung presentará en enero de 2027 en una exposición en Las Vegas dos modelos de robots, y planea probarlos en sus fábricas. La empresa Samsung no respondió al informe, por lo que no se sabe cuándo ni por cuánto se venderán los robots.",
+     "hard": "En un artículo en ynet, basado en informes de la agencia Reuters y de un periódico coreano, se informó que la empresa Samsung presentó el fin de semana pasado, en su centro de investigación y desarrollo en Seúl, un prototipo de robot humanoide a los miembros de la junta directiva. Samsung se negó a hacer comentarios. Según los informes, revelará en enero de 2027, en la feria CES en Las Vegas, dos modelos. El primer modelo, HR, mide 176 centímetros de altura y pesa 75 kilogramos, es capaz de levantar hasta 5 kilogramos, y en sus manos tiene cinco dedos y sensores táctiles que regulan la fuerza de agarre. El segundo modelo, HE, es más bajo y más ligero: 138 centímetros y 45 kilogramos, y está destinado principalmente a la investigación y el entretenimiento. Según los medios coreanos, en cada mano del robot hay integrados 20 motores diminutos. Samsung planea comenzar a probar el primer modelo en sus fábricas de electrónica en el segundo semestre de 2027, e incluso establecer una línea de producción en la ciudad de Gumi, en Corea del Sur. A largo plazo, también apunta a robots para el hogar, que ayuden, entre otras cosas, a las personas mayores. No se sabe cuándo se venderán los robots ni por cuánto. Según el artículo, uno de los mayores desafíos son los movimientos delicados, como levantar una copa de vidrio sin romperla. En Samsung dicen que en una línea de producción se requiere una precisión de 99.99%, y no solo de 99%.",
+     "questions": [
+      "¿Les gustaría tener un robot que les ayudara en casa? ¿En qué?",
+      "¿Qué creen que este robot podrá hacer en una residencia de ancianos?",
+      "¿Qué máquina que ha entrado en nuestras vidas les ha sorprendido especialmente?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se parece el robot a un ser humano?",
+       "¿Pesa 75 kilos?",
+       "¿Lo presentará Samsung en enero?"
+      ],
+      "medium": [
+       "¿Qué empresa está construyendo el robot?",
+       "¿Cuál es la altura del robot?",
+       "¿Dónde tendrá lugar la exposición?"
+      ],
+      "hard": [
+       "¿Cuántos modelos se espera que presente Samsung y en qué feria?",
+       "¿Cuál es la altura y el peso del primer modelo, y cuánto puede levantar?",
+       "¿Cuándo planea Samsung probar el robot en sus fábricas?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-11-30-onthisday-1",
@@ -198,7 +630,115 @@
    ],
    "verified": true,
    "date": "2026-11-30",
-   "ts": 1795992044
+   "ts": 1795992044,
+   "tr": {
+    "en": {
+     "title": "Today in History: November 30 – Barbados is independent and the Stone of Scone returns home",
+     "easy": "Today is November 30.\n60 years ago Barbados became independent.\nThis is an island in the Caribbean Sea.\nBefore that it was under British rule.\n30 years ago an ancient stone returned to Scotland.\nIt is called the Stone of Scone.",
+     "medium": "On November 30, 1966, 60 years ago, Barbados became a completely independent country. This is an island in the Caribbean Sea, which received internal self-government in 1961 and was under British rule. On November 30, 1996, 30 years ago, the Stone of Scone, a block of gray sandstone, was returned to Scotland. King Edward I took it to England as war loot about 700 years earlier. Upon its return to Scotland, the homecoming of the stone was celebrated. On that same day, on November 30, 1982, Michael Jackson released the album Thriller, which became the best-selling album in the world. In 1979, the band Pink Floyd released its eleventh studio album, The Wall.",
+     "hard": "On November 30, two pleasant events take place in history. In 1966, 60 years ago, Barbados, an island in the Caribbean Sea, became a completely independent country from Britain. The island received internal self-government as early as 1961, and on that day in 1966, the transition to full independence was completed. In 1996, 30 years ago, the Stone of Scone, a block of grey sandstone, was returned to Scotland after King Edward I took it to England as war loot about 700 years earlier. The stone is connected to the coronation tradition of the kings of Scotland, and its return home was considered a festive event. In both cases these are stories about returning home and about independence, which ended without violence. On November 30, two albums that became legends were also released. In 1982, Michael Jackson released the album Thriller, which became the best-selling album in the world and won eight Grammy Awards, a record at the time. In 1979, the band Pink Floyd released its eleventh studio album, The Wall. Thus this day connects also to independence, also to history, and also to music. In the first two stories it is about coming home: Barbados received full control over its affairs, and the stone returned to its place in Scotland after hundreds of years.",
+     "questions": [
+      "Do you have a memory from an Independence Day or any national holiday?",
+      "What old and important object is kept at your home, and why is it precious to you?",
+      "What do you think a country feels when it becomes independent?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is Barbados an island?",
+       "Did it become independent 60 years ago?",
+       "Did the Stone of Scone return to Scotland?"
+      ],
+      "medium": [
+       "Which island became independent in 1966?",
+       "Who took the stone to England?",
+       "Where did the stone return in 1996?"
+      ],
+      "hard": [
+       "In what year did Barbados receive internal self-government, and when did it become completely independent?",
+       "How many years was the stone in England, according to the article?",
+       "What kind of stone is the Stone of Scone?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Этот день в истории: 30 ноября — Барбадос независим, а Скунский камень возвращается домой",
+     "easy": "Сегодня 30 ноября.\n60 лет назад Барбадос стал независимым.\nЭто остров в Карибском море.\nДо этого он находился под британским управлением.\n30 лет назад в Шотландию вернулся старинный камень.\nЕго называют Скунский камень.",
+     "medium": "30 ноября 1966 года, 60 лет назад, Барбадос стал полностью независимым государством. Это остров в Карибском море, получивший внутреннее самоуправление в 1961 году и находившийся под британским управлением. 30 ноября 1996 года, 30 лет назад, в Шотландию был возвращен Скунский камень, глыба серого песчаника. Король Эдуард I забрал его в Англию в качестве военного трофея примерно за 700 лет до этого. По случаю возвращения камня в Шотландию праздновалось его возвращение домой. В тот же день, 30 ноября 1982 года, Майкл Джексон выпустил альбом Thriller, который стал самым продаваемым альбомом в мире. В 1979 году группа Pink Floyd выпустила свой одиннадцатый студийный альбом The Wall.",
+     "hard": "30 ноября произошли два приятных события в истории. В 1966, 60 лет назад, Барбадос, остров в Карибском море, стал полностью независимым от Великобритании государством. Остров получил внутреннее самоуправление уже в 1961, а в тот же день в 1966 был завершен переход к полной независимости. В 1996, 30 лет назад, Шотландии был возвращен Скунский камень, глыба серого песчаника, после того как король Эдуард I забрал его в Англию в качестве военного трофея примерно 700 лет до этого. Камень связан с традицией коронации шотландских королей, и его возвращение домой считалось праздничным событием. В обоих случаях речь идет о рассказах о возвращении домой и о независимости, которые закончились без насилия. 30 ноября вышли в свет и два альбома, ставших легендой. В 1982 Майкл Джексон выпустил альбом Thriller, который стал самым продаваемым альбомом в мире и завоевал восемь премий «Грэмми», рекорд на то время. В 1979 группа Pink Floyd выпустила свой одиннадцатый студийный альбом The Wall. Так этот день соединяется и с независимостью, и с историей, и с музыкой. В первых двух рассказах речь идет о возвращении домой: Барбадос получил полный контроль над своими делами, а камень вернулся на свое место в Шотландии спустя столетия.",
+     "questions": [
+      "Есть ли у вас воспоминания о Дне независимости или каком-либо национальном празднике?",
+      "Какой старый и важный предмет хранится у вас дома и почему он вам дорог?",
+      "Что, по вашему мнению, чувствует страна, когда она становится независимой?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Является ли Барбадос островом?",
+       "Стал ли он независимым 60 лет назад?",
+       "Вернулся ли Скунский камень в Шотландию?"
+      ],
+      "medium": [
+       "Какой остров стал независимым в 1966?",
+       "Кто забрал камень в Англию?",
+       "Куда вернулся камень в 1996?"
+      ],
+      "hard": [
+       "В каком году Барбадос получил внутреннее самоуправление и когда стал полностью независимым?",
+       "Сколько лет камень находился в Англии, согласно статье?",
+       "Каким типом камня является Скунский камень?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Hoy en la historia: 30 de noviembre: Barbados es independiente y la Piedra del Scone regresa a casa",
+     "easy": "Hoy es 30 de noviembre.\nHace 60 años Barbados se hizo independiente.\nEs una isla en el mar Caribe.\nAntes estuvo bajo gobierno británico.\nHace 30 años una antigua piedra regresó a Escocia.\nSe llama la Piedra del Scone.",
+     "medium": "El 30 de noviembre de 1966, hace 60 años, Barbados se convirtió en un país totalmente independiente. Es una isla en el mar Caribe, que obtuvo autogobierno interno en 1961 y estuvo bajo gobierno británico. El 30 de noviembre de 1996, hace 30 años, fue devuelta a Escocia la Piedra del Scone, un bloque de arenisca gris. El rey Eduardo I se la llevó a Inglaterra como botín de guerra unos 700 años antes. Con su regreso a Escocia se celebró la vuelta de la piedra a casa. En ese mismo día, el 30 de noviembre de 1982, Michael Jackson lanzó el álbum Thriller, que se convirtió en el álbum más vendido del mundo. En 1979 la banda Pink Floyd lanzó su undécimo álbum de estudio, The Wall.",
+     "hard": "El 30 de noviembre se celebran dos acontecimientos agradables en la historia. En 1966, hace 60 años, Barbados, una isla en el mar Caribe, se convirtió en un país totalmente independiente de Gran Bretaña. La isla ya había obtenido el autogobierno interno en 1961, y ese mismo día de 1966 se completó la transición hacia la independencia plena. En 1996, hace 30 años, la piedra de Scone, un bloque de arenisca gris, fue devuelta a Escocia después de que el rey Eduardo I se la llevara a Inglaterra como botín de guerra unos 700 años antes. La piedra está vinculada a la tradición de coronación de los reyes de Escocia, y su regreso a casa fue considerado un evento festivo. En ambos casos se trata de historias sobre el regreso a casa y la independencia, que terminaron sin violencia. El 30 de noviembre también se lanzaron dos álbumes que se convirtieron en leyenda. En 1982, Michael Jackson lanzó el álbum Thriller, que se convirtió en el álbum más vendido del mundo y ganó ocho premios Grammy, un récord en su momento. En 1979, la banda Pink Floyd lanzó su undécimo álbum de estudio, The Wall. Así, este día se conecta también con la independencia, la historia y la música. En las dos primeras historias se trata del regreso a casa: Barbados obtuvo el control total de sus asuntos, y la piedra regresó a su lugar en Escocia después de cientos de años.",
+     "questions": [
+      "¿Tienen ustedes algún recuerdo de un día de independencia o de alguna fiesta nacional?",
+      "¿Qué objeto viejo e importante guardan ustedes en casa, y por qué les es querido?",
+      "¿Qué creen ustedes que siente un país cuando se vuelve independiente?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Es Barbados una isla?",
+       "¿Se hizo independiente hace 60 años?",
+       "¿Regresó la piedra de Scone a Escocia?"
+      ],
+      "medium": [
+       "¿Qué isla se hizo independiente en 1966?",
+       "¿Quién se llevó la piedra a Inglaterra?",
+       "¿A dónde regresó la piedra en 1996?"
+      ],
+      "hard": [
+       "¿En qué año obtuvo Barbados el autogobierno interno, y cuándo se volvió totalmente independiente?",
+       "¿Cuántos años estuvo la piedra en Inglaterra, según el artículo?",
+       "¿Qué tipo de piedra es la piedra de Scone?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-11-30-birthdays-1",
@@ -242,7 +782,115 @@
     "וינסטון צ'רצ'יל",
     "שירלי צ'ישולם",
     "רידלי סקוט"
-   ]
+   ],
+   "tr": {
+    "en": {
+     "title": "Born on this day: Churchill, Shirley Chisholm, and Ridley Scott",
+     "easy": "Today several famous people were born.\nWinston Churchill was born in 1874.\nHe was the Prime Minister of Britain.\nShirley Chisholm was born in 1924.\nShe was elected to the US Congress.\nRidley Scott was born in 1937.",
+     "medium": "On November 30 several famous people were born. Winston Churchill was born in 1874. He was the Prime Minister of Britain in the years 1940 to 1945, and again in the years 1951 to 1955, and led Britain in World War II. Shirley Chisholm was born in 1924. She was the first African-American woman elected to the American Congress. Ridley Scott, a British director and producer, was born in 1937. Churchill led Britain to victory after a difficult period. Each of them is known in a different field: leadership, politics, and cinema. Churchill served as Prime Minister in two separate periods, with a gap of six years between them.",
+     "hard": "On November 30 three well-known people were born. Winston Churchill, a Briton, was born in 1874. He served as the Prime Minister of Britain in the years 1940 to 1945 and also in the years 1951 to 1955, and led Britain in World War II until victory, after a difficult period. Shirley Chisholm was born in 1924 and was the first African-American woman elected to the American Congress, an important step on the path to equality in politics. Ridley Scott, a British director and producer, was born in 1937. Among the three of them there is over a hundred years of history: a war leader, a pioneer politician, and a cinema man. In Britain Churchill is remembered as the one who led the country to victory from a point of low ebb. Shirley Chisholm was born in the United States and is considered a pioneer in American politics. Ridley Scott is a creator whose work is known to a wide audience in the world. All three were born on the same date, but in very different years: 1874, 1924, and 1937. Whoever was born in 1937 is today 89 years old. Churchill served as Prime Minister in two separate periods, and the gap between them was six years, from 1945 to 1951. Shirley Chisholm was born in 1924, and Ridley Scott in 1937, so they belong to two different generations of creators and leaders.",
+     "questions": [
+      "Which of the three did you know or hear about, and what do you remember?",
+      "What seems important to you about a first woman being elected to a new position?",
+      "What good movie did you see recently or in the past?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was Churchill a Prime Minister?",
+       "Was Shirley Chisholm elected to Congress?",
+       "Was Churchill born in 1874?"
+      ],
+      "medium": [
+       "Who was the Prime Minister of Britain among the three?",
+       "To which elected body was Shirley Chisholm elected?",
+       "What was Ridley Scott's profession?"
+      ],
+      "hard": [
+       "In which years did Churchill serve as Prime Minister?",
+       "What was the significance of Shirley Chisholm's election?",
+       "In what year was Ridley Scott born?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Родились в этот день: Черчилль, Ширли Чисхолм и Ридли Скотт",
+     "easy": "Сегодня родились несколько известных людей.\nУинстон Черчилль родился в 1874.\nОн был премьер-министром Великобритании.\nШирли Чисхолм родилась в 1924.\nОна была избрана в конгресс в США.\nРидли Скотт родился в 1937.",
+     "medium": "30 ноября родились несколько известных людей. Уинстон Черчилль родился в 1874. Он был премьер-министром Великобритании в годы с 1940 по 1945, и снова в годы с 1951 по 1955, и вел Великобританию во Второй мировой войне. Ширли Чисхолм родилась в 1924. Она была первой афроамериканкой, избранной в американский конгресс. Ридли Скотт, британский режиссер и продюсер, родился в 1937. Черчилль привел Великобританию к победе после тяжелого периода. Каждый из них известен в другой сфере: лидерство, политика и кино. Черчилль занимал пост премьер-министра в два отдельных периода с разницей в шесть лет между ними.",
+     "hard": "30 ноября родились три известных человека. Уинстон Черчилль, британец, родился в 1874. Он занимал пост премьер-министра Великобритании в годы с 1940 по 1945, а также в годы с 1951 по 1955, и вел Великобританию во Второй мировой войне до победы, после тяжелого периода. Ширли Чисхолм родилась в 1924 и была первой афроамериканкой, избранной в американский конгресс, важный шаг на пути к равенству в политике. Ридли Скотт, британский режиссер и продюсер, родился в 1937. Между ними тремя более ста лет истории: военный лидер, женщина-политик первопроходец и деятель кино. В Великобритании Черчилль помнится как тот, кто привел страну к победе из точки падения. Ширли Чисхолм родилась в Соединенных Штатах и считается первопроходцем в американской политике. Ридли Скотт — создатель, чья работа известна широкой аудитории в мире. Все трое родились в одну и ту же дату, но в очень разные годы: 1874, 1924 и 1937. Тот, кто родился в 1937, сегодня в возрасте 89 лет. Черчилль занимал пост премьер-министра в два отдельных периода, и разрыв между ними составлял шесть лет, с 1945 по 1951. Ширли Чисхолм родилась в 1924, а Ридли Скотт в 1937, так что они принадлежат к двум разным поколениям создателей и лидеров.",
+     "questions": [
+      "Когo из троих вы знали или слышали о нем, и что вы помните?",
+      "Что вам кажется важным в том, что женщина впервые избирается на новую должность?",
+      "Какой хороший фильм вы посмотрели в последнее время или в прошлом?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Был ли Черчилль премьер-министром?",
+       "Была ли Ширли Чисхолм избрана в конгресс?",
+       "Родился ли Черчилль в 1874?"
+      ],
+      "medium": [
+       "Кто был премьер-министром Великобритании среди троих?",
+       "В какой выборный орган была избрана Ширли Чисхолм?",
+       "Кем по профессии был Ридли Скотт?"
+      ],
+      "hard": [
+       "В какие годы Черчилль занимал пост премьер-министра?",
+       "Каково было значение избрания Ширли Чисхолм?",
+       "В каком году родился Ридли Скотт?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Nacidos en este día: Churchill, Shirley Chisholm y Ridley Scott",
+     "easy": "Hoy nacieron varias personas famosas.\nWinston Churchill nació en 1874.\nFue primer ministro de Gran Bretaña.\nShirley Chisholm nació en 1924.\nFue elegida para el Congreso en EE. UU.\nRidley Scott nació en 1937.",
+     "medium": "El 30 de noviembre nacieron varias personas famosas. Winston Churchill nació en 1874. Fue primer ministro de Gran Bretaña de 1940 a 1945, y nuevamente de 1951 a 1955, y lideró a Gran Bretaña en la Segunda Guerra Mundial. Shirley Chisholm nació en 1924. Fue la primera mujer afroamericana elegida para el Congreso estadounidense. Ridley Scott, director y productor británico, nació en 1937. Churchill llevó a Gran Bretaña a la victoria tras un periodo difícil. Cada uno de ellos es conocido en un ámbito diferente: liderazgo, política y cine. Churchill ejerció como primer ministro en dos periodos separados, con una diferencia de seis años entre ellos.",
+     "hard": "El 30 de noviembre nacieron tres personas conocidas. Winston Churchill, británico, nació en 1874. Ejerció como primer ministro de Gran Bretaña de 1940 a 1945 y también de 1951 a 1955, y lideró a Gran Bretaña en la Segunda Guerra Mundial hasta la victoria, tras un periodo difícil. Shirley Chisholm nació en 1924 y fue la primera mujer afroamericana elegida para el Congreso estadounidense, un paso importante en el camino hacia la igualdad en la política. Ridley Scott, director y productor británico, nació en 1937. Entre los tres hay más de cien años de historia: un líder de guerra, una política pionera y un hombre de cine. En Gran Bretaña se recuerda a Churchill como quien condujo al país a la victoria desde un punto bajo. Shirley Chisholm nació en Estados Unidos y es considerada una pionera en la política estadounidense. Ridley Scott es un creador cuyo trabajo es reconocido por un amplio público en todo el mundo. Los tres nacieron en la misma fecha, pero en años muy diferentes: 1874, 1924 y 1937. Quien nació en 1937 tiene hoy 89 años. Churchill ejerció como primer ministro en dos periodos separados, y la brecha entre ellos fue de seis años, de 1945 a 1951. Shirley Chisholm nació en 1924, y Ridley Scott en 1937, por lo que pertenecen a dos generaciones diferentes de creadores y líderes.",
+     "questions": [
+      "¿A cuál de los tres conocían ustedes o habían oído hablar de él, y qué recuerdan?",
+      "¿Qué les parece importante en el hecho de que una mujer sea elegida por primera vez para un nuevo cargo?",
+      "¿Qué película buena han visto ustedes recientemente o en el pasado?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Fue Churchill primer ministro?",
+       "¿Fue Shirley Chisholm elegida para el Congreso?",
+       "¿Nació Churchill en 1874?"
+      ],
+      "medium": [
+       "¿Quién de los tres fue primer ministro de Gran Bretaña?",
+       "¿Para qué organismo fue elegida Shirley Chisholm?",
+       "¿Cuál era la profesión de Ridley Scott?"
+      ],
+      "hard": [
+       "¿En qué años ejerció Churchill como primer ministro?",
+       "¿Cuál fue la importancia de la elección de Shirley Chisholm?",
+       "¿En qué año nació Ridley Scott?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-11-29-israel-1",
@@ -528,6 +1176,7 @@
     ],
     "ru": [
      "easy",
+     "medium",
      "hard"
     ],
     "es": [
@@ -673,7 +1322,9 @@
      "hard"
     ],
     "ru": [
-     "easy"
+     "easy",
+     "medium",
+     "hard"
     ],
     "es": [
      "easy",
@@ -818,6 +1469,7 @@
      "hard"
     ],
     "ru": [
+     "easy",
      "medium",
      "hard"
     ],
@@ -1119,6 +1771,7 @@
      "hard"
     ],
     "ru": [
+     "easy",
      "medium",
      "hard"
     ],
@@ -1266,7 +1919,8 @@
     ],
     "ru": [
      "easy",
-     "medium"
+     "medium",
+     "hard"
     ],
     "es": [
      "easy",
@@ -1411,7 +2065,9 @@
      "hard"
     ],
     "ru": [
-     "easy"
+     "easy",
+     "medium",
+     "hard"
     ],
     "es": [
      "easy",
@@ -1777,8 +2433,8 @@
      },
      "questions": [
       "Do you remember the Central Bus Station in Tel Aviv? What do you remember from it?",
-      "Do you think it is important to dismantle old buildings? Explain.",
-      "How did you used to travel on public transportation, and where to?"
+      "Do you think it is important to demolish old buildings? Explain.",
+      "How did you used to travel by public transportation, and where to?"
      ]
     },
     "ru": {
@@ -1804,9 +2460,9 @@
       ]
      },
      "questions": [
-      "Помните ли вы Центральную станцию в Тель-Авиве? Что вам из неё запомнилось?",
-      "Как вы думаете, важно ли разбирать старые здания? Обоснуйте.",
-      "Как вы раньше ездили на общественном транспорте и куда?"
+      "Помните ли вы Центральную автобусную станцию в Тель-Авиве? Что вам из нее запомнилось?",
+      "Как вы думаете, важно ли сносить старые здания? Обоснуйте.",
+      "Как вы ездили раньше на общественном транспорте и куда?"
      ]
     },
     "es": {
@@ -1832,9 +2488,9 @@
       ]
      },
      "questions": [
-      "¿Ustedes recuerdan la Estación Central de Tel Aviv? ¿Qué recuerdan de ella?",
-      "¿Ustedes piensan que es importante desmontar edificios viejos? Expliquen su respuesta.",
-      "¿Cómo viajaban antes en transporte público, y a dónde?"
+      "¿Recuerdan ustedes la Estación Central de Tel Aviv? ¿Qué recuerdan de ella?",
+      "¿Piensan ustedes que es importante demoler edificios antiguos? Expliquen su respuesta.",
+      "¿Cómo viajaban ustedes antes en transporte público y a dónde?"
      ]
     }
    },
@@ -2368,7 +3024,7 @@
      },
      "questions": [
       "Where were you on the day the state was established, or what were you told about it?",
-      "What do you remember from big street celebrations?",
+      "What do you remember from big celebrations in the street?",
       "What is important for the younger generation to know about that period, in your opinion? Explain."
      ]
     },
@@ -2395,7 +3051,7 @@
       ]
      },
      "questions": [
-      "Где вы были в день создания государства или что вам о нём рассказывали?",
+      "Где вы были в день провозглашения государства или что вам о нем рассказывали?",
       "Что вам запомнилось из больших празднеств на улице?",
       "Что, по вашему мнению, важно знать молодому поколению о той эпохе? Обоснуйте."
      ]
@@ -2423,9 +3079,9 @@
       ]
      },
      "questions": [
-      "¿Dónde estaban el día en que se fundó el Estado, o qué les contaron sobre él?",
-      "¿Qué recuerdan de las grandes celebraciones en la calle?",
-      "¿Qué es importante que la generación joven sepa sobre aquella época, según ustedes? Expliquen su respuesta."
+      "¿Dónde estaban ustedes el día en que se fundó el Estado, o qué les contaron sobre él?",
+      "¿Qué recuerdan ustedes de las grandes celebraciones en la calle?",
+      "¿Qué es importante que la generación joven sepa sobre aquella época, en opinión de ustedes? Expliquen su respuesta."
      ]
     }
    },
@@ -5475,8 +6131,8 @@
      },
      "questions": [
       "Do you remember a period when different parties sat together in the same government? Tell what you remember.",
-      "In your opinion, what is important so that people with different opinions succeed in working together? Explain.",
-      "How would you describe to the grandchildren what a government is and what it does?"
+      "In your opinion, what is important for people with different opinions to succeed in working together? Explain.",
+      "How would you describe to grandchildren what a government is and what it does?"
      ]
     },
     "ru": {
@@ -5503,7 +6159,7 @@
      },
      "questions": [
       "Помните ли вы период, когда разные партии заседали вместе в одном правительстве? Расскажите, что вам запомнилось.",
-      "По вашему мнению, что важно для того, чтобы люди с разными мнениями смогли работать вместе? Обоснуйте.",
+      "По вашему мнению, что важно, чтобы люди с разными мнениями смогли работать вместе? Обоснуйте.",
       "Как бы вы описали внукам, что такое правительство и что оно делает?"
      ]
     },
@@ -5530,9 +6186,9 @@
       ]
      },
      "questions": [
-      "¿Ustedes recuerdan una época en la que diferentes partidos sentaban juntos en el mismo gobierno? Cuenten qué recuerdan.",
-      "A su entender, ¿qué es importante para que personas con diferentes opiniones logren trabajar juntas? Expliquen su respuesta.",
-      "¿Cómo les describirían a los nietos qué es un gobierno y qué hace?"
+      "¿Recuerdan ustedes una época en la que diferentes partidos formaban parte del mismo gobierno? Cuenten qué recuerdan.",
+      "En opinión de ustedes, ¿qué es importante para que personas con diferentes opiniones logren trabajar juntas? Expliquen su respuesta.",
+      "¿Cómo le describirían ustedes a sus nietos qué es un gobierno y qué hace?"
      ]
     }
    },
@@ -5622,7 +6278,7 @@
      },
      "questions": [
       "Do you remember an important exam you took in your life? How did you feel?",
-      "What is your opinion: how is it possible to maintain fairness in exams? Explain.",
+      "What is your opinion: how can fairness be maintained in exams? Explain.",
       "How do you think technology is changing studies and exams nowadays?"
      ]
     },
@@ -5651,7 +6307,7 @@
      "questions": [
       "Помните ли вы важный экзамен, который вы сдавали в своей жизни? Что вы чувствовали?",
       "Каково ваше мнение: как можно сохранить честность на экзаменах? Обоснуйте.",
-      "Как, по вашему мнению, технологии меняют учёбу и экзамены в наши дни?"
+      "Как, по вашему мнению, технологии меняют учебу и экзамены в наши дни?"
      ]
     },
     "es": {
@@ -5677,9 +6333,9 @@
       ]
      },
      "questions": [
-      "¿Ustedes recuerdan un examen importante que pasaron en su vida? ¿Cómo se sintieron?",
-      "¿Qué opinan: cómo se puede mantener la honestidad en los exámenes? Expliquen su respuesta.",
-      "¿Cómo creen que la tecnología está cambiando los estudios y los exámenes hoy en día?"
+      "¿Recuerdan ustedes algún examen importante que hayan rendido en sus vidas? ¿Cómo se sintieron?",
+      "¿Qué opinan ustedes: cómo se puede mantener la honestidad en los exámenes? Expliquen su respuesta.",
+      "¿Cómo creen ustedes que la tecnología está cambiando los estudios y los exámenes hoy en día?"
      ]
     }
    },
@@ -5828,1186 +6484,6 @@
        "¿Se mencionaron vientos en el pronóstico?"
       ]
      }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-22-israel-1",
-   "topic": "israel",
-   "title": "ישראייר ואמריקן איירליינס חתמו על הסכם שיתוף פעולה",
-   "easy": "חברת ישראייר חתמה על הסכם חדש.\nההסכם הוא עם אמריקן איירליינס.\nזו חברת תעופה אמריקנית.\nההסכם נוגע לטיסות בין ישראל לארצות הברית.\nאמריקן איירליינס מתכננת לחזור לתל אביב ב-2027.",
-   "medium": "חברת התעופה הישראלית ישראייר חתמה על הסכם שיתוף פעולה עם חברת התעופה האמריקנית אמריקן איירליינס. מטרת ההסכם היא לשפר את האפשרויות לטוס בין ישראל לארצות הברית. השותפות תתפתח בשלבים, ותיתן יתרונות לנוסעים עוד לפני שאמריקן איירליינס תחזור לטוס לתל אביב, כפי שהיא מתכננת לעשות ב-2027. בשלב הראשון ישראייר תכניס את הקוד שלה לטיסות הישירות של אמריקן בין תל אביב לנמל התעופה ג'ון קנדי בניו יורק. שיתוף כזה בין חברות תעופה נועד להקל על הנוסעים להגיע ליעדים רבים יותר.",
-   "hard": "חברת התעופה הישראלית ישראייר חתמה על הסכם להקמת שותפות מסחרית חדשה עם חברת התעופה האמריקנית אמריקן איירליינס. לפי הדיווח ב-ynet, מטרת השותפות היא לשפר את האפשרויות לטוס בין ישראל לארצות הברית. השותפות תתפתח בשלבים, ותיתן יתרונות ללקוחות עוד לפני החזרה המתוכננת של אמריקן איירליינס לתל אביב, שצפויה ב-2027. בשלב הראשון ישראייר צפויה להציב את הקוד שלה על הטיסות הישירות של אמריקן בין נמל התעופה ג'ון קנדי בניו יורק לבין תל אביב. שיתוף קוד פירושו שאותה טיסה נמכרת גם בשם החברה השנייה. בנוסף, שתי החברות יפעלו ליישם הסכם מסוג אינטרליין, שיעניק ללקוחות ישראייר גישה לרשת היעדים של אמריקן ברחבי ארצות הברית, קנדה, אמריקה הלטינית והקריביים, החל מניו יורק. בכתבה לא פורטו מחירים ולא מועדים מדויקים להשקת השלבים. הכתבה קצרה, ולא פורטו בה מחירים, מספר הטיסות או מועדים מדויקים להשקת כל שלב. חברות תעופה רבות בעולם משתפות פעולה כך, כדי להציע לנוסעים יעדים רבים יותר בלי שכל חברה תטוס לכל מקום. עבור נוסעים ישראלים, שיתוף פעולה כזה יכול להקל על התכנון של טיול ארוך בארצות הברית או בקנדה, כי אפשר להגיע ליעדים נוספים דרך נמל אחד. זו הערכה כללית ולא פרט מהכתבה.",
-   "questions": [
-    "האם טסתם פעם לארצות הברית או לחו\"ל? ספרו איך היה.",
-    "מה לדעתכם היתרון בכך ששתי חברות תעופה משתפות פעולה? נמקו.",
-    "לאיזה יעד בעולם הייתם רוצים לטוס אם הייתם יכולים לבחור?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם ישראייר חתמה על הסכם עם אמריקן איירליינס?",
-     "האם אמריקן איירליינס מתכננת לחזור לתל אביב ב-2027 או ב-2030?",
-     "האם ההסכם נוגע לטיסות בין ישראל לארצות הברית?"
-    ],
-    "medium": [
-     "עם איזו חברת תעופה חתמה ישראייר על הסכם?",
-     "באיזו שנה מתכננת אמריקן איירליינס לחזור לתל אביב?",
-     "לאיזה נמל תעופה בניו יורק מדובר?"
-    ],
-    "hard": [
-     "מה צפויה ישראייר לעשות בשלב הראשון של ההסכם?",
-     "לאילו אזורים בעולם יוכלו נוסעי ישראייר להגיע לפי הסכם האינטרליין?",
-     "מאיזה נמל תעופה יתחיל המסלול ליעדים האלה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet, איריס ליפשיץ-קליגר, 20.11.2026: הסכם בין ישראייר לאמריקן איירליינס: ישתפו פעולה בטיסות בין ישראל לארה\"ב",
-     "url": "https://www.ynet.co.il/news/article/s100pbuacge"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-22",
-   "ts": 1795301211,
-   "tr": {
-    "en": {
-     "title": "Israir and American Airlines signed a cooperation agreement",
-     "easy": "Israir company signed a new agreement.\nThe agreement is with American Airlines.\nThis is an American airline.\nThe agreement concerns flights between Israel and the United States.\nAmerican Airlines plans to return to Tel Aviv in 2027.",
-     "medium": "The Israeli airline Israir signed a cooperation agreement with the American airline American Airlines. The purpose of the agreement is to improve flight options between Israel and the United States. The partnership will develop in stages, and will give advantages to passengers even before American Airlines returns to fly to Tel Aviv, as it plans to do in 2027. In the first stage, Israir will put its code on American's direct flights between Tel Aviv and John F. Kennedy Airport in New York. Such cooperation between airlines is intended to make it easier for passengers to reach more destinations.",
-     "hard": "The Israeli airline Israir signed an agreement to establish a new commercial partnership with the American airline American Airlines. According to the report on ynet, the purpose of the partnership is to improve flight options between Israel and the United States. The partnership will develop in stages, and will give advantages to customers even before the planned return of American Airlines to Tel Aviv, which is expected in 2027. In the first stage, Israir is expected to place its code on American's direct flights between John F. Kennedy Airport in New York and Tel Aviv. Code-sharing means that the same flight is also sold under the name of the second company. In addition, the two companies will work to implement an interline type agreement, which will grant Israir customers access to American's destination network across the United States, Canada, Latin America and the Caribbean, starting from New York. Prices and exact dates for launching the stages were not detailed in the article. The article is short, and prices, the number of flights or exact dates for launching each stage were not detailed in it. Many airlines in the world cooperate this way, in order to offer passengers more destinations without every airline flying everywhere. For Israeli passengers, such cooperation can make planning a long trip in the United States or Canada easier, because it is possible to reach additional destinations via one airport. This is a general assessment and not a detail from the article.",
-     "qlevels": {
-      "easy": [
-       "Did Israir sign an agreement with American Airlines?",
-       "Does American Airlines plan to return to Tel Aviv in 2027 or in 2030?",
-       "Does the agreement concern flights between Israel and the United States?"
-      ],
-      "medium": [
-       "With which airline did Israir sign an agreement?",
-       "In which year does American Airlines plan to return to Tel Aviv?",
-       "Which airport in New York is it about?"
-      ],
-      "hard": [
-       "What is Israir expected to do in the first stage of the agreement?",
-       "To which areas in the world will Israir passengers be able to get according to the interline agreement?",
-       "From which airport will the route to these destinations start?"
-      ]
-     },
-     "questions": [
-      "Have you ever flown to the United States or abroad? Tell how it was.",
-      "What do you think is the advantage of two airlines cooperating? Explain.",
-      "To what destination in the world would you want to fly if you could choose?"
-     ]
-    },
-    "ru": {
-     "title": "Исраэйр и Американ Эйрлайнс подписали соглашение о сотрудничестве",
-     "easy": "Компания Исраэйр подписала новое соглашение.\nСоглашение заключено с Американ Эйрлайнс.\nЭто американская авиакомпания.\nСоглашение касается полетов между Израилем и Соединенными Штатами.\nАмерикан Эйрлайнс планирует вернуться в Тель-Авив в 2027 году.",
-     "medium": "Израильская авиакомпания Исраэйр подписала соглашение о сотрудничестве с американской авиакомпанией Американ Эйрлайнс. Цель соглашения — улучшить возможности полетов между Израилем и Соединенными Штатами. Партнерство будет развиваться поэтапно и предоставит преимущества пассажирам еще до того, как Американ Эйрлайнс вернется к полетам в Тель-Авив, как она планирует сделать в 2027 году. На первом этапе Исраэйр добавит свой код на прямые рейсы Американ между Тель-Авивом и аэропортом имени Джона Кеннеди в Нью-Йорке. Такое сотрудничество между авиакомпаниями призвано облегчить пассажирам возможность добраться до большего числа пунктов назначения.",
-     "hard": "Израильская авиакомпания Исраэйр подписала соглашение о создании нового коммерческого партнерства с американской авиакомпанией Американ Эйрлайнс. Согласно сообщению на ynet, цель партнерства — улучшить возможности полетов между Израилем и Соединенными Штатами. Партнерство будет развиваться поэтапно и предоставит преимущества клиентам еще до запланированного возвращения Американ Эйрлайнс в Тель-Авив, которое ожидается в 2027 году. На первом этапе Исраэйр планирует разместить свой код на прямых рейсах Американ между аэропортом имени Джона Кеннеди в Нью-Йорке и Тель-Авивом. Совмещение кодов означает, что один и тот же рейс продается также под именем второй компании. Кроме того, обе компании будут работать над внедрением интерлайн-соглашения, которое предоставит клиентам Исраэйр доступ к сети направлений Американ по всему миру в Соединенных Штатах, Канаде, Латинской Америке и Карибском бассейне, начиная с Нью-Йорка. В статье не указаны цены и точные сроки запуска этапов. Статья короткая, и в ней не указаны цены, количество рейсов или точные сроки запуска каждого этапа. Многие авиакомпании в мире сотрудничают подобным образом, чтобы предлагать пассажирам больше направлений без того, чтобы каждая компания летала везде. Для израильских пассажиров такое сотрудничество может облегчить планирование длительной поездки в Соединенные Штаты или Канаду, так как можно добраться до дополнительных пунктов назначения через один порт. Это общая оценка, а не деталь из статьи.",
-     "qlevels": {
-      "easy": [
-       "Подписала ли Исраэйр соглашение с Американ Эйрлайнс?",
-       "Планирует ли Американ Эйрлайнс вернуться в Тель-Авив в 2027 или в 2030 году?",
-       "Касается ли соглашение полетов между Израилем и Соединенными Штатами?"
-      ],
-      "medium": [
-       "С какой авиакомпанией Исраэйр подписала соглашение?",
-       "В каком году Американ Эйрлайнс планирует вернуться в Тель-Авив?",
-       "О каком аэропорте в Нью-Йорке идет речь?"
-      ],
-      "hard": [
-       "Что Исраэйр собирается сделать на первом этапе соглашения?",
-       "В какие регионы мира пассажиры Исраэйр смогут добираться согласно интерлайн-соглашению?",
-       "Из какого аэропорта начнется маршрут в эти пункты назначения?"
-      ]
-     },
-     "questions": [
-      "Летали ли вы когда-нибудь в Соединенные Штаты или за границу? Расскажите, как это было.",
-      "В чём, по вашему мнению, преимущество того, что две авиакомпании сотрудничают? Обоснуйте.",
-      "В какой пункт назначения в мире вы хотели бы полететь, если бы могли выбирать?"
-     ]
-    },
-    "es": {
-     "title": "Israir y American Airlines firmaron un acuerdo de cooperación",
-     "easy": "La compañía Israir firmó un nuevo acuerdo.\nEl acuerdo es con American Airlines.\nEsta es una aerolínea estadounidense.\nEl acuerdo se refiere a los vuelos entre Israel y Estados Unidos.\nAmerican Airlines planea regresar a Tel Aviv en 2027.",
-     "medium": "La aerolínea israelí Israir firmó un acuerdo de cooperación con la aerolínea estadounidense American Airlines. El objetivo del acuerdo es mejorar las opciones para volar entre Israel y Estados Unidos. La asociación se desarrollará por etapas y dará ventajas a los pasajeros incluso antes de que American Airlines regrese a volar a Tel Aviv, tal como planea hacerlo en 2027. En la primera etapa, Israir incluirá su código en los vuelos directos de American entre Tel Aviv y el Aeropuerto John F. Kennedy en Nueva York. Una cooperación de este tipo entre aerolíneas tiene como destino facilitar a los pasajeros llegar a más destinos.",
-     "hard": "La aerolínea israelí Israir firmó un acuerdo para establecer una nueva asociación comercial con la aerolínea estadounidense American Airlines. Según el reporte en ynet, el objetivo de la asociación es mejorar las opciones para volar entre Israel y Estados Unidos. La asociación se desarrollará por etapas y dará ventajas a los clientes incluso antes del regreso planeado de American Airlines a Tel Aviv, el cual se espera en 2027. En la primera etapa, se espera que Israir coloque su código en los vuelos directos de American entre el Aeropuerto John F. Kennedy en Nueva York y Tel Aviv. Compartir código significa que el mismo vuelo también se vende bajo el nombre de la segunda compañía. Además, ambas compañías trabajarán para implementar un acuerdo de tipo interlineal, que otorgará a los clientes de Israir acceso a la red de destinos de American en todo Estados Unidos, Canadá, América Latina y el Caribe, a partir de Nueva York. En la nota no se detallaron precios ni fechas exactas para el lanzamiento de las etapas. La nota es corta y en ella no se detallaron precios, el número de vuelos o fechas exactas para el lanzamiento de cada etapa. Muchas aerolíneas en el mundo cooperan de esta manera para ofrecer a los pasajeros más destinos sin que cada compañía vuele a todas partes. Para los pasajeros israelíes, una cooperación de este tipo puede facilitar la planificación de un viaje largo en Estados Unidos o Canadá, porque es posible llegar a destinos adicionales a través de un solo puerto. Esta es una estimación general y no un detalle de la nota.",
-     "qlevels": {
-      "easy": [
-       "¿Israir firmó un acuerdo con American Airlines?",
-       "¿American Airlines planea regresar a Tel Aviv en 2027 o en 2030?",
-       "¿El acuerdo se refiere a los vuelos entre Israel y Estados Unidos?"
-      ],
-      "medium": [
-       "¿Con qué aerolínea firmó Israir un acuerdo?",
-       "¿En qué año planea American Airlines regresar a Tel Aviv?",
-       "¿A qué aeropuerto en Nueva York se refiere?"
-      ],
-      "hard": [
-       "¿Qué se espera que haga Israir en la primera etapa del acuerdo?",
-       "¿A qué regiones del mundo podrán llegar los pasajeros de Israir según el acuerdo interlineal?",
-       "¿Desde qué aeropuerto comenzará la ruta hacia estos destinos?"
-      ]
-     },
-     "questions": [
-      "¿Alguna vez volaron a Estados Unidos o al extranjero? Cuenten cómo fue.",
-      "¿Cuál creen que es la ventaja de que dos aerolíneas cooperen? Expliquen su respuesta.",
-      "¿A qué destino en el mundo les gustaría volar si pudieran elegir?"
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-22-israel-2",
-   "topic": "israel",
-   "title": "משרד הבריאות: ריקול ל\"מלפפונים במלח\" של קבוצת יבנה",
-   "easy": "משרד הבריאות פרסם הודעה חשובה.\nמדובר בצנצנת מלפפונים במלח.\nהיצרן הוא קבוצת יבנה.\nצרכן מצא בתוכה חפץ מתכת קטן.\nמי שקנה את המוצר – שלא יאכל אותו.",
-   "medium": "משרד הבריאות הודיע על ריקול, כלומר החזרה של מוצר מהחנויות, למוצר \"מלפפונים במלח\" של קבוצת יבנה מוצרי מזון. הסיבה: צרכן התלונן שמצא גוף זר ממתכת במוצר אחד. החברה קוראת להחזיר את המוצר. מדובר ב\"מלפפונים במלח 7-9 גדול\", קוד ייצור 26-142, שיוצר בין השעות 11:00 ל-13:00. מי שרכש את המוצר מתבקש לא לאכול אותו, ולפנות לשירות הלקוחות של החברה. כדאי לבדוק את הקוד על האריזה. מומלץ לשאול גם בני משפחה ושכנים אם קנו את המוצר. כך אפשר להימנע מסיכון לבריאות ולשיניים.",
-   "hard": "משרד הבריאות הודיע על ריקול, כלומר קריאה להחזיר מוצר, למוצר \"מלפפונים במלח\" של קבוצת יבנה מוצרי מזון. לפי הכתבה ב-ynet, ההודעה פורסמה בעקבות תלונה של צרכן, שמצא גוף זר ממתכת במוצר בודד. הכתבה אינה מפרטת מה היה הגוף הזר. החברה קוראת להחזיר את המוצר, מתוך מחויבות לבטיחות הצרכנים. פרטי המוצר: \"מלפפונים במלח, 7-9 גדול\", ברקוד 7290002057352, קוד ייצור 26-142, ושעות ייצור 11:00 עד 13:00. המוצר עדיף לשימוש עד חודש 5 בשנת 2029. מי שרכש את המוצר מתבקש שלא לצרוך אותו, ולפנות לשירות הלקוחות של החברה בדוא\"ל olivemaz@kv-yavne.co.il. בכתבה לא פורטו רשתות השיווק שבהן נמכר המוצר. בכתבה צוין שהריקול נעשה בעקבות תלונה על מוצר בודד, ולא פורטה כמות המוצרים שנמכרו. כשמתפרסם ריקול, חשוב לבדוק את הקוד על האריזה ולהשוות אותו לפרטים שפורסמו, כי לעתים הבעיה נוגעת רק לאצווה אחת. מי שמצא את המוצר בבית כדאי שיפעל לפי ההנחיות שפורסמו. משרד הבריאות מפרסם הודעות ריקול באתר שלו, ואפשר לבדוק שם גם בהמשך.",
-   "questions": [
-    "האם קניתם פעם מוצר ושמתם לב שיש בו בעיה? ספרו מה קרה.",
-    "למה לדעתכם חשוב שחברות יפרסמו ריקול מהר? נמקו.",
-    "מה אתם בודקים על האריזה לפני שאתם קונים מוצר מזון?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם קבוצת יבנה היא היצרנית של המוצר?",
-     "האם המוצר הוא מלפפונים במלח או עגבניות?",
-     "האם צריך לאכול את המוצר שנמצא בבית?"
-    ],
-    "medium": [
-     "איזה משרד הודיע על הריקול?",
-     "מה מצא הצרכן במוצר?",
-     "מהו קוד הייצור של המוצר?"
-    ],
-    "hard": [
-     "באילו שעות יוצר המוצר?",
-     "עד מתי המוצר עדיף לשימוש?",
-     "מה מתבקשים לעשות מי שרכשו את המוצר?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet, מירב קריסטל, 19.11.2026: משרד הבריאות: ריקול למוצר \"מלפפונים במלח\" של קבוצת יבנה",
-     "url": "https://www.ynet.co.il/news/article/h19jb62rgg"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-22",
-   "ts": 1795301211,
-   "tr": {
-    "en": {
-     "title": "Ministry of Health: Recall for \"Cucumbers in Brine\" by Kevutzat Yavne",
-     "easy": "The Ministry of Health published an important announcement.\nThis concerns a jar of cucumbers in brine.\nThe manufacturer is Kevutzat Yavne.\nA consumer found a small metal object inside it.\nWhoever bought the product – should not eat it.",
-     "medium": "The Ministry of Health announced a recall, meaning the return of a product from the stores, for the product \"Cucumbers in Brine\" by Kevutzat Yavne Food Products. The reason: a consumer complained that they found a foreign metal body in one product. The company calls to return the product. This is \"Cucumbers in Brine 7-9 large\", production code 26-142, produced between 11:00 and 13:00. Whoever purchased the product is requested not to eat it, and to contact the company's customer service. It is worth checking the code on the packaging. It is recommended to also ask family members and neighbors if they bought the product. This is how one can avoid a risk to health and teeth.",
-     "hard": "The Ministry of Health announced a recall, meaning a call to return a product, for the \"Cucumbers in Salt\" product by the Kvutzat Yavne Food Products group. According to the article on ynet, the announcement was published following a consumer complaint, who found a foreign metal object in a single product. The article does not detail what the foreign object was. The company is calling to return the product, out of commitment to consumer safety. Product details: \"Cucumbers in Salt, 7-9 large\", barcode 7290002057352, production code 26-142, and production hours 11:00 to 13:00. The product is best before month 5 in the year 2029. Whoever purchased the product is asked not to consume it, and to contact the company's customer service by email at olivemaz@kv-yavne.co.il. The article did not detail the supermarket chains where the product was sold. The article noted that the recall was made following a complaint about a single product, and the quantity of products sold was not detailed. When a recall is published, it is important to check the code on the packaging and compare it to the published details, because sometimes the problem concerns only a single batch. Whoever found the product at home should act according to the published guidelines. The Ministry of Health publishes recall notices on its website, and it is possible to check there later as well.",
-     "qlevels": {
-      "easy": [
-       "Is Kvutzat Yavne the manufacturer of the product?",
-       "Is the product cucumbers in salt or tomatoes?",
-       "Do you need to eat the product found at home?"
-      ],
-      "medium": [
-       "Which ministry announced the recall?",
-       "What did the consumer find in the product?",
-       "What is the production code of the product?"
-      ],
-      "hard": [
-       "At what hours was the product produced?",
-       "Until when is the product best for use?",
-       "What are those who purchased the product asked to do?"
-      ]
-     },
-     "questions": [
-      "Have you ever bought a product and noticed there is a problem in it? Tell what happened.",
-      "Why do you think it is important for companies to issue a recall quickly? Explain.",
-      "What do you check on the packaging before you buy a food product?"
-     ]
-    },
-    "ru": {
-     "title": "Министерство здравоохранения: от отзыв «соленых огурцов» группы Явне",
-     "easy": "Министерство здравоохранения опубликовало важное сообщение.\nРечь идет о банке соленых огурцов.\nПроизводитель — группа Явне.\nПотребитель нашел в ней небольшой металлический предмет.\nТот, кто купил этот продукт, пусть не ест его.",
-     "medium": "Министерство здравоохранения объявило об отзыве, то есть возврате продукта из магазинов, продукта «соленые огурцы» пищевой группы Явне. Причина: потребитель пожаловался, что нашел инородное металлическое тело в одном продукте. Компания призывает вернуть продукт. Речь идет о продукте «соленые огурцы 7-9 большие», код производства 26-142, произведенном в часы с 11:00 до 13:00. Тот, кто приобрел продукт, просит не есть его и обратиться в службу поддержки клиентов компании. Стоит проверить код на упаковке. Рекомендуется также спросить членов семьи и соседей, не покупали ли они этот продукт. Так можно избежать риска для здоровья и зубов.",
-     "hard": "Министерство здравоохранения объявило об отзыве, то есть призыве вернуть продукт, на продукт «Соленые огурцы» группы компаний «Квуцат Явне моцрей мазон». Согласно статье на ynet, объявление было опубликовано после жалобы потребителя, который нашел в отдельном продукте инородное металлическое тело. В статье не уточняется, каким было инородное тело. Компания призывает вернуть продукт из соображений заботы о безопасности потребителей. Детали продукта: «Соленые огурцы, 7-9 крупные», штрихкод 7290002057352, код производства 26-142, и часы производства с 11:00 до 13:00. Продукт годен к употреблению до 5 месяца 2029 года. Тех, кто приобрел продукт, просят не употреблять его в пищу и обратиться в службу поддержки клиентов компании по электронной почте olivemaz@kv-yavne.co.il. В статье не были перечислены торговые сети, в которых продавался продукт. В статье отмечалось, что отзыв производится в связи с жалобой на отдельный продукт, и не было указано количество проданных продуктов. Когда публикуется отзыв, важно проверить код на упаковке и сравнить его с опубликованными данными, так как иногда проблема касается только одной партии. Тем, кто нашел продукт дома, стоит действовать в соответствии с опубликованными инструкциями. Министерство здравоохранения публикует сообщения об отзыве на своем сайте, и там можно будет проверить это и в дальнейшем.",
-     "qlevels": {
-      "easy": [
-       "Является ли «Квуцат Явне» производителем продукта?",
-       "Продукт — это соленые огурцы или помидоры?",
-       "Нужно ли есть продукт, который нашелся дома?"
-      ],
-      "medium": [
-       "Какое министерство объявило об отзыве?",
-       "Что потребитель нашел в продукте?",
-       "Каков код производства продукта?"
-      ],
-      "hard": [
-       "В какие часы был произведен продукт?",
-       "До какого времени продукт годен к употреблению?",
-       "Что просят сделать тех, кто приобрел продукт?"
-      ]
-     },
-     "questions": [
-      "Покупали ли вы когда-нибудь товар и замечали ли, что с ним есть проблема? Расскажите, что произошло.",
-      "Почему, по вашему мнению, важно, чтобы компании быстро объявляли от отзыве товара? Обоснуйте.",
-      "Что вы проверяете на упаковке перед тем, как купить продукт питания?"
-     ]
-    },
-    "es": {
-     "title": "Ministerio de Salud: retirada del mercado de \"pepinos en salmuera\" del grupo Yavne",
-     "easy": "El Ministerio de Salud publicó un aviso importante.\nSe trata de un frasco de pepinos en salmuera.\nEl fabricante es el grupo Yavne.\nUn consumidor encontró dentro un pequeño objeto de metal.\nQuien haya comprado el producto, que no lo coma.",
-     "medium": "El Ministerio de Salud anunció una retirada del mercado, es decir, la devolución de un producto de las tiendas, para el producto \"pepinos en salmuera\" de Grupo Yavne Productos Alimenticios. La razón: un consumidor se quejó de haber encontrado un cuerpo extraño de metal en un producto. La compañía llama a devolver el producto. Se trata de \"pepinos en salmuera 7-9 grandes\", código de producción 26-142, que fue fabricado entre las 11:00 y las 13:00. Se le pide a quien haya adquirido el producto que no lo coma y que se comunique con el servicio al cliente de la compañía. Conviene revisar el código en el empaque. Se recomienda preguntar también a los familiares y vecinos si compraron el producto. Así es posible evitar un riesgo para la salud y los dientes.",
-     "hard": "El Ministerio de Salud anunció un retiro, es decir, un llamado a devolver un producto, para el producto \"Pepinos en salmuera\" de Kvutzat Yavne Food Products. Según el artículo en ynet, el anuncio se publicó a raíz de la queja de un consumidor que encontró un cuerpo extraño de metal en un producto individual. El artículo no detalla cuál era el cuerpo extraño. La empresa llama a devolver el producto, debido a su compromiso con la seguridad de los consumidores. Detalles del producto: \"Pepinos en salmuera, 7-9 grande\", código de barras 7290002057352, código de producción 26-142, y horas de producción de 11:00 a 13:00. El producto es preferible para su uso hasta el mes 5 del año 2029. Se le pide a quien haya adquirido el producto que no lo consuma y que se comunique con el servicio de atención al cliente de la empresa por correo electrónico a olivemaz@kv-yavne.co.il. En el artículo no se detallaron las cadenas de marketing en las que se vendió el producto. En el artículo se señaló que el retiro se realizó a raíz de una queja sobre un producto individual, y no se detalló la cantidad de productos vendidos. Cuando se publica un retiro, es importante verificar el código en el empaque y compararlo con los detalles publicados, porque a veces el problema afecta solo a un lote. A quien haya encontrado el producto en casa le conviene actuar según las instrucciones publicadas. El Ministerio de Salud publica anuncios de retiro en su sitio web, y es posible verificar allí también más adelante.",
-     "qlevels": {
-      "easy": [
-       "¿Es Kvutzat Yavne la fabricante del producto?",
-       "¿El producto son pepinos en salmuera o tomates?",
-       "¿Hay que comer el producto que se encuentra en casa?"
-      ],
-      "medium": [
-       "¿Qué ministerio anunció el retiro?",
-       "¿Qué encontró el consumidor en el producto?",
-       "¿Cuál es el código de producción del producto?"
-      ],
-      "hard": [
-       "¿A qué horas se produjo el producto?",
-       "¿Hasta cuándo es preferible el uso del producto?",
-       "¿Qué se les pide hacer a quienes compraron el producto?"
-      ]
-     },
-     "questions": [
-      "¿Alguna vez compraron un producto y notaron que tenía un problema? Cuenten qué pasó.",
-      "¿Por qué creen que es importante que las empresas publiquen un retiro del mercado rápidamente? Expliquen su respuesta.",
-      "¿Qué revisan en el envase antes de comprar un producto alimenticio?"
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-22-world-1",
-   "topic": "world",
-   "title": "בדובאי הוקמה תחנת המוניות האוויריות הראשונה",
-   "easy": "בדובאי הוקמה תחנה חדשה.\nזו תחנה למוניות אוויריות.\nהמוניות האלה הן מטוסים חשמליים קטנים.\nהנסיעה מהמרינה לשדה התעופה תימשך פחות מ-10 דקות.\nברכב הנסיעה לוקחת 35 דקות.",
-   "medium": "בעיר דובאי שבאיחוד האמירויות הוקמה תחנה למוניות אוויריות, והיא הראשונה מסוגה. החברה Skyports, שמפעילה תחנות המראה ונחיתה, קיבלה אישור רשמי להפעיל אותה באזור המרינה. המוניות הן מטוסים חשמליים קטנים שממריאים ונוחתים אנכית, כמו מסוק. חברת Joby תפעיל את הטיסות. הנסיעה מהמרינה לשדה התעופה הבינלאומי של דובאי צפויה להימשך פחות מ-10 דקות, במקום 35 דקות ברכב. הפעילות המסחרית תתחיל רק אחרי שכל האישורים יתקבלו. הכתבה לא מציינת מחיר או מועד. הרעיון הוא לחסוך זמן בנסיעה בעיר עמוסה בכבישים.",
-   "hard": "בדובאי שבאיחוד האמירויות הוקמה תחנת המוניות האוויריות הראשונה, כך דווח ב-ynet בעקבות סוכנות הידיעות הרשמית של האמירויות. חברת Skyports, המתמחה בהקמה ובהפעלה של תחנות להמראה ונחיתה אנכיות, קיבלה אישור רשמי להפעיל את התחנה באזור המרינה. התחנה תפעל מול תחנה ראשית שתוקם ליד שדה התעופה הבינלאומי, ובהמשך מתוכננות תחנות במרכז העיר ובאי פאלם ג'ומיירה. חברת Joby תפעיל את הטיסות בכלי טיס חשמליים להמראה ונחיתה אנכית, בלי פליטת מזהמים, ברעש נמוך ובמהירות של עד כ-320 קמ\"ש. הנסיעה בין שתי התחנות מתוכננת לקחת פחות מ-10 דקות, לעומת 35 דקות ברכב. התחנה נבנתה לכ-84 אלף נוסעים בשנה. בפברואר 2026 הודיעה חברת אובר שתשיק בדובאי שירות בשם \"אובר אייר\". הפעילות המסחרית תתחיל רק לאחר קבלת כל האישורים, והכתבה לא מציינת מחיר או תאריך. טיסות הניסוי של חברת Joby בדובאי מתקיימות מאז יוני 2025, ובנובמבר 2025 הושלמה טיסה ראשונה בין שתי נקודות באמירויות. אחמד בהרוזיאן, בכיר ברשות הדרכים והתחבורה בדובאי, אמר שהאתר החדש משתלב עם התחבורה הציבורית ומספק קישוריות חלקה בין יעדים מרכזיים. התחנה מתוכננת לעד כ-21 אלף נחיתות בשנה.",
-   "questions": [
-    "האם הייתם מעזים לנסוע במונית אוויר כזו? נמקו.",
-    "איך לדעתכם ישתנו הערים בעתיד בגלל תחבורה חדשה?",
-    "מהי הנסיעה המיוחדת ביותר שנסעתם בה בחייכם?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם התחנה החדשה נמצאת בדובאי?",
-     "האם המוניות האוויריות הן חשמליות?",
-     "האם הנסיעה ברכב קצרה יותר מ-10 דקות?"
-    ],
-    "medium": [
-     "באיזו עיר הוקמה התחנה?",
-     "איזו חברה תפעיל את הטיסות?",
-     "כמה דקות תימשך הנסיעה באוויר?"
-    ],
-    "hard": [
-     "כמה קילומטרים בשעה יכולות המוניות לטוס, לפי הכתבה?",
-     "כמה נוסעים בשנה התחנה בנויה להם?",
-     "באיזה חודש הודיעה אובר על שירות \"אובר אייר\"?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet, ליאור בן ארי, 18.11.2026: \"אובר אייר\" כבר כאן: תחנת המוניות האוויריות הראשונה הוקמה בדובאי",
-     "url": "https://www.ynet.co.il/news/article/bkpjbuorze"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-22",
-   "ts": 1795301211,
-   "tr": {
-    "en": {
-     "title": "In Dubai, the first air taxi station was established",
-     "easy": "In Dubai, a new station was established.\nThis is a station for air taxis.\nThese taxis are small electric planes.\nThe trip from the marina to the airport will last less than 10 minutes.\nBy car, the trip takes 35 minutes.",
-     "medium": "In the city of Dubai in the United Arab Emirates, a station for air taxis was established, and it is the first of its kind. The company Skyports, which operates take-off and landing stations, received official approval to operate it in the marina area. The taxis are small electric planes that take off and land vertically, like a helicopter. Joby company will operate the flights. The trip from the marina to Dubai International Airport is expected to last less than 10 minutes, instead of 35 minutes by car. Commercial activity will begin only after all approvals are received. The article does not state a price or a date. The idea is to save time traveling in a city crowded with roads.",
-     "hard": "In Dubai in the United Arab Emirates, the first air taxi station was established, as reported on ynet following the official UAE news agency. Skyports company, which specializes in the establishment and operation of vertical take-off and landing stations, received official approval to operate the station in the marina area. The station will operate opposite a main station that will be established near the international airport, and later stations are planned in the city center and the Palm Jumeirah island. Joby company will operate the flights in electric aircraft for vertical take-off and landing, without pollutant emissions, with low noise and at a speed of up to about 320 km/h. The trip between the two stations is planned to take less than 10 minutes, compared to 35 minutes by car. The station was built for about 84 thousand passengers a year. In February 2026, Uber company announced it will launch a service in Dubai called \"Uber Air\". Commercial activity will begin only after receiving all approvals, and the article does not state a price or a date. Joby company's test flights in Dubai have been taking place since June 2025, and in November 2025 the first flight between two points in the Emirates was completed. Ahmed Bahrozyan, a senior official at the Roads and Transport Authority in Dubai, said that the new site integrates with public transportation and provides seamless connectivity between key destinations. The station is planned for up to about 21 thousand landings a year.",
-     "qlevels": {
-      "easy": [
-       "Is the new station located in Dubai?",
-       "Are the air taxis electric?",
-       "Is the trip by car shorter than 10 minutes?"
-      ],
-      "medium": [
-       "In which city was the station established?",
-       "Which company will operate the flights?",
-       "How many minutes will the air travel last?"
-      ],
-      "hard": [
-       "How many kilometers per hour can the flying taxis fly, according to the article?",
-       "How many passengers per year is the station built for?",
-       "In which month did Uber announce the \"Uber Air\" service?"
-      ]
-     },
-     "questions": [
-      "Would you dare to ride in such an air taxi? Explain.",
-      "How do you think cities will change in the future because of new transportation?",
-      "What is the most special ride you traveled in during your life?"
-     ]
-    },
-    "ru": {
-     "title": "В Дубае создана первая станция воздушных такси",
-     "easy": "В Дубае создана новая станция.\nЭто станция для воздушных такси.\nЭти такси — маленькие электрические самолеты.\nПоездка от Марины до аэропорта займет меньше 10 минут.\nНа автомобиле поездка занимает 35 минут.",
-     "medium": "В городе Дубай в Объединенных Арабских Эмиратах была создана станция для воздушных такси, и она стала первой в своем роде. Компания Skyports, которая управляет станциями взлета и посадки, получила официальное разрешение на ее эксплуатацию в районе Марина. Такси представляют собой небольшие электрические самолеты, которые взлетают и садятся вертикально, как вертолет. Полеты будет выполнять компания Joby. Поездка от Марины до Международного аэропорта Дубая, как ожидается, займет менее 10 минут вместо 35 минут на автомобиле. Коммерческая деятельность начнется только после того, как будут получены все разрешения. В статье не указываются цена или сроки. Идея заключается в том, чтобы сэкономить время в поездке по городу с перегруженными дорогами.",
-     "hard": "В Дубае в Объединенных Арабских Эмиратах была создана первая станция воздушных такси, как сообщалось на ynet со ссылкой на официальное информационное агентство Эмиратов. Компания Skyports, специализирующаяся на создании и эксплуатации станций для вертикальных взлета и посадки, получила официальное разрешение на эксплуатацию станции в районе Марина. Стация будет работать напротив главной станции, которая будет создана рядом с Международным аэропортом, а в дальнейшем планируются станции в центре города и на острове Палм-Джумейра. Компания Joby будет выполнять полеты на воздушных судах с электрическим вертикальным взлетом и посадкой, без выбросов загрязняющих веществ, с низким уровнем шума и со скоростью до примерно 320 км/ч. Поездка между двумя станциями запланирована длительностью менее 10 минут по сравнению с 35 минутами на машине. Станция построена примерно для 84 тысяч пассажиров в год. В феврале 2026 года компания Uber объявила, что запустит в Дубае услугу под названием «Убер Эйр». Коммерческая деятельность начнется только после получения всех разрешений, и в статье не указаны цена или дата. Испытательные полеты компании Joby в Дубае проводятся с июня 2025 года, а в ноябре 2025 года был завершен первый полет между двумя точками в Эмиратах. Ахмед Бахрузян, высокопоставленный сотрудник Управления дорог и транспорта в Дубае, сказал, что новый объект интегрируется с общественным транспортом и обеспечивает бесшовную связь между ключевыми пунктами назначения. Станция рассчитана на количество до примерно 21 тысячи посадок в год.",
-     "qlevels": {
-      "easy": [
-       "Находится ли новая станция в Дубае?",
-       "Являются ли воздушные такси электрическими?",
-       "Короче ли поездка на автомобиле 10 минут?"
-      ],
-      "medium": [
-       "В каком городе была построена станция?",
-       "Какая компания будет выполнять полеты?",
-       "Сколько минут продлится поездка по воздуху?"
-      ],
-      "hard": [
-       "Сколько километров в час могут летать летающие такси, согласно статье?",
-       "На какое количество пассажиров в год рассчитана станция?",
-       "В каком месяце компания Uber объявила об услуге «Убер Эйр»?"
-      ]
-     },
-     "questions": [
-      "Осмелились ли вы бы проехаться в таком аэротакси? Обоснуйте.",
-      "Как, по вашему мнению, изменятся города в будущем из-за нового транспорта?",
-      "Какая поездка была самой особенной в вашей жизни?"
-     ]
-    },
-    "es": {
-     "title": "Se estableció en Dubái la primera estación de taxis aéreos",
-     "easy": "Se estableció una nueva estación en Dubái.\nEsta es una estación para taxis aéreos.\nEstos taxis son pequeños aviones eléctricos.\nEl viaje desde la marina hasta el aeropuerto durará menos de 10 minutos.\nEn vehículo, el viaje toma 35 minutos.",
-     "medium": "En la ciudad de Dubái, en los Emiratos Árabes Unidos, se estableció una estación de taxis aéreos, y es la primera de su tipo. La empresa Skyports, que opera estaciones de despegue y aterrizaje, recibió aprobación oficial para operarla en la zona de la marina. Los taxis son pequeños aviones eléctricos que despegan y aterrizan verticalmente, como un helicóptero. La empresa Joby operará los vuelos. Se espera que el viaje desde la marina hasta el Aeropuerto Internacional de Dubái dure menos de 10 minutos, en lugar de 35 minutos en vehículo. La actividad comercial comenzará solo después de que se obtengan todas las aprobaciones. El artículo no menciona precio ni fecha. La idea es ahorrar tiempo en un viaje en una ciudad congestionada de tráfico.",
-     "hard": "En Dubái, en los Emiratos Árabes Unidos, se estableció la primera estación de taxis aéreos, según se informó en ynet a raíz de la agencia de noticias oficial de los Emiratos. La empresa Skyports, especializada en la creación y operación de estaciones de despegue y aterrizaje verticales, recibió la aprobación oficial para operar la estación en la zona de la marina. La estación operará frente a una estación principal que se establecerá cerca del aeropuerto internacional, y más adelante se planean estaciones en el centro de la ciudad y en la isla Palm Jumeirah. La empresa Joby operará los vuelos en aeronaves eléctricas de despegue y aterrizaje vertical, sin emisiones contaminantes, con bajo ruido y a una velocidad de hasta unos 320 km/h. El viaje entre las dos estaciones está planeado para tomar menos de 10 minutos, en comparación con 35 minutos en vehículo. La estación fue construida para unos 84 mil pasajeros al año. En febrero de 2026, la empresa Uber anunció que lanzaría en Dubái un servicio llamado \"Uber Air\". La actividad comercial comenzará solo después de recibir todas las aprobaciones, y el artículo no menciona precio ni fecha. Los vuelos de prueba de la empresa Joby en Dubái se llevan a cabo desde junio de 2025, y en noviembre de 2025 se completó el primer vuelo entre dos puntos en los Emiratos. Ahmed Bahrozyan, un alto cargo de la Autoridad de Carreteras y Transportes en Dubái, dijo que el nuevo sitio se integra con el transporte público y proporciona una conectividad fluida entre destinos principales. La estación está planeada para hasta unos 21 mil aterrizajes al año.",
-     "qlevels": {
-      "easy": [
-       "¿Está la nueva estación en Dubái?",
-       "¿Son eléctricos los taxis aéreos?",
-       "¿Es el viaje en vehículo más corto que 10 minutos?"
-      ],
-      "medium": [
-       "¿En qué ciudad se estableció la estación?",
-       "¿Qué empresa operará los vuelos?",
-       "¿Cuántos minutos durará el viaje por aire?"
-      ],
-      "hard": [
-       "¿Cuántos kilómetros por hora pueden volar los taxis, según el artículo?",
-       "¿Para cuántos pasajeros al año está construida la estación?",
-       "¿En qué mes anunció Uber el servicio \"Uber Air\"?"
-      ]
-     },
-     "questions": [
-      "¿Ustedes se atreverían a viajar en un taxi aéreo así? Expliquen su respuesta.",
-      "¿Cómo creen que cambiarán las ciudades en el futuro debido al nuevo transporte?",
-      "¿Cuál es el viaje más especial que hicieron en su vida?"
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-22-weather-1",
-   "topic": "weather",
-   "title": "מזג האוויר: חם מהרגיל לעונה, ובתחילת השבוע קצת יותר קריר",
-   "easy": "ביום ראשון מעונן חלקית.\nעדיין חם מהרגיל לעונה.\nבצפון ייתכן טפטוף קל.\nביום שלישי יתחיל להתקרר קצת.\nבירושלים הטמפרטורות 15 עד 22 מעלות.",
-   "medium": "בימים האחרונים חם בארץ יותר מהרגיל לנובמבר. ביום ראשון צפוי מזג אוויר מעונן חלקית. הטמפרטורות יירדו מעט, אבל יישארו גבוהות מהרגיל לעונה. בצפון הארץ ייתכן טפטוף קל. ביום שני לא צפוי שינוי גדול, וביום שלישי תתחיל ירידה קלה בטמפרטורות. בשבת בירושלים נמדדו טווחי טמפרטורה של 15 עד 22 מעלות, בתל אביב 15 עד 24, ובחיפה 18 עד 23. אילת הייתה החמה ביותר, 20 עד 31 מעלות. כדאי להתלבש בשכבות: בבוקר קריר יחסית, ובצהריים נעים.",
-   "hard": "לפי תחזית ynet מיום שבת, הטמפרטורות בארץ גבוהות מהרגיל לעונה ברוב האזורים. ביום שבת היה מעונן חלקית עד מעונן, ובלילה מעונן חלקית. ביום ראשון צפוי מזג אוויר מעונן חלקית. הטמפרטורות יירדו מעט, אך יישארו גבוהות מהרגיל, וצפוי טפטוף קל, בעיקר בצפון הארץ. ביום שני לא צפוי שינוי ניכר, וביום שלישי תחל ירידה קלה נוספת. טווחי הטמפרטורה שנמסרו לשבת: בירושלים 15 עד 22 מעלות, בתל אביב 15 עד 24, בחיפה 18 עד 23, בצפת 15 עד 21, בטבריה 17 עד 26, בבאר שבע 14 עד 26, במצפה רמון 16 עד 26, ובאילת 20 עד 31. הכתבה לא כללה אזהרות ולא מידע על מצב הים. מי שיוצא לטיול כדאי שיקח מים, כובע ושכבת בגדים נוספת לערב. בנובמבר הטמפרטורות בדרך כלל נמוכות יותר, ולכן הימים השנה נעימים וחמים יחסית. עם זאת, בתחילת השבוע הבא צפוי קירור קל וטפטופים, ולכן כדאי לעקוב אחרי עדכוני התחזית לפני יציאה לדרך. מי שמטייל או נוסע צפונה יכול להיערך לטפטוף קל.",
-   "questions": [
-    "איך אתם אוהבים את מזג האוויר בסתיו? ספרו.",
-    "למה לדעתכם חשוב לבדוק תחזית לפני שיוצאים מהבית? נמקו.",
-    "איזה בגדים אתם לובשים ביום סתווי כזה?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם ביום ראשון צפוי מזג אוויר מעונן חלקית?",
-     "האם חם מהרגיל לעונה או קר מהרגיל?",
-     "האם ייתכן טפטוף בצפון?"
-    ],
-    "medium": [
-     "באיזה יום תתחיל ירידה קלה בטמפרטורות?",
-     "איפה ייתכן טפטוף קל?",
-     "מה טווח הטמפרטורות בירושלים?"
-    ],
-    "hard": [
-     "מה טווח הטמפרטורות באילת?",
-     "מה טווח הטמפרטורות בבאר שבע?",
-     "מה לא הופיע בכתבה לגבי הים?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet, 21.11.2026: תחזית מזג האוויר: מעונן חלקית וחם מהרגיל לעונה",
-     "url": "https://www.ynet.co.il/news/article/bxy93porv"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-22",
-   "ts": 1795301211,
-   "tr": {
-    "en": {
-     "title": "Weather: warmer than usual for the season, and a bit cooler at the beginning of the week",
-     "easy": "On Sunday it is partly cloudy.\nStill warmer than usual for the season.\nIn the north, a light drizzle is possible.\nOn Tuesday it will start to get a bit cooler.\nIn Jerusalem, temperatures are 15 to 22 degrees.",
-     "medium": "In recent days it has been warmer in Israel than usual for November. On Sunday, partly cloudy weather is expected. Temperatures will drop slightly, but will remain higher than usual for the season. In the north of the country, a light drizzle is possible. On Monday, no major change is expected, and on Tuesday a slight drop in temperatures will begin. On Saturday in Jerusalem, temperature ranges of 15 to 22 degrees were measured, in Tel Aviv 15 to 24, and in Haifa 18 to 23. Eilat was the warmest, 20 to 31 degrees. It is advisable to dress in layers: relatively cool in the morning, and pleasant at noon.",
-     "hard": "According to the ynet forecast from Saturday, temperatures in the country are higher than usual for the season in most areas. On Saturday it was partly cloudy to cloudy, and at night partly cloudy. On Sunday, partly cloudy weather is expected. Temperatures will drop slightly, but will remain higher than usual, and a light drizzle is expected, mainly in the north of the country. On Monday, no significant change is expected, and on Tuesday another slight drop will begin. Temperature ranges reported for Saturday: in Jerusalem 15 to 22 degrees, in Tel Aviv 15 to 24, in Haifa 18 to 23, in Safed 15 to 21, in Tiberias 17 to 26, in Be'er Sheva 14 to 26, in Mitzpe Ramon 16 to 26, and in Eilat 20 to 31. The article did not include warnings or information about the state of the sea. Anyone going out for a trip should take water, a hat, and an extra layer of clothing for the evening. In November, temperatures are usually lower, and therefore the days this year are relatively pleasant and warm. However, at the beginning of next week a slight cooling and drizzles are expected, so it is advisable to follow the forecast updates before heading out. Anyone traveling or heading north can prepare for a light drizzle.",
-     "qlevels": {
-      "easy": [
-       "Is partly cloudy weather expected on Sunday?",
-       "Is it warmer than usual for the season or colder than usual?",
-       "Is a drizzle possible in the north?"
-      ],
-      "medium": [
-       "On which day will a slight drop in temperatures begin?",
-       "Where is a light drizzle possible?",
-       "What is the temperature range in Jerusalem?"
-      ],
-      "hard": [
-       "What is the temperature range in Eilat?",
-       "What is the temperature range in Be'er Sheva?",
-       "What did not appear in the article regarding the sea?"
-      ]
-     },
-     "questions": [
-      "How do you like the weather in the autumn? Tell.",
-      "Why do you think it is important to check a forecast before leaving the house? Explain.",
-      "What clothes do you wear on such an autumn day?"
-     ]
-    },
-    "ru": {
-     "title": "Погода: теплее обычного для этого сезона, а в начале недели немного прохладнее",
-     "easy": "В воскресенье переменная облачность.\nВсе еще теплее обычного для этого сезона.\nНа севере возможен небольшой моросящий дождь.\nВо вторник начнет немного холодать.\nВ Иерусалим температура от 15 до 22 градусов.",
-     "medium": "В последние дни в стране теплее, чем обычно в ноябре. В воскресенье ожидается переменная облачность. Температура немного понизится, но останется выше обычной для этого сезона. На севере страны возможен небольшой моросящий дождь. В понедельник больших изменений не ожидается, а во вторник начнется небольшое понижение температуры. В субботу в Иерусалим были зафиксированы температурные диапазоны от 15 до 22 градусов, в Тель-Авив от 15 до 24, а в Хайфа от 18 до 23. Эйлат был самым жарким местом, от 20 до 31 градуса. Стоит одеваться слоями: утром относительно прохладно, а днем приятно.",
-     "hard": "Согласно прогнозу ynet от субботы, температура в стране выше обычной для этого сезона в большинстве регионов. В субботу была переменная облачность или облачно, а ночью переменная облачность. В воскресенье ожидается переменная облачность. Температура немного снизится, но останется выше обычной, и ожидается небольшой моросящий дождь, в основном на севере страны. В понедельник значительных изменений не ожидается, а во вторник начнется еще одно небольшое понижение. Температурные диапазоны, переданные на субботу: в Иерусалим 15 до 22 градусов, в Тель-Авив 15 до 24, в Хайфа 18 до 23, в Цфат 15 до 21, в Тверия 17 до 26, в Беэр-Шева 14 до 26, в Мицпе-Рамон 16 до 26, и в Эйлат 20 до 31. В статье не было предупреждений и информации о состоянии моря. Тому, кто отправляется на прогулку, стоит взять воду, головной убор и дополнительный слой одежды на вечер. В ноябре температура обычно ниже, поэтому дни в этом году относительно приятные и теплая. Тем не менее, в начале следующей недели ожидается небольшое похолодание и моросящие дожди, поэтому стоит следить за обновлениями прогноза перед выходом в путь. Тот, кто путешествует или едет на север, может подготовиться к небольшому моросящему дождю.",
-     "qlevels": {
-      "easy": [
-       "Ожидается ли в воскресенье переменная облачность?",
-       "Теплее обычного для сезона или холоднее обычного?",
-       "Возможен ли моросящий дождь на севере?"
-      ],
-      "medium": [
-       "В какой день начнется небольшое понижение температуры?",
-       "Где возможен небольшой моросящий дождь?",
-       "Каков температурный диапазон в Иерусалим?"
-      ],
-      "hard": [
-       "Каков температурный диапазон в Эйлат?",
-       "Каков температурный диапазон в Беэр-Шева?",
-       "Что не было указано в статье касательно моря?"
-      ]
-     },
-     "questions": [
-      "Какая погода осенью вам нравится? Расскажите.",
-      "Почему, по вашему мнению, важно проверять прогноз погоды перед выходом из дома? Обоснуйте.",
-      "Какую одежду вы носите в такой осенний день?"
-     ]
-    },
-    "es": {
-     "title": "El tiempo: más caluroso de lo habitual para la temporada, y a principios de semana un poco más fresco",
-     "easy": "El domingo estará parcialmente nublado.\nTodavía más caluroso de lo habitual para la temporada.\nEn el norte es posible una ligera llovizna.\nEl martes empezará a refrescar un poco.\nEn Jerusalén las temperaturas son de 15 a 22 grados.",
-     "medium": "En los últimos días ha hecho más calor en el país de lo habitual para noviembre. El domingo se espera un tiempo parcialmente nublado. Las temperaturas bajarán un poco, pero se mantendrán más altas de lo habitual para la temporada. En el norte del país es posible una ligera llovizna. El lunes no se espera un cambio grande, y el martes comenzará una ligera bajada en las temperaturas. El sábado en Jerusalén se midieron rangos de temperatura de 15 a 22 grados, en Tel Aviv de 15 a 24, y en Haifa de 18 a 23. Eilat fue la más calurosa, de 20 a 31 grados. Conviene vestirse en capas: por la mañana relativamente fresco, y al mediodía agradable.",
-     "hard": "Según el pronóstico de ynet del sábado, las temperaturas en el país son más altas de lo habitual para la temporada en la mayoría de las áreas. El sábado estuvo parcialmente nublado a nublado, y por la noche parcialmente nublado. El domingo se espera un tiempo parcialmente nublado. Las temperaturas bajarán un poco, pero se mantendrán más altas de lo habitual, y se espera una ligera llovizna, principalmente en el norte del país. El lunes no se espera un cambio significativo, y el martes comenzará otra ligera bajada adicional. Los rangos de temperatura informados para el sábado: en Jerusalén 15 a 22 grados, en Tel Aviv 15 a 24, en Haifa 18 a 23, en Safed 15 a 21, en Tiberíades 17 a 26, en Beerseba 14 a 26, en Mitzpe Ramón 16 a 26, y en Eilat 20 a 31. El artículo no incluyó advertencias ni información sobre el estado del mar. Quien salga a pasear conviene que lleve agua, sombrero y una capa de ropa adicional para la noche. En noviembre las temperaturas suelen ser más bajas, y por eso los días este año son relativamente agradables y calurosos. Sin embargo, a principios de la próxima semana se espera un ligero enfriamiento y lloviznas, por lo que conviene seguir las actualizaciones del pronóstico antes de salir en camino. Quien pasee o viaje al norte puede prepararse para una ligera llovizna.",
-     "qlevels": {
-      "easy": [
-       "¿Se espera un tiempo parcialmente nublado el domingo?",
-       "¿Hace más calor de lo habitual para la temporada o más frío de lo habitual?",
-       "¿Es posible que haya llovizna en el norte?"
-      ],
-      "medium": [
-       "¿Qué día comenzará una ligera bajada en las temperaturas?",
-       "¿Dónde es posible una ligera llovizna?",
-       "¿Cuál es el rango de temperaturas en Jerusalén?"
-      ],
-      "hard": [
-       "¿Cuál es el rango de temperaturas en Eilat?",
-       "¿Cuál es el rango de temperaturas en Beerseba?",
-       "¿Qué no apareció en el artículo respecto al mar?"
-      ]
-     },
-     "questions": [
-      "¿Cómo les gusta el clima en otoño? Cuenten.",
-      "¿Por qué creen que es importante revisar el pronóstico antes de salir de casa? Expliquen su respuesta.",
-      "¿Qué ropa se ponen en un día de otoño así?"
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-22-economy-1",
-   "topic": "economy",
-   "title": "סופגניות 2026: כמה ישלמו בחנוכה?",
-   "easy": "חנוכה מתקרב והסופגניות כבר בחנויות.\nבשופרסל דיל 4 סופגניות עולות 10 שקלים.\nברולדין לא העלו מחירים השנה.\nסופגנייה עם ריבה עולה שם 8 שקלים.\nבמימי ונונו הסופגניות התייקרו.",
-   "medium": "חנוכה בדרך, ובחנויות כבר מוכרים סופגניות. ynet בדק את המחירים. בשופרסל דיל מוכרים 4 סופגניות ב-10 שקלים. ברמי לוי, בחלק מהסניפים, סופגנייה עולה 2 שקלים. רשת רולדין לא העלתה מחירים השנה: סופגנייה ריקה עולה 7 שקלים, וסופגנייה עם ריבה 8 שקלים. לעומת זאת במימי ונונו סופגניית ריבה עולה 9 שקלים, שקל יותר משנה שעברה. בסופגניות המיוחדות ובסופגניות ללא גלוטן ההתייקרות גדולה יותר. כדאי להשוות מחירים לפני הקנייה, כי ההבדלים בין החנויות גדולים, וגם לבדוק מה גודל הסופגנייה.",
-   "hard": "ynet בדק כמה יעלו סופגניות בחנוכה 2026. ברשתות השיווק המחירים נמוכים: בשופרסל דיל 4 סופגניות ב-10 שקלים, וברמי לוי, בחלק מהסניפים, סופגנייה גדולה או מיני ב-2 שקלים. רשת רולדין, המזוהה ביותר עם סופגניות, לא העלתה מחירים השנה. סופגנייה ריקה אצלה עולה 7 שקלים, ריבה או ריבת חלב 8 שקלים, וסופגניות מיוחדות 16 עד 18 שקלים. סופגניית הסוכריות הקופצות התייקרה מ-16 ל-18 שקלים. במימי ונונו, שהקולקציה שלהם נמכרת מ-25 בנובמבר, סופגניית ריבה עולה 9 שקלים, שקל יותר משנה שעברה. סופגניות מתוחכמות עולות שם 15 שקלים, לעומת 13 בשנה שעברה, וסופגניות ללא גלוטן 14 עד 19 שקלים. בכתבה צוינו התייקרויות של 12.5 עד 26 אחוזים בסופגניות המיוחדות. בביסקוטי ובמיקי שמו סופגניית ריבה קלאסית לא התייקרה. הכתבה פורסמה ב-10 בנובמבר. בכתבה מופיעות גם מאפיות: במאפה נאמן סופגניית ריבת תות עולה 6 שקלים, בבוטיק סנטרל 7 שקלים, ובמיקי שמו סופגניית ריבה עולה 7 שקלים וריבת חלב 8 שקלים. רולדין צפויה להשיק בקרוב סופגניית פטיסר מיוחדת. כיוון שהמחירים נבדקו לפני כשבועיים, כדאי לבדוק מחירים עדכניים בחנות.",
-   "questions": [
-    "מה הסופגנייה האהובה עליכם? ספרו איזה מילוי אתם אוהבים.",
-    "למה לדעתכם מחירי סופגניות שונים כל כך בין חנות לחנות? נמקו.",
-    "איך הייתם חוגגים חנוכה כשהייתם צעירים?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם ברולדין לא העלו מחירים השנה?",
-     "האם סופגנייה ריקה ברולדין עולה 7 שקלים או 17 שקלים?",
-     "האם במימי ונונו הסופגניות התייקרו?"
-    ],
-    "medium": [
-     "כמה עולות 4 סופגניות בשופרסל דיל?",
-     "כמה עולה סופגניית ריבה במימי ונונו?",
-     "איזו רשת היא המזוהה ביותר עם סופגניות?"
-    ],
-    "hard": [
-     "מתי מתחילה מכירת הקולקציה של מימי ונונו?",
-     "כמה עולה סופגניית הסוכריות הקופצות ברולדין, ובכמה היא התייקרה?",
-     "מה טווח ההתייקרויות בסופגניות המיוחדות לפי הכתבה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet, מירב קריסטל, 10.11.2026: סופגניות 2026: מי העלה מחירים וכמה נשלם בחנוכה",
-     "url": "https://www.ynet.co.il/economy/article/rjjh5jlrfg"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-22",
-   "ts": 1795301211,
-   "tr": {
-    "en": {
-     "title": "Sufganiyot 2026: How much will people pay on Hanukkah?",
-     "easy": "Hanukkah is approaching and the sufganiyot are already in the stores.\nAt Shufersal Deal, 4 sufganiyot cost 10 shekels.\nRoladin did not raise prices this year.\nA sufganiyah with jam costs 8 shekels there.\nAt Mimi and Nonu, the sufganiyot became more expensive.",
-     "medium": "Hanukkah is on the way, and stores are already selling sufganiyot. ynet checked the prices. At Shufersal Deal, they sell 4 sufganiyot for 10 shekels. At Rami Levy, in some branches, a sufganiyah costs 2 shekels. The Roladin chain did not raise prices this year: a plain sufganiyah costs 7 shekels, and a sufganiyah with jam costs 8 shekels. In contrast, at Mimi and Nonu, a jam sufganiyah costs 9 shekels, one shekel more than last year. For special sufganiyot and gluten-free sufganiyot, the price increase is larger. It is advisable to compare prices before buying, because the differences between the stores are large, and also to check the size of the sufganiyah.",
-     "hard": "ynet checked how much sufganiyot will cost in Hanukkah 2026. In the supermarket chains, prices are low: at Shufersal Deal 4 sufganiyot for 10 NIS, and at Rami Levy, in some branches, a large or mini sufganiya for 2 NIS. Roladin chain, which is most identified with sufganiyot, did not raise prices this year. A plain sufganiya there costs 7 NIS, jam or dulce de leche 8 NIS, and special sufganiyot 16 to 18 NIS. The popping candy sufganiya went up in price from 16 to 18 NIS. At Mimi & Nunou, whose collection goes on sale from November 25, a jam sufganiya costs 9 NIS, one shekel more than last year. Sophisticated sufganiyot cost 15 NIS there, compared to 13 last year, and gluten-free sufganiyot 14 to 19 NIS. The article noted price increases of 12.5 to 26 percent in the special sufganiyot. At Biscotti and Miki Shemo a classic jam sufganiya did not increase in price. The article was published on November 10. Bakeries also appear in the article: at Maafe Neeman a strawberry jam sufganiya costs 6 NIS, at Boutique Central 7 NIS, and at Miki Shemo a jam sufganiya costs 7 NIS and dulce de leche 8 NIS. Roladin is expected to launch a special patisserie sufganiya soon. Since the prices were checked about two weeks ago, it is worth checking up-to-date prices at the store.",
-     "qlevels": {
-      "easy": [
-       "Did Roladin not raise prices this year?",
-       "Does a plain sufganiya at Roladin cost 7 NIS or 17 NIS?",
-       "Did the sufganiyot at Mimi & Nunou go up in price?"
-      ],
-      "medium": [
-       "How much do 4 sufganiyot cost at Shufersal Deal?",
-       "How much does a jam sufganiya cost at Mimi & Nunou?",
-       "Which chain is most identified with sufganiyot?"
-      ],
-      "hard": [
-       "When does the sale of the Mimi & Nunou collection start?",
-       "How much does the popping candy sufganiya cost at Roladin, and by how much did it increase in price?",
-       "What is the range of price increases for the special sufganiyot according to the article?"
-      ]
-     },
-     "questions": [
-      "What is your favorite sufganiyah? Tell what filling you like.",
-      "Why do you think sufganiyot prices are so different from store to store? Explain.",
-      "How would you celebrate Hanukkah when you were young?"
-     ]
-    },
-    "ru": {
-     "title": "Пончики 2026: сколько придется заплатить в Хануку?",
-     "easy": "Ханука приближается, и пончики уже в магазинах.\nВ Шуферсаль Диль 4 пончика стоят 10 шекелей.\nВ Ролдин цены в этом году не поднимали.\nПончик с повидлом стоит там 8 шекелей.\nУ Мими и Ноно пончики подорожали.",
-     "medium": "Ханука в пути, и в магазинах уже продают пончики. ynet проверил цены. В Шуферсаль Диль продают 4 пончика за 10 шекелей. В Рами Леви в некоторых филиалах пончик стоит 2 шекеля. Сеть Ролдин не поднимала цены в этом году: пустой пончик стоит 7 шекелей, а пончик с повидлом 8 шекелей. С другой стороны, у Мими и Ноно пончик с повидлом стоит 9 шекелей, на шекель больше, чем в прошлом году. На специальные пончики и пончики без глютена подорожание больше. Стоит сравнить цены перед покупкой, так как разница между магазинами велика, а также проверить размер пончика.",
-     "hard": "ynet проверил, сколько будут стоить пончики-суфганиот на Хануку 2026. В торговых сетях цены низкие: в «Шуферсаль Дил» 4 пончика стоят 10 шекелей, а в «Рами Леви», в некоторых филиалах, большой пончик или мини стоит 2 шекеля. Сеть «Ролдин», которая больше всего ассоциируется с пончиками, не поднимала цены в этом году. Пустой пончик у них стоит 7 шекелей, с джемом или вареной сгущенкой — 8 шекелей, а особые пончики — от 16 до 18 шекелей. Пончик с взрывающейся карамелью подорожал с 16 до 18 шекелей. У Мими и Вононо, чья коллекция продается с 25 ноября, пончик с джемом стоит 9 шекелей, на шекель дороже, чем в прошлом году. Сложные пончики стоят там 15 шекелей по сравнению с 13 в прошлом году, а пончики без глютена — от 14 до 19 шекелей. В статье отмечается подорожание особых пончиков на 12.5–26 процентов. В «Бискоти» и у Мики Шмо классический пончик с джемом не подорожал. Статья была опубликована 10 ноября. В статье также упоминаются пекарни: в «Маафе Наэман» пончик с клубничным джемом стоит 6 шекелей, в «Бутик Сентраль» — 7 шекелей, а у Мики Шмо пончик с джемом стоит 7 шекелей и с вареной сгущенкой — 8 шекелей. Ожидается, что «Ролдин» скоро выпустит особый пончик патиссье. Поскольку цены проверялись около двух недель назад, стоит уточнить актуальные цены в магазине.",
-     "qlevels": {
-      "easy": [
-       "Правда ли, что в «Ролдин» не поднимали цены в этом году?",
-       "Пустой пончик в «Ролдин» стоит 7 шекелей или 17 шекелей?",
-       "Подорожали ли суфганиот у Мими и Вононо?"
-      ],
-      "medium": [
-       "Сколько стоят 4 пончика в «Шуферсаль Дил»?",
-       "Сколько стоит пончик с джемом у Мими и Вононо?",
-       "Какая сеть больше всего ассоциируется с пончиками?"
-      ],
-      "hard": [
-       "Когда начинается продажа коллекции Мими и Вононо?",
-       "Сколько стоит пончик с взрывающейся карамелью в «Ролдин» и насколько он подорожал?",
-       "Каков диапазон подорожания особых пончиков согласно статье?"
-      ]
-     },
-     "questions": [
-      "Какой пончик ваш любимый? Расскажите, какую начинку вы любите.",
-      "Почему, по вашему мнению, цены на пончики так сильно отличаются от магазина к магазину? Обоснуйте.",
-      "Как вы праздновали Хануку, когда были молодыми?"
-     ]
-    },
-    "es": {
-     "title": "Sufganiot 2026: ¿Cuánto se pagará en Hanukkah?",
-     "easy": "Hanukkah se acerca y las sufganiot ya están en las tiendas.\nEn Shufersal Deal 4 sufganiot cuestan 10 shéquels.\nEn Roladin no subieron los precios este año.\nUna sufganিয়a con mermelada cuesta allí 8 shéquels.\nEn Mimi ve-Nonu las sufganiot subieron de precio.",
-     "medium": "Hanukkah está en camino, y en las tiendas ya se venden sufganiot. ynet revisó los precios. En Shufersal Deal venden 4 sufganiot por 10 shéquels. En Rami Levy, en algunas de las sucursales, una sufganiya cuesta 2 shéquels. La cadena Roladin no subió los precios este año: una sufganiya vacía cuesta 7 shéquels, y una sufganiya con mermelada 8 shéquels. En cambio, en Mimi ve-Nonu una sufganiya de mermelada cuesta 9 shéquels, un shéquel más que el año pasado. En las sufganiot especiales y en las sufganiot sin gluten el encarecimiento es mayor. Conviene comparar precios antes de la compra, porque las diferencias entre las tiendas son grandes, y también revisar cuál es el tamaño de la sufganiya.",
-     "hard": "ynet analizó cuánto costarán los sufganiot en Janucá 2026. En las cadenas de supermercados los precios son bajos: en Shufersal Deal 4 sufganiot por 10 shéquels, y en Rami Levy, en algunas de las sucursales, un sufganá grande o mini por 2 shéquels. La cadena Roladin, la más identificada con los sufganiot, no subió los precios este año. Un sufganá vacío en su local cuesta 7 shéquels, de mermelada o dulce de leche 8 shéquels, y los sufganiot especiales de 16 a 18 shéquels. El sufganá de caramelos saltarines subió de 16 a 18 shéquels. En Mimi and Nono, cuya colección se vende desde el 25 de noviembre, un sufganá de mermelada cuesta 9 shéquels, un shékel más que el año pasado. Los sufganiot sofisticados cuestan allí 15 shéquels, en comparación con 13 el año pasado, y los sufganiot sin gluten de 14 a 19 shéquels. En el artículo se señalaron aumentos de precios de 12.5 a 26 por ciento en los sufganiot especiales. En Biscotti y Miki Shemo un sufganá clásico de mermelada no subió de precio. El artículo fue publicado el 10 de noviembre. En el artículo también aparecen panaderías: en Maafya Neeman un sufganá de mermelada de fresa cuesta 6 shéquels, en Boutique Central 7 shéquels, y en Miki Shemo un sufganá de mermelada cuesta 7 shéquels y de dulce de leche 8 shéquels. Se espera que Roladin lance pronto un sufganá especial de pastelería. Dado que los precios fueron revisados hace unas dos semanas, conviene verificar los precios actualizados en la tienda.",
-     "qlevels": {
-      "easy": [
-       "¿En Roladin no subieron los precios este año?",
-       "¿Un sufganá vacío en Roladin cuesta 7 shéquels o 17 shéquels?",
-       "¿En Mimi and Nono los sufganiot subieron de precio?"
-      ],
-      "medium": [
-       "¿Cuánto cuestan 4 sufganiot en Shufersal Deal?",
-       "¿Cuánto cuesta un sufganá de mermelada en Mimi and Nono?",
-       "¿Qué cadena es la más identificada con los sufganiot?"
-      ],
-      "hard": [
-       "¿Cuándo comienza la venta de la colección de Mimi and Nono?",
-       "¿Cuánto cuesta el sufganá de caramelos saltarines en Roladin, y cuánto subió?",
-       "¿Cuál es el rango de aumentos en los sufganiot especiales según el artículo?"
-      ]
-     },
-     "questions": [
-      "¿Cuál es su sufganiyah favorita? Cuenten qué relleno les gusta.",
-      "¿Por qué creen que los precios de las sufganiyot varían tanto de una tienda a otra? Expliquen su respuesta.",
-      "¿Cómo celebraban Hanukkah cuando eran jóvenes?"
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-22-nature-1",
-   "topic": "nature",
-   "title": "עומס מטיילים בגן הלאומי עין חמד",
-   "easy": "בשבת טיילו הרבה אנשים בגן עין חמד.\nהגן נמצא ליד ירושלים.\nרשות הטבע והגנים הודיעה על עומס.\nהחניה באתר הייתה מלאה.\nאפשר היה להיכנס רק ברגל.",
-   "medium": "בשבת בבוקר הודיעה רשות הטבע והגנים על עומס מטיילים בגן הלאומי עין חמד, אתר טבע אהוב ליד ירושלים. מגרש החנייה באתר התמלא, והכניסה לגן התאפשרה רק ברגל. מזג האוויר בארץ היה חם מהרגיל לעונה, ולכן אנשים רבים יצאו לטייל. מי שמתכנן טיול בסוף השבוע, כדאי שיבדוק לפני היציאה באתר של רשות הטבע והגנים אם יש עומס, ושיבוא מוקדם בבוקר. כדאי להביא מים, כובע ונעליים נוחות. במקומות פופולריים כאלה כדאי לתכנן את הטיול מראש ולבדוק הודעות לפני היציאה.",
-   "hard": "רשות הטבע והגנים מסרה בשבת, 21 בנובמבר, כי יש עומס של מטיילים בגן הלאומי עין חמד. לפי הכתבה ב-ynet, מגרש החנייה באתר תפוס לגמרי, והכניסה לגן תתאפשר באופן רגלי בלבד. בכתבה לא פורטו שעות, היקף העומס או הנחיות נוספות. באותו סוף שבוע היה בארץ מזג אוויר מעונן חלקית וחם מהרגיל לעונה, לפי תחזית ynet, ומזג אוויר כזה מזמין יציאה לטבע. גן עין חמד נמצא ליד ירושלים והוא אחד מאתרי הטבע שבהם נוהגים הרבה מטיילים לבקר בסופי שבוע. עצה כללית למי שמתכנן טיול: כדאי לבדוק באתר רשות הטבע והגנים אם יש עומס לפני שיוצאים, להגיע מוקדם בבוקר, ולהביא מים, כובע ונעליים נוחות. טיול באתר פחות עמוס יכול להיות נעים יותר. רשות הטבע והגנים מפרסמת הודעות כאלה כדי שהמטיילים יתכננו את הדרך ולא יגיעו לשווא. כשהחנייה מלאה והכניסה רק ברגל, צריך ללכת מרחק נוסף, ולכן כדאי להתאים נעליים וציוד. אפשר גם לבחור אתר חלופי פחות עמוס באותו אזור, או לצאת בשעות מוקדמות או באמצע השבוע. אלה עצות כלליות ולא חלק מהכתבה.",
-   "questions": [
-    "האם אתם אוהבים לטייל בטבע? ספרו על מקום שאהבתם.",
-    "מה לדעתכם אפשר לעשות כדי שהטיול יהיה נעים גם כשיש הרבה אנשים? נמקו.",
-    "איזה מקום בארץ הייתם רוצים לבקר שוב?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם הגן נמצא ליד ירושלים?",
-     "האם הכניסה הייתה ברכב או ברגל בלבד?",
-     "האם החנייה באתר הייתה מלאה?"
-    ],
-    "medium": [
-     "איזה גוף הודיע על העומס?",
-     "איפה נמצא הגן?",
-     "באיזה יום פורסמה ההודעה?"
-    ],
-    "hard": [
-     "איך אפשר היה להיכנס לגן לפי הכתבה?",
-     "מה לא פורט בכתבה על העומס?",
-     "איזה מזג אוויר היה באותו סוף שבוע?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet, גלעד כרמלי, 21.11.2026: רשות הטבע והגנים: עומס מטיילים בגן הלאומי עין חמד",
-     "url": "https://www.ynet.co.il/news/article/rj3nrjyjqx"
-    },
-    {
-     "title": "ynet, 21.11.2026: תחזית מזג האוויר: מעונן חלקית וחם מהרגיל לעונה",
-     "url": "https://www.ynet.co.il/news/article/bxy93porv"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-22",
-   "ts": 1795301211,
-   "tr": {
-    "en": {
-     "title": "Crowd of travelers at Ein Hemed National Park",
-     "easy": "On Saturday many people traveled at Ein Hemed Park.\nThe park is located near Jerusalem.\nThe Nature and Parks Authority announced a crowd.\nThe parking lot at the site was full.\nIt was only possible to enter on foot.",
-     "medium": "On Saturday morning, the Nature and Parks Authority announced a crowd of travelers at Ein Hemed National Park, a beloved nature site near Jerusalem. The parking lot at the site filled up, and entry to the park was made possible only on foot. The weather in the country was warmer than usual for the season, and therefore many people went out to travel. Anyone planning a trip this weekend should check before leaving on the Nature and Parks Authority website if there is a crowd, and come early in the morning. It is worthwhile to bring water, a hat and comfortable shoes. In such popular places it is worthwhile to plan the trip in advance and check announcements before leaving.",
-     "hard": "The Nature and Parks Authority reported on Saturday, November 21, that there is a crowd of travelers at Ein Hemed National Park. According to the article on ynet, the parking lot at the site is completely full, and entry to the park will be made possible on a walking basis only. The article did not detail hours, the extent of the crowd or additional instructions. That same weekend, the weather in the country was partly cloudy and warmer than usual for the season, according to the ynet forecast, and such weather invites going out into nature. Ein Hemed Park is located near Jerusalem and is one of the nature sites that many travelers tend to visit on weekends. General advice for anyone planning a trip: it is worthwhile to check on the Nature and Parks Authority website if there is a crowd before going out, arrive early in the morning, and bring water, a hat and comfortable shoes. A trip to a less crowded site can be more pleasant. The Nature and Parks Authority publishes such announcements so that travelers will plan their route and not arrive in vain. When the parking lot is full and entry is on foot only, one must walk an extra distance, and therefore it is worthwhile to adapt shoes and equipment. It is also possible to choose an alternative, less crowded site in the same area, or go out during early hours or in the middle of the week. These are general tips and not part of the article.",
-     "qlevels": {
-      "easy": [
-       "Is the park located near Jerusalem?",
-       "Was entry by car or on foot only?",
-       "Was the parking lot at the site full?"
-      ],
-      "medium": [
-       "Which body announced the crowding?",
-       "Where is the garden located?",
-       "On which day was the announcement published?"
-      ],
-      "hard": [
-       "How could one enter the garden according to the article?",
-       "What was not detailed in the article about the crowding?",
-       "What was the weather like that weekend?"
-      ]
-     },
-     "questions": [
-      "Do you like to travel in nature? Tell about a place you loved.",
-      "What do you think can be done so that the trip will be pleasant even when there are many people? Explain.",
-      "Which place in the country would you want to visit again?"
-     ]
-    },
-    "ru": {
-     "title": "Наплыв отдыхающих в национальном парке Эйн-Хэмед",
-     "easy": "В субботу много людей гуляло в парке Эйн-Хэмед.\nПарк находится возле Иерусалима.\nУправление природы и парков сообщило о загруженности.\nСтоянка на объекте была заполнена.\nВойти можно было только пешком.",
-     "medium": "В субботу утром Управление природы и парков сообщило о наплыве отдыхающих в национальном парке Эйн-Хэмед, любимом уголке природы возле Иерусалима. Парковка на объекте заполнилась, и вход в парк был возможен только пешком. Погода в стране была теплее обычного для этого сезона, и поэтому множество людей отправились на природу. Тем, кто планирует поездку на выходные, стоит перед выходом проверить на сайте Управления природы и парков, нет ли перегруженности, и приехать рано утром. Стоит взять воду, головной убор и удобную обувь. В таких популярных местах стоит спланировать поездку заранее и проверить объявления перед выходом.",
-     "hard": "Управление природы и парков сообщило в субботу, 21 ноября, что в национальном парке Эйн-Хэмед наблюдается большой наплыв отдыхающих. Согласно статье на ynet, парковка на объекте заполнена полностью, а вход в парк возможен только пешком. В статье не уточнялись часы, масштаб загруженности или дополнительные указания. В те выходные в стране стояла погода с переменной облачностью и теплее обычного для сезона, согласно прогнозу ynet, а такая погода располагает к выезду на природу. Парк Эйн-Хэмед находится возле Иерусалима и является одним из природных мест, которые многие отдыхающие привыкли посещать по выходным. Общий совет для тех, кто планирует поездку: стоит проверить на сайте Управления природы и парков, есть ли перегруженность, перед тем как отправляться, приехать рано утром и взять воду, головной убор и удобную обувь. Прогулка в менее загруженном месте может быть более приятной. Управление природы и парков публикует подобные объявления для того, чтобы отдыхающие спланировали маршрут и не приезжали напрасно. Когда парковка заполнена и вход только пешком, приходится идти дополнительное расстояние, поэтому стоит подобрать обувь и снаряжение. Можно также выбрать альтернативный, менее загруженный объект в том же районе или выехать в ранние часы либо среди недели. Это общие советы, а не часть статьи.",
-     "qlevels": {
-      "easy": [
-       "Находится ли парк возле Иерусалима?",
-       "Вход был на машине или только пешком?",
-       "Была ли парковка на объекте заполнена?"
-      ],
-      "medium": [
-       "Какое ведомство сообщило о нагрузке?",
-       "Где находится сад?",
-       "В какой день было опубликовано сообщение?"
-      ],
-      "hard": [
-       "Как можно было войти в сад согласно статье?",
-       "Что не было подробно описано в статье о нагрузке?",
-       "Какая погода была в те выходные?"
-      ]
-     },
-     "questions": [
-      "Любите ли вы путешествовать на природе? Расскажите о месте, которое вам понравилось.",
-      "Что, по вашему мнению, можно сделать, чтобы поездка была приятной даже тогда, когда много людей? Обоснуйте.",
-      "Какое место в стране вы хотели бы посетить снова?"
-     ]
-    },
-    "es": {
-     "title": "Afluencia de excursionistas en el parque nacional Ein Hemed",
-     "easy": "El sábado excursionó mucha gente en el parque Ein Hemed.\nEl parque está ubicado cerca de Jerusalén.\nLa Autoridad de la Naturaleza y los Parques informó sobre una gran afluencia.\nEl estacionamiento en el sitio estaba lleno.\nSe podía entrar solo a pie.",
-     "medium": "El sábado por la mañana, la Autoridad de la Naturaleza y los Parques informó sobre una gran afluencia de excursionistas en el parque nacional Ein Hemed, un sitio natural muy querido cerca de Jerusalén. El estacionamiento en el sitio se llenó, y el ingreso al parque solo fue posible a pie. El clima en el país estuvo más cálido de lo habitual para la temporada, y por eso mucha gente salió a pasear. Quien planee una excursión para el fin de semana, conviene que verifique antes de salir en el sitio web de la Autoridad de la Naturaleza y los Parques si hay congestión, y que llegue temprano por la mañana. Conviene traer agua, sombrero y zapatos cómodos. En lugares populares como este, conviene planificar la excursión con anticipación y revisar los avisos antes de salir.",
-     "hard": "La Autoridad de la Naturaleza y los Parques informó el sábado 21 de noviembre que hay una gran afluencia de excursionistas en el parque nacional Ein Hemed. Según el artículo en ynet, el estacionamiento en el sitio está completamente ocupado, y el ingreso al parque será posible únicamente a pie. En el artículo no se detallaron los horarios, la magnitud de la congestión ni instrucciones adicionales. Ese mismo fin de semana hubo en el país un clima parcialmente nublado y más cálido de lo habitual para la temporada, según el pronóstico de ynet, y un clima así invita a salir a la naturaleza. El parque Ein Hemed está ubicado cerca de Jerusalén y es uno de los sitios naturales que muchos excursionistas suelen visitar los fines de semana. Un consejo general para quien planea una excursión: conviene revisar en el sitio web de la Autoridad de la Naturaleza y los Parques si hay aglomeración antes de salir, llegar temprano por la mañana y traer agua, sombrero y zapatos cómodos. Una excursión en un sitio menos congestionado puede ser más agradable. La Autoridad de la Naturaleza y los Parques publica este tipo de avisos para que los excursionistas planifiquen el trayecto y no lleguen en vano. Cuando el estacionamiento está lleno y la entrada es solo a pie, hay que caminar una distancia adicional, por lo que conviene adaptar el calzado y el equipo. También se puede elegir un sitio alternativo menos concurrido en la misma zona, o salir en horarios tempranos o a mitad de semana. Estos son consejos generales y no forman parte del artículo.",
-     "qlevels": {
-      "easy": [
-       "¿El parque está ubicado cerca de Jerusalén?",
-       "¿La entrada fue en vehículo o solo a pie?",
-       "¿El estacionamiento en el sitio estaba lleno?"
-      ],
-      "medium": [
-       "¿Qué organismo informó sobre la congestión?",
-       "¿Dónde se encuentra el jardín?",
-       "¿En qué día se publicó el anuncio?"
-      ],
-      "hard": [
-       "¿Cómo se podía entrar al jardín según el artículo?",
-       "¿Qué no se detalló en el artículo sobre la congestión?",
-       "¿Qué tiempo hacía en ese fin de semana?"
-      ]
-     },
-     "questions": [
-      "¿Ustedes disfrutan de pasear por la naturaleza? Cuenten sobre un lugar que les haya gustado.",
-      "¿Qué creen que se puede hacer para que el paseo sea agradable incluso cuando hay mucha gente? Expliquen su respuesta.",
-      "¿Qué lugar del país les gustaría visitar de nuevo?"
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-22-holidays-1",
-   "topic": "holidays",
-   "title": "חנוכה 2026: מתי מדליקים נרות ומה עושים בחג",
-   "easy": "חנוכה מתחיל ביום שישי, 4 בדצמבר.\nמדליקים נר אחד בערב הראשון.\nבכל ערב מוסיפים עוד נר.\nבליל השמיני מדליקים שמונה נרות.\nאוכלים סופגניות ולביבות.",
-   "medium": "חנוכה השנה מתחיל ביום שישי בערב, ה-4 בדצמבר 2026, שהוא כ\"ה בכסלו, ונמשך עד מוצאי שבת, ה-12 בדצמבר. מדליקים נר אחד בערב הראשון, ובכל ערב מוסיפים עוד נר, עד שמונה נרות. הנר הנוסף, השמש, משמש להדלקת האחרים. החג נקבע לזכר ניצחון החשמונאים על היוונים, חנוכת בית המקדש ונס פך השמן. נהוג לאכול לביבות וסופגניות, שמטוגנות בשמן, לזכר הנס. הילדים משחקים בסביבון, וחופשת החנוכה בבתי הספר היא מ-6 עד 12 בדצמבר.",
-   "hard": "לפי מדריך החג ב-ynet, חנוכה תשפ\"ז מתחיל ביום שישי בערב, ה-4 בדצמבר 2026, שהוא כ\"ה בכסלו, ונמשך עד מוצאי השבת של ה-12 בדצמבר, שהוא ב' בטבת. מדליקים נר אחד ביום הראשון, ובכל יום מוסיפים עוד נר עד שמונה, מימין לשמאל, כשמתחילים בנר החדש. נר נוסף, השמש, משמש להדלקה. הנרות מונחים במקום שרואים אותו מבחוץ, בפתח או בחלון, ומשאירים אותם דולקים לפחות חצי שעה. בשישי מדליקים לפני כניסת השבת, ובמוצאי שבת אחרי ההבדלה. החג נקבע לזכר ניצחון החשמונאים במרד נגד היוונים, טיהור בית המקדש ונס פך השמן, שבו שמן שהספיק ליום אחד דלק שמונה ימים. אין מאכלי מצווה בחנוכה, אבל מקובל לאכול לביבות וסופגניות, ויש שנוהגים לאכול גם מאכלי חלב. הילדים מקבלים דמי חנוכה ומשחקים בסביבון. חופשת בתי הספר היא מיום ראשון 6 בדצמבר עד 12 בדצמבר, והלימודים חוזרים ב-13 בדצמבר. לפי הכתבה, אותיות הסביבון נ-ג-ה-ש פורשו כ\"נס גדול היה שם\", ובארץ ישראל שונתה האות האחרונה ל-פ, \"נס גדול היה פה\". דמי חנוכה הם מנהג ישן, שקשור כנראה לתרומות למוסדות חינוך.",
-   "questions": [
-    "איך חגגתם חנוכה כשהייתם ילדים? ספרו על זיכרון אהוב.",
-    "איזה מאכל חנוכה אתם הכי אוהבים: סופגנייה או לביבה? נמקו.",
-    "מה המשמעות של אור ושל נרות בעיניכם?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם חנוכה מתחיל ביום שישי בערב?",
-     "האם מדליקים בסך הכול שמונה נרות בלילה האחרון?",
-     "האם אוכלים בחנוכה סופגניות?"
-    ],
-    "medium": [
-     "באיזה תאריך מתחיל חנוכה השנה?",
-     "כמה נרות מדליקים בערב הראשון?",
-     "מה משחקים הילדים בחנוכה?"
-    ],
-    "hard": [
-     "עד איזה תאריך נמשך החג?",
-     "מה קרה בנס פך השמן?",
-     "מתי חופשת בתי הספר בחנוכה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet, 17.11.2026: מתי חנוכה 2026 – ומתי החופשה בבתי הספר?",
-     "url": "https://www.ynet.co.il/judaism/article/53i2ozud0"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-22",
-   "ts": 1795301211,
-   "tr": {
-    "en": {
-     "title": "Hanukkah 2026: When do we light candles and what do we do on the holiday",
-     "easy": "Hanukkah begins on Friday, December 4.\nWe light one candle on the first evening.\nEvery evening we add another candle.\nOn the eighth night we light eight candles.\nWe eat sufganiyot and latkes.",
-     "medium": "Hanukkah this year begins on Friday evening, December 4, 2026, which is Kislev 25, and continues until Saturday night, December 12. We light one candle on the first evening, and every evening we add another candle, up to eight candles. The additional candle, the shamash, is used to light the others. The holiday was established in memory of the victory of the Hasmoneans over the Greeks, the dedication of the Holy Temple, and the miracle of the oil flask. It is customary to eat latkes and sufganiyot, which are fried in oil, in memory of the miracle. The children play with a dreidel, and the Hanukkah vacation in schools is from December 6 to December 12.",
-     "hard": "According to the holiday guide on ynet, Hanukkah 5787 begins on Friday evening, December 4, 2026, which is Kislev 25, and continues until Saturday night, December 12, which is Tevet 2. We light one candle on the first day, and every day we add another candle up to eight, from right to left, starting with the new candle. An additional candle, the shamash, is used for lighting. The candles are placed in a place where they can be seen from the outside, at the entrance or in the window, and they are left burning for at least half an hour. On Friday we light before Shabbat enters, and on Saturday night after Havdalah. The holiday was established in memory of the victory of the Hasmoneans in the revolt against the Greeks, the purification of the Holy Temple, and the miracle of the oil flask, in which oil that was enough for one day burned for eight days. There are no mitzvah foods on Hanukkah, but it is customary to eat latkes and sufganiyot, and some have the custom to also eat dairy foods. The children receive Hanukkah gelt and play with a dreidel. The school vacation is from Sunday, December 6 to December 12, and studies resume on December 13. According to the article, the dreidel letters nun-gimel-hei-shin were interpreted as \"A great miracle happened there\", and in the Land of Israel the last letter was changed to pei, \"A great miracle happened here\". Hanukkah gelt is an old custom, probably related to donations to educational institutions.",
-     "qlevels": {
-      "easy": [
-       "Does Hanukkah begin on a Friday evening?",
-       "Do we light a total of eight candles on the last night?",
-       "Do we eat sufganiyot on Hanukkah?"
-      ],
-      "medium": [
-       "On what date does Hanukkah begin this year?",
-       "How many candles do we light on the first evening?",
-       "What do the children play on Hanukkah?"
-      ],
-      "hard": [
-       "Until what date does the holiday continue?",
-       "What happened in the miracle of the oil flask?",
-       "When is the school vacation on Hanukkah?"
-      ]
-     },
-     "questions": [
-      "How did you celebrate Hanukkah when you were children? Tell about a cherished memory.",
-      "Which Hanukkah food do you like the most: sufganiyah or levivah? Explain.",
-      "What is the meaning of light and candles in your eyes?"
-     ]
-    },
-    "ru": {
-     "title": "Ханука 2026: когда зажигают свечи и что делают в праздник",
-     "easy": "Ханука начинается в пятницу, 4 декабря.\nВ первый вечер зажигают одну свечу.\nКаждый вечер добавляют еще одну свечу.\nВ восьмую ночь зажигают восемь свечей.\nЕдят пончики и оладьи.",
-     "medium": "Ханука в этом году начинается в пятницу вечером, 4 декабря 2026 года, что соответствует 25 кислева, и продолжается до исхода субботы, 12 декабря. Зажигают одну свечу в первый вечер, и каждый вечер добавляют еще одну свечу, до восьми свечей. Дополнительная свеча, шамаш, служит для зажигания остальных. Праздник был установлен в память о победе Хасмонаев над греками, освящении Храма и чуде кувшина с маслом. Принято есть оладьи и пончики, которые жарят в масле, в память о чуде. Дети играют в волчок, а ханукальные каникулы в школах длятся с 6 по 12 декабря.",
-     "hard": "Согласно путеводителю по праздникам на ynet, Ханука 5787 года начинается в пятницу вечером, 4 декабря 2026 года, что соответствует 25 кислева, и продолжается до исхода субботы 12 декабря, что соответствует 2 тевета. Зажигают одну свечу в первый день, и каждый день добавляют еще одну свечу до восьми, справа налево, начиная с новой свечи. Еще одна свеча, шамаш, используется для зажигания. Свечи ставят на видном снаружи месте, у входа или на окне, и оставляют их гореть по меньшей мере полчаса. В пятницу зажигают до наступления субботы, а в исход субботы после авдалы. Праздник установлен в память о победе Хасмонаев в восстании против греков, очищении Храма и чуде кувшина с маслом, в котором масло, рассчитанное на один день, горело восемь дней. В Хануку нет обязательных праздничных блюд, но принято есть оладьи и пончики, а некоторые также имеют обычай есть молочные блюда. Дети получают ханукальные деньги и играют в волчок. Школьные каникулы длятся с воскресенья 6 декабря по 12 декабря, а учеба возобновляется 13 декабря. Согласно статье, буквы волчка н-г-ה-ש расшифровывались как «великое чудо было там», а в Эрец-Исраэль последняя буква была заменена на פ, «великое чудо было здесь». Ханукальные деньги — это старинный обычай, который, по-видимому, связан с пожертвованиями учебным заведениям.",
-     "qlevels": {
-      "easy": [
-       "Начинается ли Ханука в пятницу вечером?",
-       "Зажигают ли в общей сложности восемь свечей в последнюю ночь?",
-       "Едят ли на Хануку пончики?"
-      ],
-      "medium": [
-       "В какую дату начинается Ханука в этом году?",
-       "Сколько свечей зажигают в первый вечер?",
-       "Во что играют дети на Хануку?"
-      ],
-      "hard": [
-       "До какой даты продолжается праздник?",
-       "Что произошло в чудо с кувшином масла?",
-       "Когда школьные каникулы на Хануку?"
-      ]
-     },
-     "questions": [
-      "Как вы праздновали Хануку, когда были детьми? Расскажите о любимом воспоминании.",
-      "Какое ханукальное блюдо вы любите больше всего: пончик или латке? Обоснуйте.",
-      "Каково значение света и свечей по вашему мнению?"
-     ]
-    },
-    "es": {
-     "title": "Janucá 2026: cuándo se encienden las velas y qué se hace en la fiesta",
-     "easy": "Janucá comienza el viernes 4 de diciembre.\nSe enciende una vela en la primera noche.\nCada noche se añade otra vela.\nEn la noche octava se encienden ocho velas.\nSe comen sufganiot y latkes.",
-     "medium": "Janucá este año comienza el viernes por la noche, el 4 de diciembre de 2026, que es el 25 de Kislev, y dura hasta el término del shabat, el 12 de diciembre. Se enciende una vela en la primera noche, y cada noche se añade otra vela, hasta ocho velas. La vela adicional, el shamash, sirve para encender las demás. La festividad se fijó en memoria de la victoria de los asmoneos sobre los griegos, la inauguración del Templo y el milagro de la jarra de aceite. Es costumbre comer latkes y sufganiot, que se fríen en aceite, en memoria del milagro. Los niños juegan con la sevivón, y las vacaciones de Janucá en las escuelas son del 6 al 12 de diciembre.",
-     "hard": "Según la guía de la festividad en ynet, Janucá 5787 comienza el viernes por la noche, el 4 de diciembre de 2026, que es el 25 de Kislev, y dura hasta el término del shabat del 12 de diciembre, que es el 2 de Tevet. Se enciende una vela en el primer día, y cada día se añade otra vela hasta ocho, de derecha a izquierda, empezando por la vela nueva. Una vela adicional, el shamash, sirve para el encendido. Las velas se colocan en un lugar donde se vean desde afuera, en la entrada o en la ventana, y se dejan encendidas al menos media hora. En viernes se enciende antes de la entrada del shabat, y al término del shabat después de la havdalá. La festividad se fijó en memoria de la victoria de los asmoneos en la revuelta contra los griegos, la purificación del Templo y el milagro de la jarra de aceite, en el cual el aceite que alcanzaba para un día ardió ocho días. No hay alimentos de mitzvá en Janucá, pero es costumbre comer latkes y sufganiot, y hay quienes también acostumbran comer alimentos lácteos. Los niños reciben dinero de Janucá y juegan con la sevivón. Las vacaciones de las escuelas son desde el domingo 6 de diciembre hasta el 12 de diciembre, y las clases se reanudan el 13 de diciembre. Según el artículo, las letras de la sevivón nun-guimel-hei-shin se interpretaron como «un gran milagro ocurrió allí», y en la Tierra de Israel la última letra se cambió por pe, «un gran milagro ocurrió aquí». El dinero de Janucá es una costumbre antigua, relacionada probablemente con donaciones a instituciones educativas.",
-     "qlevels": {
-      "easy": [
-       "¿Comienza Janucá el viernes por la noche?",
-       "¿Se encienden en total ocho velas en la última noche?",
-       "¿Se comen sufganiot en Janucá?"
-      ],
-      "medium": [
-       "¿En qué fecha comienza Janucá este año?",
-       "¿Cuántas velas se encienden en la primera noche?",
-       "¿A qué juegan los niños en Janucá?"
-      ],
-      "hard": [
-       "¿Hasta qué fecha dura la festividad?",
-       "¿Qué pasó en el milagro de la jarra de aceite?",
-       "¿Cuándo son las vacaciones de las escuelas en Janucá?"
-      ]
-     },
-     "questions": [
-      "¿Cómo celebraban Hanukkah cuando eran niños? Cuenten sobre un recuerdo querido.",
-      "¿Qué comida de Hanukkah les gusta más: la sufganiyah o la levivah? Expliquen su respuesta.",
-      "¿Cuál es el significado de la luz y de las velas según ustedes?"
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-22-transport-1",
-   "topic": "transport",
-   "title": "ארקיע תחדש טיסות למרקש שבמרוקו בינואר",
-   "easy": "חברת ארקיע תחזור לטוס למרקש.\nמרקש היא עיר במרוקו.\nהטיסות יתחילו ב-4 בינואר 2027.\nיהיו שתי טיסות בשבוע.\nהטיסות בימי שני וימי רביעי.",
-   "medium": "חברת התעופה הישראלית ארקיע הודיעה שתחדש את הטיסות לעיר מרקש שבמרוקו. הטיסות יחלו ב-4 בינואר 2027, בכפוף לקבלת כל האישורים הנדרשים. הן יופעלו פעמיים בשבוע, בימי שני וימי רביעי. הטיסות כבר פתוחות להזמנה באתר החברה ואצל סוכני הנסיעות. מחיר כרטיס טיסה לכיוון אחד יתחיל ב-299 דולר. ארקיע היא חברת תעופה ישראלית. מרקש היא עיר גדולה במרוקו, ידועה בשווקים ובצבעים שלה. כדאי להזמין מוקדם, ולבדוק מה כלול במחיר, כי בכתבה לא פורט מה כלול בו. הנוסעים יכולים להזמין מקום כבר עכשיו.",
-   "hard": "חברת התעופה הישראלית ארקיע הודיעה על חידוש הטיסות לעיר מרקש שבמרוקו. לפי הודעת החברה, שפורסמה ב-ynet ב-20 בנובמבר, הטיסות יחלו ב-4 בינואר 2027. החידוש יתבצע לאחר שהחברה תקבל את כל האישורים הנדרשים לחידוש פעילות הקו האווירי. הטיסות יופעלו פעמיים בשבוע, בימי שני וימי רביעי. הן כבר פתוחות למכירה באתר החברה ואצל הסוכנים המורשים. מחיר כרטיס טיסה לכיוון אחד יתחיל ב-299 דולר. מרקש היא אחת הערים הגדולות במרוקו, ידועה בשווקים ובאוכל שלה. בכתבה לא פורטו יעדים נוספים, ולא צוין באיזה סוג מטוס יטוסו. אלה כל הפרטים שפורסמו בהודעה. לא פורטו מחיר לכיוון חזרה, שעות הטיסה או סוג המטוס. מי שמתכנן חופשה בחורף יכול להשוות מחיר לפני שמחליט, ולבדוק גם דרישות כניסה, כמו תוקף הדרכון, לפני הטיסה. אלה עצות כלליות ולא חלק מהכתבה. ארקיע הודיעה על כך בעצמה. הטיסות יופעלו בשני ימים קבועים בכל שבוע, והמחיר שפורסם הוא מחיר התחלתי, ולכן ייתכן שבתאריכים אחרים הכרטיס יעלה יותר. כדאי להשוות לפני קנייה. זה יעד חדש-ישן לישראלים.",
-   "questions": [
-    "האם ביקרתם פעם במרוקו או הכרתם מישהו שמגיע משם? ספרו.",
-    "מה לדעתכם חשוב לבדוק לפני שקונים כרטיס טיסה? נמקו.",
-    "מה אתם הכי אוהבים לראות או לאכול כשמטיילים בחו\"ל?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם ארקיע תחדש טיסות למרקש?",
-     "האם מרקש נמצאת במרוקו או בתורכיה?",
-     "האם יהיו שתי טיסות בשבוע?"
-    ],
-    "medium": [
-     "באיזה תאריך יתחילו הטיסות?",
-     "באילו ימים בשבוע יטוסו?",
-     "כמה עולה כרטיס לכיוון אחד, לפי הכתבה?"
-    ],
-    "hard": [
-     "באיזה תנאי יתחיל החידוש?",
-     "איפה אפשר להזמין את הטיסות?",
-     "איזו חברה הודיעה על החידוש?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet, איריס ליפשיץ-קליגר, 20.11.2026: ארקיע תחדש טיסות למרקש בחודש ינואר",
-     "url": "https://www.ynet.co.il/news/article/r17djo60fx"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-22",
-   "ts": 1795301211,
-   "tr": {
-    "en": {
-     "title": "Arkia will renew flights to Marrakech in Morocco in January",
-     "easy": "Arkia airline will return to fly to Marrakech.\nMarrakech is a city in Morocco.\nThe flights will begin on January 4, 2027.\nThere will be two flights a week.\nThe flights are on Mondays and Wednesdays.",
-     "medium": "The Israeli airline Arkia announced that it will renew flights to the city of Marrakech in Morocco. The flights will begin on January 4, 2027, subject to receiving all the required approvals. They will be operated twice a week, on Mondays and Wednesdays. The flights are already open for booking on the company's website and at travel agents. A one-way flight ticket price will start at 299 dollars. Arkia is an Israeli airline. Marrakech is a large city in Morocco, known for its markets and its colors. It is worthwhile to book early, and check what is included in the price, because the article did not detail what is included in it. Passengers can book a place right now.",
-     "hard": "The Israeli airline Israir announced the resumption of flights to the city of Marrakech in Morocco. According to the company's announcement, published on ynet on November 20, the flights will begin on January 4, 2027. The resumption will take place after the company receives all the approvals required to renew the operation of the air route. The flights will operate twice a week, on Mondays and Wednesdays. They are already open for sale on the company's website and at authorized agents. The price of a one-way flight ticket will start at 299 dollars. Marrakech is one of the largest cities in Morocco, known for its markets and food. The article did not detail additional destinations, nor did it state what type of aircraft will be flown. These are all the details published in the announcement. The return ticket price, flight hours, or aircraft type were not detailed. Anyone planning a winter vacation can compare prices before deciding, and also check entry requirements, such as passport validity, before the flight. These are general tips and not part of the article. Israir announced this itself. The flights will operate on two fixed days every week, and the published price is a starting price, so it is possible that on other dates the ticket will cost more. It is worth comparing before buying.",
-     "qlevels": {
-      "easy": [
-       "Will Israir resume flights to Marrakech?",
-       "Is Marrakech located in Morocco or in Turkey?",
-       "Will there be two flights a week?"
-      ],
-      "medium": [
-       "On what date will the flights begin?",
-       "On which days of the week will they fly?",
-       "How much does a one-way ticket cost, according to the article?"
-      ],
-      "hard": [
-       "Under what condition will the resumption begin?",
-       "Where is it possible to book the flights?",
-       "Which company announced the resumption?"
-      ]
-     },
-     "questions": [
-      "Have you ever visited Morocco or known someone who comes from there? Tell.",
-      "What do you think is important to check before buying a flight ticket? Explain.",
-      "What do you like most to see or eat when traveling abroad?"
-     ]
-    },
-    "ru": {
-     "title": "Аркиа возобновит полеты в Марракеш в Марокко в январе",
-     "easy": "Компания Аркиа вернется к полетам в Марракеш.\nМарракеш — это город в Марокко.\nПолеты начнутся 4 января 2027 года.\nБудет два рейса в неделю.\nПолеты по понедельникам и средам.",
-     "medium": "Израильская авиакомпания Аркиа объявила, что возобновит полеты в город Марракеш в Марокко. Полеты начнутся 4 января 2027 года при условии получения всех необходимых разрешений. Они будут выполняться два раза в неделю, по понедельникам и средам. Билеты на рейсы уже открыты для заказа на сайте компании и у туристических агентов. Цена билета в один конец начнется от 299 долларов. Аркиа — израильская авиакомпания. Марракеш — большой город в Марокко, известный своими рынками и красками. Стоит заказывать заранее и проверить, что входит в стоимость, так как в статье не уточняется, что именно в нее входит. Пассажиры могут забронировать места уже сейчас.",
-     "hard": "Израильская авиакомпания Аркиа объявила о возобновлении полетов в город Марракеш в Марокко. Согласно сообщению компании, опубликованному на ynet 20 ноября, полеты начнутся 4 января 2027. Возобновление произойдет после того, как компания получит все необходимые разрешения на возобновление работы воздушной линии. Полеты будут выполняться два раза в неделю, по понедельникам и средам. Они уже открыты для продажи на сайте компании и у авторизованных агентов. Цена авиабилета в одну сторону начнется с 299 долларов. Марракеш является одним из крупнейших городов в Марокко, известен своими рынками и едой. В статье не были детализированы дополнительные направления и не было указано, на каком типе самолета будут летать. Это все подробности, опубликованные в сообщении. Не были детализированы цена в обратную сторону, часы полета или тип самолета. Тот, кто планирует отпуск зимой, может сравнить цену перед тем, как принять решение, а также проверить требования для въезда, такие как срок действия паспорта, перед полетом. Это общие советы и не часть статьи. Аркиа объявила об этом сама. Полеты будут выполняться в два фиксированных дня каждую неделю, и опубликованная цена является начальной ценой, поэтому возможно, что в другие даты билет будет стоить дороже. Стоит сравнить перед покупкой.",
-     "qlevels": {
-      "easy": [
-       "Возобновит ли Аркиа полеты в Марракеш?",
-       "Марракеш находится в Марокко или в Турции?",
-       "Будет ли два полета в неделю?"
-      ],
-      "medium": [
-       "В какую дату начнутся полеты?",
-       "В какие дни недели будут летать?",
-       "Сколько стоит билет в одну сторону, согласно статье?"
-      ],
-      "hard": [
-       "При каком условии начнется возобновление?",
-       "Где можно заказать полеты?",
-       "Какая компания объявила о возобновлении?"
-      ]
-     },
-     "questions": [
-      "Бывали ли вы когда-нибудь в Марокко или знали кого-то, кто оттуда родом? Расскажите.",
-      "Что, по вашему мнению, важно проверить перед покупкой авиабилета? Обоснуйте.",
-      "Что вы больше всего любите видеть или есть, когда путешествуете за границей?"
-     ]
-    },
-    "es": {
-     "title": "Arkia reanudará los vuelos a Marrakech en Marruecos en enero",
-     "easy": "La compañía Arkia volverá a volar a Marrakech.\nMarrakech es una ciudad en Marruecos.\nLos vuelos comenzarán el 4 de enero de 2027.\nHabrá dos vuelos por semana.\nLos vuelos serán los lunes y los miércoles.",
-     "medium": "La aerolínea israelí Arkia anunció que reanudará los vuelos a la ciudad de Marrakech en Marruecos. Los vuelos comenzarán el 4 de enero de 2027, sujeto a la obtención de todas las aprobaciones requeridas. Se operarán dos veces por semana, los lunes y los miércoles. Los vuelos ya están abiertos para reserva en el sitio web de la compañía y en las agencias de viajes. El precio de un billete de avión de ida comenzará en 299 dólares. Arkia es una aerolínea israelí. Marrakech es una ciudad grande en Marruecos, conocida por sus mercados y sus colores. Conviene reservar temprano, y comprobar qué está incluido en el precio, porque en el artículo no se detalló qué está incluido en él. Los pasajeros pueden reservar lugar desde ahora.",
-     "hard": "La compañía aérea israelí Arkia anunció la renovación de los vuelos a la ciudad de Marrakech en Marruecos. Según el anuncio de la compañía, publicado en ynet el 20 de noviembre, los vuelos comenzarán el 4 de enero de 2027. La renovación se llevará a cabo después de que la compañía reciba todas las aprobaciones necesarias para renovar la actividad de la línea aérea. Los vuelos operarán dos veces por semana, los lunes y los miércoles. Ya están abiertos para la venta en el sitio web de la compañía y en los agentes autorizados. El precio de un billete de avión de ida comenzará en 299 dólares. Marrakech es una de las ciudades más grandes de Marruecos, conocida por sus mercados y su comida. En el artículo no se detallaron destinos adicionales, ni se indicó en qué tipo de avión se volará. Estos son todos los detalles publicados en el anuncio. No se detallaron el precio para el trayecto de vuelta, las horas de vuelo o el tipo de avión. Quien planee unas vacaciones en invierno puede comparar el precio antes de decidir, y comprobar también los requisitos de entrada, como la validez del pasaporte, antes del vuelo. Estos son consejos generales y no parte del artículo. Arkia lo anunció por sí misma. Los vuelos se operarán en dos días fijos cada semana, y el precio publicado es un precio inicial, por lo que es posible que en otras fechas el billete cueste más. Conviene comparar antes de comprar.",
-     "qlevels": {
-      "easy": [
-       "¿Arkia renovará los vuelos a Marrakech?",
-       "¿Marrakech está en Marruecos o en Turquía?",
-       "¿Habrá dos vuelos por semana?"
-      ],
-      "medium": [
-       "¿En qué fecha comenzarán los vuelos?",
-       "¿Qué días de la semana se volará?",
-       "¿Cuánto cuesta un billete de ida, según el artículo?"
-      ],
-      "hard": [
-       "¿Bajo qué condición comenzará la renovación?",
-       "¿Dónde se pueden reservar los vuelos?",
-       "¿Qué compañía anunció la renovación?"
-      ]
-     },
-     "questions": [
-      "¿Alguna vez visitaron Marruecos o conocieron a alguien que viene de allí? Cuenten.",
-      "¿Qué creen que es importante revisar antes de comprar un billete de avión? Expliquen su respuesta.",
-      "¿Qué es lo que más les gusta ver o comer cuando viajan al extranjero?"
-     ]
     }
    },
    "audio": [
