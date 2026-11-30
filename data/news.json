@@ -42,7 +42,115 @@
    ],
    "verified": true,
    "date": "2026-12-01",
-   "ts": 1796078418
+   "ts": 1796078418,
+   "tr": {
+    "en": {
+     "title": "Gadi Eisenkot and Benjamin Netanyahu met, and no agreement was reached on a unity government",
+     "easy": "Prime Minister Benjamin Netanyahu met with Gadi Eisenkot.\nGadi Eisenkot is the chairman of the Yashar party.\nThe meeting lasted about two hours.\nThey talked about establishing a joint government.\nMeanwhile, no agreement has been reached.",
+     "medium": "On November 29, Prime Minister Benjamin Netanyahu met with the chairman of the Yashar party, Gadi Eisenkot, in Tel Aviv. The meeting lasted about two hours, and Ron Dermer also participated in it. The topic was the establishment of a unity government. Netanyahu proposed that he and Eisenkot serve in a rotation. According to the article, he asked that the rotation come into effect only after a \"sensitive security event\", and the Yashar party rejected the condition. Eisenkot said that he is committed to the \"change bloc\" and invited Likud to join a government led by him. In a joint statement by Yashar and Likud it was reported that the conversation was substantive and that an attempt was made to bridge large gaps. Netanyahu's circle said that Eisenkot does not want a national unity government.",
+     "hard": "On November 29, 2026, Prime Minister Benjamin Netanyahu met with the chairman of the Yashar party, Gadi Eisenkot, at the Kirya in Tel Aviv, in the presence of former minister Ron Dermer. The meeting lasted about two hours and focused on the establishment of a unity government. Netanyahu proposed a rotation between them, but according to the article asked that it come into effect only after a \"sensitive security event\", and Yashar rejected the condition outright. Eisenkot told Netanyahu that he is committed to the \"change bloc\" and that Likud is invited to join a government led by him, in accordance with the baseline guidelines. In a joint statement by Yashar and Likud it was reported that the conversation took place in a substantive atmosphere and both sides tried to bridge large gaps. Netanyahu's circle stated that Eisenkot does not want a national unity government and that Likud adheres to the demand for its establishment without delay. According to the article, the negotiations have ended for now and there is no expectation of another meeting. Concurrently, Eisenkot is also conducting contacts with the chairman of Yachad, Naftali Bennett, who demands to see a draft enlistment outline before signing an agreement. The chairman of the Yashar faction, Roy Folkman, asked the faction heads to ensure by next Monday that there are no pairs in votes and no trips abroad. According to the article, Eisenkot aims to announce in the coming days to the president that he has succeeded in forming a government. Netanyahu said the evening before that he is willing to a unity government in which he will serve as alternate prime minister and second in rotation.",
+     "questions": [
+      "Do you remember a period when a unity government was established in the country? What do you remember from it?",
+      "In your opinion, what is important for different parties to succeed in working together? Explain.",
+      "How do you keep updated on the news, and what is important for you to know before elections?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did Netanyahu meet with Eisenkot?",
+       "Did the meeting last about two hours?",
+       "Is Eisenkot the chairman of the Yashar party?"
+      ],
+      "medium": [
+       "Who met with Prime Minister Netanyahu?",
+       "In which city did the meeting take place?",
+       "What was said in the joint statement of Yashar and Likud?"
+      ],
+      "hard": [
+       "What condition did Netanyahu ask regarding the rotation, and what was Yashar's response?",
+       "Who else attended the meeting, according to the article?",
+       "What does Naftali Bennett demand before signing an agreement?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Гади Айзенкот и Нетаньяху встретились, соглашение о правительстве национального единства не достигнуто",
+     "easy": "Премьер-министр Биньямин Нетаньяху встретился с Гади Айзенкотом.\nАйзенкот является председателем партии «Яшар».\nВстреча продолжалась около двух часов.\nОни говорили о создании совместного правительства.\nПока соглашение не достигнуто.",
+     "medium": "29 ноября премьер-министр Биньямин Нетаньяху встретился с председателем партии «Яшар» Гади Айзенкотом в Тель-Авиве. Встреча продолжалась около двух часов, в ней также участвовал Рон Дермер. Тема заключалась в создании правительства национального единства. Нетаньяху предложил, чтобы он и Айзенкот заседали в ротации. Согласно статье, он попросил, чтобы ротация вступила в силу только после «чувствительного события в сфере безопасности», и в партии «Яшар» отвергли это условие. Айзенкот сказал, что он предан «блоку перемен» и пригласил «Ликуд» присоединиться к правительству под его руководством. В совместном заявлении «Яшара» и «Ликуда» сообщалось, что беседа носила деловой характер и была предпринята попытка преодолеть большие разрывы. Окружение Нетаньяху заявило, что Айзенкот не хочет правительства национального единства.",
+     "hard": "29 ноября 2026 года премьер-министр Биньямин Нетаньяху встретился с председателем партии «Яшар» Гади Айзенкотом в Кирие в Тель-Авиве, в присутствии бывшего министра Рона Дермера. Встреча продолжалась около двух часов и была сосредоточена на создании правительства национального единства. Нетаньяху предложил ротацию между ними, но, согласно статье, попросил, чтобы она вступила в силу только после «чувствительного события в сфере безопасности», и в «Яшаре» отвергли это условие с порога. Айзенкот сказал Нетаньяху, что он предан «блоку перемен» и что «Ликуд» приглашен присоединиться к правительству под его руководством, в соответствии с основными принципами. В совместном заявлении «Яшара» и «Ликуда» сообщалось, что беседа прошла в деловой атмосфере и обе стороны попытались преодолеть большие разрывы. Окружение Нетаньяху передало, что Айзенкот не хочет правительства национального единства и что «Ликуд» привержен требованию о его создании без промедления. Согласно статье, переговоры пока завершились и нет прогнозов относительно дополнительной встречи. Параллельно Айзенкот ведет контакты также с председателем партии «Яхад» Нафтали Бентом, который требует увидеть схему призыва до подписания соглашения. Председатель фракции «Яшар» Рои Фолькман попросил глав фракций убедиться до следующего понедельника в том, что нет взаимных замен на голосованиях и нет поездок за границу. Согласно статье, Айзенкот намерен в ближайшие дни заявить президенту, что ему удалось сформировать правительство. Нетаньяху сказал накануне вечером, что он готов к правительству национального единства, в котором он будет занимать должность альтернативного премьер-министра и второго в ротации.",
+     "questions": [
+      "Вы помните период, когда в стране было создано правительство национального единства? Что вам из него запомнилось?",
+      "По вашему мнению, что важно для того, чтобы разные партии преуспели в совместной работе? Обоснуйте.",
+      "Как вы узнаете новости и что вам важно знать перед выборами?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Встретился ли Нетаньяху с Айзенкотом?",
+       "Продолжалась ли встреча около двух часов?",
+       "Является ли Айзенкот председателем партии «Яшар»?"
+      ],
+      "medium": [
+       "Кто встретился с премьер-министром Нетаниягу?",
+       "В каком городе проходила встреча?",
+       "Что говорилось в совместном заявлении партий «Яшар» и «Ликуд»?"
+      ],
+      "hard": [
+       "Какое условие выдвинул Нетаниягу относительно ротации и какова была реакция партии «Яшар»?",
+       "Кто еще присутствовал на встрече, судя по статье?",
+       "Чего требует Нафтали Беннет перед подписанием соглашения?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Gadi Eisenkot y Benjamín Netanyahu se reunieron, y no se logró un acuerdo sobre un gobierno de unidad",
+     "easy": "El primer ministro Benjamín Netanyahu se reunió con Gadi Eisenkot.\nEisenkot es el presidente de el partido Yashar.\nLa reunión duró cerca de dos horas.\nHablaron sobre la creación de un gobierno conjunto.\nPor ahora no se ha logrado un acuerdo.",
+     "medium": "El 29 de noviembre, el primer ministro Benjamín Netanyahu se reunió con el presidente de el partido Yashar, Gadi Eisenkot, en Tel Aviv. La reunión duró cerca de dos horas, y Ron Dermer también participó en ella. El tema fue la creación de un gobierno de unidad. Netanyahu propuso que él y Eisenkot sirvieran en rotación. Según la nota, pidió que la rotación entrara en vigor solo después de \"un evento de seguridad delicado\", y en el partido Yashar rechazaron la condición. Eisenkot dijo que está comprometido con \"el bloque del cambio\" e invitó a Likud a unirse a un gobierno bajo su liderazgo. En un comunicado conjunto de Yashar y Likud se informó que la conversación fue sustancial y que se hizo un intento por acortar grandes brechas. El entorno de Netanyahu dijo que Eisenkot no quiere un gobierno de unidad nacional.",
+     "hard": "El 29 de noviembre de 2026, el primer ministro Benjamín Netanyahu se reunió con el presidente de el partido Yashar, Gadi Eisenkot, en la Base Militar en Tel Aviv, en presencia del exministro Ron Dermer. La reunión duró cerca de dos horas y se centró en la creación de un gobierno de unidad. Netanyahu propuso una rotación entre ambos, pero según la nota pidió que entrara en vigor solo después de \"un evento de seguridad delicado\", y en Yashar rechazaron la condición de plano. Eisenkot le dijo a Netanyahu que está comprometido con \"el bloque del cambio\" y que Likud está invitado a unirse a un gobierno bajo su liderazgo, conforme a las líneas básicas. En un comunicado conjunto de Yashar y Likud se informó que la conversación se llevó a cabo en un ambiente sustancial y que ambas partes intentaron acortar grandes brechas. El entorno de Netanyahu comunicó que Eisenkot no quiere un gobierno de unidad nacional y que Likud se aferra a la exigencia de su creación sin demora. Según la nota, las negociaciones terminaron por ahora y no hay previsión de otra reunión. Paralelamente, Eisenkot gestiona contactos también con el presidente de Yahad, Naftali Bennett, quien exige ver un esquema de reclutamiento antes de firmar un acuerdo. El presidente de la facción Yashar, Boaz Polakman, pidió a los jefes de las facciones asegurarse para el próximo lunes de que no haya compensaciones en las votaciones y que no haya viajes al extranjero. Según la nota, Eisenkot apunta a anunciar en los próximos días al presidente que ha logrado formar un gobierno. Netanyahu dijo la tarde anterior que está dispuesto a un gobierno de unidad en el que sirva como primer ministro alterno y segundo en la rotación.",
+     "questions": [
+      "¿Recuerdan una época en la que se formó un gobierno de unidad en el país? ¿Qué recuerdan de ella?",
+      "En opinión de ustedes, ¿qué es importante para que diferentes partidos logren trabajar juntos? Justifiquen.",
+      "¿Cómo se mantien informados de las noticias, y qué es importante para ustedes saber antes de unas elecciones?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se reunió Netanyahu con Eisenkot?",
+       "¿La reunión duró cerca de dos horas?",
+       "¿Es Eisenkot el presidente de el partido Yashar?"
+      ],
+      "medium": [
+       "¿Quién se reunió con el primer ministro Netanyahu?",
+       "¿En qué ciudad se llevó a cabo la reunión?",
+       "¿Qué se dijo en el comunicado conjunto de Yashar y Likud?"
+      ],
+      "hard": [
+       "¿Qué condición pidió Netanyahu sobre la rotación, y cuál fue la respuesta de Yashar?",
+       "¿Quién más estuvo presente en la reunión, según la nota?",
+       "¿Qué exige Naftali Bennett antes de firmar un acuerdo?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-01-world-1",
@@ -81,7 +189,115 @@
    ],
    "verified": true,
    "date": "2026-12-01",
-   "ts": 1796078418
+   "ts": 1796078418,
+   "tr": {
+    "en": {
+     "title": "Antarctica is losing sea ice, and scientists are worried",
+     "easy": "In Antarctica there is ice that floats on the sea.\nThis year it was smaller than usual.\nIn October it dropped very quickly.\nThe ice helps penguins and seals.\nScientists are checking why this is happening.",
+     "medium": "Scientists in Australia report a big change in Antarctica. On September 11, 2026, the sea ice area reached the winter peak: 17.72 million square kilometers. This is the third lowest peak since measurements began from the satellite, in 1979. In October, the ice area dropped by about 1.3 million square kilometers within four weeks. The ice is important for animals like penguins and seals, and it helps regulate the temperature in the world. According to the article, the ice season shortened by three to four months in many areas. The researchers say that there is still a lot they do not understand, and plan another expedition in 2028.",
+     "hard": "According to an article on ynet from November 30, 2026, scientists from the Australian Antarctic Division are identifying a dramatic change in sea ice around Antarctica. On September 11, the ice area reached its winter peak of 17.72 million square kilometers, the third lowest since satellite measurements began in 1979. In October, the area decreased by about 1.3 million square kilometers within four weeks, and by the middle of the month it was about 12% lower than the average for the period, a low figure unlike anything previously measured. The four lowest winter records were registered in the last four years. The ice season has shortened by three to four months in many areas. Sea ice serves as a home and food for krill, penguins, seals, and whales, and according to a study, in 2023 breeding failed in about 20% of Emperor penguin colonies. The researchers suggest the reason is ocean heat and wind changes, and admit that many details are still not understood. A research expedition is planned in 2028. The article notes that at the winter peak, sea ice covers about 3.6% of the Earth's surface. When the ice shrinks, the risk of icebergs breaking off and damage to ice shelves increases. The decline has continued since 2015, and in 2023 there was a sharp turn with unprecedented low levels.",
+     "questions": [
+      "Have you ever visited a very cold place or seen snow? What was it like?",
+      "What do you think should be done to protect nature and animals?",
+      "Which animal do you like, and why?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is there ice floating on the sea in Antarctica?",
+       "Is ice important for penguins?",
+       "Was there less ice than usual this year?"
+      ],
+      "medium": [
+       "On what date did the ice reach its winter peak?",
+       "From which year is ice measured by satellite?",
+       "Which animal was harmed by the decline in ice?"
+      ],
+      "hard": [
+       "How many million square kilometers was the ice area at the winter peak?",
+       "By how much did the area decrease in October, and in how much time?",
+       "What percentage of Emperor penguin colonies was harmed in 2023?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Антарктида теряет морской лед, и ученые обеспокоены",
+     "easy": "В Антарктиде есть лед, который плавает на море.\nВ этом году он был меньше обычного.\nВ октябре он очень быстро уменьшился.\nЛед помогает пингвинам и тюленям.\nУченые проверяют, почему это происходит.",
+     "medium": "Ученые в Австралии сообщают о больших изменениях в Антарктиде. 11 сентября 2026 года площадь морского льда достигла зимнего пика: 17.72 миллиона квадратных километров. Это третий самый низкий показатель с начала спутниковых измерений в 1979 году. В октябре площадь льда сократилась примерно на 1.3 миллиона квадратных километров в течение четырех недель. Лед важен для таких животных, как пингвины и тюлени, и он помогает регулировать температуру на Земле. Согласно статье, сезон льда сократился на три-четыре месяца во многих районах. Исследователи говорят, что многое им еще не понятно, и планируют дополнительную экспедицию в 2028 году.",
+     "hard": "Согласно статье в ynet от 30 ноября 2026 года, ученые Австралийского антарктического дивизиона фиксируют драматическое изменение морского льда вокруг Антарктиды. 11 сентября площадь льда достигла зимнего максимума в 17.72 миллиона квадратных километров, став третьим самым низким показателем с начала спутниковых измерений в 1979 году. В октябре площадь сократилась примерно на 1.3 миллиона квадратных километров в течение четырех недель, а в середине месяца оказалась примерно на 12% ниже среднего показателя за этот период — столь низкий показатель еще никогда не регистрировался. Все четыре зимних минимума были зафиксированы за последние четыре года. Ледяной сезон сократился на три-четыре месяца во многих районах. Морской лед служит домом и пищей для криля, пингвинов, тюленей и китов, и, согласно исследованию, в 2023 году размножение потерпело неудачу примерно в 20% колоний императорских пингвинов. Исследователи предполагают, что причина заключается в потеплении океана и изменении ветров, и признают, что многое до сих пор не понятно. Научная экспедиция запланирована на 2028 год. В статье отмечается, что на пике зимы морской лед покрывает около 3.6% поверхности Земли. Когда лед сокращается, возрастает риск откалывания айсбергов и повреждения шельфовых ледников. Снижение продолжается с 2015 года, а в 2023 году произошел резкий поворот с беспрецедентно низкими уровнями.",
+     "questions": [
+      "Бывали ли вы когда-нибудь в очень холодном месте или видели снег? Как это было?",
+      "Что, по вашему мнению, нужно делать, чтобы беречь природу и животных?",
+      "Какое животное вы любите и почему?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Есть ли в Антарктиде лед, который плавает на море?",
+       "Важен ли лед для пингвинов?",
+       "Было ли в этом году меньше льда, чем обычно?"
+      ],
+      "medium": [
+       "В какую дату лед достиг зимнего максимума?",
+       "С какого года лед измеряют со спутника?",
+       "Какое животное пострадало от сокращения льда?"
+      ],
+      "hard": [
+       "Сколько миллионов квадратных километров составила площадь льда на пике зимы?",
+       "На сколько уменьшилась площадь в октябре и за какое время?",
+       "Какой процент колоний императорских пингвинов пострадал в 2023 году?"
+      ]
+     }
+    },
+    "es": {
+     "title": "La Antártida está perdiendo hielo marino, y los científicos están preocupados",
+     "easy": "En la Antártida hay hielo que flota sobre el mar.\nEste año fue más pequeño de lo habitual.\nEn octubre bajó muy rápido.\nEl hielo ayuda a los pingüinos y a las focas.\nCientíficos investigan por qué pasa esto.",
+     "medium": "Científicos en Australia informan sobre un gran cambio en la Antártida. El 11 de septiembre de 2026, la superficie de hielo marino alcanzó el máximo del invierno: 17.72 millones de kilómetros cuadrados. Este es el tercer récord más bajo desde que se comenzó a medir por satélite, en 1979. En octubre, la superficie de hielo disminuyó en unos 1.3 millones de kilómetros cuadrados en el transcurso de cuatro semanas. El hielo es importante para animales como pingüinos y focas, y ayuda a regular la temperatura en el mundo. Según la nota, la temporada de hielo se acortó de tres a cuatro meses en muchas zonas. Los investigadores dicen que todavía hay mucho que no entienden, y planean otra expedición en 2028.",
+     "hard": "Según un artículo en ynet del 30 de noviembre de 2026, científicos de la División Antártica Australiana identifican un cambio dramático en el hielo marino alrededor de la Antártida. El 11 de septiembre, la superficie de hielo alcanzó el pico de invierno, 17.72 millones de kilómetros cuadrados, el tercer valor más bajo desde el inicio de las mediciones por satélite en 1979. En octubre, la superficie disminuyó en unos 1.3 millones de kilómetros cuadrados en el transcurso de cuatro semanas, y a mediados de mes estuvo un 12% por debajo del promedio para el período, un dato bajo como no se había medido antes. Los cuatro récords mínimos del invierno se registraron en los últimos cuatro años. La temporada de hielo se acortó entre tres y cuatro meses en muchas regiones. El hielo marino sirve como hogar y alimento para el kril, los pingüinos, las focas y las ballenas, y según un estudio, en 2023 falló la reproducción en aproximadamente el 20% de las colonias de pingüinos emperador. Los investigadores sugieren que la causa es el calor en el océano y los cambios en los vientos, y admiten que muchos de los detalles aún no se comprenden. Está prevista una expedición de investigación en 2028. El artículo señala que en el pico del invierno el hielo marino cubre alrededor del 3.6% de la superficie de la Tierra. Cuando el hielo se reduce, aumenta el riesgo de desprendimiento de icebergs y de daños a las plataformas de hielo. La disminución continúa desde 2015, y en 2023 se produjo un giro drástico con niveles mínimos sin precedentes.",
+     "questions": [
+      "¿Alguna vez visitaron un lugar muy frío o vieron nieve? ¿Cómo fue?",
+      "¿Qué piensan ustedes que se debe hacer para cuidar la naturaleza y los animales?",
+      "¿Qué animal les gusta y por qué?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Hay en la Antártida hielo que flota sobre el mar?",
+       "¿Es importante el hielo para los pingüinos?",
+       "¿Hubo este año menos hielo de lo habitual?"
+      ],
+      "medium": [
+       "¿En qué fecha llegó el hielo al pico de invierno?",
+       "¿Desde qué año se mide el hielo por satélite?",
+       "¿Qué animal resultó afectado por la disminución en el hielo?"
+      ],
+      "hard": [
+       "¿Cuántos millones de kilómetros cuadrados fue la superficie de hielo en el pico de invierno?",
+       "¿En cuánto disminuyó la superficie en octubre y en cuánto tiempo?",
+       "¿Qué porcentaje de las colonias de pingüinos emperador resultó afectado en 2023?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-01-weather-1",
@@ -120,7 +336,115 @@
    ],
    "verified": true,
    "date": "2026-12-01",
-   "ts": 1796078418
+   "ts": 1796078418,
+   "tr": {
+    "en": {
+     "title": "Rainy week: peak rain on Wednesday and cold over the weekend",
+     "easy": "This week will be very rainy.\nThe rain will intensify on Tuesday.\nPeak rain is expected on Wednesday.\nIt will be cold, especially on Saturday.\nIt is advisable not to drive without need.",
+     "medium": "According to an article in Israel Hayom from November 30, this week will be stormy. On Monday there were already local rains in the north and the coastal plain. Today, Tuesday, the rain is intensifying and spreading to the center, with thunderstorms. On Wednesday the peak is expected: about 100 mm of rain within hours, and there is a concern of flooding in the Gush Dan and Shephelah areas. On Thursday the rain continues and the air is cold, and winds are brisk. In Jerusalem there will be 11 to 15 degrees today, and 8 to 11 degrees on Saturday, the coldest day. On Saturday the rain weakens. It is advisable to be careful on the roads and streams.",
+     "hard": "According to an article in Israel Hayom published on November 30, 2026, the Meteorological Service warns of an exceptionally stormy week. On Monday, 48 mm of rain was measured in Karne Shomron within one hour. Today, Tuesday, the system is strengthening and the rain is spreading from the north to the center with thunderstorms. On Wednesday the peak is expected: about 100 mm within a few hours, and there is a severe concern of flooding in central cities, Gush Dan, and the Shephelah. On Thursday the rains continue and the air is cold, and on Friday the soil is saturated and the risk of flooding remains. On Saturday the rains weaken but it is still cold: in Jerusalem 8 to 11 degrees, the lowest of the week. The article details temperatures for Jerusalem only. It is advisable to avoid non-essential travel on peak days and stay away from streams. In the north and center, warnings were also issued for thunderstorms and lightning, and the sea had high waves and was dangerous for swimming. On Thursday the winds are brisk and the air is particularly cold throughout the country, and over the weekend the winter system ends. The article does not mention snow on Mount Hermon.",
+     "questions": [
+      "What memory do you have of heavy rain or a special winter?",
+      "What do you like to do or eat on a rainy day?",
+      "How do you prepare for cold days?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Will this week be rainy?",
+       "Is peak rain expected on Wednesday?",
+       "Will it be cold on Saturday?"
+      ],
+      "medium": [
+       "On which day is peak rain expected?",
+       "How many mm of rain are expected on the peak day?",
+       "Where is there a concern of flooding?"
+      ],
+      "hard": [
+       "How many mm were measured in Karne Shomron in one hour?",
+       "What is the temperature in Jerusalem on Saturday?",
+       "What is written about the risk of flooding on Friday, and why?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Дождливая неделя: пик дождей в среду и холода в конце недели",
+     "easy": "На этой неделе будет очень дождливо.\nДождь усилится во вторник.\nВ среду ожидается пик дождей.\nБудет холодно, особенно в субботу.\nСтоит воздержаться от поездок без необходимости.",
+     "medium": "Согласно статье в «Исраэль ха-йом» от 30 ноября, неделя будет бурной. В понедельник на севере и в прибрежной равнине уже шли локальные дожди. Сегодня, во вторник, дождь усиливается и распространяется на центр, сопровождаясь грозами. В среду ожидается пик: около 100 мм осадков за несколько часов, существует угроза затоплений в Гуш-Дане и в районе Шфела. В четверг дожди продолжаются, воздух холодный, дуют порывистые ветры. В Иерусалиме сегодня будет от 11 до 15 градусов, а в субботу, в самый холодный день, — от 8 до 11 градусов. В субботу дождь ослабевает. Стоит соблюдать осторожность на дорогах и у ручьев.",
+     "hard": "Согласно статье в «Исраэль ха-йом», опубликованной 30 ноября 2026 года, Метеорологическая служба предупреждает об особенно штормовой неделе. В понедельник в Карней-Шомроне за один час выпало 48 мм осадков. Сегодня, во вторник, система усиливается, и дожди распространяются с севера на центр, сопровождаясь грозами. В среду ожидается пик: около 100 мм за считанные часы, существует серьезная угроза затоплений в центральных городах, Гуш-Дане и в районе Шфела. В четверг дожди продолжаются, воздух холодный, а в пятницу почва насыщена влагой, и риск затоплений сохраняется. В субботу дожди ослабевают, но все еще холодно: в Иерусалиме от 8 до 11 градусов, это самый низкий показатель за неделю. В статье приводятся температуры только для Иерусалима. Следует избегать неважных поездок в дни пика и держаться подальше от ручьев. На севере и в центре также было выпущено предупреждение о грозах и молниях, а на море наблюдались высокие волны, опасные для купания. В четверг по всей стране дуют сильные ветры и стоит особенно холодная погода, а в конце недели зимняя система завершается. В статье не упоминается снег на Хермоне.",
+     "questions": [
+      "Какое у вас есть воспоминание о сильном дожде или особенной зиме?",
+      "Что вы любите делать или есть в дождливый день?",
+      "Как вы готовитесь к холодным дням?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Будет ли эта неделя дождливой?",
+       "Ожидается ли пик дождей в среду?",
+       "Будет ли в субботу холодно?"
+      ],
+      "medium": [
+       "В какой день ожидается пик дождей?",
+       "Сколько миллиметров осадков ожидается в день пика?",
+       "Где существует угроза затоплений?"
+      ],
+      "hard": [
+       "Сколько миллиметров осадков было зафиксировано в Карней-Шомроне за один час?",
+       "Какая температура будет в Иерусалиме в субботу?",
+       "Что написано о риске затоплений в пятницу и почему?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Semana lluviosa: pico de lluvia el miércoles y frío el fin de semana",
+     "easy": "La semana será muy lluviosa.\nLa lluvia se intensificará el martes.\nEl miércoles se espera el pico de lluvia.\nHará frío, especialmente el sábado.\nEs conveniente no viajar sin necesidad.",
+     "medium": "Según un artículo en Israel Hayom del 30 de noviembre, la semana será tempestuosa. El lunes ya hubo lluvias locales en el norte y en la llanura costera. Hoy, martes, la lluvia se intensifica y se extiende hacia el centro, con tormentas eléctricas. El miércoles se espera el pico: unos 100 mm de lluvia en pocas horas, y existe temor de inundaciones en Gush Dan y en la Shefela. El jueves continúa la lluvia y el aire es frío, y los vientos son moderados a fuertes. En Jerusalén habrá entre 11 y 15 grados hoy, y entre 8 y 11 grados el sábado, el día más frío. El sábado la lluvia se debilita. Conviene tener cuidado en las carreteras y en los arroyos.",
+     "hard": "Según un artículo en Israel Hayom publicado el 30 de noviembre de 2026, el Servicio Meteorológico advierte sobre una semana especialmente tempestuosa. El lunes se midieron en Karnei Shomron 48 mm de lluvia en el transcurso de una hora. Hoy, martes, el sistema se fortalece y la lluvia se extiende del norte al centro con tormentas eléctricas. El miércoles se espera el pico: unos 100 mm en pocas horas, y existe un grave temor de inundaciones en las ciudades del centro, en Gush Dan y en la Shefela. El jueves continúan las lluvias y el aire es frío, y el viernes el suelo está saturado y el riesgo de inundaciones se mantiene. El sábado las lluvias se debilitan pero aún hace frío: en Jerusalén de 8 a 11 grados, lo más bajo de la semana. El artículo detalla temperaturas únicamente para Jerusalén. Conviene evitar viajes no esenciales en los días pico y alejarse de los arroyos. En el norte y en el centro también se advirtió sobre tormentas eléctricas y relámpagos, y el mar estuvo con olas altas y peligroso para el baño. El jueves los vientos son moderados a fuertes y el aire es especialmente frío en todo el país, y el fin de semana termina el sistema invernal. El artículo no menciona nieve en el monte Hermón.",
+     "questions": [
+      "¿Qué recuerdo tienen de una lluvia fuerte o de un invierno especial?",
+      "¿Qué les gusta hacer o comer en un día lluvioso?",
+      "¿Cómo se preparan ustedes para los días fríos?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Será la semana lluviosa?",
+       "¿Se espera el miércoles el pico de lluvia?",
+       "¿Hará frío el sábado?"
+      ],
+      "medium": [
+       "¿Qué día se espera el pico de lluvia?",
+       "¿Cuántos mm de lluvia se esperan en el día pico?",
+       "¿Dónde hay temor de inundaciones?"
+      ],
+      "hard": [
+       "¿Cuántos mm se midieron en Karnei Shomron en una hora?",
+       "¿Cuál es la temperatura en Jerusalén el sábado?",
+       "¿Qué está escrito sobre el riesgo de inundaciones el viernes y por qué?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-01-onthisday-1",
@@ -159,7 +483,115 @@
    ],
    "verified": true,
    "date": "2026-12-01",
-   "ts": 1796078418
+   "ts": 1796078418,
+   "tr": {
+    "en": {
+     "title": "Today in history: December 1, 1955 – Rosa Parks refuses to give up her seat on a bus",
+     "easy": "In 1955 there was a bus in the city of Montgomery.\nRosa Parks sat in it.\nShe did not give up her seat.\nShe was arrested.\nLater, people boycotted the buses.",
+     "medium": "On December 1, 1955, 71 years ago, Rosa Parks boarded a bus in the city of Montgomery in the state of Alabama in the United States. According to the city's laws, Black people sat in the back and white people in the front. Parks refused to give up her seat to a white passenger, and was arrested. Four days later, on December 5, a boycott of the city's buses began. It lasted 381 days, until December 20, 1956. One of its leaders was Reverend Martin Luther King. The court ruled that segregation on the buses is illegal, and the Supreme Court also confirmed this in 1956.",
+     "hard": "On December 1, 1955, 71 years ago, Rosa Parks in Montgomery, Alabama, refused to give up her seat on the bus to a white passenger, contrary to the city laws that separated Black and white passengers. She was arrested and released on bail. Local drivers, among them Jo Ann Robinson and E.D. Nixon, called for a one-day boycott on December 5, and according to Britannica about 90% of the Black residents avoided the buses. The boycott was extended, and the Montgomery Improvement Association was established, headed by Reverend Martin Luther King Jr. The boycott lasted 381 days, until December 20, 1956. A federal court ruled on June 5, 1956 that segregation on the buses is unconstitutional, and the Supreme Court confirmed this in mid-November 1956. In Britannica, the struggle is defined as a turning point in the non-violent path to civil rights. According to Britannica, the city then had laws that required Black passengers to give up seats even in the back section if the white section filled up. About 75% of the bus passengers were Black, and therefore the boycott heavily hurt the bus company. The drivers demanded seating according to the order of arrival and the employment of Black drivers, and the demands were rejected.",
+     "questions": [
+      "Do you remember this story from the news or books? What do you remember?",
+      "When did you feel you needed to stand your ground? Tell us.",
+      "What is your opinion on quiet protest as a way to achieve change? Explain."
+     ],
+     "qlevels": {
+      "easy": [
+       "Did Rosa Parks sit on a bus?",
+       "Was she arrested?",
+       "Did the boycott last more than a year?"
+      ],
+      "medium": [
+       "In which city did the story happen?",
+       "On what date was Rosa Parks arrested?",
+       "Who was the leader of the boycott?"
+      ],
+      "hard": [
+       "How many days did the bus boycott last?",
+       "In what year did the Supreme Court confirm the ruling?",
+       "What percentage of Black residents avoided the buses on the first day?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Этот день в истории: 1 декабря 1955 года — Роза Паркс отказывается уступить место в автобусе",
+     "easy": "В 1955 году в городе Монтгомери был автобус.\nРоза Паркс сидела в нем.\nОна не уступила свое место.\nОна была арестована.\nПосле этого люди бойкотировали автобусы.",
+     "medium": "1 декабря 1955 года, 71 год назад, Роза Паркс села в автобус в городе Монтгомери в штате Алабама в США. По законам города, чернокожие сидели сзади, а белые спереди. Паркс отказалась уступить свое место белому пассажиру и была арестована. Четыре дня спустя, 5 декабря, начался бойкот автобусов в городе. Он продолжался 381 день, до 20 декабря 1956 года. Одним из его лидеров был пастор Мартин Лютер Кинг. Суд постановил, что сегрегация в автобусах незаконна, и Верховный суд также подтвердил это в 1956 году.",
+     "hard": "1 декабря 1955 года, 71 год назад, Роза Паркс в Монтгомери в Алабаме отказалась уступить свое место в автобусе белому пассажиру, вопреки законам города, разделявшим чернокожих и белых пассажиров. Она была арестована и отпущена под залог. Местные активисты, среди которых были Джо Энн Робинсон и Э. Д. Никсон, призвали к однодневному бойкоту 5 декабря, и, по данным Британники, около 90% чернокожих жителей избегали автобусов. Бойкот был продлен, и была создана Ассоциация по улучшению Монтгомери, которую возглавил пастор Мартин Лютер Кинг-младший. Бойкот продолжался 381 день, до 20 декабря 1956 года. Федеральный суд постановил 5 июня 1956 года, что сегрегация в автобусах неконституционна, и Верховный суд подтвердил это в середине ноября 1956 года. В Британнике эта борьба определяется как поворотный пункт на ненасильственном пути к гражданским правам. Согласно Британнике, в городе тогда действовали законы, требовавшие от чернокожих пассажиров освобождать места также и в задней части, если часть для белых заполнялась. Около 75% пассажиров автобусов были чернокожими, поэтому бойкот очень сильно ударил по автобусной компании. Активисты требовали посадки по порядку прибытия и найма чернокожих водителей, и эти требования были отклонены.",
+     "questions": [
+      "Вы помните эту историю из новостей или из книг? Что вам запомнилось?",
+      "Когда вы чувствовали, что вам нужно постоять за себя? Расскажите.",
+      "Что вы думаете о тихом протесте как о способе добиться перемен? Обоснуйте."
+     ],
+     "qlevels": {
+      "easy": [
+       "Сидела ли Роза Паркс в автобусе?",
+       "Была ли она арестована?",
+       "Длился ли бойкот больше года?"
+      ],
+      "medium": [
+       "В каком городе произошла эта история?",
+       "Какого числа была арестована Роза Паркс?",
+       "Кто был лидером бойкота?"
+      ],
+      "hard": [
+       "Сколько дней продолжался бойкот автобусов?",
+       "В каком году Верховный суд утвердил это постановление?",
+       "Какой процент чернокожих жителей избегал автобусов в первый день?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Hoy en la historia: 1 de diciembre de 1955 – Rosa Parks se niega a ceder su asiento en el autobús",
+     "easy": "En 1955 había un autobús en la ciudad de Montgomery.\nRosa Parks se sentó en él.\nElla no cedió su asiento.\nElla fue arrestada.\nLuego la gente boicoteó los autobuses.",
+     "medium": "El 1 de diciembre de 1955, hace 71 años, Rosa Parks subió a un autobús en la ciudad de Montgomery, en el estado de Alabama en Estados Unidos. Según las leyes de la ciudad, los negros se sentaban atrás y los blancos adelante. Parks se negó a ceder su asiento a un pasajero blanco, y fue arrestada. Cuatro días después, el 5 de diciembre, comenzó un boicot a los autobuses en la ciudad. Duró 381 días, hasta el 20 de diciembre de 1956. Uno de sus líderes fue el reverendo Martin Luther King. En la corte se determinó que la segregación en los autobuses es ilegal, y la Corte Suprema también lo confirmó en 1956.",
+     "hard": "El 1 de diciembre de 1955, hace 71 años, Rosa Parks en Montgomery, Alabama, se negó a renunciar a su asiento en el autobús para un pasajero blanco, en contra de las leyes de la ciudad que separaban a los pasajeros negros de los blancos. Fue arrestada y liberada bajo fianza. Los líderes locales, entre ellos Jo Ann Robinson y E. D. Nixon, convocaron a un boicot de un día el 5 de diciembre, y según Britannica alrededor del 90% de los residentes negros evitaron los autobuses. El boicot se extendió, y se fundó la Asociación de Mejora de Montgomery, encabezada por el reverendo Martin Luther King Jr. El boicot duró 381 días, hasta el 20 de diciembre de 1956. Un tribunal federal falló el 5 de junio de 1956 que la segregación en los autobuses es inconstitucional, y la Corte Suprema lo confirmó a mediados de noviembre de 1956. En Britannica la lucha se define como un punto de inflexión en el camino no violento hacia los derechos civiles. Según Britannica, en la ciudad había entonces leyes que exigían a los pasajeros negros ceder asientos también en la parte trasera si la parte de los blancos se llenaba. Alrededor del 75% de los pasajeros de los autobuses eran negros, por lo que el boicot afectó mucho a la compañía de autobuses. Los líderes exigieron asientos según el orden de llegada y la contratación de conductores negros, y las demandas fueron rechazadas.",
+     "questions": [
+      "¿Ustedes recuerdan esta historia de las noticias o de los libros? ¿Qué recuerdan?",
+      "¿Cuándo sintieron que tenían que hacerse respetar? Cuéntennos.",
+      "¿Qué opinan de una protesta silenciosa como forma de lograr un cambio? Expliquen su respuesta."
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se sentó Rosa Parks en el autobús?",
+       "¿Fue arrestada?",
+       "¿Duró el boicot más de un año?"
+      ],
+      "medium": [
+       "¿En qué ciudad ocurrió la historia?",
+       "¿En qué fecha fue arrestada Rosa Parks?",
+       "¿Quién fue el líder del boicot?"
+      ],
+      "hard": [
+       "¿Cuántos días duró el boicot a los autobuses?",
+       "¿En qué año confirmó la Corte Suprema el fallo?",
+       "¿Qué porcentaje de los residentes negros evitaron los autobuses el primer día?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-01-birthdays-1",
@@ -203,7 +635,115 @@
     "בט מידלר",
     "מארי טוסו",
     "מרי מרטין"
-   ]
+   ],
+   "tr": {
+    "en": {
+     "title": "Born on this day: Bette Midler, Marie Tussaud and Mary Martin",
+     "easy": "Famous people were born today.\nBette Midler was born in 1945.\nShe is an actress and singer.\nMarie Tussaud was born in 1761.\nShe established a wax museum.",
+     "medium": "On December 1, several familiar people were born, according to Britannica. Bette Midler, an American actress and singer, was born in 1945. Mary Martin, an American actress and singer, was born in 1913 and became famous in Broadway musicals. Marie Tussaud, a French modeler, was born in 1761 and founded in London the wax museum \"Madame Tussauds\", which bears her name. All three operated in the fields of art and entertainment, but in very different periods. Between the first and last birth, more than 180 years have passed. Whoever was born in 1945 is currently around 81 years old. On the Britannica page, more people appear who were born on the same date, in various fields.",
+     "hard": "On December 1 were born, according to Britannica, three women who engaged in art and entertainment. Bette Midler, an American actress and singer, was born in 1945. Mary Martin, an American actress and singer, was born in 1913 and became famous in Broadway musicals. Marie Tussaud, a French modeler, was born in 1761 and founded in London the wax museum \"Madame Tussauds\", which bears her name to this day. Marie Tussaud is the eldest of the three, and between her birth and the birth of Mary Martin about 150 years have passed. Between Mary Martin and Bette Midler 32 years have passed. The three women operated in different creative fields: sculpture, musical theater, and singing. Thus it is possible to see that successful female creators were born in every period, and in different countries. Britannica counts on the page dozens of people who were born on the same date, among them also the writer Rex Stout, creator of the detective Nero Wolfe, and singer Lou Rawls. Each of them added something to the world of entertainment and culture in his way, and among them are people who were born more than two hundred years ago and others less than a hundred years ago.",
+     "questions": [
+      "Which of the three did you know, and what do you remember?",
+      "Which show or song did you like in the past?",
+      "Have you ever visited a museum? What did you see?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is Bette Midler a singer?",
+       "Did Marie Tussaud create wax figures?",
+       "Was Marie Tussaud born in 1761?"
+      ],
+      "medium": [
+       "In what year was Bette Midler born?",
+       "What did Marie Tussaud found?",
+       "What was Mary Martin famous for?"
+      ],
+      "hard": [
+       "What kind of museum is it, and in which city is it located?",
+       "How many years passed between Mary Martin's birth and Bette Midler's birth?",
+       "In what years were the three women born?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Родились в этот день: Бетт Мидлер, Мари Тюссо и Мэри Мартин",
+     "easy": "Сегодня родились известные люди.\nБетт Мидлер родилась в 1945 году.\nОна актриса и певица.\nМари Тюссо родилась в 1761 году.\nОна создала музей восковых фигур.",
+     "medium": "1 декабря родились несколько известных людей, согласно Британнике. Бетт Мидлер, американская актриса и певица, родилась в 1945 году. Мэри Мартин, американская актриса и певица, родилась в 1913 году и прославилась в мюзиклах на Бродвее. Мари Тюссо, французский мастер по изготовлению моделей, родилась в 1761 году и основала в Лондоне музей восковых фигур «Мадам Тюссо», носящий ее имя. Все трое действовали в сферах искусства и развлечений, но в очень разные периоды. Между первым и последним рождением прошло более 180 лет. Та, что родилась в 1945 году, сейчас в возрасте около 81 года. На странице Британники появляются и другие люди, родившиеся в ту же дату, в различных сферах.",
+     "hard": "1 декабря родились, согласно Британнике, три женщины, занимавшиеся искусством и развлечениями. Бетт Мидлер, американская актриса и певица, родилась в 1945 году. Мэри Мартин, американская актриса и певица, родилась в 1913 году и прославилась в мюзиклах на Бродвее. Мари Тюссо, французский мастер по изготовлению моделей, родилась в 1761 году и основала в Лондоне музей восковых фигур «Мадам Тюссо», носящий ее имя по сей день. Мари Тюссо — самая старшая из трех, и между ее рождением и рождением Мэри Мартин прошло около 150 лет. Между Мэри Мартин и Бетт Мидлер прошло 32 года. Эти три женщины действовали в разных сферах творчества: скульптура, музыкальный театр и пение. Таким образом можно увидеть, что успешные женщины-творцы рождались в любую эпоху и в разных странах. Британника перечисляет на странице десятки людей, родившихся в ту же дату, среди них также писатель Рекс Стаут, создатель сыщика Ниро Вульфа, и певец Лу Роулз. Каждый из них внес что-то в мир развлечений и культуры по-своему, и среди них есть люди, родившиеся более двухсот лет назад, и другие — менее ста лет назад.",
+     "questions": [
+      "Которую из трех вы знали, и что вам запомнилось?",
+      "Какой спектакль или песню вы любили в прошлом?",
+      "Вы бывали когда-нибудь в музее? Что вы видели?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Бетт Мидлер — певица?",
+       "Мари Тюссо создавала восковые фигуры?",
+       "Мари Тюссо родилась в 1761 году?"
+      ],
+      "medium": [
+       "В каком году родилась Бетт Мидлер?",
+       "Что основала Мари Тюссо?",
+       "Чем прославилась Мэри Мартин?"
+      ],
+      "hard": [
+       "О каком музее идет речь и в каком городе он находится?",
+       "Сколько лет прошло между рождением Мэри Мартин и рождением Бетт Мидлер?",
+       "В какие годы родились эти три женщины?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Nacieron en este día: Bette Midler, Marie Tussaud y Mary Martin",
+     "easy": "Hoy nacieron personas famosas.\nBette Midler nació en 1945.\nEs actriz y cantante.\nMarie Tussaud nació en 1761.\nElla fundó un museo de cera.",
+     "medium": "El 1 de diciembre nacieron varias personas conocidas, según Britannica. Bette Midler, actriz y cantante estadounidense, nació en 1945. Mary Martin, actriz y cantante estadounidense, nació en 1913 y se hizo famosa en musicales de Broadway. Marie Tussaud, artista de modelaje francesa, nació en 1761 y fundó en Londres el museo de cera \"Madame Tussauds\", que lleva su nombre. Las tres actuaron en los campos del arte y el entretenimiento, pero en épocas muy diferentes. Entre el primer nacimiento y el último pasaron más de 180 años. Quien nació en 1945 tiene hoy unos 81 años. En la página de Britannica aparecen más personas que nacieron en la misma fecha, en diversos campos.",
+     "hard": "El 1 de diciembre nacieron, según Britannica, tres mujeres que se dedicaron al arte y al entretenimiento. Bette Midler, actriz y cantante estadounidense, nació en 1945. Mary Martin, actriz y cantante estadounidense, nació en 1913 y se hizo famosa en musicales de Broadway. Marie Tussaud, artista de modelaje francesa, nació en 1761 y fundó en Londres el museo de cera \"Madame Tussauds\", que lleva su nombre hasta el día de hoy. Marie Tussaud es la mayor de las tres, y entre su nacimiento y el de Mary Martin pasaron unos 150 años. Entre Mary Martin y Bette Midler pasaron 32 años. Las tres mujeres actuaron en diferentes campos de creación: escultura, teatro musical y canto. Así se puede ver que creadoras exitosas nacieron en todas las época, y en diferentes países. Britannica enumera en su página decenas de personas que nacieron en la misma fecha, entre ellas también el escritor Rex Stout, creador del detective Nero Wolfe, y el cantante Lou Rawls. Cada uno de ellos aportó algo al mundo del entretenimiento y la cultura a su manera, y entre ellos hay personas que nacieron hace más de doscientos años y otras hace menos de cien.",
+     "questions": [
+      "¿A cuál de las tres conocieron, y qué recuerdan?",
+      "¿Qué espectáculo o canción les gustó en el pasado?",
+      "¿Alguna vez visitaron un museo? ¿Qué vieron?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Bette Midler es cantante?",
+       "¿Marie Tussaud creó esculturas de cera?",
+       "¿Marie Tussaud nació en 1761?"
+      ],
+      "medium": [
+       "¿En qué año nació Bette Midler?",
+       "¿Qué fundó Marie Tussaud?",
+       "¿Por qué se hizo famosa Mary Martin?"
+      ],
+      "hard": [
+       "¿De qué tipo de museo se trata, y en qué ciudad se encuentra?",
+       "¿Cuántos años pasaron entre el nacimiento de Mary Martin y el nacimiento de Bette Midler?",
+       "¿En qué años nacieron las tres mujeres?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-01-culture-1",
@@ -242,7 +782,115 @@
    ],
    "verified": true,
    "date": "2026-12-01",
-   "ts": 1796078418
+   "ts": 1796078418,
+   "tr": {
+    "en": {
+     "title": "Four new exhibitions are opening today at the Israel Museum",
+     "easy": "New exhibitions opened today.\nThey are at the Israel Museum in Jerusalem.\nThere is an exhibition of photographs.\nThere is an exhibition of jewelry.\nYou can visit and see.",
+     "medium": "Today, on December 1, four new exhibitions are opening at the Israel Museum in Jerusalem. One of them deals with the \"Leviathan\" group of artists, which was established about 50 years ago. The second, \"A Different Place in Time\", presents photographs by 40 Israeli photographers from the last 25 years, including photographs from family albums. The third presents works by the artist Amir Nave for the first time. The fourth is a jewelry exhibition by Moshe Tzabari, who created them for his wife Penina for her 80th birthday, inspired by the \"Woman of Valor\" poem. The article does not mention opening hours or ticket prices, so it is advisable to check the museum's website before visiting.",
+     "hard": "A cluster of four new exhibitions opens on December 1, 2026 at the Israel Museum in Jerusalem, according to an article in Israel Hayom. \"Upside Down Sky\" deals with the Leviathan group, which was established about 50 years ago to create new Jewish-Israeli art. \"A Different Place in Time\" is the first broad display in Israel of 40 photographers, who present photography of photographs: from family albums, from archives and from newspapers, alongside images created with artificial intelligence. The third exhibition presents the works of the artist Amir Nave for the first time. The fourth, \"And You Excelled Them All\", presents jewelry designed by Moshe Tzabari (1935–2025) for his wife Penina, inspired by the verses of \"Woman of Valor\", as well as 22 plaques with the letters of the alphabet. The article does not detail opening hours or ticket prices. In the exhibition on photography, photographs from family albums, public archives, newspapers and films are displayed, and it deals with the transition from analog to digital photography. A personal story stands behind the jewelry exhibition: the series was created for Penina's 80th birthday, and a year later a complementary series was created. Both series are presented together for the first time.",
+     "questions": [
+      "When did you last visit a museum or an exhibition, and what did you like?",
+      "What special piece of jewelry or gift did you receive or give?",
+      "Do you have old family pictures? Tell about one of them."
+     ],
+     "qlevels": {
+      "easy": [
+       "Are the exhibitions opening at the Israel Museum?",
+       "Is there an exhibition of jewelry?",
+       "Is there an exhibition of photographs?"
+      ],
+      "medium": [
+       "In which museum did the exhibitions open?",
+       "How many exhibitions opened?",
+       "Who created the jewelry for his wife?"
+      ],
+      "hard": [
+       "How many photographers are participating in the \"A Different Place in Time\" exhibition?",
+       "How many years ago was the Leviathan group established?",
+       "How many plaques with the letters of the alphabet are displayed in the jewelry exhibition?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Четыре новые выставки открываются сегодня в Музее Израиля",
+     "easy": "Сегодня открылись новые выставки.\nОни проходят в Музее Израиля в Иерусалиме.\nЕсть выставка фотографий.\nЕсть выставка ювелирных изделий.\nМожно посетить и посмотреть.",
+     "medium": "Сегодня, 1 декабря, в Музее Израиля в Иерусалиме открываются четыре новые выставки. Одна из них посвящена группе художников «Левиатан», созданной около 50 лет назад. Вторая, «Другое место во времени», представляет фотографии 40 израильских фотографов за последние 25 лет, включая снимки из семейных альбомов. Третья впервые представляет работы художника Амира Нове. Четвертая — выставка ювелирных изделий Моше Цабри, которые он создал для своей жены Пнины к ее 80-летию по мотивам песни «Женщина доблестная». В заметке не указаны часы работы или цены на билеты, поэтому перед визитом стоит заглянуть на сайт музея.",
+     "hard": "Комплекс из четырех новых выставки открылся 1 декабря 2026 года в Музее Израиля в Иерусалиме, согласно заметке в газете «Исраэль ха-йом». Выставка «Перевернутые небеса» посвящена группе «Левиатан», созданной около 50 лет назад с целью формирования нового еврейско-израильского искусства. «Другое место во времени» — это первая масштабная в Израиле экспозиция 40 фотографов и фотографш, которые представляют фотографию фотографий: из семейных альбомов, архивов и газет, наряду с образами, созданными с помощью искусственного интеллекта. Третья выставка впервые знакомит с работами художника Амира Нове. Четвертая, «И ты превзошла всех их», представляет ювелирные изделия, созданные Моше Цабри (1935–2025) для своей супруги Пнины по мотивам стихов из поэмы «Женщина доблестная», а также 22 пластинки с буквами еврейского алфавита. В заметке не уточняются часы работы и стоимость билетов. На выставке, посвященной фотографии, демонстрируются снимки из семейных альбомов, общественных архивов, газет и фильмов, и она рассказывает о переходе от аналоговой фотографии к цифровой. За выставкой ювелирных изделий стоит личная история: серия была создана к 80-летию Пнины, а год спустя была создана дополнительная серия. Обе серии впервые экспонируются вместе.",
+     "questions": [
+      "Когда вы в последний раз были в музее или на выставке и что вам понравилось?",
+      "Какое украшение или особенный подарок вы получали или дарили?",
+      "У вас есть старые семейные фотографии? Расскажите об одной из них."
+     ],
+     "qlevels": {
+      "easy": [
+       "Выставки открываются в Музее Израиля?",
+       "Есть ли выставка ювелирных изделий?",
+       "Есть ли выставка фотографий?"
+      ],
+      "medium": [
+       "В каком музее открылись выставки?",
+       "Сколько выставки открылось?",
+       "Кто создал ювелирные изделия для своей жены?"
+      ],
+      "hard": [
+       "Сколько фотографов участвует в выставке «Другое место во времени»?",
+       "Сколько лет назад была создана группа «Левиатан»?",
+       "Сколько пластинок с буквами алфавита представлено на выставке ювелирных изделий?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Cuatro nuevas exposiciones se inauguran hoy en el Museo de Israel",
+     "easy": "Hoy se inauguraron nuevas exposiciones.\nEstán en el Museo de Israel en Jerusalén.\nHay una exposición de fotografías.\nHay una exposición de joyas.\nSe puede visitar y ver.",
+     "medium": "Hoy, 1 de diciembre, se inauguraron en el Museo de Israel en Jerusalén cuatro nuevas exposiciones. Una de ellas trata sobre el grupo de artistas \"Leviatán\", que fue fundado hace unos 50 años. La segunda, \"Un lugar diferente en el tiempo\", presenta fotografías de 40 fotógrafos israelíes de los últimos 25 años, incluyendo fotografías de álbumes familiares. La tercera presenta por primera vez obras del artista Amir Nave. La cuarta es una exposición de joyas de Moshé Sabri, quien las creó para su esposa Pnina para su cumpleaños 80, inspiradas en el poema \"Mujer virtuosa\". El artículo no menciona horarios de apertura ni precios de entradas, por lo que conviene consultar en el sitio web del museo antes de la visita.",
+     "hard": "Un conjunto de cuatro nuevas exposiciones se inauguró el 1 de diciembre de 2026 en el Museo de Israel en Jerusalén, según un artículo en Israel Hayom. \"Cielos invertidos\" trata sobre el grupo Leviatán, que fue fundado hace unos 50 años para crear un nuevo arte judío-israelí. \"Un lugar diferente en el tiempo\" es la primera muestra amplia en Israel de 40 fotógrafos y fotógrafas, que presentan fotografía de fotografías: de álbumes familiares, de archivos y de periódicos, junto con imágenes creadas mediante inteligencia artificial. La tercera exposición presenta por primera vez las obras del artista Amir Nave. La cuarta, \"Y tú superas a todas\", presenta joyas diseñadas por Moshé Sabri (1935–2025) para su esposa Pnina, inspiradas en los versículos de \"Mujer virtuosa\", así como 22 placas con las letras del alfabeto. El artículo no detalla horarios de apertura ni precios de entradas. En la exposición sobre fotografía se exhiben fotografías de álbumes familiares, de archivos públicos, de periódicos y de películas, y trata sobre la transición de la fotografía analógica a la digital. Detrás de la exposición de joyas hay una historia personal: la serie fue creada para el cumpleaños 80 de Pnina, y un año después se creó una serie complementaria. Ambas series se exhiben juntas por primera vez.",
+     "questions": [
+      "¿Cuándo visitaron por última vez un museo o una exposición, y qué les gustó?",
+      "¿Qué joya o regalo especial recibieron o dieron?",
+      "¿Tienen fotos familiares viejas? Cuéntenos sobre una de ellas."
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Las exposiciones se inauguran en el Museo de Israel?",
+       "¿Hay una exposición de joyas?",
+       "¿Hay una exposición de fotografías?"
+      ],
+      "medium": [
+       "¿En qué museo se inauguraron las exposiciones?",
+       "¿Cuántas exposiciones se inauguraron?",
+       "¿Quién creó las joyas para su esposa?"
+      ],
+      "hard": [
+       "¿Cuántos fotógrafos participan en la exposición \"Un lugar diferente en el tiempo\"?",
+       "¿Hace cuántos años se fundó el grupo Leviatán?",
+       "¿Cuántas placas con las letras del alfabeto se exhiben en la exposición de joyas?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-01-food-1",
@@ -281,7 +929,115 @@
    ],
    "verified": true,
    "date": "2026-12-01",
-   "ts": 1796078418
+   "ts": 1796078418,
+   "tr": {
+    "en": {
+     "title": "Maritozzo: The Italian Hanukkah doughnut, without frying",
+     "easy": "Hanukkah is approaching.\nYou can make an Italian pastry.\nIt is called maritozzo.\nIt is not fried.\nIt is filled with cream.",
+     "medium": "Hanukkah is approaching, and Israel Hayom offered an alternative to the doughnut: maritozzo, a pastry from Rome. This is a soft roll made of yeast dough, baked in the oven and not fried. It is cut open and filled with a cream of sweet cream and mascarpone. Jam can be added. Dough is made from flour, sugar, yeast, eggs, milk and butter, and is left to rise. It is divided into 8 rolls, baked for 15 to 18 minutes at 180 degrees, and cooled. The empty rolls can be frozen in advance. The empty rolls can be baked in advance and frozen, and thawed on the day of hosting. The article offers them as a lighter alternative to traditional doughnuts.",
+     "hard": "In an article in Israel Hayom from November 29, 2026, an alternative to the Hanukkah sufganiyah was proposed: maritozzo, a pastry from Rome that is not fried. It is based on a soft and airy brioche bun, which is cut and generously filled with mascarpone cream. The dough includes 500 grams of flour, 80 grams of sugar, two eggs, 200 ml of milk, and 80 grams of butter. Knead for about 5 minutes, add butter and knead for another 8 to 10 minutes, and let rise for about an hour and a half. Divide into 8 buns, let rise again for about 45 minutes, and bake for 15 to 18 minutes at 180 degrees. The cream: 200 ml of sweet cream, 200 grams of mascarpone, 40 grams of powdered sugar, and a teaspoon of vanilla. You can add raspberry-strawberry jam and freeze empty buns. The cream is made from very cold sweet cream, and should not be whipped too much so that it remains stable. The buns are cut only after they have cooled completely, a wide pocket is cut, and they are filled generously. Serve with powdered sugar. The article also suggests a version with raspberry-strawberry jam or berry puree.",
+     "questions": [
+      "What is the food you remember most from Hanukkah in your childhood?",
+      "Sufganiyah or levivot: what do you prefer, and why?",
+      "Do you like to bake? What did you like making the most?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is the maritozzo fried?",
+       "Does it come from Italy?",
+       "Is it filled with cream?"
+      ],
+      "medium": [
+       "Which city does the maritozzo come from?",
+       "How many buns are made from the dough?",
+       "What is added to the cream besides sweet cream?"
+      ],
+      "hard": [
+       "How long are the buns baked and at what temperature?",
+       "How many grams of flour and how many grams of mascarpone are needed?",
+       "What can be done in advance with the empty buns?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Маритоццо: итальянский ханукальный пончик без жарки",
+     "easy": "Приближается Ханука.\nМожно приготовить итальянскую выпечку.\nОна называется маритоццо.\nОна не жареная.\nЕе начиняют кремом.",
+     "medium": "Приближается Ханука, и в газете «Исраэль ха-йом» предложили альтернативу пончику: маритоццо, выпечку из Рима. Это мягкая булочка из дрожжевого теста, которая выпекается в духовке, а не жарится. Ее надрезают и наполняют кремом из сладких сливок и маскарпоне. Можно добавить варенье. Тесто готовят из муки, сахара, дрожжей, яиц, молока и сливочного масла, после чего дают ему подняться. Его делят на 8 булочек, выпекают от 15 до 18 минут при температуре 180 градусов и остужают. Пустые булочки можно заранее испечь и заморозить, а разморозить в день приема гостей. В статье их предлагают как более легкую альтернативу традиционным пончикам.",
+     "hard": "В статье в газете «Исраэль ха-йом» от 29 ноября 2026 года была предложена альтернатива ханукальному пончику: маритоццо, выпечка из Рима, которую не жарят. Она основана на мягкой и воздушной булочке бриошь, которую разрезают и щедро начиняют крем-сыром маскарпоне. Тесто включает 500 граммов муки, 80 граммов сахара, два яйца, 200 мл молока и 80 граммов сливочного масла. Месят около 5 минут, добавляют сливочное масло и месят еще от 8 до 10 минут, и дают подняться около полутора часов. Делят на 8 булочек, дают подняться снова около 45 минут и выпекают от 15 до 18 минут при температуре 180 градусов. Крем: 200 мл сладких сливок, 200 граммов маскарпоне, 40 граммов сахарной пудры и чайная ложка ванили. Можно добавить малиново-клубничный джем и заморозить пустые булочки. Крем готовится из очень холодных сладких сливок, и его не следует взбивать слишком сильно, чтобы он оставался стабильным. Булочки разрезают только после того, как они полностью остыли, делают широкий разрез «кармашком» и щедро начиняют. Подают с сахарной пудрой. В статье также предлагается версия с малиново-клубничным джемом или пюре из лесных ягод.",
+     "questions": [
+      "Какую еду вы больше всего помните с Хануки в вашем детстве?",
+      "Пончик или латке: что вы предпочитаете и почему?",
+      "Любите ли вы печь? Что вы больше всего любили готовить?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Маритоццо жарят?",
+       "Он родом из Италии?",
+       "Его начиняют кремом?"
+      ],
+      "medium": [
+       "Из какого города родом маритоццо?",
+       "Сколько булочек получается из теста?",
+       "Что добавляют в крем помимо сливок?"
+      ],
+      "hard": [
+       "Сколько времени выпекают булочки и при какой температуре?",
+       "Сколько граммов муки и сколько граммов маскарпоне требуется?",
+       "Что можно сделать заранее с пустыми булочками?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Maritozzo: el donut italiano de Hanukkah, sin freír",
+     "easy": "Hanukkah se acerca.\nSe puede preparar un pastel italiano.\nSe llama maritozzo.\nNo está frito.\nSe rellena con crema.",
+     "medium": "Hanukkah se acerca, y en Israel Hayom propusieron una alternativa al sufganiyá: maritozzo, un bollo de Roma. Es un bollo suave de masa de levadura, horneado en el horno y no frito. Se abre y se rellena con una crema de nata montada y mascarpone. Se puede añadir mermelada. Se prepara masa con harina, azúcar, levadura, huevos, leche y mantequilla, y se deja leudar. Se divide en 8 bollos, se hornea de 15 a 18 minutos a 180 grados, y se enfría. Los bollos vacíos se pueden congelar de antemano. Los bollos vacíos se pueden hornear de antemano y congelar, y descongelar el día de la recepción. El artículo los propone como una alternativa más ligera a los sufganiot tradicionales.",
+     "hard": "En un artículo en Israel Hayom del 29 de noviembre de 2026 se propuso una alternativa al sufganiyá de Hanucá: el maritozzo, un bollo de Roma que no está frito. Se basa en un panecillo de brioche suave y esponjoso, que se corta y se rellena generosamente con crema de mascarpone. La masa incluye 500 gramos de harina, 80 gramos de azúcar, dos huevos, 200 ml de leche y 80 gramos de mantequilla. Se amasa unos 5 minutos, se añade la mantequilla y se amasa otros 8 a 10 minutos, y se deja leudar una hora y media aproximadamente. Se divide en 8 bollos, se dejan leudar de nuevo unos 45 minutos y se hornean de 15 a 18 minutos a 180 grados. La crema: 200 ml de nata líquida, 200 gramos de mascarpone, 40 gramos de azúcar glas y una cucharadita de vainilla. Se puede añadir mermelada de frambuesa y fresa y congelar los bollos vacíos. La crema se hace con nata líquida muy fría, y no se debe batir demasiado para que se mantenga firme. Los bollos se cortan solo después de que se hayan enfriado por completo, se hace un corte ancho en forma de bolsillo y se rellenan generosamente. Se sirven con azúcar glas. El artículo también propone una versión con mermelada de frambuesa y fresa o puré de frutos del bosque.",
+     "questions": [
+      "¿Cuál es la comida que más recuerdan de Hanucá en su infancia?",
+      "¿Sufganiyá o levivá: qué prefieren y por qué?",
+      "¿Les gusta hornear? ¿Qué es lo que más les gustaba preparar?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿El maritozzo está frito?",
+       "¿Viene de Italia?",
+       "¿Se rellena con crema?"
+      ],
+      "medium": [
+       "¿De qué ciudad viene el maritozzo?",
+       "¿Cuántos bollos se preparan con la masa?",
+       "¿Qué se le añade a la crema además de nata?"
+      ],
+      "hard": [
+       "¿Cuánto tiempo se hornean los bollos y a qué temperatura?",
+       "¿Cuántos gramos de harina y cuántos gramos de mascarpone se necesitan?",
+       "¿Qué se puede hacer de antemano con los bollos vacíos?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-11-30-israel-2",
@@ -787,7 +1543,7 @@
      },
      "questions": [
       "What do you know about Switzerland, and have you visited it or heard about it?",
-      "In your opinion, should a neutral country sell weapons? Explain.",
+      "Do you think a neutral country should sell weapons? Explain.",
       "Which Swiss product do you know?"
      ]
     },
@@ -814,7 +1570,7 @@
       ]
      },
      "questions": [
-      "Что вы знаете о Швейцарии, бывали ли вы в ней или слышали о ней?",
+      "Что вы знаете о Швейцарии, и бывали ли вы там или слышали о ней?",
       "Должна ли, по вашему мнению, нейтральная страна продавать оружие? Обоснуйте.",
       "Какой швейцарский продукт вы знаете?"
      ]
@@ -842,9 +1598,9 @@
       ]
      },
      "questions": [
-      "¿Qué saben ustedes sobre Suiza, y si la han visitado o han oído hablar de ella?",
-      "¿Creen ustedes que un país neutral debe vender armas? Justifiquen.",
-      "¿Qué producto suizo conocen ustedes?"
+      "¿Qué saben sobre Suiza, y si la han visitado o han oído hablar de ella?",
+      "¿Creen que un país neutral debe vender armas? Justifiquen su respuesta.",
+      "¿Qué producto suizo conocen?"
      ]
     }
    },
@@ -2859,7 +3615,7 @@
      "questions": [
       "Do you remember the Central Bus Station in Tel Aviv? What do you remember from it?",
       "Do you think it is important to dismantle old buildings? Explain.",
-      "How did you travel by public transportation in the past, and where to?"
+      "How did you used to travel by public transportation, and where to?"
      ]
     },
     "ru": {
@@ -2885,8 +3641,8 @@
       ]
      },
      "questions": [
-      "Помните ли вы Центральную автобусную станцию в Тель-Авиве? Что вам из нее запомнилось?",
-      "Считаете ли вы, что важно сносить старые здания? Обоснуйте.",
+      "Помните ли вы Центральную автостанцию в Тель-Авиве? Что вам из нее запомнилось?",
+      "Считаете ли вы важным сносить старые здания? Обоснуйте.",
       "Как вы раньше ездили на общественном транспорте и куда?"
      ]
     },
@@ -2913,9 +3669,9 @@
       ]
      },
      "questions": [
-      "¿Recuerdan ustedes la Estación Central de Tel Aviv? ¿Qué recuerdan de ella?",
-      "¿Piensan ustedes que es importante demoler edificios antiguos? Justifiquen.",
-      "¿Cómo viajaban ustedes antes en transporte público, y a dónde?"
+      "¿Recuerdan la Estación Central de Autobuses en Tel Aviv? ¿Qué recuerdan de ella?",
+      "¿Creen que es importante demoler edificios antiguos? Justifiquen su respuesta.",
+      "¿Cómo viajaban antes en transporte público y a dónde?"
      ]
     }
    },
@@ -3448,9 +4204,9 @@
       ]
      },
      "questions": [
-      "Where were you on the day the state was established, or what did they tell you about it?",
+      "Where were you on the day the state was established, or what were you told about it?",
       "What do you remember from big celebrations in the street?",
-      "What is important for the young generation to know about that period, in your opinion? Explain."
+      "What is important for the younger generation to know about that period, in your opinion? Explain."
      ]
     },
     "ru": {
@@ -3476,9 +4232,9 @@
       ]
      },
      "questions": [
-      "Где вы были в день провозглашения государства или что вам о нем рассказывали?",
+      "Где вы были в день создания государства или что вам о нем рассказывали?",
       "Что вам запомнилось из больших празднеств на улице?",
-      "Что, по вашему мнению, важно знать молодому поколению о той эпохе? Обоснуйте."
+      "Что, по вашему мнению, важно знать молодому поколению о том периоде? Обоснуйте."
      ]
     },
     "es": {
@@ -3504,9 +4260,9 @@
       ]
      },
      "questions": [
-      "¿Dónde estaban ustedes el día en que se estableció el Estado, o qué les contaron sobre él?",
-      "¿Qué recuerdan ustedes de grandes celebraciones en la calle?",
-      "¿Qué es importante que la generación joven sepa sobre esa época, según ustedes? Justifiquen."
+      "¿Dónde estaban el día en que se fundó el Estado, o qué les contaron sobre él?",
+      "¿Qué recuerdan de las grandes celebraciones en la calle?",
+      "¿Qué es importante que la generación joven sepa sobre aquella época, en su opinión? Justifiquen su respuesta."
      ]
     }
    },
