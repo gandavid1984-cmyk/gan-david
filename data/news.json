@@ -1,5 +1,5 @@
 {
- "lastUpdate": "30.11.2026, 00:40",
+ "lastUpdate": "30.11.2026, 06:39",
  "parasha": {
   "name": "וישב",
   "shabbat": "2026-12-05"
@@ -125,153 +125,6 @@
        "¿Cuál será el nuevo precio por litro de gasolina 95 en autoservicio, y en cuánto bajó?",
        "¿Qué hora temporal expiró, y en cuántos agorot eleva el precio según el Ministerio de Energía?",
        "¿Qué compensó parte de la baja en el precio de la gasolina en el mundo?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-30-israel-2",
-   "topic": "israel",
-   "title": "רשת הנעליים טוגו נסגרת אחרי 24 שנה",
-   "easy": "רשת הנעליים טוגו נסגרת.\nהיא פעלה 24 שנה.\nנשארו בה 34 סניפים.\nבשיא היו לה 70 סניפים.\nעכשיו יש בה מכירת חיסול.\nהבעלים אמר שישלמו את כל החובות.",
-   "medium": "רשת הנעליים טוגו הודיעה שהיא מפסיקה לפעול אחרי 24 שנה. נשארו בה 34 סניפים, ובשיא היו לה 70. כרגע מתקיימת בסניפים מכירת חיסול. לפי הכתבה, הסיבות לסגירה הן תחרות מאתרי קניות בחו\"ל, רשתות אופנה שהוסיפו נעליים לקולקציות שלהן, ועלייה בעלויות השכירות והשכר. הבעלים, מאיר נאג'יבי, אמר שההחלטה התקבלה אחרי שיקול דעת, ושהרשת משלמת את כל ההתחייבויות לספקים, לעובדים ולקניונים. המותג ומועדון הלקוחות נשארים בבעלותו. הרשת נוסדה ב-2002 בתל אביב. הכתבה פורסמה ביום ראשון.",
-   "hard": "רשת הנעליים טוגו מפסיקה לפעול אחרי 24 שנה. 34 הסניפים האחרונים שלה ייסגרו, ובשיא מנתה הרשת 70 סניפים. בימים אלה מתקיימת בסניפים מכירת חיסול, למשל שני זוגות ב-50 שקלים. הרשת נוסדה ב-2002 על ידי מאיר נאג'יבי, חמו יהודה ניסני והאחים רחמני, עולים מאיראן, והסניף הראשון שלה היה ברחוב אלנבי בתל אביב. הסיסמה שלה הייתה \"אחד לא מספיק לך?\". לפי הכתבה, הסיבות לסגירה הן תחרות מאתרי קניות זולים בחו\"ל, רשתות אופנה שהוסיפו נעליים לקולקציות, ירידה במכירות מאז הקורונה ועלייה בעלויות שכירות, תפעול ושכר. לפני שלושה חודשים מכרה הרשת את זכויות השכירות ב-10 סניפים, והם הפכו לחנויות של קבוצת פוקס. הבעלים אמר שההחלטה מושכלת, שהרשת תשלם את כל ההתחייבויות לספקים, לעובדים ולקניונים, ושלא יישאר חוב לאף אחד. הוא הוסיף שהמותג ומועדון הלקוחות נשארים בבעלותו. הבעלים מסר שהוא שוקל דרכים להפעיל מחדש את מועדון הלקוחות, ואולי גם להקים מותג אופנה חדש. בעבר ניסתה הרשת גם להרחיב לתחום הטקסטיל, עם קולקציית בגדי נוחות. בתחילת דרכה היה לרשת קשה להשיג שטחים בקניונים, משום שהקניונים חששו מעסקי דיסקאונט.",
-   "questions": [
-    "איפה קניתם נעליים בילדותכם או בצעירותכם?",
-    "מה חשוב לכם כשקונים נעליים נוחות?",
-    "איזו חנות או רשת שאהבתם נסגרה במרוצת השנים?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם טוגו היא רשת נעליים?",
-     "האם בשיא היו לה 70 סניפים?",
-     "האם נשארו בה 34 סניפים או 70 סניפים?"
-    ],
-    "medium": [
-     "כמה שנים פעלה הרשת?",
-     "כמה סניפים נשארו?",
-     "מה מתקיים עכשיו בסניפים?"
-    ],
-    "hard": [
-     "באיזו שנה נוסדה הרשת, ואיפה היה הסניף הראשון?",
-     "מה היו הסיבות לסגירה לפי הכתבה?",
-     "מה אמר הבעלים על החובות של הרשת?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet: רשת טוגו מפסיקה פעילות: 34 הסניפים האחרונים יסגרו לאחר 24 שנה (29.11.2026)",
-     "url": "https://www.ynet.co.il/economy/article/byhqudyj7e"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-30",
-   "ts": 1795992044,
-   "tr": {
-    "en": {
-     "title": "TOGO shoe chain is closing after 24 years",
-     "easy": "The TOGO shoe chain is closing.\nIt operated for 24 years.\nIt has 34 branches left.\nAt its peak it had 70 branches.\nNow there is a clearance sale in it.\nThe owner said they will pay all debts.",
-     "medium": "The TOGO shoe chain announced that it is stopping operations after 24 years. It has 34 branches left, and at its peak it had 70. Currently, a clearance sale is taking place in the branches. According to the article, the reasons for the closure are competition from shopping websites abroad, fashion chains that added shoes to their collections, and a rise in rent and wage costs. The owner, Meir Nagibi, said the decision was made after careful consideration, and that the chain is paying all obligations to suppliers, employees and malls. The brand and customer club remain in his ownership. The chain was founded in 2002 in Tel Aviv. The article was published on Sunday.",
-     "hard": "The TOGO shoe chain is stopping operations after 24 years. Its last 34 branches will close, and at its peak the chain had 70 branches. Right now, a liquidation sale is taking place in the branches, for example two pairs for 50 shekels. The chain was founded in 2002 by Meir Najibi, his father-in-law Yehuda Nisani and the Rahmani brothers, immigrants from Iran, and its first branch was on Allenby Street in Tel Aviv. Its slogan was \"One is not enough for you?\". According to the article, the reasons for the closure are competition from cheap shopping sites abroad, fashion chains that added shoes to collections, a drop in sales since COVID-19, and a rise in rent, operation and wage costs. Three months ago, the chain sold the lease rights in 10 branches, and they became Fox Group stores. The owner said that the decision is informed, that the chain will pay all commitments to suppliers, employees and malls, and that no debt will remain for anyone. He added that the brand and customer club remain in his ownership. The owner stated that he is considering ways to reactivate the customer club, and perhaps also establish a new fashion brand. In the past, the chain also tried to expand into the textile field, with a comfort clothing collection. At the beginning of its path, it was hard for the chain to get spaces in malls, because the malls feared discount businesses.",
-     "questions": [
-      "Where did you buy shoes in your childhood or youth?",
-      "What is important to you when buying comfortable shoes?",
-      "Which store or chain that you loved closed over the years?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Is TOGO a shoe chain?",
-       "Did it have 70 branches at its peak?",
-       "Did 34 branches or 70 branches remain in it?"
-      ],
-      "medium": [
-       "How many years did the chain operate?",
-       "How many branches remained?",
-       "What is taking place now in the branches?"
-      ],
-      "hard": [
-       "In what year was the chain founded, and where was the first branch?",
-       "What were the reasons for the closure according to the article?",
-       "What did the owner say about the chain's debts?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Сеть обувных магазинов Togo закрывается после 24 лет работы",
-     "easy": "Сеть обувных магазинов Togo закрывается.\nОна проработала 24 года.\nВ ней осталось 34 филиала.\nНа пике у нее было 70 филиалов.\nСейчас в ней проходит тотальная распродажа.\nВладелец сообщил, что все долги будут выплачены.",
-     "medium": "Сеть обувных магазинов Togo объявила, что прекращает свою деятельность после 24 лет работы. В ней осталось 34 филиала, а на пике было 70. В настоящее время в филиалах проходит тотальная распродажа. Согласно статье, причинами закрытия являются конкуренция со стороны зарубежных сайтов покупок, модных сетей, добавивших обувь в свои коллекции, а также рост расходов на аренду и зарплату. Владелец Меир Наджиби заявил, что решение было принято после тщательного обдумывания и что сеть выплачивает все обязательства поставщикам, сотрудникам и торговым центрам. Бренд и клуб клиентов остаются в его собственности. Сеть была основана в 2002 году в Тель-Авиве. Статья была опубликована в воскресенье.",
-     "hard": "Сеть обувных магазинов «Тогу» прекращает работу спустя 24 года. 34 ее последних филиала будут закрыты, а в период расцвета сеть насчитывала 70 филиалов. В эти дни в филиалах проходит ликвидационная распродажа, например две пары за 50 шекелей. Сеть была основана в 2002 году Меиром Наджиби, его тестьем Иехудой Нисани и братьями Рахмани, репатриантами из Ирана, и ее первый филиал находился на улице Алленби в Тель-Авиве. Ее девизом было «Одного тебе мало?». Согласно статье, причинами закрытия являются конкуренция со стороны дешевых сайтов покупок за рубежом, модных сетей, добавивших обувь в свои коллекции, падение продаж со времен коронавируса и рост расходов на аренду, эксплуатацию и зарплату. Три месяца назад сеть продала права на аренду 10 филиалов, и они превратились в магазины группы «Фокс». Владелец заявил, что решение было обдуманным, что сеть выплатит все обязательства поставщикам, сотрудникам и торговым центрам и что ни за кем не останется долгов. Он добавил, что бренд и клуб клиентов остаются в его собственности. Владелец сообщил, что рассматривает способы возобновить работу клуба клиентов, а возможно, и создать новый модный бренд. В прошлом сеть также пыталась расшириться в сферу текстиля с коллекцией удобной одежды. В начале своего пути сети было трудно получить площади в торговых центрах, поскольку торговые центры опасались дискаунт-бизнеса.",
-     "questions": [
-      "Где вы покупали обувь в своем детстве или юности?",
-      "Что для вас важно при покупке удобной обуви?",
-      "Какая любимая вами магазин или сеть закрылись с течением лет?"
-     ],
-     "qlevels": {
-      "easy": [
-       "«Тогу» — это обувная сеть?",
-       "Было ли у нее в период расцвета 70 филиалов?",
-       "В ней осталось 34 филиала или 70 филиалов?"
-      ],
-      "medium": [
-       "Сколько лет проработала сеть?",
-       "Сколько филиалов осталось?",
-       "Что происходит сейчас в филиалах?"
-      ],
-      "hard": [
-       "В каком году была основана сеть и где находился первый филиал?",
-       "Каковы были причины закрытия согласно статье?",
-       "Что сказал владелец о долгах сети?"
-      ]
-     }
-    },
-    "es": {
-     "title": "La cadena de calzado Togo cierra después de 24 años",
-     "easy": "La cadena de calzado Togo cierra.\nFuncionó durante 24 años.\nLe quedan 34 sucursales.\nEn su apogeo tuvo 70 sucursales.\nAhora hay en ella una venta de liquidación.\nEl propietario dijo que pagarán todas las deudas.",
-     "medium": "La cadena de calzado Togo anunció que deja de operar después de 24 años. Le quedan 34 sucursales, y en su apogeo tuvo 70. Actualmente se está realizando una venta de liquidación en las sucursales. Según el artículo, las razones del cierre son la competencia de sitios de compras en el extranjero, cadenas de moda que agregaron calzado a sus colecciones, y un aumento en los costos de alquiler y salarios. El propietario, Meir Nagivi, dijo que la decisión se tomó después de una cuidadosa consideración, y que la cadena está pagando todas las obligaciones con proveedores, empleados y centros comerciales. La marca y el club de clientes se quedan bajo su propiedad. La cadena fue fundada en 2002 en Tel Aviv. El artículo fue publicado el domingo.",
-     "hard": "La cadena de calzado Togo deja de operar después de 24 años. Sus 34 sucursales restantes van a cerrar, y en su apogeo la cadena contaba con 70 sucursales. En estos días se lleva a cabo en las sucursales una venta de liquidación, por ejemplo dos pares por 50 shekels. La cadena fue fundada en 2002 por Meir Naghibi, su suegro Yehuda Nisani y los hermanos Rahmani, inmigrantes de Irán, y su primera sucursal estuvo en la calle Allenby en Tel Aviv. Su eslogan era \"¿Uno no te basta?\". Según el artículo, los motivos del cierre son la competencia de sitios de compras baratos en el extranjero, cadenas de moda que agregaron zapatos a sus colecciones, una caída en las ventas desde el coronavirus y un aumento en los costos de alquiler, operación y sueldos. Hace tres meses la cadena vendió los derechos de alquiler de 10 sucursales, y estas se convirtieron en tiendas del grupo Fox. El propietario dijo que la decisión es meditada, que la cadena pagará todas las obligaciones con los proveedores, los empleados y los centros comerciales, y que no quedará ninguna deuda con nadie. Agregó que la marca y el club de clientes siguen siendo de su propiedad. El propietario comunicó que está evaluando maneras de volver a operar el club de clientes, y tal vez también crear una nueva marca de moda. En el pasado la cadena también intentó expandirse al ámbito textil, con una colección de ropa de comodidad. Al principio de su trayectoria a la cadena le costó conseguir espacios en los centros comerciales, porque los centros comerciales temían a los negocios de descuento.",
-     "questions": [
-      "¿Dónde compraban zapatos en su infancia o en su juventud?",
-      "¿Qué es importante para ustedes cuando compran zapatos cómodos?",
-      "¿Qué tienda o cadena que les gustaba cerró con el paso de los años?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Es Togo una cadena de calzado?",
-       "¿Tuvo en su apogeo 70 sucursales?",
-       "¿Quedaron en ella 34 sucursales o 70 sucursales?"
-      ],
-      "medium": [
-       "¿Cuántos años operó la cadena?",
-       "¿Cuántas sucursales quedaron?",
-       "¿Qué se está llevando a cabo ahora en las sucursales?"
-      ],
-      "hard": [
-       "¿En qué año fue fundada la cadena y dónde estuvo la primera sucursal?",
-       "¿Cuáles fueron los motivos del cierre según el artículo?",
-       "¿Qué dijo el propietario sobre las deudas de la cadena?"
       ]
      }
     }
@@ -891,6 +744,84 @@
      "hard"
     ]
    }
+  },
+  {
+   "id": "2026-11-30-israel-2",
+   "topic": "israel",
+   "title": "משפט נתניהו: שיחות לסיום המשפט בבית הנשיא",
+   "easy": "הנשיא הרצוג הציע לצדדים לשוחח.\nהשיחות יהיו בבית הנשיא.\nהמטרה היא לסיים את משפט נתניהו.\nהתביעה אמרה שהיא מוכנה לשיחות.\nהסנגורים של נתניהו אמרו שיגיעו לפגישה.\nבית המשפט ביטל שבוע דיונים.",
+   "medium": "נשיא המדינה יצחק הרצוג הציע לצדדים במשפט נתניהו לקיים שיחות בבית הנשיא, כדי להגיע להסכמות שיסיימו את המשפט. מטעם היועצת המשפטית לממשלה ופרקליט המדינה נמסר שהתביעה מוכנה לשוחח עם ההגנה, מיד אחרי שתסיים לבחון את הערות בית המשפט. סנגורי נתניהו מסרו שיש לסיים את המשפט בהקדם, ושהם יגיעו לפגישה. נתניהו עצמו לא השיב להצעת הנשיא. במקביל אישרו השופטים בקשה של התביעה לבטל שבוע דיונים. מועד הפגישה טרם נקבע. השיחות יתקיימו בבית הנשיא, וייתכן שייערכו בידי הצוותים בלבד.",
+   "hard": "ביום ראשון, 29 בנובמבר, הציע נשיא המדינה יצחק הרצוג לצדדים במשפט נתניהו לקיים \"הידברות\" בחסות בית הנשיא, כדי להגיע להסכמות לסיום המשפט. הנשיא הדגיש אמון בשופטים, ואמר שדלת בית הנשיא פתוחה, והזכיר שכבר הציע זאת לפני כמה חודשים. ההצעה באה אחרי שבשבוע שעבר הודיעה ראש ההרכב בבית המשפט המחוזי בירושלים, השופטת רבקה פרידמן-פלדמן, ליועצת המשפטית לממשלה על עמדת השופטים בתיקים 1000, 2000 ו-4000, וקראה לצדדים לחתור לסיום המשפט. בתגובה מסרו היועצת המשפטית לממשלה ופרקליט המדינה שהתביעה מוכנה לשיח עם ההגנה, מיד לאחר השלמת בחינת הערות בית המשפט. סנגורי נתניהו, עורכי הדין עמית חדד, ישראל וולנרמן ונועה מילשטיין, מסרו שבהינתן דברי השופטים יש לסיים את המשפט בהקדם, ולכן יגיעו לפגישה. נתניהו עצמו לא השיב להצעת הנשיא. עוד הוחלט שבית המשפט יבטל שבוע דיונים, לבקשת התביעה, כדי שצוות התביעה יקיים דיונים בעמדת השופטים. מועד הפגישה בבית הנשיא טרם נקבע. התיקים הם תיק 1000, שעוסק במתנות והטבות, תיק 2000, שעוסק בקשרים עם מו\"ל ידיעות אחרונות, ותיק 4000, שעוסק בוואלה ובבזק.",
+   "questions": [
+    "מה אתם מרגישים כשאתם שומעים על משפט שנמשך שנים רבות?",
+    "מה לדעתכם חשוב שיהיה בשיחות כאלה כדי שהצדדים יגיעו להסכמה?",
+    "מה אתם זוכרים מהנשיאים של מדינת ישראל, ומי מהם הכי זכור לכם?"
+   ],
+   "qlevels": {
+    "easy": [
+     "האם הרצוג הציע שיחות בבית הנשיא?",
+     "האם התביעה אמרה שהיא מוכנה לשיחות?",
+     "האם בית המשפט ביטל שבוע דיונים?"
+    ],
+    "medium": [
+     "מי הציע לקיים את השיחות?",
+     "איפה אמורה להתקיים הפגישה?",
+     "מה ביקשה התביעה מבית המשפט?"
+    ],
+    "hard": [
+     "מי השיבו שיגיעו לפגישה, ומה אמרו על סיום המשפט?",
+     "מה מסרו היועצת המשפטית לממשלה ופרקליט המדינה על השיחות?",
+     "מי לא השיב להצעת הנשיא עצמה?"
+    ]
+   },
+   "sources": [
+    {
+     "title": "ynet: משפט נתניהו ייעצר לשבוע, נציגי נתניהו והיועמ\"שית ייפגשו בבית הנשיא לשיחות על סיומו (29.11.2026)",
+     "url": "https://www.ynet.co.il/news/article/rjhrmrykxl"
+    }
+   ],
+   "verified": true,
+   "date": "2026-11-30",
+   "ts": 1796013572
+  },
+  {
+   "id": "2026-11-30-weather-1",
+   "topic": "weather",
+   "title": "שבוע גשום: שיא הגשם ביום רביעי, ובסוף השבוע קר מאוד",
+   "easy": "השבוע יהיה גשום.\nביום שלישי הגשם מתחזק.\nביום רביעי יהיו גשמים חזקים.\nבירושלים יהיה קר.\nבשבת הגשם יחלש.\nבשבת יהיה הכי קר.",
+   "medium": "לפי ישראל היום, מחכה לנו שבוע גשום. היום, יום שני, מעונן חלקית, עם גשם מקומי בצפון ובמישור החוף וסופות רעמים אפשריות. ביום שלישי הגשם מתחזק ומתפשט מהצפון למרכז. ביום רביעי צפויים גשמים כבדים וסופות רעמים חזקות, וישנו חשש להצפות בערי המרכז. הגשם ימשיך גם ביום חמישי ובשישי, והטמפרטורות ירדו. בשבת יהיה הקר ביותר בשבוע, והגשם יחלש. בירושלים הטמפרטורה תרד מ-19 מעלות היום ל-11 בשבת. הים גבה גלים ומסוכן לרחצה. ביום חמישי יהיה קר מאוד.",
+   "hard": "לפי ישראל היום, מיום שני 30 בנובמבר ועד שבת 5 בדצמבר מחכה לנו שבוע גשום. היום, יום שני, מעונן חלקית, עם גשם מקומי בצפון ובמישור החוף ואזהרה מסופות רעמים וברקים בצפון ובמרכז. הים גבה גלים ומסוכן לרחצה. ביום שלישי המערכת מתחזקת, והגשם מתפשט מהצפון אל המרכז. ביום רביעי, שיא המערכת, צפויים גשמים כבדים ורצופים וסופות רעמים חזקות, וישנו חשש להצפות בערי המרכז, בגוש דן ובשפלה. מבוקר יום רביעי ועד יום חמישי צפויים עד כ-100 מילימטרים גשם, חלקם בתוך שעות ספורות. הגשם ימשיך גם ביום חמישי ובשישי, והקרקע כבר לא תקלוט מים היטב, ולכן החשש להצפות נשאר. בשבת הגשם נחלש, והיום הזה יהיה הקר ביותר בשבוע. בירושלים הטמפרטורה המקסימלית תרד מ-19 מעלות היום ל-11 מעלות בשבת. הבוקר נמדדו בקרני שומרון 48 מילימטרים בתוך שעה אחת. לפי הכתבה, נרשמו הצפות גם בנמל התעופה בן גוריון. מנהל השירות המטאורולוגי, ד\"ר עמיר גבעתי, עדכן על כמויות הגשם שירדו, והאזהרות מתפרסמות על ידי השירות המטאורולוגי הישראלי.",
+   "questions": [
+    "איך אתם מרגישים ביום גשום, ומה אתם אוהבים לעשות בבית?",
+    "מה לדעתכם חשוב לעשות כשיש התראה על הצפות?",
+    "איזה זיכרון יש לכם מחורף גשום מהילדות?"
+   ],
+   "qlevels": {
+    "easy": [
+     "האם השבוע יהיה גשום?",
+     "האם ביום רביעי יהיו גשמים חזקים?",
+     "האם בשבת יהיה הכי קר?"
+    ],
+    "medium": [
+     "באיזה יום יהיה שיא הגשם?",
+     "איפה יש חשש להצפות?",
+     "איזה יום יהיה הקר ביותר בשבוע?"
+    ],
+    "hard": [
+     "כמה מילימטרים גשם צפויים מיום רביעי עד יום חמישי?",
+     "איך ישתנו הטמפרטורות בירושלים מהיום ועד שבת?",
+     "למה החשש להצפות נשאר גם ביום שישי?"
+    ]
+   },
+   "sources": [
+    {
+     "title": "ישראל היום: שבוע גשום לפנינו: עד 100 מ\"מ בתוך שעות וחשש להצפות במרכז (30.11.2026)",
+     "url": "https://www.israelhayom.co.il/weather/article/21960904"
+    }
+   ],
+   "verified": true,
+   "date": "2026-11-30",
+   "ts": 1796013572
   },
   {
    "id": "2026-11-29-israel-1",
