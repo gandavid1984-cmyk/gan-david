@@ -42,7 +42,115 @@
    ],
    "verified": true,
    "date": "2026-12-02",
-   "ts": 1796164920
+   "ts": 1796164920,
+   "tr": {
+    "en": {
+     "title": "Eisenkot: Agreements signed with bloc parties to form a government",
+     "easy": "Eisenkot announced agreements with the bloc parties.\nThere is an agreement with Bennett and with Lapid.\nThe goal is to form a new government.\nEisenkot said he wants to bring it to the Knesset soon.\nA date for the vote in the Knesset has not yet been set.",
+     "medium": "On Tuesday, Gadi Eisenkot, chairman of the \"Yashar!\" party, announced that coalition agreements were signed with the other parties in his bloc. Among others, an agreement was reached with Naftali Bennett, chairman of \"Beyachad\", and with Yair Lapid, chairman of \"Yesh Atid\". Eisenkot said that the bloc is ready to form Israel's 38th government, and that he wants to bring it for Knesset approval soon. According to him, he will also work to expand the government. A date for the vote in the Knesset has not yet been set, and the final distribution of portfolios has not yet been finalized. The article notes that the emerging list of ministers has not yet been finalized.",
+     "hard": "On Tuesday, December 1, Gadi Eisenkot, chairman of the \"Yashar!\" party, announced that coalition agreements were signed with all the parties in his bloc. The article specifically notes the agreement with Naftali Bennett, chairman of \"Beyachad\", which was reached after negotiations that lasted into the night, and the agreement with Yair Lapid, chairman of \"Yesh Atid\". Eisenkot said that the bloc is ready and coordinated for the establishment of Israel's 38th government, and that he intends to bring it for Knesset approval soon. He added that he will work to expand the government, before or after its swearing-in. Among the goals he listed: a state commission of inquiry, strengthening the IDF, and rehabilitating government ministries. According to a report, Bennett is expected to receive the finance portfolio, but the final distribution of portfolios has not yet been finalized. The article does not state a date for a vote of confidence in the Knesset. That same evening, a rally of opponents of the emerging government was held in Jerusalem. The article contains no direct response from Netanyahu or Likud to the agreements themselves. According to the article, the \"Yashar!\" party wants to keep the role of chairman of the Finance Committee in case United Torah Judaism joins the coalition, and there is no agreement on this with \"Beyachad\". The article does not provide a direct response from Bennett, Lapid, or Liberman to the agreements.",
+     "questions": [
+      "How do you understand what is important to have in a new government?",
+      "Do you remember a time when a new government was formed? How did you feel then?",
+      "In your opinion, why is it important for parties to talk to each other even when they disagree?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did Eisenkot announce agreements with Bennett and Lapid?",
+       "Has a date for the vote in the Knesset already been set?",
+       "Is the goal to form a new government?"
+      ],
+      "medium": [
+       "Who is the chairman of the \"Yashar!\" party?",
+       "With whom did Eisenkot sign agreements?",
+       "What has not yet been set according to the article?"
+      ],
+      "hard": [
+       "What is the number of the government that Eisenkot is seeking to form?",
+       "Which goals did Eisenkot list in his remarks?",
+       "Which portfolio was Bennett reported to be expected to receive?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Гади Айзенкот: подписаны соглашения с партиями блока о создании правительства",
+     "easy": "Гади Айзенкот объявил о соглашениях с партиями блока.\nЕсть соглашение с Бенеттом и с Яиром Лапидом.\nЦель — создать новое правительство.\nГади Айзенкот сказал, что хочет вынести его на рассмотрение Кнессета как можно скорее.\nДата голосования в Кнессете еще не назначена.",
+     "medium": "Во вторник Гади Айзенкот, председатель партии «Яшар!», сообщил, что с другими партиями его блока были подписаны коалиционные соглашения. Среди прочего было достигнуто соглашение с Нафтали Бенеттом, председателем партии «Яхад», и с Яиром Лапидом, председателем партии «Еш атид». Гади Айзенкот заявил, что блок готов к созданию 38-го правительства Израиля и что он хочет вынести его на утверждение Кнессета как можно скорее. По его словам, он также будет действовать с целью расширения правительства. Дата голосования в Кнессете еще не назначена, и окончательное распределение портфелей еще не завершено. В статье отмечается, что формирующийся список министров еще не закрыт.",
+     "hard": "Во вторник, 1 декабря, Гади Айзенкот, председатель партии «Яшар!», сообщил, что коалиционные соглашения были подписаны со всеми партиями его блока. В статье особо отмечается соглашение с Нафтали Бенеттом, председателем партии «Яхад», достигнутое после продолжавшихся ночью переговоров, а также соглашение с Яиром Лапидом, председателем партии «Еш атид». Гади Айзенкот заявил, что блок готов и согласован к созданию 38-го правительства Израиля и что он намерен вынести его на утверждение Кнессета как можно скорее. Он добавил, что будет действовать с целью расширения правительства до или после его приведения к присяге. Среди целей, которые он перечислил: государственная следственная комиссия, укрепление Армии обороны Израиля и восстановление министерств. Согласно сообщению, Бенетт должен получить портфель министра финансов, однако окончательное распределение портфелей еще не завершено. В статье не указана дата голосования о доверии в Кнессете. В тот же вечер в Иерусалиме прошел митинг противников формирующегося правительства. В статье нет прямой реакции Биньямина Нетаньяху или «Ликуда» на сами соглашения. Согласно статье, в партии «Яшар!» хотят сохранить пост председателя финансовой комиссии на случай, если «Яадут ха-Тора» присоединится к коалиции, и договоренности по этому поводу с партией «Яхад» нет. В статье не приводится прямая реакция Бенетта, Яира Лапида или Либермана на соглашения.",
+     "questions": [
+      "Как вы понимаете, что важно иметь в новом правительстве?",
+      "Помните ли вы время, когда было создано новое правительство? Что вы тогда чувствовали?",
+      "Как вы думаете, почему важно, чтобы партии разговаривали друг с другом, даже когда они расходятся во мнениях?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Объявил ли Гади Айзенкот о соглашениях с Бенеттом и Яиром Лапидом?",
+       "Назначена ли уже дата голосования в Кнессете?",
+       "Является ли целью создание нового правительства?"
+      ],
+      "medium": [
+       "Кто является председателем партии «Яшар!»?",
+       "С кем Гади Айзенкот подписал соглашения?",
+       "Что еще не определено, согласно статье?"
+      ],
+      "hard": [
+       "Каков номер правительства, которое Гади Айзенкот стремится создать?",
+       "Какие цели перечислил Гади Айзенкот в своем выступлении?",
+       "Какой портфель, согласно сообщениям, должен получить Бенетт?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Eisenkot: se firmaron acuerdos con los partidos del bloque para la formación de un gobierno",
+     "easy": "Eisenkot anunció acuerdos con los partidos del bloque.\nHay un acuerdo con Bennett y con Yair Lapid.\nEl objetivo es formar un nuevo gobierno.\nEisenkot dijo que quiere presentarlo a la Knéset lo antes posible.\nTodavía no se ha fijado una fecha para la votación en la Knéset.",
+     "medium": "El martes anunció Gadi Eisenkot, presidente del partido \"Yashar!\", que se firmaron acuerdos de coalición con los demás partidos de su bloque. Entre otras cosas, se alcanzó un acuerdo con Naftali Bennett, presidente de \"Beharad\", y con Yair Lapid, presidente de \"Yesh Atid\". Eisenkot dijo que el bloque está preparado para la formación del 38 gobierno de Israel, y que quiere llevarlo a la aprobación de la Knéset lo antes posible. Según dijo, también actuará para ampliar el gobierno. Todavía no se ha fijado una fecha para la votación en la Knéset, y el reparto final de las carteras aún no se ha cerrado. El artículo señala que la lista provisional de ministros aún no se ha cerrado.",
+     "hard": "El martes 1 de diciembre, Gadi Eisenkot, presidente del partido \"Yashar!\", anunció que se firmaron acuerdos de coalición con todos los partidos de su bloque. El artículo destaca en especial el acuerdo con Naftali Bennett, presidente de \"Beharad\", que se alcanzó tras unas negociaciones que duraron toda la noche, y el acuerdo con Yair Lapid, presidente de \"Yesh Atid\". Eisenkot dijo que el bloque está preparado y coordinado para la formación del 38 gobierno de Israel, y que tiene la intención de llevarlo a la aprobación de la Knéset lo antes posible. Añadió que actuará para ampliar el gobierno, antes de su investidura o después de ella. Entre los objetivos que enumeró: una comisión de investigación estatal, el fortalecimiento de las Fuerzas de Defensa de Israel y la rehabilitación de los ministerios gubernamentales. Según un informe, se espera que Bennett reciba la cartera de Hacienda, pero el reparto final de las carteras aún no se ha cerrado. El artículo no señala una fecha para la votación de confianza en la Knéset. Esa misma tarde se celebró en Jerusalén una manifestación de los opositores al futuro gobierno. En el artículo no hay una reacción directa de Benjamín Netanyahu ni del Likud a los propios acuerdos. Según el artículo, en el partido \"Yashar!\" quieren reservarse el cargo de presidente de la Comisión de Finanzas por si el Judaísmo Unificado de la Torá se une a la coalición, y no hay un acuerdo al respecto con \"Beharad\". El artículo no incluye una reacción directa de Bennett, de Yair Lapid ni de Lieberman a los acuerdos.",
+     "questions": [
+      "¿Cómo entienden ustedes qué es lo importante que haya en un nuevo gobierno?",
+      "¿Recuerdan alguna vez en la que se formó un nuevo gobierno? ¿Cómo se sintieron entonces?",
+      "En opinión de ustedes, ¿por qué es importante que los partidos hablen entre ellos incluso cuando están en desacuerdo?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Anunció Eisenkot acuerdos con Bennett y Yair Lapid?",
+       "¿Se ha fijado ya una fecha para la votación en la Knéset?",
+       "¿El objetivo es formar un nuevo gobierno?"
+      ],
+      "medium": [
+       "¿Quién es el presidente del partido \"Yashar!\"?",
+       "¿Con quién firmó Eisenkot acuerdos?",
+       "¿Qué no se ha fijado todavía según el artículo?"
+      ],
+      "hard": [
+       "¿Cuál es el número del gobierno que Eisenkot pide formar?",
+       "¿Qué objetivos enumeró Eisenkot en sus palabras?",
+       "¿Qué cartera se informó que se espera que reciba Bennett?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-02-israel-2",
@@ -81,7 +189,115 @@
    ],
    "verified": true,
    "date": "2026-12-02",
-   "ts": 1796164920
+   "ts": 1796164920,
+   "tr": {
+    "en": {
+     "title": "Rally in front of the Knesset: Call to form a unity government",
+     "easy": "On Tuesday evening, a rally was held in Jerusalem.\nThousands of people came to it, according to the article.\nThe participants called to form a unity government.\nNetanyahu presented his opinion in a video.\nThe article contains no response from Eisenkot.",
+     "medium": "On Tuesday evening, in Jerusalem, in front of the Knesset, a rally of opponents of the emerging government was held. The article reports thousands of participants, without an exact number. The participants called to form a national unity government. Benjamin Netanyahu did not attend, and a video of him was shown. In the video, he said he opposes forming a government supported by the Arab parties, and that he had previously proposed a path of unity. The article contains no response from Eisenkot or his partners to the remarks made at the rally. The article notes that the rally was held against the background of talks to form a government supported by the Arab parties. Among the speakers were also Knesset members from the side opposing the government.",
+     "hard": "On Tuesday evening, 1 December, a rally called \"Israel in Danger\" was held in Jerusalem in front of the Knesset. The article reports on \"thousands\" who arrived, without an exact number, and does not mention who organized it. The participants called for the establishment of a national unity government, against the background of the contacts to form a government supported by the Arab parties. Benjamin Netanyahu did not attend due to security restrictions, and instead a video of him was screened. In the video, he said he opposes such a government, that he had previously proposed a path of unity, and that he is willing to be second on the list. Additional speakers from the side opposing the emerging government expressed similar opposition. Channel 13 reported that its crew covering the rally was attacked, and called on the police to act. The article contains no response from Gadi Eisenkot, Naftali Bennett, or their partners, nor from the police. The agreements of the Eisenkot bloc, signed that same day, are presented in a separate article. Among the speakers were Knesset members and heads of organizations, who expressed opposition to the formation of the government in its emerging composition. It is important to note that the article presents the words of only one side, and the other side has not yet responded in it, so the picture here is partial. These things should be read with caution.",
+     "questions": [
+      "What is important to you to happen when people think differently from one another?",
+      "Do you remember a rally or demonstration you were at? How did you feel?",
+      "Why do you think it is important to listen to all sides?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was the rally held in Jerusalem?",
+       "Did Netanyahu come in person or was a video shown?",
+       "Did the participants call for a unity government?"
+      ],
+      "medium": [
+       "Where was the rally held?",
+       "What was screened at the rally instead of Netanyahu?",
+       "What did the participants call for?"
+      ],
+      "hard": [
+       "How many participants were there according to the article, and how does it describe it?",
+       "What is the reason that Netanyahu did not come?",
+       "What did Channel 13 report?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Митинг перед Кнессетом: призыв к созданию правительства национального единства",
+     "easy": "Во вторник вечером в Иерусалиме прошел митинг.\nНа него пришли тысячи людей, согласно статье.\nУчастники призывали создать правительство национального единства.\nБиньямин Нетаньяху изложил свое мнение в видеоролике.\nВ статье нет реакции Гади Айзенкот.",
+     "medium": "Во вторник вечером в Иерусалиме напротив Кнессета прошел митинг противников формирующегося правительства. В статье сообщается о тысячах участников, без точного числа. Участники призывали создать правительство национального единства. Биньямин Нетаньяху не пришел, и был показан его видеоролик. В видеоролике он сказал, что выступает против создания правительства при поддержке арабских партий и что в прошлом предлагал путь единства. В статье нет реакции Гади Айзенкота или его партнеров на сказанное на митинге. В статье отмечается, что митинг прошел на фоне контактов по созданию правительства при поддержке арабских партий. Среди выступавших были и депутаты Кнессета из противоположного правительству лагеря.",
+     "hard": "Во вторник вечером, 1 декабря, в Иерусалиме перед Кнессетом прошл митинг под названием «Израиль в опасности». В репортаже сообщается о «тысячах» пришедших без указания точного числа и не упоминается, кто его организовал. Участники призывали к созданию правительства национального единства на фоне переговоров о формировании правительства при поддержке арабских партий. Биньямин Нетаньяху не пришел из-за мер безопасности, и вместо него был показан видеоролик с его участием. В ролике он сказал, что выступает против такого правительства, что ранее предлагал путь единства и что готов быть вторым в списке. Другие ораторы со стороны, выступающей против вырисовывающегося правительства, выразили аналогичное несогласие. 13 канал сообщил, что его съемочная группа, освещавшая митинг, подверглась нападению, и призвал полицию принять меры. В репортаже нет реакции Гади Айзенкота, Нафтали Беннета или их партнеров, а также полиции. Соглашения блока Айзенкота, подписанные в тот же день, представлены в отдельном репортаже. Среди ораторов были депутаты Кнессета и руководители организаций, которые выразили несогласие с созданием правительства в вырисовывающемся составе. Важно отметить, что в репортаже приводятся слова только одной стороны, а вторая сторона в нем еще не ответила, поэтому картина здесь неполная. Читать материалы следует с осторожностью.",
+     "questions": [
+      "Что, по вашему мнению, важно, чтобы происходило, когда люди думают иначе друг друга?",
+      "Помните ли вы митинг или демонстрацию, на которых вы были? Что вы чувствовали?",
+      "Почему, по вашему мнению, важно слушать все стороны?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Проводился ли митинг в Иерусалиме?",
+       "Пришел ли Нетаньяху лично или был показан видеоролик?",
+       "Призывали ли участники к правительству единства?"
+      ],
+      "medium": [
+       "Где проводился митинг?",
+       "Что было показано на митинге вместо Нетаньяху?",
+       "К чему призывали участники?"
+      ],
+      "hard": [
+       "Сколько было участников по данным репортажа и как он это описывает?",
+       "Какова причина того, что Нетаньяху не пришел?",
+       "Что сообщил 13 канал?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Manifestación frente a la Knéset: llamado a la formación de un gobierno de unidad",
+     "easy": "El martes por la noche se celebró una manifestación en Jerusalén.\nMiles de personas acudieron a ella, según el artículo.\nLos participantes pidieron formar un gobierno de unidad.\nNetanyahu presentó su opinión en un video.\nEn el artículo no hay ninguna reacción de Eisenkot.",
+     "medium": "El martes por la noche se celebró en Jerusalén, frente a la Knéset, una manifestación de los opositores al futuro gobierno. El artículo informa sobre miles de participantes, sin una cifra exacta. Los participantes pidieron formar un gobierno de unidad nacional. Benjamín Netanyahu no acudió, y se proyectó un video suyo. En el video dijo que se opone a la formación de un gobierno con el apoyo de los partidos árabes, y que en el pasado propuso un camino de unidad. En el artículo no hay ninguna reacción de Eisenkot ni de sus socios a lo dicho en la manifestación. El artículo señala que la manifestación se celebró en el contexto de los contactos para la formación de un gobierno con el apoyo de los partidos árabes. Entre los oradores también hubo miembros de la Knéset del bando opositor al gobierno.",
+     "hard": "El martes por la tarde, 1 de diciembre, se celebró en Jerusalén una concentración frente a la Knéset bajo el lema \"Israel en peligro\". El artículo informa sobre \"miles\" de personas que acudieron, sin dar una cifra exacta, y no menciona quién la organizó. Los participantes pidieron el establecimiento de un gobierno de unidad nacional, en el contexto de las negociaciones para formar un gobierno con el apoyo de los partidos árabes. Benjamín Netanyahu no asistió debido a restricciones de seguridad, y en su lugar se proyectó un video suyo. En el video dijo que se opone a tal gobierno, que en el pasado propuso una vía de unidad y que está dispuesto a ser el segundo en la lista. Otros oradores del bando opuesto al gobierno emergente expresaron una oposición similar. El Canal 13 informó que un equipo suyo, que cubría la concentración, fue atacado, y pidió a la policía que actúe. El artículo no incluye ninguna reacción de Gadi Eisenkot, de Naftalí Bennett ni de sus socios, ni tampoco de la policía. Los acuerdos del bloque de Eisenkot, firmados ese mismo día, se presentan en un artículo separado. Entre los oradores hubo diputados de la Knéset y líderes de organizaciones, que expresaron su oposición a la formación del gobierno en la composición que se perfila. Es importante señalar que el artículo presenta las opiniones de un solo lado, y el otro lado aún no ha respondido en él, por lo que la imagen aquí es parcial. Hay que leer las cosas con cautela.",
+     "questions": [
+      "¿Qué consideran importante que suceda cuando las personas piensan de manera diferente unas de otras?",
+      "¿Recuerdan alguna concentración o manifestación en la que hayan estado? ¿Cómo se sintieron?",
+      "¿Por qué creen que es importante escuchar a todas las partes?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se celebró la concentración en Jerusalén?",
+       "¿Asistió Netanyahu en persona o se mostró un video?",
+       "¿Pidieron los participantes un gobierno de unidad?"
+      ],
+      "medium": [
+       "¿Dónde se celebró la concentración?",
+       "¿Qué se proyectó en la concentración en lugar de Netanyahu?",
+       "¿Qué pidieron los participantes?"
+      ],
+      "hard": [
+       "¿Cuántos participantes hubo según el artículo, y cómo lo describe?",
+       "¿Cuál fue el motivo por el cual Netanyahu no asistió?",
+       "¿Qué informó el Canal 13?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-02-world-1",
@@ -120,7 +336,115 @@
    ],
    "verified": true,
    "date": "2026-12-02",
-   "ts": 1796164920
+   "ts": 1796164920,
+   "tr": {
+    "en": {
+     "title": "A lion that never was: An image created with artificial intelligence frightened a village in India",
+     "easy": "In a village in India, a picture of a lion spread.\nThe residents were afraid and stayed in their homes.\nThe authorities sent a team to search.\nThe team did not find any lion.\nIt turned out that the picture was created on a computer.",
+     "medium": "In the village of Panwa in the state of Madhya Pradesh in India, a picture spread on social networks of a lion wandering near the homes. About 4,000 residents locked their homes and avoided going out to the fields at night. The authorities sent a forestry team to search for tracks, but no lion was found. An investigation revealed that a 14-year-old boy created the picture using artificial intelligence, as a joke. He received a warning and was released, and the authorities asked the residents not to believe every picture online. The article notes that at first the boy insisted he had seen a lion, and only later admitted it. No harm to human or animal was reported.",
+     "hard": "Last Friday, a picture was circulated on social media that looked like a lion wandering near the village of Panwa, in the state of Madhya Pradesh in India. The village, located on a riverbank, has about 4,000 residents. Panic spread within hours: residents locked their homes, avoided going out to the fields at night, and took additional precautions. The district official ordered an investigation opened, and a forestry team led by the forest ranger arrived at the village, searched for tracks, and found no sign of a lion's presence. Investigators traced the source of the picture to the phone of a 14-year-old boy. At first, the boy insisted he had seen a lion, and later admitted that he created the picture with an artificial intelligence tool and distributed it as a joke, without anticipating the consequences. The authorities warned him and released him. No harm to human or animal was reported. The authorities called on the public to be cautious of pictures and videos of wild animals on social networks, and to avoid sharing unverified content. The report was published in Israel Hayom and quotes the Indian newspaper \"Deccan Herald\" and the news agency PTI. This is an example of how easy it is today to create a picture that looks real, so it is important to check it before passing it along. That is how the panic ended.",
+     "questions": [
+      "Do you remember a time when someone scared you because of a rumor? What did you do?",
+      "How do you check if a picture or a story online is real?",
+      "What do you think of jokes that scare people?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was the picture created on a computer?",
+       "Did the team find a lion?",
+       "Were the residents afraid?"
+      ],
+      "medium": [
+       "In which country is the village located?",
+       "Who created the picture?",
+       "What did the residents do because of the fear?"
+      ],
+      "hard": [
+       "How many residents are there in the village of Panwa?",
+       "How old was the boy, and with what tool did he create the picture?",
+       "What did the authorities ask of the public?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Лев, которого не было: сгенерированная искусственным интеллектом фотография напугала деревню в Индии",
+     "easy": "В деревне в Индии распространилась фотография льва.\nЖители испугались и остались дома.\nВласти направили группу на поиски.\nГруппа не нашла никакого льва.\nВыяснилось, что фотография была создана на компьютере.",
+     "medium": "В деревне Пановер в штате Мадхья-Прадеш в Индии в сетях распространилась фотография льва, бродящего возле домов. Около 4,000 жителей заперли дома и не выходили на поля по ночам. Власти направили группу лесников искать следы, но никакой лев найден не был. При проверке выяснилось, что 14-летний подросток создал фотографию с помощью искусственного интеллекта в качестве шутки. Он получил предупреждение и был отпущен, а власти попросили жителей не верить каждой фотографии в сети. В репортаже отмечается, что сначала подросток упорствовал, что видел льва, и только потом признался. О пострадавших среди людей или животных не сообщалось.",
+     "hard": "В минувшую пятницу в социальных сетях была распространена фотография, которая выглядела как лев, бродящий возле деревни Пановер в штате Мадхья-Прадеш в Индии. В деревне, находящейся на берегу реки, насчитывается около 4,000 жителей. Паника распространилась за считанные часы: жители заперли свои дома, избегали выходить на поля по ночам и приняли дополнительные меры предосторожности. Окружной чиновник распорядился начать проверку, и группа лесников во главе с инспектором леса прибыла в деревню, искала следы и не нашла никаких признаков присутствия льва. Следователи отследили источник фотографии в телефоне 14-летнего подростка. Сначала подросток упорствовал, что видел льва, а затем признался, что создал фотографию с помощью инструмента искусственного интеллекта и распространил ее как шутку, не предвидя последствий. Власти предупредили его и отпустили. О пострадавших среди людей или животных не сообщалось. Власти призвали общественность остерегаться фотографий и видеороликов с дикими животными в сетях и избегать распространения непроверенного контента. Сообщение было опубликовано в «Исраэль ха-йом» и цитирует индийскую газету «Декан геральд» и информационное агентство PTI. Это пример того, как сегодня легко создать фотографию, которая выглядит реальной, и поэтому важно проверить ее, прежде чем распространять дальше. Так закончилась паника.",
+     "questions": [
+      "Помните ли вы случай, когда вас испугали из-за слуха? Что вы сделали?",
+      "Как вы проверяете, являются ли фотография или история в сети настоящими?",
+      "Каково ваше мнение о шутках, которые пугают людей?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Была ли фотография создана на компьютере?",
+       "Нашла ли группа льва?",
+       "Испугались ли жители?"
+      ],
+      "medium": [
+       "В какой стране находится деревня?",
+       "Кто создал фотографию?",
+       "Что сделали жители из-за страха?"
+      ],
+      "hard": [
+       "Сколько жителей в деревне Пановер?",
+       "Сколько лет было подростку и с помощью какого инструмента он создал фотографию?",
+       "Что власти попросили у общественности?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Un león que no era: una imagen generada por inteligencia artificial asustó a un pueblo en la India",
+     "easy": "En un pueblo de la India se extendió la imagen de un león.\nLos residentes tuvieron miedo y se quedaron en sus casas.\nLas autoridades enviaron un equipo a buscar.\nEl equipo no encontró ningún león.\nResultó que la imagen fue creada en computadora.",
+     "medium": "En el pueblo de Pawni, en el estado de Madhya Pradesh, en la India, se difundió en las redes una imagen de un león merodeando cerca de las casas. Cerca de 4.000 residentes cerraron las puertas de sus casas con llave y evitaron salir a los campos por la noche. Las autoridades enviaron a un equipo forestal a buscar huellas, pero no se encontró ningún león. En la revisión se descubrió que un joven de 14 años creó la imagen con la ayuda de inteligencia artificial, como una broma. Recibió una advertencia y fue puesto en libertad, y las autoridades pidieron a los residentes que no crean en todas las imágenes en la red. El artículo señala que al principio el joven insistió en que vio un león, y solo después lo admitió. No se informó de daños a ninguna persona ni animal.",
+     "hard": "El viernes pasado se difundió en las redes sociales una imagen que parecía ser un león merodeando cerca del pueblo de Pawni, en el estado de Madhya Pradesh, en la India. El pueblo, situado a orillas de un río, cuenta con unos 4.000 habitantes. El pánico se extendió en pocas horas: los residentes cerraron sus casas con llave, evitaron salir a los campos por la noche y tomaron medidas de precaución adicionales. El funcionario del distrito ordenó abrir una investigación, y un equipo forestal encabezado por el inspector forestal llegó al pueblo, buscó huellas y no encontró señales de la presencia de un león. Los investigadores rastrearon el origen de la imagen en el teléfono de un joven de 14 años. Al principio, el joven insistió en que vio un león, y luego admitió que creó la imagen con una herramienta de inteligencia artificial y la difundió como una broma, sin prever las consecuencias. Las autoridades le advirtieron y lo pusieron en libertad. No se informó de daños a ninguna persona ni animal. Las autoridades hicieron un llamado al público para que tenga cuidado con las imágenes y videos de animales salvajes en las redes, y evite difundir contenido que no haya sido verificado. El informe fue publicado en Israel Hayom y cita al periódico indio \"Deccan Herald\" y a la agencia de noticias PTI. Este es un ejemplo de que hoy en día es fácil crear una imagen que parece real, por lo que es importante verificarla antes de difundirla. Así terminó el pánico.",
+     "questions": [
+      "¿Recuerdan algún caso en el que las hayan asustado debido a un rumor? ¿Qué hicieron?",
+      "¿Cómo verifican si una imagen o una historia en la red son reales?",
+      "¿Qué opinan de las bromas que asustan a la gente?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Fue creada la imagen en computadora?",
+       "¿Encontró el equipo un león?",
+       "¿Tuvieron miedo los residentes?"
+      ],
+      "medium": [
+       "¿En qué país se encuentra el pueblo?",
+       "¿Quién creó la imagen?",
+       "¿Qué hicieron los residentes debido al miedo?"
+      ],
+      "hard": [
+       "¿Cuántos residentes hay en el pueblo de Pawni?",
+       "¿Qué edad tenía el joven y con qué herramienta creó la imagen?",
+       "¿Qué pidieron las autoridades al público?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-02-weather-1",
@@ -159,7 +483,115 @@
    ],
    "verified": true,
    "date": "2026-12-02",
-   "ts": 1796164920
+   "ts": 1796164920,
+   "tr": {
+    "en": {
+     "title": "Peak of the storm today: Heavy rain, hail and snow on Mount Hermon",
+     "easy": "Today is Wednesday, and there is a storm in the country.\nHeavy rain will fall from the north to the Negev.\nSnow will fall on Mount Hermon.\nThe sea is stormy and dangerous for swimming.\nIt is advisable to follow the forecast updates.",
+     "medium": "According to a forecast published on Tuesday, today, Wednesday, the peak of the storm is expected. Across the country, from the north to the Negev, heavy rains will fall, with thunderstorms and strong winds, and hail in some places. In the center of the country, between 70 and 100 millimeters of rain are expected, in some areas in a short time. Snow will fall on Mount Hermon. The Mediterranean Sea is stormy and dangerous for swimming. There is a fear of flooding in cities and flash floods in streams. It is recommended to follow the updates of the Meteorological Service and the authorities. The rains will also continue on Thursday. On Friday, temperatures will be lower than usual for the season.",
+     "hard": "According to a forecast published in Israel Hayom on Tuesday, 1 December, today, Wednesday, is the peak of the storm. The rains will be heavy from the north to the Negev, with thunderstorms and strong winds, and hail in some places. In the coastal plain, the Sharon, the Shfela, and the center, 70 to 100 millimeters are expected, in the north 50 to 80, and in the northern Negev 10 to 30. Snow will fall on Mount Hermon, and in mountain areas there will be fog and visibility restrictions. On Thursday the rain continues mainly in the north and center, with an additional 30 to 60 millimeters, and snow accumulates on Mount Hermon. On Friday temperatures are lower than usual for the season, and on Saturday the system gradually weakens, but it is still cold and rainy in parts of the country. In total, 150 to 200 millimeters are expected in focal areas in the center and the Shfela during these days. The Mediterranean Sea is stormy and dangerous for swimming. There is a fear of flooding in cities when drainage systems are overwhelmed, and flash floods in streams, especially when the ground is already saturated. The article does not specify temperatures. It is recommended to follow the updates of the Meteorological Service and the alerts of the authorities. On Tuesday, before the peak of the storm, local rains already fell in the north and the coastal plain, and winds strengthened. The article was published on the night between Monday and Tuesday, so it is advisable to check updates before leaving home.",
+     "questions": [
+      "How do you like winter? What makes it special for you?",
+      "Do you remember an especially rainy winter from childhood? What did you do at home?",
+      "What is good to prepare for the home on a stormy day, in your opinion?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Will heavy rain fall today?",
+       "Will snow fall on Mount Hermon?",
+       "Is the sea calm?"
+      ],
+      "medium": [
+       "Which day of the week is the peak of the storm?",
+       "What will fall on Mount Hermon?",
+       "What is recommended to do regarding the updates?"
+      ],
+      "hard": [
+       "How many millimeters of rain are expected today in the center of the country?",
+       "What is expected on Thursday?",
+       "What dangers does the article warn about?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Пик бури сегодня: сильный дождь, град и снег на Хермоне",
+     "easy": "Сегодня среда, и в стране бушует буря.\nПройдет сильный дождь от севера до Негева.\nНа Хермоне выпадет снег.\nМоре штормит, купаться опасно.\nСтоит следить за прогнозами погоды.",
+     "medium": "Согласно прогнозу, опубликованному во вторник, сегодня, в среду, ожидается пик бури. По всей стране, от севера до Негева, пройдут сильные дожди с грозами и сильным ветром, а местами и град. В центре страны ожидается от 70 до 100 миллиметров осадков, в некоторых районах за короткое время. На Хермоне выпадет снег. Средиземное море штормит, купаться опасно. Есть опасения по поводу затоплений в городах и наводнений в руслах рек. Рекомендуется следить за обновлениями метеорологической службы и властей. Дожди продолжатся и в четверг. В пятницу температура будет ниже обычной для этого сезона.",
+     "hard": "Согласно прогнозу, опубликованному в газете «Исраэль ха-йом» во вторник, 1 декабря, сегодня, в среду, пик бури. Дожди будут сильными от севера до Негева, с грозами и сильным ветром, а местами и градом. На Прибрежной равнине, в Шароне, в Шфеле и в центре ожидается 70–100 миллиметров, на севере — 50–80, а на севере Негева — 10–30. На Хермоне выпадет снег, а в горных районах будут туман и ухудшение видимости. В четверг дождь продолжится главным образом на севере и в центре, с дополнительными 30–60 миллиметрами, а снег на Хермоне будет накапливаться. В пятницу температура ниже обычной для сезона, а в субботу система постепенно ослабевает, но в некоторых частях страны все еще холодно и дождливо. В общей сложности в очагах в центре и в Шфеле за эти дни ожидается 150–200 миллиметров. Средиземное море штормит, купаться опасно. Есть опасения по поводу затоплений в городах, когда дренажные системы перегружены, и наводнений в руслах рек, особенно когда земля уже насыщена влагой. В статье не приводятся конкретные температуры. Рекомендуется следить за обновлениями метеорологической службы и предупреждениями властей. Во вторник, перед пиком бури, на севере и Прибрежной равнине уже прошли локальные дожди, и усилился ветер. Статья была опубликована в ночь с понедельника на вторник, поэтому стоит проверить обновления перед выходом из дома.",
+     "questions": [
+      "Как вы любите зиму? Что в ней особенного для вас?",
+      "Помните ли вы особенно дождливую зиму из своего детства? Что вы делали дома?",
+      "Что, по вашему мнению, стоит подготовить для дома в день бури?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Пойдет ли сегодня сильный дождь?",
+       "Пойдет ли снег на Хермоне?",
+       "Спокойно ли море?"
+      ],
+      "medium": [
+       "Какой день недели является пиком бури?",
+       "Что выпадет на Хермоне?",
+       "Что рекомендуется делать по поводу обновлений?"
+      ],
+      "hard": [
+       "Сколько миллиметров дождя ожидается сегодня в центре страны?",
+       "Что ожидается в четверг?",
+       "От каких опасностей предостерегает статья?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Pico de la tormenta hoy: lluvia fuerte, granizo y nieve en el Hermón",
+     "easy": "Hoy es miércoles y hay tormenta en el país.\nLloverá fuertemente desde el norte hasta el Néguev.\nEn el Hermón caerá nieve.\nEl mar está tempestuoso y es peligroso para bañarse.\nConviene seguir las actualizaciones del pronóstico.",
+     "medium": "Según un pronóstico publicado el martes, hoy, miércoles, se espera el pico de la tormenta. En todo el país, desde el norte hasta el Néguev, lloverá copiosamente, con tormentas eléctricas y vientos fuertes, y en algunos lugares también granizo. En el centro del país se esperan entre 70 y 100 milímetros de lluvia, en algunas de las zonas en poco tiempo. En el Hermón caerá nieve. El mar Mediterráneo está tempestuoso y es peligroso para bañarse. Existe el temor de inundaciones en las ciudades y crecidas en los arroyos. Se recomienda seguir las actualizaciones del Servicio Meteorológico y de las autoridades. Las lluvias continuarán también el jueves. El viernes las temperaturas estarán por debajo de lo habitual para la temporada.",
+     "hard": "Según un pronóstico publicado en Israel Hayom el martes, 1 de diciembre, hoy, miércoles, es el pico de la tormenta. Las lluvias serán copiosas desde el norte hasta el Néguev, con tormentas eléctricas y vientos fuertes, y en algunos lugares también granizo. En la llanura costera, en el Sharón, en la Sefela y en el centro se esperan 70 a 100 milímetros, en el norte 50 a 80, y en el norte del Néguev 10 a 30. En el Hermón caerá nieve, y en las zonas montañosas habrá niebla y restricciones de visibilidad. El jueves la lluvia continúa principalmente en el norte y en el centro, con 30 a 60 milímetros adicionales, y la nieve en el Hermón se acumula. El viernes las temperaturas están por debajo de lo habitual para la temporada, y el sábado el sistema se debilita gradualmente, pero aún está frío y lluvioso en partes del país. En total se esperan en focos en el centro y en la Sefela 150 a 200 milímetros durante estos días. El mar Mediterráneo está tempestuoso y es peligroso para bañarse. Existe el temor de inundaciones en las ciudades cuando los sistemas de drenaje están cargados, y de crecidas en los arroyos, especialmente cuando la tierra ya está saturada. El artículo no detalla temperaturas. Se recomienda seguir las actualizaciones del Servicio Meteorológico y las alertas de las autoridades. El martes, antes del pico de la tormenta, ya cayeron lluvias locales en el norte y en la llanura costera, y los vientos se fortalecieron. El artículo se publicó en la noche entre lunes y martes, por lo que conviene revisar las actualizaciones antes de salir de casa.",
+     "questions": [
+      "¿Cómo les gusta el invierno a ustedes? ¿Qué tiene de especial para ustedes?",
+      "¿Recuerdan un invierno especialmente lluvioso de su infancia? ¿Qué hacían en casa?",
+      "¿Qué conviene preparar para la casa en un día de tormenta, según ustedes?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Hoy lloverá fuertemente?",
+       "¿Lloverá nieve en el Hermón?",
+       "¿Está tranquilo el mar?"
+      ],
+      "medium": [
+       "¿Qué día de la semana es el pico de la tormenta?",
+       "¿Qué caerá en el Hermón?",
+       "¿Qué se recomienda hacer respecto a las actualizaciones?"
+      ],
+      "hard": [
+       "¿Cuántos milímetros de lluvia se esperan hoy en el centro del país?",
+       "¿Qué se espera el jueves?",
+       "¿De qué peligros advierte el artículo?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-02-onthisday-1",
@@ -198,7 +630,115 @@
    ],
    "verified": true,
    "date": "2026-12-02",
-   "ts": 1796164920
+   "ts": 1796164920,
+   "tr": {
+    "en": {
+     "title": "Today in History: 2 December 1942 – The first nuclear reactor was operated in Chicago",
+     "easy": "On 2 December 1942, there was a scientific experiment in Chicago.\nEnrico Fermi, a Nobel Prize laureate, led it.\nThe experiment was held in an old squash court.\n49 scientists were there.\nIn the end, they drank wine from paper cups.",
+     "medium": "On 2 December 1942, 84 years ago, scientists at the University of Chicago operated the world's first nuclear reactor. Enrico Fermi, a Nobel Prize laureate, led the experiment, and 49 scientists were present. The experiment was held in a converted squash court, at 15:36. The reactor was built from blocks of graphite, and in some of them small disks of uranium. After the success, they celebrated with a bottle of Chianti wine, in paper cups, and most of the participants signed the label. Leona Marshall was the only woman in the group. The scientists monitored the experiment with instruments whose names were taken from \"Winnie-the-Pooh\".",
+     "hard": "On December 2, 1942, 84 years ago, an important scientific experiment took place at the University of Chicago: the operation of the world's first nuclear reactor, called \"Chicago Pile-1\". Enrico Fermi, an Italian Nobel Prize-winning scientist, led the experiment, and 49 scientists were present. Leona Marshall was the only woman in the group. The reactor was built inside a converted squash court, within an old stadium of the university, out of graphite blocks, and in some of them small uranium pellets. At the beginning of the atomic age, such facilities were called a \"pile\", and only later received the name \"reactor\". The scientists monitored the experiment with instruments named after characters from \"Winnie-the-Pooh\": Piglet, Tigger, and Pooh. At 15:36, the chain reaction succeeded, and afterwards they celebrated: a bottle of Chianti wine was poured into paper cups, and most of those present signed its label. This is the only written record of who took part in the experiment. 15 years later, on the same date, the first atomic power station for full-scale electricity production went into operation in the United States. Scientist George Weil pulled out the control rod, and thus the first controlled chain reaction was created. The \"Fermi\" National Laboratory in the United States is named after Enrico Fermi.",
+     "questions": [
+      "How do you think life has changed because of electricity and technology?",
+      "Do you remember a time you celebrated a small success with friends?",
+      "What do you think is important for scientists to collaborate?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was the experiment conducted in Chicago?",
+       "Did Fermi lead the experiment?",
+       "Did they drink wine at the end?"
+      ],
+      "medium": [
+       "In what place was the experiment conducted?",
+       "How many scientists were present?",
+       "What did the participants sign?"
+      ],
+      "hard": [
+       "At what time did the chain reaction succeed?",
+       "Who was the only woman in the group?",
+       "What were the instruments called?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Этот день в истории: 2 декабря 1942 года — в Чикаго запущен первый ядерный реактор",
+     "easy": "2 декабря 1942 года в Чикаго проводился научный эксперимент.\nЭнрико Ферми, лауреат Нобелевской премии, руководил им.\nЭксперимент проводился на старом корте для игры в сквош.\nТам находились 49 ученых.\nВ конце выпили вино из бумажных стаканчиков.",
+     "medium": "2 декабря 1942 года, 84 года назад, ученые Чикагского университета запустили первый в мире ядерный реактор. Энрико Ферми, лауреат Нобелевской премии, руководил экспериментом, и в нем участвовали 49 ученых. Эксперимент проводился на переоборудованном корте для игры в сквош в 15:36. Реактор был построен из графитовых блоков, а в части из них находились небольшие диски из урана. После успеха праздновали с бутылкой вина кьянти в бумажных стаканчиках, и большинство участников подписали этикетку. Леона Маршалл была единственной женщиной в группе. Ученые следили за экспериментом по приборам, чьи названия взяты из «Винни-Пуха».",
+     "hard": "2 декабря 1942 года, 84 года назад, в Чикагском университете произошел важный научный эксперимент: запуск первого в мире ядерного реактора, который назывался «Чикагский сваях 1». Энрико Ферми, итальянский ученый-лауреат Нобелевской премии, руководил экспериментом, и 49 ученых присутствовали на нем. Луна Маршалл была единственной женщиной в группе. Реактор был построен внутри переоборудованного корта для сквоша на территории старого стадиона университета из графитовых блоков, а частично — из небольших урановых дисков. В начале атомной эпохи такие установки называли «грудой» (в иноязычной транслитерации: пайл), и только позже они получили название «реактор». Ученые следили за экспериментом с помощью приборов, названных по именам из «Винни-Пуха»: Пятачок, Тигра и Пух. В 15:36 цепная реакция удалась, а затем отпраздновали: бутылка вина Кьянти была разлита в бумажные стаканчики, и большинство присутствующих расписались на ее этитке. Это единственное письменное свидетельство того, кто участвовал в эксперименте. Пятнадцать лет спустя, в ту же дату, в США заработала первая полномасштабная атомная электростанция для производства электроэнергии. Ученый Джордж Вейл выдвинул управляющий стержень, и таким образом была создана первая управляемая цепная реакция. Национальная лаборатория «Ферми» в США названа в честь Энрико Ферми.",
+     "questions": [
+      "Как вы думаете, как изменилась жизнь из-за электричества и технологий?",
+      "Помните ли вы, как праздновали небольшой успех с друзьями?",
+      "Что, по вашему мнению, важно для того, чтобы ученые сотрудничали?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Проводился ли эксперимент в Чикаго?",
+       "Руководил ли Ферми экспериментом?",
+       "Пили ли вино в конце?"
+      ],
+      "medium": [
+       "В каком месте проводился эксперимент?",
+       "Сколько ученых присутствовало?",
+       "На чем расписались участники?"
+      ],
+      "hard": [
+       "В какое время удалась цепная реакция?",
+       "Кто был единственной женщиной в группе?",
+       "Как назывались приборы?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Hoy en la historia: 2 de diciembre de 1942 – El primer reactor nuclear fue puesto en marcha en Chicago",
+     "easy": "El 2 de diciembre de 1942 hubo un experimento científico en Chicago.\nEnrico Fermi, ganador del Premio Nobel, lo encabezó.\nEl experimento se llevó a cabo en una cancha de squash vieja.\n49 científicos estuvieron allí.\nAl final bebieron vino de vasos de papel.",
+     "medium": "El 2 de diciembre de 1942, hace 84 años, científicos en la Universidad de Chicago pusieron en marcha el primer reactor nuclear del mundo. Enrico Fermi, ganador del Premio Nobel, encabezó el experimento, y 49 científicos estuvieron presentes en él. El experimento se llevó a cabo en una cancha de squash adaptada, a las 15:36. Construyeron el reactor a partir de bloques de grafito, y en parte de ellos pequeños discos de uranio. Después del éxito celebraron con una botella de vino Chianti, en vasos de papel, y la mayoría de los participantes firmaron la etiqueta. Leona Marshall fue la única mujer en el grupo. Los científicos siguieron el experimento con aparatos cuyos nombres están tomados de \"Winnie the Pooh\".",
+     "hard": "El 2 de diciembre de 1942, hace 84 años, tuvo lugar en la Universidad de Chicago un experimento científico importante: la puesta en marcha del primer reactor nuclear del mundo, llamado \"Chicago Pile 1\". Enrico Fermi, un científico italiano ganador del Premio Nobel, estuvo al frente del experimento, y 49 científicos asistieron a él. Leona Marshall fue la única mujer en el grupo. El reactor fue construido dentro de una cancha de squash adaptada, en el área de un estadio antiguo de la universidad, con bloques de grafito y, en parte de ellos, pequeños discos de uranio. Al principio de la era atómica, tales instalaciones eran llamadas \"pila\" (en otro idioma: pile), y solo después recibieron el nombre de \"reactor\". Los científicos siguieron el experimento con aparatos que recibieron nombres de \"Winnie the Pooh\": Piglet, Tigger y Pooh. A las 15:36 la reacción en cadena tuvo éxito, y después celebraron: una botella de vino Chianti fue servida en vasos de papel, y la mayoría de los asistentes firmó en su etiqueta. Este es el único registro escrito de quiénes participaron en el experimento. Quince años después, en la misma fecha, entró en operación en Estados Unidos la primera central eléctrica atómica para la producción de electricidad a gran escala. El científico George Weil sacó la barra de control, y así se creó la primera reacción en cadena controlada. El Laboratorio Nacional \"Fermi\" en Estados Unidos lleva el nombre de Enrico Fermi.",
+     "questions": [
+      "¿Cómo piensan ustedes que cambiaron la vida debido a la electricidad y la tecnología?",
+      "¿Recuerdan alguna vez que celebraron un pequeño éxito con amigos?",
+      "¿Qué piensan ustedes que es importante para que los científicos cooperen?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se llevó a cabo el experimento en Chicago?",
+       "¿Lideró Fermi el experimento?",
+       "¿Bebieron vino al final?"
+      ],
+      "medium": [
+       "¿En qué lugar se llevó a cabo el experimento?",
+       "¿Cuántos científicos asistieron?",
+       "¿Qué firmaron los participantes?"
+      ],
+      "hard": [
+       "¿A qué hora tuvo éxito la reacción en cadena?",
+       "¿Quién fue la única mujer en el grupo?",
+       "¿Cómo se llamaban los aparatos?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-02-birthdays-1",
@@ -240,7 +780,115 @@
    "ts": 1796164920,
    "people": [
     "מריה קאלאס"
-   ]
+   ],
+   "tr": {
+    "en": {
+     "title": "Born on this day: Maria Callas, \"the singer of the opera\"",
+     "easy": "Maria Callas was born on December 2, 1923.\nShe was born in New York.\nShe was a famous opera singer.\nHer voice was strong and very emotional.\nShe also sang at La Scala in Milan.",
+     "medium": "Maria Callas, an opera singer, was born on December 2, 1923, in New York, to a Greek family. At a young age, she returned with her family to Greece and studied singing at the conservatory in Athens. Her first performance was in Athens in 1941. From 1950, she appeared mainly at La Scala in Milan. She was considered one of the most moving singers of her generation, and her emotional voice was recognized immediately. She took part in the revival of old operas from Italy. She passed away in 1977. She was a soprano, meaning a high-voiced singer, and sang in dramatic roles as well as in the coloratura style, which requires great vocal flexibility.",
+     "hard": "Maria Callas, one of the greatest opera singers of the 20th century, was born on December 2, 1923, in New York, under the name Maria Anna Sofia Cecilia Kalogeropoulos, to a Greek family. In 1937, the family returned to Greece, and she studied singing at the conservatory in Athens with teacher Elvira de Hidalgo. Her first performance was in Athens in 1941. On August 2, 1947, she performed in Verona, Italy, in the opera \"La Gioconda\", and this event is considered the beginning of her real career. From 1950, she was active mainly at La Scala in Milan. She became famous in roles such as \"Norma\" by Bellini, \"Lucia di Lammermoor\" by Donizetti, \"La Traviata\" by Verdi, and \"Tosca\" by Puccini. In her first performance in the United States, in 1954 in Chicago, she sang \"Norma\". According to the Encyclopaedia Britannica, she was considered the most moving singer of her generation, and her voice was recognized immediately thanks to its unique expressive power. She retired from the operatic stage in 1965, and held master classes in the years 1971 to 1972. She passed away in the year 1977. According to the entry, she was the first female singer in about 100 years who managed to perform the complex romantic style and convey intense emotion, and she contributed to the revival of the \"bel canto\" (beautiful singing) style of Bellini, Rossini, and Donizetti.",
+     "questions": [
+      "What music do you like to listen to? Do you remember a song from your youth?",
+      "Do you remember a time you were at an opera or a concert?",
+      "What do you think makes a singer's voice moving?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was Callas an opera singer?",
+       "Was she born in New York?",
+       "Did she sing at La Scala?"
+      ],
+      "medium": [
+       "In what year was Maria Callas born?",
+       "In which city did she study singing?",
+       "In which opera house was she active from 1950?"
+      ],
+      "hard": [
+       "In what year was her first performance, and in which city?",
+       "Which opera did she sing in her first performance in the United States?",
+       "When did she retire from the opera stage?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Родилась в этот день: Мария Каллас, \"певица оперы\"",
+     "easy": "Мария Каллас родилась 2 декабря 1923 года.\nОна родилась в Нью-Йорке.\nОна была известной оперной певицей.\nЕё голос был очень сильным и эмоциональным.\nОна пела также в Ла Скала в Милане.",
+     "medium": "Мария Каллас, оперная певица, родилась 2 декабря 1923 года в Нью-Йорке, в греческой семье. В юном возрасте вернулась с семьей в Грецию и училась пению в консерватории в Афинах. Её первое выступление состоялось в Афинах в 1941 году. С 1950 года выступала главным образом в Ла Скала в Милане. Она считалась одной из самых эмоциональных певиц своего поколения, и её эмоциональный голос узнавался сразу. Она участвовала в возрождении старых опер из Италии. Скончалась в 1977 году. Она была сопрано, то есть певицей с высоким голосом, и пела в драматических ролях, а также в стиле колоратура, который требует большой гибкости голоса.",
+     "hard": "Мария Каллас, одна из величайших оперных певиц ХХ века, родилась 2 декабря 1923 года в Нью-Йорке под именем Мария Анна София Сесилия Калугропулос в греческой семье. В 1937 году семья вернулась в Грецию, и она училась пению в Афинской консерватории у педагога Эльвиры де Идальго. Ее первое выступление состоялось в Афинах в 1941 году. 2 августа 1947 года она появилась в итальянской Вероне в опере «Джоконда», и это событие считается началом ее настоящей карьеры. С 1950 года работала преимущественно в миланском театре Ла Скала. Она прославилась в таких ролях, как «Норма» Беллини, «Лючия ди Ламармор» Доницетти, «Травиата» Верди и «Тоска» Пуччини. На своем первом выступлении в США, в 1954 году в Чикаго, она исполнила «Норма». Согласно Британской энциклопедии, она считалась самой захватывающей певицей своего поколения, а ее голос сразу же получил признание за уникальную силу выражения. Она ушла с оперной сцены в 1965 году, а с 1971 по 1972 год вела мастер-классы. Умерла в 1977 году. Согласно записи, она была первой певицей примерно за 100 лет, которой удалось исполнить сложный романтический стиль и передать сильные эмоции, и способствовала возрождению стиля «бельканто» (красивого пения) Беллини, Россини и Доницетти.",
+     "questions": [
+      "Какую музыку вы любите слушать? Помните какую-нибудь песню с молодости?",
+      "Вы помните, как бывали в оперном театре или на концерте?",
+      "Как по вашему мнению, что делает голос певицы таким трогательным?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Была ли Каллас оперной певицей?",
+       "Родилась ли она в Нью-Йорке?",
+       "Пела ли она в Ла Скала?"
+      ],
+      "medium": [
+       "В каком году родилась Мария Каллас?",
+       "В каком городе она училась пению?",
+       "В каком оперном театре она выступала с 1950 года?"
+      ],
+      "hard": [
+       "В каком году состоялось ее первое выступление и в каком городе?",
+       "Какую оперу она пела на своем первом выступлении в Соединенных Штатах?",
+       "Когда она ушла со сцены оперы?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Nació en este día: Maria Callas, \"la cantante de la ópera\"",
+     "easy": "Maria Callas nació el 2 de diciembre de 1923.\nNació en Nueva York.\nEra una famosa cantante de ópera.\nSu voz era potente y muy emotiva.\nTambién cantó en La Scala de Milán.",
+     "medium": "Maria Callas, cantante de ópera, nació el 2 de diciembre de 1923 en Nueva York, en una familia griega. A una edad temprana regresó con la familia a Grecia y estudió canto en el conservatorio de Atenas. Su primera presentación fue en Atenas en 1941. Desde 1950 se presentó principalmente en La Scala de Milán. Fue considerada una de las cantantes más emotivas de su generación, y su voz emotiva era identificada de inmediato. Participó en el renacimiento de óperas antiguas de Italia. Falleció en el año 1977. Era soprano, es decir, cantante de voz aguda, y cantaba en papeles dramáticos y también en estilo de coloratura, que exige una gran flexibilidad en la voz.",
+     "hard": "Maria Callas, una de las más grandes cantantes de ópera del siglo 20, nació el 2 de diciembre de 1923 en Nueva York, con el nombre de Maria Anna Sofia Cecilia Kalogeropoulos, en una familia griega. En 1937 la familia regresó a Grecia, y ella estudió canto en el conservatorio de Atenas con la profesora Elvira de Hidalgo. Su primera presentación fue en Atenas en 1941. El 2 de agosto de 1947 se presentó en Verona, Italia, en la ópera \"La Gioconda\", y en ese evento se considera el inicio de su verdadera carrera. Desde 1950 actuó principalmente en La Scala de Milán. Se hizo famosa en papeles como \"Norma\" de Bellini, \"Lucia di Lammermoor\" de Donizetti, \"La traviata\" de Verdi y \"Tosca\" de Puccini. En su primera presentación en Estados Unidos, en 1954 en Chicago, cantó \"Norma\". Según la Enciclopedia Británica, fue considerada la cantante más emotiva de su generación, y su voz era identificada de inmediato gracias a su poder de expresión único. Se retiró del escenario operístico en 1965, y realizó clases magistrales en los años 1971 a 1972. Falleció en el año 1977. Según la entrada, fue la primera cantante durante unos 100 años que logró interpretar el complejo estilo romántico y transmitir una intensa emoción, y contribuyó al renacimiento del estilo \"bel canto\" (canto hermoso) de Bellini, Rossini y Donizetti.",
+     "questions": [
+      "¿Qué música les gusta escuchar a ustedes? ¿Recuerdan alguna canción de su juventud?",
+      "¿Recuerdan alguna vez que estuvieron en la ópera o en un concierto?",
+      "¿Qué piensan ustedes que hace que la voz de una cantante sea emotiva?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Fue Callas una cantante de ópera?",
+       "¿Nació ella en Nueva York?",
+       "¿Cantó ella en La Scala?"
+      ],
+      "medium": [
+       "¿En qué año nació Maria Callas?",
+       "¿En qué ciudad estudió canto?",
+       "¿En qué teatro de ópera actuó desde 1950?"
+      ],
+      "hard": [
+       "¿En qué año fue su primera presentación, y en qué ciudad?",
+       "¿Qué ópera cantó en su primera actuación en Estados Unidos?",
+       "¿Cuándo se retiró de los escenarios de ópera?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-02-economy-1",
@@ -279,7 +927,115 @@
    ],
    "verified": true,
    "date": "2026-12-02",
-   "ts": 1796164920
+   "ts": 1796164920,
+   "tr": {
+    "en": {
+     "title": "Heating grant for senior citizens: Who is eligible and how much is it",
+     "easy": "The National Insurance Institute pays a heating grant to senior citizens.\nThe grant helps with winter expenses.\nIt is paid once a year, in October.\nThe amount of the grant is 664 shekels.\nThere are conditions to receive it.",
+     "medium": "The National Insurance Institute pays a heating grant to senior citizens every year. According to the Institute's website, the grant is family-based, in the amount of 664 shekels, and it is paid once a year, in the month of October. It is intended for those who receive a senior citizen pension, a special senior citizen benefit, or a survivors' pension at retirement age, and also meet income conditions. To check personal eligibility, it is recommended to contact the National Insurance Institute. The page clarifies that the information on it is general and is not a binding wording of the law. The retirement age for men is 67, and for women between 62 and 65.",
+     "hard": "The National Insurance Institute pays a heating grant to senior citizens every year, which is intended to help with winter expenses. According to the Institute's information page, the grant is family-based, in the amount of 664 shekels, starting from January 1, 2026, and it is paid once a year, during the month of October. Those eligible are recipients of a senior citizen pension, a special senior citizen benefit, or a survivors' pension who have reached retirement age. The retirement age for men is 67, and for women between 62 and 65, according to date of birth. To receive the grant, one must meet one of two conditions: receive an income supplement addition to the pension in one of the months October, November, or December in that year, or receive a senior citizen pension with a disability supplement addition. The family's income, from work and from any other source, must be below a certain amount, and a pension is not taken into account. The page does not state an exact income amount, and does not specify instructions for submitting an application. Anyone who wants to find out if they are eligible can contact the National Insurance Institute. The page clarifies that the information on it is general and is not a binding wording of the law. The page does not bear an update date, so it is advisable to verify the details on the National Insurance website.",
+     "questions": [
+      "How do you prepare for winter at home? Is there something that is especially important to you?",
+      "Do you remember how you heated the house in childhood?",
+      "What do you think is important to know about your rights?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is the grant for senior citizens?",
+       "Is it paid once a year?",
+       "Is the grant amount 664 shekels?"
+      ],
+      "medium": [
+       "Who pays the heating grant?",
+       "In which month is the grant paid?",
+       "What is the amount of the grant?"
+      ],
+      "hard": [
+       "What is the retirement age for men according to the page?",
+       "In which months do you need to receive an income supplement?",
+       "Does the page state instructions for submitting an application?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Пособие на отопление для пожилых граждан: кто имеет право и каков его размер",
+     "easy": "Битуах Леуми выплачивает пособие на отопление пожилым гражданам.\nПособие помогает с зимними расходами.\nОно выплачивается раз в год, в октябре.\nСумма пособия составляет 664 шекеля.\nСуществуют условия для его получения.",
+     "medium": "Институт национального страхования (Битуах Леуми) ежегодно выплачивает пособие на отопление пожилым гражданам. Согласно сайту института, пособие является семейным, в размере 664 шекелей, и выплачивается раз в год, в месяце октябре. Оно предназначено для тех, кто получает пособие по старости, специальное пособие по старости или пособие по случаю потери кормильца в пенсионном возрасте, а также отвечает критериям дохода. Чтобы выяснить право на получение пособия индивидуально, стоит обратиться в Битуах Леуми. На странице поясняется, что информация на ней носит общий характер и не является обязательным текстом закона. Пенсионный возраст для мужчин составляет 67 лет, а для женщин — от 62 до 65 лет.",
+     "hard": "Институт национального страхования (Битуах Леуми) ежегодно выплачивает пособие на отопление пожилым гражданам, которое предназначено для помощи в зимних расходах. Согласно информационной странице института, пособие является семейным, в размере 664 шекелей, начиная с 1 января 2026 года, и выплачивается раз в год, в течение месяца октября. Имеющими право на получение являются получатели пособия по старости, специального пособия по старости или пособия по случаю потери кормильца, достигшие пенсионного возраста. Пенсионный возраст для мужчин составляет 67 лет, а для женщин — от 62 до 65 лет, в зависимости от даты рождения. Чтобы получить пособие, необходимо соответствовать одному из двух условий: получать надбавку к пособию в виде прожиточного минимума в один из месяцев октября, ноября или декабря того же года, либо получать пособие по старости с надбавкой по инвалидности. Доходы семьи от работы и из любого другого источника должны быть ниже определенной суммы, а пенсия не принимается во внимание. Страница не указывает точную сумму дохода и не детализирует инструкции по подаче заявления. Тот, кто хочет выяснить, имеет ли он право, может обратиться в Битуах Леуми. Страница поясняет, что информация на ней носит общий характер и не является обязательным текстом закона. Страница не содержит даты обновления, поэтому стоит уточнить детали на сайте Битуах Леуми.",
+     "questions": [
+      "Как вы готовитесь к зиме дома? Есть ли что-то, что для вас особенно важно?",
+      "Помните ли вы, как вы отапливали дом в детстве?",
+      "Что, по вашему мнению, важно знать о ваших правах?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Является ли пособие предназначенным для пожилых граждан?",
+       "Выплачивается ли оно раз в год?",
+       "Является ли сумма пособия 664 шекеля?"
+      ],
+      "medium": [
+       "Кто выплачивает пособие на отопление?",
+       "В каком месяце выплачивается пособие?",
+       "Какова сумма пособия?"
+      ],
+      "hard": [
+       "Каков пенсионный возраст для мужчин согласно странице?",
+       "В какие месяцы необходимо получать надбавку в виде прожиточного минимума?",
+       "Указывает ли страница инструкции по подаче заявления?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Subsidio de calefacción para ciudadanos mayores: quién es elegible y cuál es su monto",
+     "easy": "El Seguro Nacional paga un subsidio de calefacción a los ciudadanos mayores.\nEl subsidio ayuda con los gastos del invierno.\nSe paga una vez al año, en octubre.\nEl monto del subsidio es de 664 shekels.\nHay condiciones para recibirlo.",
+     "medium": "El Instituto del Seguro Nacional paga cada año un subsidio de calefacción a los ciudadanos mayores. Según el sitio web del instituto, el subsidio es familiar, por un total de 664 shekels, y se paga una vez al año, en el mes de octubre. Está destinado a quienes reciben una pensión de ciudadano mayor, una asignación especial para ciudadano mayor o una pensión de sobrevivientes en la edad de jubilación, y que también cumplen con las condiciones de ingresos. Para verificar la elegibilidad personal, conviene comunicarse con el Seguro Nacional. La página aclara que la información en ella es general y no constituye una redacción vinculante de la ley. La edad de jubilación para los hombres es 67, y para las mujeres entre 62 y 65.",
+     "hard": "El Instituto del Seguro Nacional paga cada año un subsidio de calefacción a los ciudadanos mayores, destinado a ayudar con los gastos del invierno. Según la página de información del instituto, el subsidio es familiar, por un total de 664 shekels, a partir del 1 de enero de 2026, y se paga una vez al año, durante el mes de octubre. Los elegibles son los receptores de una pensión de ciudadano mayor, una asignación especial para ciudadano mayor o una pensión de sobrevivientes que hayan llegado a la edad de jubilación. La edad de jubilación para los hombres es 67, y para las mujeres entre 62 y 65, según la fecha de nacimiento. Para recibir el subsidio es necesario cumplir con una de dos condiciones: recibir un complemento de ingresos para la pensión en uno de los meses de octubre, noviembre o diciembre de ese año, o recibir una pensión de ciudadano mayor con un complemento de integración para la discapacidad. Los ingresos de la familia, por trabajo y de cualquier otra fuente, deben estar por debajo de cierta cantidad, y la pensión no se toma en cuenta. La página no señala un monto de ingresos exacto, y no detalla instrucciones para presentar una solicitud. Quien quiera averiguar si es elegible, puede comunicarse con el Seguro Nacional. La página aclara que la información en ella es general y no constituye una redacción vinculante de la ley. La página no lleva fecha de actualización, por lo que conviene verificar los detalles en el sitio web del Seguro Nacional.",
+     "questions": [
+      "¿Cómo se preparan ustedes para el invierno en casa? ¿Hay algo que les importe especialmente?",
+      "¿Recuerdan cómo calentaban la casa en su infancia?",
+      "¿Qué consideran ustedes que es importante saber sobre sus derechos?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Es el subsidio para ciudadanos mayores?",
+       "¿Se paga una vez al año?",
+       "¿Es el monto del subsidio de 664 shekels?"
+      ],
+      "medium": [
+       "¿Quién paga el subsidio de calefacción?",
+       "¿En qué mes se paga el subsidio?",
+       "¿Cuál es el monto del subsidio?"
+      ],
+      "hard": [
+       "¿Cuál es la edad de jubilación para los hombres según la página?",
+       "¿En qué meses se debe recibir un complemento de ingresos?",
+       "¿Menciona la página instrucciones para presentar una solicitud?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-02-holidays-1",
@@ -318,7 +1074,115 @@
    ],
    "verified": true,
    "date": "2026-12-02",
-   "ts": 1796164920
+   "ts": 1796164920,
+   "tr": {
+    "en": {
+     "title": "Hanukkah starts on Friday: when to light and what to do",
+     "easy": "Hanukkah starts this coming Friday.\nIt is on December 4.\n1 candle is lit on the first night.\nEvery night another candle is added.\nPeople eat latkes and doughnuts.",
+     "medium": "Hanukkah 5787 starts on Friday, December 4, 2026, and lasts until Saturday night, December 12. On Friday night, the first candle is lit before the start of Shabbat, and each night a candle is added, up to 8 candles. 3 blessings are recited on the first night, and 2 on the other nights. Latkes and doughnuts are eaten, in memory of the miracle of the jar of oil. According to the article, the school vacation starts on Sunday, December 6, and the students return on December 13. Candles are lit at the entrance of the house or in the window, and after lighting, people sing \"Haneirot Halalu\" and \"Maoz Tzur\". There is no prohibition on work.",
+     "hard": "Hanukkah 5787 begins on Friday, 4 December 2026 (25 Kislev), and lasts until Saturday night, 12 December. The first candle is lit on Friday before the onset of Shabbat, which comes in around 16:00 to 16:18, depending on the city. Every night a candle is added, up to eight candles on the last night. They are lit at the entrance of the home or in the window, and on Shabbat they are lit before the onset of Shabbat. On the first night three blessings are said: over the kindling, on the miracles, and \"Shehecheyanu\", and on the rest of the nights two. After the kindling \"HaNeirot Halalu\" and \"Ma'oz Tzur\" are sung. There is no prohibition of work on Hanukkah. It is customary to eat latkes and sufganiyot, in memory of the miracle of the cruse of oil, and there is a custom to eat dairy foods as well. According to the article, the school vacation begins on Sunday 6 December, and the pupils return on Sunday 13 December. The article does not state an official source for the vacation dates, and therefore it is advisable to check with the Ministry of Education. The candles are arranged from right to left, and each night the new candle is lit first. In the prayer \"Al HaNisim\" is said, and people play with a dreidel. There is also a custom of Hanukkah gelt, the roots of which are in collecting donations for the community, according to the article. Hanukkah is a holiday of light, family, and joy.",
+     "questions": [
+      "How did you celebrate Hanukkah in your childhood? Which custom is beloved to you?",
+      "Which Hanukkah food do you love the most?",
+      "How do you light today, and with whom?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Does Hanukkah begin on Friday?",
+       "Is a candle added every night?",
+       "Do people eat sufganiyot?"
+      ],
+      "medium": [
+       "On what date is the first candle lit?",
+       "How many candles are lit on the last night?",
+       "What is eaten in memory of the miracle of the cruse of oil?"
+      ],
+      "hard": [
+       "On what day do the pupils return from the vacation, according to the article?",
+       "Which blessing is said only on the first night?",
+       "What does the article say about the vacation dates?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Ханука начинается в пятницу: когда зажигают и что делают",
+     "easy": "Ханука начинается в ближайшую пятницу.\nЭто 4 декабря.\nЗажигают одну свечу в первую ночь.\nКаждую ночь добавляют еще одну свечу.\nЕдят латкес и пончики.",
+     "medium": "Ханука 5787 года начинается в пятницу, 4 декабря 2026 года, и продолжается до исхода субботы, 12 декабря. В пятницу вечером зажигают первую свечу перед наступлением субботы, и каждую ночь добавляют свечу, вплоть до восьми свечей. Произносят три благословения в первую ночь и два в остальные ночи. Едят латкес и пончики в память о чуде с кувшином масла. Согласно репортажу, школьные каникулы начинаются в воскресенье, 6 декабря, и ученики возвращаются 13 декабря. Зажигают у входа в дом или на окне, а после зажигания поют «hа-нерот ха-лалу» и «Маоз Цур». Запрета на работу нет.",
+     "hard": "Ханука תשפ\"ז начинается в пятницу, 4 декабря 2026 года (כ\"ה בכסלו), и продолжается до исхода субботы, 12 декабря. Первая свеча зажигается в пятницу перед наступлением субботы, которая наступает примерно с 16:00 до 16:18, в зависимости от города. Каждую ночь добавляют по свече, до восьми свечей в последнюю ночь. Зажигают у входа в дом или на окне, а в субботу зажигают до наступления субботы. В первую ночь произносят три благословения: за зажигание, о чудесах и «Шехеяну», а в остальные ночи — два. После зажигания поют «А-нерот а-лалу» и «Маоз цур». Запрета на работу в Хануку нет. Принято есть латкес и суфганиот в память о чуде с кувшином масла, а также существует обычай есть и молочные блюда. Согласно статье, школьные каникулы начинаются в воскресенье, 6 декабря, а ученики возвращаются в воскресенье, 13 декабря. В статье не указан официальный источник дат каникул, поэтому стоит уточнить в Министерстве образования. Свечи располагают справа налево, и каждую ночь сначала зажигают новую свечу. В молитве произносят «Аль а-нисим» и играют в волчок (сейвифон). Также существует обычай давать ханукальные деньги (дмей Ханука), корни которого, согласно статье, лежат в сборе пожертвований для общины. Ханука — праздник света, семьи и радости.",
+     "questions": [
+      "Как вы праздновали Хануку в детстве? Какой обычай вы любите больше всего?",
+      "какое ханукальное блюдо вы любите больше всего?",
+      "Как вы зажигаете свечи сегодня и с кем?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Начинается ли Ханука в пятницу?",
+       "Добавляют ли по свече каждую ночь?",
+       "Едят ли суфганиот?"
+      ],
+      "medium": [
+       "Какого числа зажигают первую свечу?",
+       "Сколько свечей зажигают в последнюю ночь?",
+       "Что едят в память о чуде с кувшином масла?"
+      ],
+      "hard": [
+       "В какой день ученики возвращаются с каникул, согласно статье?",
+       "Какое благословение произносится только в первую ночь?",
+       "Что в статье говорится о датах каникул?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Janucá comienza el viernes: cuándo se enciende y qué se hace",
+     "easy": "Janucá comienza el próximo viernes.\nEs el 4 de diciembre.\nSe enciende una vela la primera noche.\nCada noche se añade otra vela.\nSe comen latkes y sufganiot.",
+     "medium": "Janucá תשפ\"ז comienza el viernes, 4 de diciembre de 2026, y se extiende hasta la salida del sábado, 12 de diciembre. La noche del viernes se enciende la primera vela antes de la entrada del shabat, y cada noche se añade una vela, hasta ocho velas. Se dicen tres bendiciones la primera noche, y dos el resto de las noches. Se comen latkes y sufganiot, en memoria del milagro de la vasija de aceite. Según el artículo, las vacaciones escolares comienzan el domingo 6 de diciembre, y los alumnos regresan el 13 de diciembre. Se enciende en la entrada de la casa o en la ventana, y después del encendido se cantan \"Hanerot Halalu\" y \"Maoz Tzur\". No hay prohibición de hacer trabajo.",
+     "hard": "Janucá 5787 empieza el viernes 4 de diciembre de 2026 (25 de kislev) y dura hasta el sábado por la noche, 12 de diciembre. La primera vela se enciende el viernes antes de la entrada del sábado, que entra aproximadamente entre las 16:00 y las 16:18, según la ciudad. Cada noche se añade una vela, hasta ocho velas en la última noche. Se encienden en la entrada de la casa o en la ventana, y en sábado se encienden antes de la entrada del sábado. La primera noche se dicen tres bendiciones: por el encendido, por los milagros y «shehejaiánu», y las demás noches dos. Después del encendido se canta «Hanerot halalu» y «Maóz tzur». No hay prohibición de trabajar en Janucá. Se acostumbra comer buñuelos y rosquillas, en memoria del milagro de la vasija de aceite, y hay costumbre de comer también alimentos lácteos. Según el artículo, las vacaciones de las escuelas empiezan el domingo 6 de diciembre y los alumnos regresan el domingo 13 de diciembre. El artículo no señala una fuente oficial para las fechas de las vacaciones, por lo que conviene consultar con el Ministerio de Educación. Las velas se colocan de derecha a izquierda y cada noche se enciende primero la vela nueva. En la oración se dice «Al hanisim» y se juega a la perinola. También hay una costumbre de dinero de Janucá, cuyas raíces están en la recolección de donativos para la comunidad, según el artículo. Janucá es una fiesta de luz, familia y alegría.",
+     "questions": [
+      "¿Cómo celebraban Janucá en su infancia? ¿Cuál es su costumbre preferida?",
+      "¿Qué comida de Janucá les gusta más?",
+      "¿Cómo encienden hoy y con quién?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Janucá empieza el viernes?",
+       "¿Se añade una vela cada noche?",
+       "¿Se comen rosquillas?"
+      ],
+      "medium": [
+       "¿En qué fecha se enciende la primera vela?",
+       "¿Cuántas velas se encienden en la última noche?",
+       "¿Qué se come en memoria del milagro de la vasija de aceite?"
+      ],
+      "hard": [
+       "¿Qué día regresan los alumnos de las vacaciones, según el artículo?",
+       "¿Qué bendición se dice solo en la primera noche?",
+       "¿Qué dice el artículo sobre las fechas de las vacaciones?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-02-transport-1",
@@ -357,7 +1221,115 @@
    ],
    "verified": true,
    "date": "2026-12-02",
-   "ts": 1796164920
+   "ts": 1796164920,
+   "tr": {
+    "en": {
+     "title": "On Tuesday nights: No trains at the Jerusalem Yitzhak Navon station",
+     "easy": "On five Tuesdays the trains in Jerusalem will be closed.\nThis is only during the night hours.\nThe reason: emergency preparedness drills.\nBus lines will be reinforced.\nIt is advisable to check the Israel Railways website.",
+     "medium": "Israel Railways announced that train traffic at the Jerusalem Yitzhak Navon station will be temporarily halted during the night hours, from about 23:00 until the end of service, on five Tuesdays: 1, 8, 22 and 29 December 2026, and 5 January 2027. The reason: civil defense drills, intended to improve preparedness for an emergency. The next morning at 5:00, activity returns to routine. On these days bus lines will be reinforced, mainly line 480. For inquiries one can contact Israel Railways, at telephone 5770*. The article notes that this is a temporary shutdown, and asks to stay updated on the railway website or app.",
+     "hard": "Israel Railways announced a temporary shutdown, during night hours only, at the Jerusalem Yitzhak Navon station. According to the article, published on 30 November, train traffic at the station will be halted on Tuesday evenings starting from about 23:00 until the end of service hours, on five dates: 1 December, 8 December, 22 December and 29 December 2026, and 5 January 2027. The reason is firefighting drills, meaning civil defense, under the guidance of the firefighting authorities, intended to improve readiness for an emergency. The next morning at 5:00, activity returns to routine. On these dates regular bus lines will be reinforced, with an emphasis on line 480. The article recommends staying updated on the Israel Railways website or its app, contacting the railway service call center at telephone 5770*, and clarifying information about regular public transportation lines at the Ministry of Transportation call center at telephone 8787*. Passengers planning to return to Jerusalem at night on one of these days can plan the way in advance. The article notes that this is a temporary shutdown and that the announcement was published on 30 November. It is recommended for passengers to check the bus line timetable before setting out on the way, and to verify that they have a way back home on these nights. The drills are intended to improve preparedness.",
+     "questions": [
+      "How do you manage when you need to get to a place at a late hour?",
+      "Do you remember a train or bus ride that was special to you?",
+      "What do you think is important to check before traveling by public transportation?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is the shutdown only at night?",
+       "Will the bus lines be reinforced?",
+       "Is the reason drills?"
+      ],
+      "medium": [
+       "On what day of the week is the shutdown?",
+       "Which bus line will be especially reinforced?",
+       "At what time does activity return to routine?"
+      ],
+      "hard": [
+       "How many shutdown days are there, and what are the dates in December?",
+       "What does Kבה mean according to the article?",
+       "What phone number do you call for the train hotline?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "По вечерам во вторник: нет поездов на станции Иерусалим-Навон",
+     "easy": "По пяти вторникам движение поездов в Иерусалиме будет закрыто.\nЭто только в ночные часы.\nПричина: учения по подготовке к чрезвычайным ситуациям.\nАвтобусные маршруты будут усилены.\nСтоит проверить на сайте железнодорожной компании.",
+     "medium": "Израильские железные дороги сообщили, что движение поездов на станции Иерусалим Ицхак Навон будет временно прекращено в ночные часы, примерно с 23:00 и до окончания работы, по пяти вторникам: 1, 8, 22 и 29 декабря 2026 года и 5 января 2027 года. Причина: учения гражданской обороны, призванные улучшить подготовку к чрезвычайным ситуациям. На следующее утро в 5:00 работа возвращается в обычное русло. В эти дни автобусные маршруты будут усилены, главным образом линия 480. Для справок можно обратиться в Израильские железные дороги по телефону 5770*. В статье отмечается, что речь идет о временной приостановке работы, и рекомендуется следить за обновлениями на сайте или в приложении железнодорожной компании.",
+     "hard": "Израильские железные дороги объявили о временной приостановке движения только в ночные часы на станции Иерусалим Ицхак Навон. Согласно статье, опубликованной 30 ноября, движение поездов на станции будет прекращено по вечерам вторника начиная примерно с 23:00 и до окончания часов работы в пять дат: 1 декабря, 8 декабря, 22 декабря и 29 декабря 2026 года и 5 января 2027 года. Причина заключается в учениях Управления пожарной охраны и спасения, то есть гражданской обороны, проводимых по указанию пожарных служб и предназначенных для повышения готовности к чрезвычайным ситуациям. На следующее утро в 5:00 работа возвращается в штатный режим. В эти даты регулярные автобусные маршруты будут усилены с акцентом на линию 480. Статья рекомендует следить за обновлениями на сайте Израильских железных дорог или в их приложении, обращаться в справочную службу железной дороги по телефону 5770* и узнавать информацию о регулярных маршрутах общественного транспорта в справочной службе Министерства транспорта по телефону 8787*. Пассажиры, планирующие вернуться в Иерусалим ночью в один из этих дней, могут спланировать дорогу заранее. В статье отмечается, что речь идет о временной приостановке и что сообщение было опубликовано 30 ноября. Пассажирам рекомендуется проверить расписание автобусных линий перед выездом в путь и убедиться, что у них есть способ вернуться домой в эти ночи. Учения призваны улучшить подготовку.",
+     "questions": [
+      "Как вы поступаете, когда нужно добраться до какого-то места в позднее время?",
+      "Помните ли вы поездку на поезде или автобусе, которая запомнилась вам как особенная?",
+      "Что, по вашему мнению, важно проверить перед поездкой на общественном транспорте?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Является ли приостановка движения только ночной?",
+       "Будут ли усилены автобусные маршруты?",
+       "Являются ли учения причиной?"
+      ],
+      "medium": [
+       "В какой день недели происходит приостановка движения?",
+       "Какой автобусный маршрут будет усилен особенно?",
+       "В какое время работа возвращается в нормальное русло?"
+      ],
+      "hard": [
+       "Сколько дней приостановки движения предусмотрено и каковы их даты в декабре?",
+       "Что означает каб״а по статье?",
+       "По какому номеру телефона звонят в диспетчерскую поездной службы?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Las noches de martes: no hay trenes en la estación Jerusalén Yitzhak Navon",
+     "easy": "En cinco martes se cerrarán los trenes en Jerusalén.\nEs solo en las horas de la noche.\nEl motivo: ejercicios de preparación para emergencias.\nSe reforzarán las líneas de autobús.\nConviene revisar en el sitio web de Ferrocarriles.",
+     "medium": "Ferrocarriles de Israel anunció que el movimiento de trenes en la estación Jerusalén Yitzhak Navon se suspenderá temporalmente en las horas de la noche, desde aprox. las 23:00 y hasta el final del servicio, en cinco martes: 1, 8, 22 y 29 de diciembre de 2026, y 5 de enero de 2027. El motivo: ejercicios de defensa civil, destinados a mejorar la preparación para situaciones de emergencia. Al día siguiente por la mañana, a las 5:00, la actividad vuelve a la normalidad. En estos días se reforzarán las líneas de autobús, principalmente la línea 480. Para consultas se puede contactar a Ferrocarriles de Israel en el teléfono 5770*. El artículo señala que se trata de una suspensión temporal y pide actualizarse en el sitio web de Ferrocarriles o en la aplicación.",
+     "hard": "Ferrocarriles de Israel anunció una suspensión temporal, solo en las horas de la noche, en la estación Jerusalén Yitzhak Navon. Según el artículo, publicado el 30 de noviembre, el movimiento de trenes en la estación se suspenderá los martes por la tarde-noche a partir de aprox. las 23:00 y hasta el final de las horas de servicio, en cinco fechas: 1 de diciembre, 8 de diciembre, 22 de diciembre y 29 de diciembre de 2026, y 5 de enero de 2027. El motivo son ejercicios del Cuerpo de Bomberos y Salvamento, es decir, defensa civil, bajo la directiva de los factores de extinción de incendios, destinados a mejorar la preparación para situaciones de emergencia. Al día siguiente por la mañana, a las 5:00, la actividad vuelve a la normalidad. En estas fechas se reforzarán las líneas de autobús regulares, con énfasis en la línea 480. El artículo recomienda actualizarse en el sitio web de Ferrocarriles de Israel o en su aplicación, contactar al centro de servicio de Ferrocarriles en el teléfono 5770*, y averiguar información sobre las líneas de transporte público regulares en el centro de atención del Ministerio de Transportes en el teléfono 8787*. Los pasajeros que planeen regresar a Jerusalén por la noche en uno de estos días pueden planificar el trayecto con anticipación. El artículo señala que se trata de una suspensión temporal y que el anuncio fue publicado el 30 de noviembre. Se recomienda a los pasajeros revisar el horario de las líneas de autobús antes de salir de viaje y asegurarse de tener una forma de regresar a casa en estas noches. Los ejercicios están destinados a mejorar la preparación.",
+     "questions": [
+      "¿Cómo se manejan ustedes cuando tienen que llegar a un lugar a una hora tarde?",
+      "¿Recuerdan algún viaje en tren o en autobús que haya sido especial para ustedes?",
+      "¿Qué creen ustedes que es importante revisar antes de un viaje en transporte público?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿La suspensión es solo por la noche?",
+       "¿Se reforzarán las líneas de autobús?",
+       "¿El motivo son ejercicios?"
+      ],
+      "medium": [
+       "¿Qué día de la semana es la suspensión?",
+       "¿Qué línea de autobús se reforzará especialmente?",
+       "¿A qué hora vuelve la actividad a la normalidad?"
+      ],
+      "hard": [
+       "¿Cuántos días de suspensión hay y cuáles son las fechas en diciembre?",
+       "¿Qué significa כב\"ה según el artículo?",
+       "¿A qué número de teléfono se llama para el centro de atención de los trenes?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-01-israel-1",
@@ -421,9 +1393,9 @@
       ]
      },
      "questions": [
-      "Do you remember a time when a unity government was established in the country? What do you remember from it?",
+      "Do you remember a period when a unity government was established in the country? What do you remember about it?",
       "In your opinion, what is important for different parties to succeed in working together? Explain.",
-      "How do you update yourselves on the news, and what is important for you to know before elections?"
+      "How do you stay updated on the news, and what is important for you to know before elections?"
      ]
     },
     "ru": {
@@ -449,8 +1421,8 @@
       ]
      },
      "questions": [
-      "Вы помните время, когда в стране было создано правительство национального единства? Что вам из него запомнилось?",
-      "Как по вашему, что важно, чтобы разные партии смогли работать вместе? Обоснуйте.",
+      "Вы помните период, когда в стране было создано правительство национального единства? Что вам из него запомнилось?",
+      "По вашему мнению, что важно, чтобы разные партии смогли работать вместе? Обоснуйте.",
       "Как вы узнаете новости и что вам важно знать перед выборами?"
      ]
     },
@@ -477,9 +1449,9 @@
       ]
      },
      "questions": [
-      "¿Ustedes recuerdan una época en la que se estableció en el país un gobierno de unidad? ¿Qué recuerdan de él?",
-      "¿En su opinión, qué es importante para que diferentes partidos logren trabajar juntos? Expliquen su respuesta.",
-      "¿Cómo se ponen al día con las noticias, y qué es importante para ustedes saber antes de unas elecciones?"
+      "¿Ustedes recuerdan una época en la que se formó un gobierno de unidad en el país? ¿Qué recuerdan de ella?",
+      "En opinión de ustedes, ¿qué es importante para que diferentes partidos logren trabajar juntos? Expliquen su respuesta.",
+      "¿Cómo se mantienen informados de las noticias y qué es importante para ustedes saber antes de las elecciones?"
      ]
     }
    },
@@ -863,8 +1835,8 @@
      },
      "questions": [
       "Do you remember this story from the news or from books? What do you remember?",
-      "When did you feel that you needed to stand your ground? Tell us.",
-      "What is your opinion on a quiet protest as a way to achieve change? Explain."
+      "When did you feel you needed to stand your ground? Tell us.",
+      "What is your opinion on silent protest as a way to achieve change? Explain."
      ]
     },
     "ru": {
@@ -891,7 +1863,7 @@
      },
      "questions": [
       "Вы помните эту историю из новостей или из книг? Что вам запомнилось?",
-      "Когда вы чувствовали, что должны стоять на своем? Расскажите.",
+      "Когда вы чувствовали, что должны отстаивать свое? Расскажите.",
       "Что вы думаете о тихом протесте как способе добиться изменений? Обоснуйте."
      ]
     },
@@ -919,7 +1891,7 @@
      },
      "questions": [
       "¿Ustedes recuerdan esta historia de las noticias o de los libros? ¿Qué es lo que recuerdan?",
-      "¿Cuándo sintieron que tenían que hacerse valer? Cuéntennos.",
+      "¿Cuándo sintieron que necesitaban hacerse valer? Cuéntennos.",
       "¿Qué opinan de una protesta silenciosa como manera de lograr un cambio? Expliquen su respuesta."
      ]
     }
@@ -1924,7 +2896,7 @@
       ]
      },
      "questions": [
-      "Что вы знаете о Швейцарии и бывали ли вы в ней или слышали о ней?",
+      "Что вы знаете о Швейцарии, и бывали ли вы в ней или слышали о ней?",
       "Должна ли, по вашему мнению, нейтральная страна продавать оружие? Обоснуйте.",
       "Какой швейцарский продукт вы знаете?"
      ]
@@ -1952,8 +2924,8 @@
       ]
      },
      "questions": [
-      "¿Qué saben sobre Suiza, y si la visitaron o escucharon hablar de ella?",
-      "¿Creen que un país neutral debe vender armas? Expliquen su respuesta.",
+      "¿Qué saben sobre Suiza y si la han visitado o han oído hablar de ella?",
+      "En opinión de ustedes, ¿debe un país neutral vender armas? Expliquen su respuesta.",
       "¿Qué producto suizo conocen?"
      ]
     }
@@ -3967,9 +4939,9 @@
       ]
      },
      "questions": [
-      "Do you remember the Central Bus Station in Tel Aviv? What do you remember from it?",
-      "Do you think it is important to dismantle old buildings? Explain.",
-      "How did you travel on public transportation once, and where to?"
+      "Do you remember the Central Bus Station in Tel Aviv? What do you remember about it?",
+      "Do you think it is important to demolish old buildings? Explain.",
+      "How did you travel by public transportation once, and where to?"
      ]
     },
     "ru": {
@@ -3995,8 +4967,8 @@
       ]
      },
      "questions": [
-      "Вы помните центральную автостанцию в Тель-Авиве? Что вам из нее запомнилось?",
-      "Как вы думаете, важно ли сносить старые здания? Обоснуйте.",
+      "Помните ли вы Центральную станцию в Тель-Авиве? Что вам из нее запомнилось?",
+      "Считаете ли вы, что важно сносить старые здания? Обоснуйте.",
       "Как вы ездили когда-то на общественном транспорте и куда?"
      ]
     },
@@ -4023,9 +4995,9 @@
       ]
      },
      "questions": [
-      "¿Recuerdan la Estación Central de Autobuses en Tel Aviv? ¿Qué recuerdan de ella?",
+      "¿Ustedes recuerdan la Estación Central de Autobuses en Tel Aviv? ¿Qué recuerdan de ella?",
       "¿Piensan que es importante demoler edificios antiguos? Expliquen su respuesta.",
-      "¿Cómo viajaban antes en transporte público, y a dónde?"
+      "¿Cómo viajaban antes en transporte público y a dónde?"
      ]
     }
    },
@@ -4558,9 +5530,9 @@
       ]
      },
      "questions": [
-      "Where were you on the day the state was established, or what did they tell you about it?",
+      "Where were you on the day the state was established, or what were you told about it?",
       "What do you remember from big street celebrations?",
-      "What is important for the younger generation to know about that period, in your opinion? Explain."
+      "In your opinion, what is important for the younger generation to know about that period? Explain."
      ]
     },
     "ru": {
@@ -4588,7 +5560,7 @@
      "questions": [
       "Где вы были в день создания государства или что вам о нем рассказывали?",
       "Что вам запомнилось из больших празднеств на улице?",
-      "Что, по вашему мнению, важно знать молодому поколению о том периоде? Обоснуйте."
+      "Что, по вашему мнению, важно молодому поколению знать о том периоде? Обоснуйте."
      ]
     },
     "es": {
@@ -4614,9 +5586,9 @@
       ]
      },
      "questions": [
-      "¿Dónde estaban el día en que se estableció el país, o qué les contaron sobre él?",
+      "¿Dónde estaban el día en que se fundó el país o qué les contaron al respecto?",
       "¿Qué recuerdan de las grandes celebraciones en la calle?",
-      "¿Qué es importante que la generación joven sepa sobre aquella época, en su opinión? Expliquen su respuesta."
+      "¿Qué es importante que la generación joven sepa sobre aquella época, en opinión de ustedes? Expliquen su respuesta."
      ]
     }
    },
