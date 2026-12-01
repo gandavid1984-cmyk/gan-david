@@ -67,7 +67,7 @@
       ]
      },
      "questions": [
-      "Do you remember a period when a unity government was established in the country? What do you remember from it?",
+      "Do you remember a time when a unity government was established in the country? What do you remember from it?",
       "In your opinion, what is important for different parties to succeed in working together? Explain.",
       "How do you update yourselves on the news, and what is important for you to know before elections?"
      ]
@@ -95,9 +95,9 @@
       ]
      },
      "questions": [
-      "Помните ли вы период, когда в стране было создано правительство национального единства? Что вам запомнилось из этого времени?",
-      "По вашему мнению, что важно для того, чтобы разные партии смогли работать вместе? Обоснуйте.",
-      "Как вы узнаете новости, и что вам важно знать перед выборами?"
+      "Вы помните время, когда в стране было создано правительство национального единства? Что вам из него запомнилось?",
+      "Как по вашему, что важно, чтобы разные партии смогли работать вместе? Обоснуйте.",
+      "Как вы узнаете новости и что вам важно знать перед выборами?"
      ]
     },
     "es": {
@@ -123,9 +123,9 @@
       ]
      },
      "questions": [
-      "¿Recuerdan una época en la que se estableció en el país un gobierno de unidad? ¿Qué recuerdan de él?",
-      "En su opinión, ¿qué es importante para que diferentes partidos logren trabajar juntos? Expliquen su respuesta.",
-      "¿Cómo se mantienen al tanto de las noticias y qué es importante para ustedes saber antes de unas elecciones?"
+      "¿Ustedes recuerdan una época en la que se estableció en el país un gobierno de unidad? ¿Qué recuerdan de él?",
+      "¿En su opinión, qué es importante para que diferentes partidos logren trabajar juntos? Expliquen su respuesta.",
+      "¿Cómo se ponen al día con las noticias, y qué es importante para ustedes saber antes de unas elecciones?"
      ]
     }
    },
@@ -510,7 +510,7 @@
      "questions": [
       "Do you remember this story from the news or from books? What do you remember?",
       "When did you feel that you needed to stand your ground? Tell us.",
-      "What is your opinion on silent protest as a way to achieve change? Explain."
+      "What is your opinion on a quiet protest as a way to achieve change? Explain."
      ]
     },
     "ru": {
@@ -536,9 +536,9 @@
       ]
      },
      "questions": [
-      "Помните ли вы эту историю из новостей или из книг? Что вам запомнилось?",
-      "Когда вы чувствовали, что должны отстаивать свое мнение? Расскажите.",
-      "Что вы думаете о тихом протесте как о способе добиться изменений? Обоснуйте."
+      "Вы помните эту историю из новостей или из книг? Что вам запомнилось?",
+      "Когда вы чувствовали, что должны стоять на своем? Расскажите.",
+      "Что вы думаете о тихом протесте как способе добиться изменений? Обоснуйте."
      ]
     },
     "es": {
@@ -564,9 +564,9 @@
       ]
      },
      "questions": [
-      "¿Recuerdan esta historia de las noticias o de los libros? ¿Qué recuerdan?",
-      "¿Cuándo sintieron que debían hacerse valer? Cuéntennos.",
-      "¿Qué opinan de una protesta pacífica como forma de lograr un cambio? Expliquen su respuesta."
+      "¿Ustedes recuerdan esta historia de las noticias o de los libros? ¿Qué es lo que recuerdan?",
+      "¿Cuándo sintieron que tenían que hacerse valer? Cuéntennos.",
+      "¿Qué opinan de una protesta silenciosa como manera de lograr un cambio? Expliquen su respuesta."
      ]
     }
    },
@@ -1544,7 +1544,7 @@
      "questions": [
       "What do you know about Switzerland, and have you visited it or heard about it?",
       "In your opinion, should a neutral country sell weapons? Explain.",
-      "What Swiss product do you know?"
+      "Which Swiss product do you know?"
      ]
     },
     "ru": {
@@ -1570,7 +1570,7 @@
       ]
      },
      "questions": [
-      "Что вы знаете о Швейцарии, и бывали ли вы в ней или слышали о ней?",
+      "Что вы знаете о Швейцарии и бывали ли вы в ней или слышали о ней?",
       "Должна ли, по вашему мнению, нейтральная страна продавать оружие? Обоснуйте.",
       "Какой швейцарский продукт вы знаете?"
      ]
@@ -1598,7 +1598,7 @@
       ]
      },
      "questions": [
-      "¿Qué saben sobre Suiza y si la han visitado o han oído hablar de ella?",
+      "¿Qué saben sobre Suiza, y si la visitaron o escucharon hablar de ella?",
       "¿Creen que un país neutral debe vender armas? Expliquen su respuesta.",
       "¿Qué producto suizo conocen?"
      ]
@@ -3615,7 +3615,7 @@
      "questions": [
       "Do you remember the Central Bus Station in Tel Aviv? What do you remember from it?",
       "Do you think it is important to dismantle old buildings? Explain.",
-      "How did you travel once by public transport, and where to?"
+      "How did you travel on public transportation once, and where to?"
      ]
     },
     "ru": {
@@ -3641,9 +3641,9 @@
       ]
      },
      "questions": [
-      "Помните ли вы Центральную автостанцию в Тель-Авиве? Что вам из нее запомнилось?",
+      "Вы помните центральную автостанцию в Тель-Авиве? Что вам из нее запомнилось?",
       "Как вы думаете, важно ли сносить старые здания? Обоснуйте.",
-      "Как вы ездили раньше на общественном транспорте и куда?"
+      "Как вы ездили когда-то на общественном транспорте и куда?"
      ]
     },
     "es": {
@@ -3669,9 +3669,9 @@
       ]
      },
      "questions": [
-      "¿Recuerdan la Estación Central de Tel Aviv? ¿Qué recuerdan de ella?",
+      "¿Recuerdan la Estación Central de Autobuses en Tel Aviv? ¿Qué recuerdan de ella?",
       "¿Piensan que es importante demoler edificios antiguos? Expliquen su respuesta.",
-      "¿Cómo viajaban antes en transporte público y a dónde?"
+      "¿Cómo viajaban antes en transporte público, y a dónde?"
      ]
     }
    },
@@ -4205,7 +4205,7 @@
      },
      "questions": [
       "Where were you on the day the state was established, or what did they tell you about it?",
-      "What do you remember from large celebrations in the street?",
+      "What do you remember from big street celebrations?",
       "What is important for the younger generation to know about that period, in your opinion? Explain."
      ]
     },
@@ -4232,9 +4232,9 @@
       ]
      },
      "questions": [
-      "Где вы были в день создания государства, или что вам о нем рассказывали?",
-      "Что вам запомнилось из больших гуляний на улице?",
-      "Что, по вашему мнению, важно знать молодому поколению о той эпохе? Обоснуйте."
+      "Где вы были в день создания государства или что вам о нем рассказывали?",
+      "Что вам запомнилось из больших празднеств на улице?",
+      "Что, по вашему мнению, важно знать молодому поколению о том периоде? Обоснуйте."
      ]
     },
     "es": {
@@ -4260,9 +4260,9 @@
       ]
      },
      "questions": [
-      "¿Dónde estaban el día en que se fundó el país, o qué les contaron al respecto?",
+      "¿Dónde estaban el día en que se estableció el país, o qué les contaron sobre él?",
       "¿Qué recuerdan de las grandes celebraciones en la calle?",
-      "En su opinión, ¿qué es importante que la generación joven sepa sobre aquella época? Expliquen su respuesta."
+      "¿Qué es importante que la generación joven sepa sobre aquella época, en su opinión? Expliquen su respuesta."
      ]
     }
    },
