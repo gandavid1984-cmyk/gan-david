@@ -42,7 +42,115 @@
    ],
    "verified": true,
    "date": "2026-12-03",
-   "ts": 1796251367
+   "ts": 1796251367,
+   "tr": {
+    "en": {
+     "title": "A new State Comptroller has been elected: retired judge Yosef Elron",
+     "easy": "The Knesset has elected a new State Comptroller.\nHis name is Yosef Elron, and he is a retired judge.\n106 Knesset members voted in favor.\nSix Knesset members voted against.\nFor the past four months there was no comptroller.\nNow the position is filled again.",
+     "medium": "On Wednesday, the Knesset elected a new State Comptroller: retired judge Yosef Elron. He was elected with a majority of 106 Knesset members, and 6 opposed. Since the month of July, when Matanyahu Englman finished his term, there has been no serving State Comptroller in Israel. Since there was only one candidate, Knesset members put an envelope containing a slip with his name or a blank slip. Knesset Speaker Matanyahu Kahana said that the comptroller's work is a central tool in the hands of the Knesset in overseeing the executive branch. Interim Prime Minister Benjamin Netanyahu said he is sure Elron will do his job faithfully. Gadi Eisenkot also blessed the election. Elron said he is entering the role with humility.",
+     "hard": "On Wednesday, December 2, the Knesset elected retired judge Yosef Elron to the position of State Comptroller. He received 106 votes in favor, and 6 Knesset members opposed. The position had not been filled for about four months, since Matanyahu Englman finished his term in July. Since there was only one candidate, Knesset members put an envelope containing a slip with his name or a blank slip. According to the article, in the middle of the year a vote had already taken place: Elron received 60 votes in it and Michael Ravivli 57, and the required majority of 61 Knesset members was not achieved, and therefore another round was held. Following petitions, the High Court of Justice ruled that a flaw occurred in the procedure and that a re-election must be held. The coalition did not recognize the decision, claiming that the High Court of Justice has no authority to intervene in internal proceedings of the Knesset. This time, Knesset member Ofir Katz from Likud and the Shas faction announced they would not present another candidate. Interim Prime Minister Benjamin Netanyahu stated that he is sure Elron will do his job faithfully. Knesset Speaker Matanyahu Kahana committed to full cooperation, while maintaining the independence of the institution. Gadi Eisenkot blessed the election, and Elron said he is entering the role with humility and a sense of mission.",
+     "questions": [
+      "How do you understand what is important to have in someone who oversees the government's work?",
+      "Do you remember a case where someone checked something and found it needs to be fixed? What happened then?",
+      "In your opinion, why is it important for a body that checks to be independent?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did the Knesset elect a new State Comptroller?",
+       "Is Yosef Elron a retired judge?",
+       "Did 106 Knesset members vote in his favor?"
+      ],
+      "medium": [
+       "Who was elected to the position of State Comptroller?",
+       "How many Knesset members voted against?",
+       "What did the Knesset Speaker say about the comptroller's work?"
+      ],
+      "hard": [
+       "Who was the previous State Comptroller, and when did he finish his term?",
+       "How many votes are required according to the article to elect a comptroller?",
+       "What did Knesset members place in the envelope, and why?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Избран новый государственный контролер: судья в отставке Йосеф Эльрон",
+     "easy": "Кнессет выбрал нового государственного контролера.\nЕго зовут Йосеф Эльрон, и он судья в отставке.\n106 депутатов Кнессета проголосовали за него.\nШесть депутатов Кнессета проголосовали против него.\nПоследние четыре месяца контролера не было.\nТеперь эта должность снова занята.",
+     "medium": "В среду Кнессет выбрал нового государственного контролера: судью в отставке Йосефа Эльрона. Он был выбран большинством в 106 депутатов Кнессета, а 6 проголосовали против. С июля, когда Матания Энгельман завершил свою работу, в Израиле не было действующего государственного контролера. Поскольку был только один кандидат, депутаты Кнессета опускали в конверт записку с его именем или белый лист. Председатель Кнессета Матан Кахана сказал, что работа контролера является ключевым инструментом в руках Кнессета по надзору за исполнительной властью. Премьер-министр переходного правительства Биньямин Нетаньяху сказал, что уверен в том, что Эльрон будет исполнять свои обязанности честно. Гади Айзенкот также приветствовал этот выбор. Эльрон сказал, что вступает в должность со смирением.",
+     "hard": "В среду, 2 декабря, Кнессет выбрал судью в отставке Йосефа Эльрона на должность государственного контролера. Он получил 106 голосов за, и 6 депутатов Кнессета проголосовали против. Должность оставалась вакантной около четырех месяцев, с тех пор как Матания Энгельман завершил свою каденцию в июле. Поскольку был только один кандидат, депутаты Кнессета опускали в конверт записку с его именем или белый лист. Согласно статье, в середине года уже проходило голосование: Эльрон набрал на нем 60 голосов, а Михаэль Равило 57, и необходимое большинство в 61 депутата Кнессета достигнуто не было, поэтому был проведен дополнительный тур. Вследствие петиций БАГАЦ постановил, что в процедуре был изъян и необходимо провести повторные выборы. Коалиция не признала это решение, утверждая, что у БАГАЦа нет полномочий вмешиваться во внутренние процедуры Кнессета. На этот раз депутат Кнессета Офир Кац от партии «Ликуд» и фракция ШАС объявили, что не станут выдвигать другого кандидата. Премьер-министр переходного правительства Биньямин Нетаньяху передал, что уверен в том, что Эльрон будет исполнять свои обязанности честно. Председатель Кнессета Матан Кахана пообещал полное сотрудничество при сохранении независимости института. Гади Айзенкот приветствовал этот выбор, а Эльрон сказал, что вступает в должность со смирением и чувством миссии.",
+     "questions": [
+      "Как вы понимаете, что важно для того, кто осуществляет надзор за работой правительства?",
+      "Помните ли вы случай, когда кто-то что-то проверил и обнаружил, что это нужно исправить? Что тогда произошло?",
+      "По вашему мнению, почему важно, чтобы проверяющий орган был независимым?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Выбрал ли Кнессет нового государственного контролера?",
+       "Является ли Йосеф Эльрон судьей в отставке?",
+       "Проголосовали ли 106 депутатов Кнессета за него?"
+      ],
+      "medium": [
+       "Кто был выбран на должность государственного контролера?",
+       "Сколько депутатов Кнессета проголосовало против?",
+       "Что председатель Кнессета сказал о работе контролера?"
+      ],
+      "hard": [
+       "Кто был предыдущим государственным контролером и когда он завершил свою работу?",
+       "Сколько голосов требуется согласно статье для выбора контролера?",
+       "Что депутаты Кнессета положили в конверт и почему?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Se ha elegido a un nuevo contralor del Estado: el juez retirado Yosef Elron",
+     "easy": "La Knéset eligió a un nuevo contralor del Estado.\nSu nombre es Yosef Elron, y es un juez retirado.\n106 miembros de la Knéset votaron a su favor.\nSeis miembros de la Knéset votaron en su contra.\nDurante los últimos cuatro meses no hubo contralor.\nAhora el puesto está ocupado de nuevo.",
+     "medium": "El miércoles, la Knéset eligió a un nuevo contralor del Estado: el juez retirado Yosef Elron. Fue elegido con una mayoría de 106 miembros de la Knéset, y 6 votaron en contra. Desde el mes de julio, cuando Matanyahu Englman terminó su cargo, no había un contralor del Estado en funciones en Israel. Como había un solo candidato, los miembros de la Knéset introdujeron en el sobre una papeleta con su nombre o una papeleta en blanco. El presidente de la Knéset, Matanyahu Kahana, dijo que la labor del contralor es una herramienta central en manos de la Knéset para supervisar al poder ejecutivo. El primer ministro interino, Benjamín Netanyahu, dijo estar seguro de que Elron cumplirá su función fielmente. Gadi Eisenkot también felicitó por la elección. Elron dijo que asume el cargo con humildad.",
+     "hard": "El miércoles 2 de diciembre, la Knéset eligió al juez retirado Yosef Elron para el cargo de contralor del Estado. Recibió 106 votos a favor, y 6 miembros de la Knéset votaron en contra. El puesto había estado sin ocupar durante unos cuatro meses, desde que Matanyahu Englman terminó su mandato en julio. Como había un solo candidato, los miembros de la Knéset introdujeron en el sobre una papeleta con su nombre o una papeleta en blanco. Según el artículo, a mitad de año ya se había celebrado una votación: Elron obtuvo en ella 60 votos y Michael Ravilo 57, y no se logró la mayoría necesaria de 61 miembros de la Knéset, por lo que se celebró una segunda vuelta. A raíz de los recursos presentados, el Tribunal Supremo determinó que hubo un defecto en el procedimiento y que se debía realizar una nueva elección. La coalición no reconoció la decisión, argumentando que el Tribunal Supremo no tiene autoridad para interferir en los procedimientos internos de la Knéset. Esta vez, el miembro de la Knéset Ofir Katz, de Likud, y la facción Shas anunciaron que no presentarían otro candidato. El primer ministro interino, Benjamín Netanyahu, declaró que está seguro de que Elron cumplirá su función fielmente. El presidente de la Knéset, Matanyahu Kahana, se comprometió a una cooperación plena, manteniendo al mismo tiempo la independencia de la institución. Gadi Eisenkot felicitó por la elección, y Elron dijo que asume el cargo con humildad y un sentido de misión.",
+     "questions": [
+      "¿Cómo entienden ustedes qué es importante que tenga alguien que supervisa el trabajo del gobierno?",
+      "¿Recuerdan algún caso en el que alguien revisó algo y descubrió que era necesario corregirlo? ¿Qué pasó entonces?",
+      "En opinión de ustedes, ¿por qué es importante que un organismo que revisa sea independiente?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Eligió la Knéset a un nuevo contralor del Estado?",
+       "¿Es Yosef Elron un juez retirado?",
+       "¿Votaron a favor 106 miembros de la Knéset?"
+      ],
+      "medium": [
+       "¿Quién fue elegido para el cargo de contralor del Estado?",
+       "¿Cuántos miembros de la Knéset votaron en contra?",
+       "¿Qué dijo el presidente de la Knéset sobre la labor del contralor?"
+      ],
+      "hard": [
+       "¿Quién fue el anterior contralor del Estado y cuándo terminó su mandato?",
+       "¿Cuántos votos se requieren según el artículo para elegir a un contralor?",
+       "¿Qué introdujeron los miembros de la Knéset en el sobre y por qué?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-03-israel-2",
@@ -81,7 +189,115 @@
    ],
    "verified": true,
    "date": "2026-12-03",
-   "ts": 1796251366
+   "ts": 1796251366,
+   "tr": {
+    "en": {
+     "title": "Light rail line L4 in Jerusalem is expected to open on Friday",
+     "easy": "A new light rail line will open in Jerusalem.\nThe line's name is L4.\nIt is expected to open on Friday.\nThe line connects the city center to the south and to Gilo.\nThe line has 22 stations.",
+     "medium": "A new light rail line in Jerusalem, line L4, is expected to open to passengers on Friday. The line runs from HaTorim station on Jaffa Street to the south of the city and to the Gilo neighborhood. Its length is about ten kilometers, and it has 22 stations. Along part of the route it travels on the same path as line L3, between Gonenim station and the Central Station and on Jaffa Street. In this section there are more trains, because both lines pass through it, and the frequency is doubled. It is possible to transfer from the new line to line L1 at two stations, and to line L3 at ten stations. The article does not state operating hours and the ticket price.",
+     "hard": "ynet reported on Tuesday, December 1, that the L4 line of the Jerusalem Light Rail is expected to open for commercial service this coming Friday. The line is an additional line in the city's light rail network, connecting the city center with the south of the city and the Gilo neighborhood. Its route begins at HaTokhim station on Jaffa Street and continues to the south of the city and Gilo. The length of the line is about 10 kilometers, and it has 22 stations. Between Gonenim station and the Central Station and on Jaffa Street, the line shares the route with the L3 line. According to the article, on the shared section the service frequency is doubled, because both lines pass through it. Passengers have the option to transfer to the L1 line at two stations, and to the L3 line at 10 stations along the shared route. The article is short and does not state an exact opening date. It also does not detail the operating hours, the general frequency of the line, the fare, or the name of the line operator. The article contains no response from the Ministry of Transport, the municipality, or any other official body, and the information in it is based on the ynet report alone. Two lines, L3 and L4, pass through the shared section, and therefore on Jaffa Street and in the city center trains will arrive more frequently.",
+     "questions": [
+      "How do you usually get to places in the city? On foot, by bus, or by train?",
+      "Do you remember the first time you rode a train? Where did you go?",
+      "In your opinion, what is the advantage of a light rail in a big city?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is the name of the new line L4?",
+       "Is the line expected to open on Friday?",
+       "Are there 22 stations on the line?"
+      ],
+      "medium": [
+       "From which station does the line start?",
+       "What is the length of the line?",
+       "To which lines is it possible to transfer from the new line?"
+      ],
+      "hard": [
+       "Between which stations does the line share a route with the L3 line?",
+       "What happens to the service frequency on the shared section?",
+       "At how many stations is it possible to transfer to the L3 line?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Линия L4 легкого метро в Иерусалиме должна открыться в пятницу",
+     "easy": "В Иерусалиме откроется новая линия легкого метро.\nНазвание линии — L4.\nОна должна открыться в пятницу.\nЛиния соединяет центр города с югом и с Гилой.\nНа линии 22 станции.",
+     "medium": "Новая линия легкого метро в Иерусалиме, линия L4, должна открыться для пассажиров в пятницу. Линия проходит от станции а-Турим на улице Яффо в южную часть города и в район Гила. Ее протяженность составляет около десяти километров, и на ней насчитывается 22 станции. Часть пути она проходит по тому же маршруту, что и линия L3, между станцией гононим до Центральной станции и на улице Яффо. На этом участке ходит больше поездов, так как по нему проходят две линии, и частота движения удваивается. Пересесть с новой линии на линию L1 можно на двух станциях, а на линию L3 — на десяти станциях. В статье не указаны часы работы и стоимость проезда.",
+     "hard": "ynet сообщил во вторник, 1 декабря, что линия L4 иерусалимского трамвая должна открыться для коммерческого обслуживания в ближайшую пятницу. Эта линия является дополнительной в сети городского трамвая и соединяет центр города с южной частью города и с кварталом Гило. Ее маршрут начинается от станции А-Турִים на улице Яффо и тянется до юга города и Гило. Длина линии составляет около 10 километров, и на ней имеется 22 станции. Между станцией Гонен и Центральной станцией, а также на улице Яффо линия делит маршрут с линией L3. Согласно статье, на общем участке частота движения удваивается, поскольку по нему проходят обе линии. У пассажиров есть возможность пересесть на линию L1 на двух станциях и на линию L3 на десяти станциях вдоль общего маршрута. Статья короткая и не указывает точную дату открытия. В ней также не детализируются часы работы, общая частота движения линии, стоимость проезда или имя оператора линии. В статье нет реакции Министерства транспорта, мэрии или какого-либо другого официального лица, и информация в ней основана исключительно на сообщении ynet. На общем участке проходят две линии, L3 и L4, поэтому на улице Яффо и в центре города поезда будут ходить чаще.",
+     "questions": [
+      "Как вы обычно добираетесь до мест в городе? Пешком, на автобусе или на поезде?",
+      "Помните ли вы первый раз, когда вы ехали на поезде? Куда вы ездили?",
+      "По вашему мнению, в чем преимущество легкого рельсового транспорта в большом городе?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Называется ли новая линия L4?",
+       "Ожидается ли, что линия откроется в пятницу?",
+       "Имеет ли линия 22 станции?"
+      ],
+      "medium": [
+       "С какой станции начинается линия?",
+       "какова длина линии?",
+       "На какие линии можно пересесть с новой линии?"
+      ],
+      "hard": [
+       "Между какими станциями линия делит маршрут с линией L3?",
+       "Что происходит с частотой движения на общем участке?",
+       "На каком количестве станций можно пересесть на линию L3?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Se prevé que la línea L4 del tren ligero en Jerusalén se abra el viernes",
+     "easy": "En Jerusalén se abrirá una nueva línea del tren ligero.\nEl nombre de la línea es L4.\nSe prevé que se abra el viernes.\nLa línea conecta el centro de la ciudad con el sur y con Guila.\nLa línea cuenta con 22 estaciones.",
+     "medium": "Se prevé que una nueva línea del tren ligero en Jerusalén, la línea L4, se abra a los pasajeros el viernes. La línea pasa desde la estación HaTidim en la calle Yafo hacia el sur de la ciudad y hacia el barrio de Guila. Su longitud es de unos diez kilómetros y cuenta con 22 estaciones. En parte del trayecto circula por el mismo recorrido de la línea L3, entre la estación Gonenim y la Estación Central y en la calle Yafo. En este tramo hay más trenes, porque ambas líneas pasan por él y la frecuencia se duplica. Es posible hacer transbordo de la línea nueva a la línea L1 en dos estaciones, y a la línea L3 en diez estaciones. En el artículo no se indican los horarios de funcionamiento ni el precio del viaje.",
+     "hard": "ynet informó el martes 1 de diciembre que se espera que la línea L4 del tren ligero de Jerusalén se abra para el servicio comercial el próximo viernes. La línea es una línea adicional en la red de tren ligero de la ciudad, y conecta el centro de la ciudad con el sur de la ciudad y con el barrio de Guilo. Su recorrido comienza en la estación HaTorim en la calle Yafo y continúa hasta el sur de la ciudad y Guilo. La longitud de la línea es de unos diez kilómetros y cuenta con 22 estaciones. Entre la estación Gonenim y la Estación Central y en la calle Yafo, la línea comparte el recorrido con la línea L3. Según el artículo, en el tramo compartido la frecuencia del servicio se duplica porque ambas líneas pasan por él. Los pasajeros tienen la opción de hacer transbordo a la línea L1 en dos estaciones, y a la línea L3 en diez estaciones a lo largo del recorrido compartido. El artículo es breve y no menciona una fecha exacta para la apertura. Tampoco detalla las horas de funcionamiento, la frecuencia general de la línea, el precio del viaje o el nombre del operador de la línea. En el artículo no hay ninguna respuesta del Ministerio de Transporte, del ayuntamiento ni de ninguna otra figura oficial, y la información en él se basa únicamente en el informe de ynet. En el tramo compartido pasan dos líneas, L3 y L4, por lo que en la calle Yafo y en el centro de la ciudad los trenes llegarán con mayor frecuencia.",
+     "questions": [
+      "¿Cómo llegan ustedes habitualmente a los lugares de la ciudad? ¿A pie, en autobús o en tren?",
+      "¿Recuerdan la primera vez que viajaron en tren? ¿A dónde viajaron?",
+      "En opinión de ustedes, ¿cuál es la ventaja de un tren ligero en una gran ciudad?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se llama L4 la nueva línea?",
+       "¿Se espera que la línea se abra el viernes?",
+       "¿Tiene la línea 22 estaciones?"
+      ],
+      "medium": [
+       "¿De qué estación comienza la línea?",
+       "¿Cuál es la longitud de la línea?",
+       "¿A qué líneas se puede hacer transbordo desde la nueva línea?"
+      ],
+      "hard": [
+       "¿Entre qué estaciones comparte la línea el recorrido con la línea L3?",
+       "¿Qué ocurre con la frecuencia del servicio en el tramo compartido?",
+       "¿En cuántas estaciones se puede hacer transbordo a la línea L3?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-03-world-1",
@@ -120,7 +336,115 @@
    ],
    "verified": true,
    "date": "2026-12-03",
-   "ts": 1796251365
+   "ts": 1796251365,
+   "tr": {
+    "en": {
+     "title": "Powerful storm in Los Angeles: Two months' rain in a single day",
+     "easy": "A strong winter storm hit Los Angeles.\nTwo months' rain is expected in a single day.\nThe Meteorological Service warned of floods.\nUniversal Studios and the zoo were closed.\nThe mayor asked residents to stay home.\nSandbags are being distributed for free.",
+     "medium": "On Tuesday, a powerful winter storm hit Southern California. According to CNN, Los Angeles is expected to receive two months' worth of rain within a single day. The US National Weather Service raised the flood risk level to the highest level, 4 out of 4. Universal Studios and the city's zoo remained closed. Mayor Karen Bass asked residents to stay home as much as possible. In areas where fires raged last year the ground is exposed, and therefore the rain is especially dangerous there, and a mandatory evacuation order went into effect for about 215 properties. At various points sandbags are being distributed for free. The storm is attributed to the El Nino phenomenon.",
+     "hard": "On Tuesday, December 1, a powerful winter storm hit Southern California. The US National Weather Service raised the risk level for floods and mudslides to level 4 out of 4, \"high risk\". Impacts are expected in the area between San Luis Obispo County and Santa Barbara and down to San Diego, and Nevada and Arizona might also be affected. According to CNN, Los Angeles is expected to receive about two months' worth of rain within a single day, with estimates of about 15 centimeters in total and up to 5 centimeters per hour. Universal Studios and the city's zoo remained closed, and the delivery company DoorDash stopped operating in areas where evacuation orders were issued. Mayor Karen Bass said that the rain poses a particularly significant threat in areas where fires raged last year, and a mandatory evacuation order went into effect for about 215 high-risk properties. Governor Gavin Newsom stated that state resources have been mobilized and emergency teams, including water rescue vehicles, are on standby. The Los Angeles Weather Service meteorologist said that flood threats could develop rapidly, and that this is not a regular rainy day. In schools, absences will be considered excused, and at various points and fire stations sandbags are being distributed for free. The storm is attributed to the El Nino phenomenon.",
+     "questions": [
+      "How do you prepare when there is a stormy winter? What do you do at home?",
+      "Do you remember an especially rainy winter from childhood? What do you remember from it?",
+      "In your opinion, why is it important that the authorities warn residents in advance?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did the storm hit Los Angeles?",
+       "Did Universal Studios remain closed?",
+       "Are sandbags distributed for free?"
+      ],
+      "medium": [
+       "What amount of rain is expected to fall, according to CNN?",
+       "Who asked the residents to stay at home?",
+       "To how many properties did a mandatory evacuation order enter?"
+      ],
+      "hard": [
+       "Which risk level did the US National Weather Service raise?",
+       "How many inches of rain per hour are in the estimates?",
+       "What is the background to the rain being especially dangerous in the fire areas?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Мощный шторм в Лос-Анджелесе: двухмесячная норма осадков за сутки",
+     "easy": "Мощный зимний шторм обрушился на Лос-Анджелес.\nОжидается двухмесячная норма осадков за сутки.\nМетеорологическая служба предупредила о наводнениях.\nКиностудия Universal и зоопарк были закрыты.\nМэр города попросила жителей оставаться дома.\nРаздают мешки с песком бесплатно.",
+     "medium": "Во вторник мощный зимний шторм обрушился на южную Калифорнию. Согласно сети CNN, в Лос-Анджелесе ожидается выпадение осадков в количестве двухмесячной нормы всего за одни сутки. Национальная метеорологическая служба США повысила уровень опасности наводнений до самого высокого уровня, 4 из 4. Киностудия Universal и городской зоопарк остались закрытыми. Мэр города Карен Басс попросила жителей оставаться дома по мере возможности. В районах, где в прошлом году бушевали пожары, земля обнажена, поэтому дождь там особенно опасен, и вступил в силу приказ об обязательной эвакуации примерно для 215 объектов недвижимости. В разных точках бесплатно раздают мешки с песком. Шторм приписывают феномену Эль-Ниньо.",
+     "hard": "Во вторник, 1 декабря, мощный зимний шторм обрушился на южную Калифорнию. Национальная метеорологическая служба США повысила уровень риска наводнений и оползней до уровня 4 из 4, «высокий риск». Последствия ожидаются в районе между округом Сан-Луис-Обиспо и Санта-Барбарой и до Сан-Диего, и Невада с Аризоной также могут пострадать. Согласно сети CNN, в Лос-Анджелесе ожидается выпадение осадков в количестве около двух месяцев за одни сутки, и имеются оценки примерно до 15 сантиметров в общей сложности и до 5 сантиметров в час. Киностудия Universal и городской зоопарк остались закрытыми, а служба доставки DoorDash прекратила работу в районах, где были изданы приказы об эвакуации. Мэр города Карен Басс заявила, что дождь представляет собой особенно значительную угрозу в районах, где в прошлом году бушевали пожары, и вступил в силу приказ об обязательной эвакуации примерно для 215 объектов недвижимости повышенного риска. Губернатор Гэвин Ньюсом сообщил, что ресурсы штата мобилизованы и аварийные бригады, включая технику для спасения на воде, находятся в состоянии готовности. Метеоролог метеорологической службы в Лос-Анджелесе заявил, что угрозы наводнений могут развиваться быстро, и что это не обычный дождливый день. В школах прогулы будут признаны уважительными, а в разных точках и на пожарных станциях бесплатно раздают мешки с песком. Шторм приписывают феномену Эль-Ниньо.",
+     "questions": [
+      "Как вы готовитесь, когда стоит бурная зима? Что вы делаете дома?",
+      "Помните ли вы особенно дождливую зиму из детства? Что вам запомнилось из нее?",
+      "Как вы думаете, почему важно, чтобы власти предупреждали жителей заранее?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Обрушился ли шторм на Лос-Анджелес?",
+       "Остались ли киностудии Universal закрытыми?",
+       "Раздают ли мешки с песком бесплатно?"
+      ],
+      "medium": [
+       "Какое количество осадков ожидается, по данным CNN?",
+       "Кто попросил жителей оставаться дома?",
+       "Сколько объектов попало под обязательный приказ об эвакуации?"
+      ],
+      "hard": [
+       "Какой уровень опасности повысила американская метеорологическая служба?",
+       "Сколько сантиметров осадков в час предполагается по оценкам?",
+       "Какова предыстория того, что дождь особенно опасен в районах пожаров?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Tormenta potente en Los Ángeles: lluvia de dos meses en un solo día",
+     "easy": "Una fuerte tormenta invernal azotó Los Ángeles.\nSe espera lluvia de dos meses en un solo día.\nEl servicio meteorológico advirtió sobre inundaciones.\nLos estudios Universal y el zoológico fueron cerrados.\nLa alcaldesa pidió a los residentes quedarse en casa.\nSe reparten sacos de arena gratis.",
+     "medium": "El martes, una potente tormenta invernal azotó el sur de California. Según la cadena CNN, se espera que caiga en Los Ángeles una cantidad de lluvia equivalente a dos meses en el transcurso de un solo día. El Servicio Meteorológico Nacional estadounidense elevó el nivel de riesgo de inundaciones al grado más alto, 4 de 4. Los estudios Universal y el zoológico de la ciudad permanecieron cerrados. La alcaldesa Karen Bass pidió a los residentes que se quedaran en casa tanto como fuera posible. En las áreas donde el año pasado arrasaron incendios la tierra está expuesta, por lo que la lluvia es especialmente peligrosa allí, y entró en vigor una orden de evacuación obligatoria para unos 215 inmuebles. En varios puntos se reparten sacos de arena gratis. La tormenta se atribuye al fenómeno de El Niño.",
+     "hard": "El martes 1 de diciembre, una potente tormenta invernal azotó el sur de California. El Servicio Meteorológico Nacional de Estados Unidos elevó el nivel de riesgo de inundaciones y deslizamientos de tierra al nivel 4 de 4, «riesgo alto». Se esperan los efectos en la zona comprendida entre el condado de San Luis Obispo y Santa Bárbara hasta San Diego, y Nevada y Arizona también podrían verse afectadas. Según la cadena CNN, se espera que caiga en Los Ángeles una cantidad de lluvia de aproximadamente dos meses en el transcurso de un solo día, y hay estimaciones de unos 15 centímetros en total y de hasta 5 centímetros por hora. Los estudios Universal y el zoológico de la ciudad permanecieron cerrados, y la empresa de reparto DoorDash dejó de operar en las áreas donde se emitieron órdenes de evacuación. La alcaldesa Karen Bass dijo que la lluvia representa una amenaza especialmente significativa en las áreas donde el año pasado arrasaron incendios, y entró en vigor una orden de evacuación obligatoria para unos 215 inmuebles en alto riesgo. El gobernador Gavin Newsom informó que los recursos del estado han sido movilizados y los equipos de emergencia, incluidos vehículos de rescate acuático, están en alerta. El meteorólogo del Servicio Meteorológico en Los Ángeles dijo que las amenazas de inundación podrían desarrollarse rápidamente y que este no es un día lluvioso ordinario. En las escuelas las ausencias serán reconocidas como justificadas, y en varios puntos y estaciones de bomberos se reparten sacos de arena gratis. La tormenta se atribuye al fenómeno de El Niño.",
+     "questions": [
+      "¿Cómo se preparan ustedes cuando hay un invierno tormentoso? ¿Qué hacen en casa?",
+      "¿Recuerdan un invierno especialmente lluvioso de la infancia? ¿Qué recuerdan de él?",
+      "En opinión de ustedes, ¿por qué es importante que las autoridades adviertan a los residentes con anticipación?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Azotó la tormenta Los Ángeles?",
+       "¿Permanecieron cerrados los estudios Universal?",
+       "¿Se reparten sacos de arena gratis?"
+      ],
+      "medium": [
+       "¿Qué cantidad de lluvia se espera que caiga, según CNN?",
+       "¿Quién pidió a los residentes que se queden en casa?",
+       "¿A cuántas propiedades entró una orden de evacuación obligatoria?"
+      ],
+      "hard": [
+       "¿Qué nivel de riesgo elevó el Servicio Meteorológico Nacional estadounidense?",
+       "¿Cuántos centímetros de lluvia por hora hay en las estimaciones?",
+       "¿Cuál es el trasfondo de que la lluvia sea especialmente peligrosa en las zonas de incendios?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-03-weather-1",
@@ -159,7 +483,115 @@
    ],
    "verified": true,
    "date": "2026-12-03",
-   "ts": 1796251364
+   "ts": 1796251364,
+   "tr": {
+    "en": {
+     "title": "Rain, thunderstorms and cold: The forecast for Thursday, for Hanukkah eve and for Saturday",
+     "easy": "The rainy system continues today as well.\nRains and thunderstorms are expected.\nSnow is expected on Mount Hermon.\nIt will be colder than usual for the season.\nOn Friday we will light the first candle of Hanukkah.\nRain is expected then as well.",
+     "medium": "The winter system continues in the coming days, after a day of heavy rain in most of the country. The Meteorological Service published a yellow warning of floods in the southern coastal plain and the southern Shephelah. On Thursday, local rains and isolated thunderstorms are expected in the north and center, and snow on Mount Hermon. The floods may continue mainly in the coastal plain and the Shephelah. The winds are brisk, and temperatures continue to drop, and it is colder than usual for the season. Also on Friday, the eve of the first candle of Hanukkah, intermittent rain is expected, with isolated thunderstorms. On Saturday, rains will fall occasionally, and from noon they will intensify. The article does not mention exact temperatures.",
+     "hard": "The winter system is expected to continue in the coming days, after a day of heavy precipitation in most of the country. The article was published on Wednesday night, December 2. The Meteorological Service published a yellow warning of significant rain amounts in the southern coastal plain and the southern Shephelah, from midnight until Thursday at 14:00. The largest amount measured in the past 24 hours was in Ashdod: 59.2 millimeters. On Thursday, local rains and isolated thunderstorms are expected in the north and center, and snow on Mount Hermon. The floods may continue in the coastal plain and the Shephelah, and winds are brisk in most of the country. On Friday, December 4, the eve of the first candle of Hanukkah, intermittent rain is expected from the north to the northern Negev, with isolated thunderstorms and snow on the Hermon. There is a concern of floods in the coastal cities and the Shephelah, and a slight concern for floods in the streams in the northern Judean Desert and the Dead Sea streams. On Saturday, December 5, rains will fall occasionally, and from noon they will intensify, and there is concern of local floods in the southern coastal plain. On these days it will be colder than usual for the season. The police stated that route 22 is blocked between Retamim and Revivim, and the Tze'elim bridge on route 234 is closed in both directions. The article does not mention exact temperatures.",
+     "questions": [
+      "How do you dress when it is cold and rainy outside?",
+      "What do you like to do at home on a rainy winter day?",
+      "Do you remember a rainy Hanukkah from your childhood? How did you celebrate back then?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is rain expected on Thursday?",
+       "Is snow expected on Mount Hermon?",
+       "Will it be colder than usual for the season?"
+      ],
+      "medium": [
+       "What warning did the Meteorological Service publish?",
+       "What is expected on Friday, the eve of the first candle of Hanukkah?",
+       "Which road was blocked near Retamim and Revivim?"
+      ],
+      "hard": [
+       "In which place was the largest amount of rain measured in the past 24 hours, and how many millimeters?",
+       "Until what hour is the yellow warning in effect on Thursday?",
+       "Where is there a concern of floods on Friday?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Дождь, грозы и холода: прогноз на четверг, вечер Хануки и субботу",
+     "easy": "Дождливая погода продолжается и сегодня.\nОжидаются дожди и грозы.\nНа Хермоне ожидается снег.\nБудет холоднее, чем обычно в этот сезон.\nВ пятницу мы зажжем первую свечу Хануки.\nТогда тоже ожидается дождь.",
+     "medium": "Зимняя погода продолжается в ближайшие дни после суток сильных дождей на большей части страны. Метеорологическая служба опубликовала желтое предупреждение об угрозе наводнений на юге прибрежной равнины и на юге Шефелы. В четверг ожидаются локальные дожди и отдельные грозы на севере и в центре, а также снег на Хермоне. Наводнения могут продолжиться, главным образом на прибрежной равнине и в Шефеле. Ветер сильный, температуры продолжают падать, и холоднее, чем обычно в этот сезон. Также в пятницу, в вечер первой свечи Хануки, ожидаются дожди с перерывами и отдельные грозы. В субботу время от времени будут идти дожди, а с полудня они усилятся. В статье не указаны точные температуры.",
+     "hard": "Зимняя погода продолжится в ближайшие дни после суток сильных осадков на большей части страны. Статья была опубликована в среду вечером, 2 декабря. Метеорологическая служба опубликовала желтое предупреждение о значительных количествах осадков на юге прибрежной равнины и на юге Шефелы с полуночи и до 14:00 четверга. Наибольшее количество, зафиксированное за последние 24 часа, было в Ашдоде: 59.2 миллиметра. В четверг ожидаются локальные дожди и отдельные грозы на севере и в центре, а также снег на горе Хермон. Наводнения могут продолжиться на прибрежной равнине и в Шефеле, а ветер на большей части страны сильный. В пятницу, 4 декабря, в вечер первой свечи Хануки, ожидается дождь с перерывами от севера до севера Негева, с отдельными грозами и снегом на Хермоне. Существует опасение наводнений в прибрежных городах и в Шефеле, а также легкое опасение паводков в ручьях на севере Иудейской пустыни и в ручьях Мертвого моря. В субботу, 5 декабря, время от времени будут идти дожди, а с полудня они усилятся, и есть опасение локальных наводнений на юге прибрежной равнины. В эти дни будет холоднее, чем обычно в этот сезон. Полиция сообщила, что шоссе 22 перекрыто между Реханимом и Ревифимом, а мост Цеэлим на шоссе 234 закрыт в обоих направлениях. В статье не указаны точные температуры.",
+     "questions": [
+      "Как вы одеваетесь, когда на улице холодно и идет дождь?",
+      "Что вы любите делать дома в дождливый зимний день?",
+      "Помните ли вы дождливую Хануку из вашего детства? Как вы тогда праздновали?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Ожидается ли дождь в четверг?",
+       "Ожидается ли снег на Хермоне?",
+       "Будет ли холоднее, чем обычно в этот сезон?"
+      ],
+      "medium": [
+       "Какое предупреждение опубликовала метеорологическая служба?",
+       "Что ожидается в пятницу, в вечер первой свечи Хануки?",
+       "Какое шоссе было перекрыто возле Реханима и Ревифима?"
+      ],
+      "hard": [
+       "В каком месте было зафиксировано наибольшее количество осадков за последние 24 часа и сколько миллиметров?",
+       "До какого часа действительтно желтое предупреждение в четверг?",
+       "Где есть опасение паводков в пятницу?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Lluvia, tormentas eléctricas y frío: el pronóstico para el jueves, para la víspera de Hanukkah y para el sábado",
+     "easy": "El sistema lluvioso continúa también hoy.\nSe esperan lluvias y tormentas eléctricas.\nSe espera nieve en el Hermón.\nHará más frío de lo habitual para la temporada.\nEl viernes encenderemos la primera vela de Hanukkah.\nTambién entonces se espera lluvia.",
+     "medium": "El sistema invernal continúa en los próximos días, después de un día de lluvia intensa en la mayor parte del país. El Servicio Meteorológico publicó una advertencia amarilla por inundaciones en el sur de la llanura costera y en el sur de la Sefela. El jueves se esperan lluvias locales y tormentas eléctricas aisladas en el norte y en el centro, y nieve en el Hermón. Las inundaciones podrían continuar principalmente en la llanura costera y en la Sefela. Los vientos son moderadamente fuertes, y las temperaturas continúan bajando, y hace más frío de lo habitual para la temporada. También el viernes, víspera de la primera vela de Hanukkah, se espera lluvia intermitente, con tormentas eléctricas aisladas. El sábado lloverá de vez en cuando, y a partir del mediodía se intensificarán. El artículo no señala temperaturas exactas.",
+     "hard": "Se espera que el sistema invernal continúe en los próximos días, después de un día de precipitaciones intensas en la mayor parte del país. El artículo fue publicado el miércoles por la noche, 2 de diciembre. El Servicio Meteorológico publicó una advertencia amarilla por cantidades significativas de lluvia en el sur de la llanura costera y en el sur de la Sefela, desde la medianoche y hasta el jueves a las 14:00. La cantidad más grande que se midió en las últimas 24 horas fue en Asdod: 59.2 milímetros. El jueves se esperan lluvias locales y tormentas eléctricas aisladas en el norte y en el centro, y nieve en el monte Hermón. Las inundaciones podrían continuar en la llanura costera y en la Sefela, y los vientos son moderadamente fuertes en la mayor parte del país. El viernes, 4 de diciembre, víspera de la primera vela de Hanukkah, se espera lluvia intermitente desde el norte y hasta el norte del Néguev, con tormentas eléctricas aisladas y nieve en el Hermón. Hay temor de inundaciones en las ciudades costeras y en la Sefela, y un temor leve de riadas en los arroyos del norte del desierto de Judea y en los arroyos del mar Muerto. El sábado, 5 de diciembre, lloverá de vez en cuando, y a partir del mediodía se intensificarán, y hay temor de inundaciones locales en el sur de la llanura costera. En estos días hará más frío de lo habitual para la temporada. La policía informó que la carretera 22 está bloqueada entre Retamim y Revivim, y el puente Tzeelim en la carretera 234 está cerrado en ambas direcciones. El artículo no señala temperaturas exactas.",
+     "questions": [
+      "¿Cómo se visten ustedes cuando hace frío y lluvia afuera?",
+      "¿Qué les gusta hacer a ustedes en casa en un día de invierno lluvioso?",
+      "¿Se acuerdan de un Janucá lluvioso de su infancia? ¿Cómo lo celebraban entonces?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se espera lluvia para el jueves?",
+       "¿Se espera nieve en el Hermón?",
+       "¿Hará más frío de lo habitual para la temporada?"
+      ],
+      "medium": [
+       "¿Qué advertencia publicó el Servicio Meteorológico?",
+       "¿Qué se espera para el viernes, víspera de la primera vela de Janucá?",
+       "¿Qué carretera fue cortada cerca de Retamim y Revivim?"
+      ],
+      "hard": [
+       "¿En qué lugar se midió la mayor cantidad de lluvia en las últimas 24 horas, y cuántos milímetros?",
+       "¿Hasta qué hora está en vigor la advertencia amarilla el jueves?",
+       "¿Dónde hay temor de inundaciones el viernes?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-03-onthisday-1",
@@ -198,7 +630,115 @@
    ],
    "verified": true,
    "date": "2026-12-03",
-   "ts": 1796251363
+   "ts": 1796251363,
+   "tr": {
+    "en": {
+     "title": "Today in history: December 3, 1967 – The world's first heart transplant",
+     "easy": "59 years ago a historic operation was performed.\nA doctor from South Africa transplanted a heart into a human body.\nHis name was Christiaan Barnard.\nThe operation was performed in the city of Cape Town.\nThis was the world's first heart transplant.",
+     "medium": "On December 3, 1967, 59 years ago, an operation that surprised the world was performed at Groote Schuur Hospital in Cape Town, South Africa. The surgeon Dr. Christiaan Barnard performed the world's first heart transplant in a human body. Until then, such a transplant was considered a distant dream. The patient was Louis Washkansky, 53 years old. The news of the operation made Barnard world famous, and groups of doctors in many countries began preparing for similar operations. Since then, the field of transplants has developed greatly, and today many organs are transplanted and save lives. This date is also noted by the Britannica website in the list of events for December 3.",
+     "hard": "On December 3, 1967, 59 years ago, an operation that surprised the entire world took place at Groote Schuur Hospital in Cape Town, South Africa. Surgeon Dr. Christian Barnard, 45, performed the world's first human heart transplant. The patient was Louis Washkansky, 53, and his heart was transplanted from a donor. Until that day, such a transplant was considered a distant dream, and the doctors knew that the medical challenge was very great. The operation succeeded technically, and news of it spread rapidly around the world. Barnard became one of the most famous doctors of those years, and in many countries, surgical teams began preparing for similar operations. Since then, the field of transplantation has developed extraordinarily: today hearts, kidneys, livers, and other organs are transplanted, thus saving many human lives. Britannica notes that Barnard was a surgeon from South Africa, and that the operation took place at Groote Schuur Hospital. The event is considered one of the defining moments of 20th-century medicine, and it opened the way for many additional attempts in the field around the world. The Britannica website, one of the most respected information sources in the world, lists Barnard's operation among the events that occurred on December 3.",
+     "questions": [
+      "Do you remember when you first heard about a heart transplant? What did you think then?",
+      "In your opinion, what causes a doctor to dare to try something completely new?",
+      "What medical innovations have you seen during your lifetime?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was the operation performed in Cape Town?",
+       "Was this the world's first heart transplant?",
+       "Was the doctor's name Christian Barnard?"
+      ],
+      "medium": [
+       "In which hospital was the operation performed?",
+       "How many years have passed since the operation?",
+       "Who was the patient?"
+      ],
+      "hard": [
+       "How old was Dr. Barnard at the time of the operation?",
+       "How old was the patient, Louis Washkansky?",
+       "What has changed in the field of transplantation since then?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Этот день в истории: 3 декабря 1967 года – первая в мире пересадка сердца",
+     "easy": "59 лет назад была проведена историческая операция.\nВрач из Южной Африки пересадил сердце в тело человека.\nЕго звали Кристиан Барнард.\nОперация проводилась в городе Кейптаун.\nЭто была первая в мире пересадка сердца.",
+     "medium": "3 декабря 1967 года, 59 лет назад, в больнице «Гроте Шур» в Кейптауне, в Южной Африке, была проведена операция, которая удивила весь мир. Хирург д-р Кристиан Барнард выполнил первую в мире пересадку сердца в человеческое тело. До тех пор такая пересадка считалась далекой мечтой. Пациентом был Луис Вашканский, 53 лет. Новость об операции принесла Барнарду мировую известность, и группы врачей во многих странах начали готовиться к подобным операциям. С тех пор область трансплантологии сильно развилась, и сегодня пересаживается множество органов, что спасает жизни. Эту дату также отмечает сайт «Британника» в списке событий 3 декабря.",
+     "hard": "3 декабря 1967 года, 59 лет назад, в больнице Грют-Схюр в Кейптауне, Южная Африка, была проведена операция, которая поразила весь мир. Хирург доктор Кристиан Барнард, 45 лет, выполнил первую в мире пересадку человеческого сердца. Пациентом был Луи Вашкански, 53 года, а его сердце было пересажено от женщины-донора. До того дня такая пересадка считалась далёкой мечтой, и врачи знали, что медицинская задача очень велика. Операция удалась технически, и весть о ней быстро разлетелась по всему миру. Барнард стал одним из самых известных врачей тех лет, и во многих странах врачебные бригады начали готовиться к аналогичным операциям. С тех пор область трансплантологии развилась необычайным образом: сегодня пересаживаются сердца, почки, печень и другие органы, и таким образом спасаются многие человеческие жизни. Британника отмечает, что Барнард был хирургом из Южной Африки и что операция проводилась в больнице Грют-Схюр. Это событие считается одним из ключевых моментов медицины в двадцатом веке, и оно открыло путь к множеству других попыток в этой области по всему миру. Сайт Британники, один из самых уважаемых источников информации в мире, причисляет операцию Барнарда к событиям, произошедшим 3 декабря.",
+     "questions": [
+      "Помните ли вы, когда впервые услышали о пересадке сердца? Что вы тогда думали?",
+      "Как по вашему, что заставляет врача осмелиться попробовать что-то совершенно новое?",
+      "Какие новшества в медицине вы видели в течение своей жизни?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Проводилась ли операция в Кейптауне?",
+       "Была ли это первая в мире пересадка сердца?",
+       "Звали ли врача Кристиан Барнард?"
+      ],
+      "medium": [
+       "В какой больнице проводилась операция?",
+       "Сколько лет прошло с момента операции?",
+       "Кто был пациентом?"
+      ],
+      "hard": [
+       "Сколько лет было доктору Барнарду во время операции?",
+       "Сколько лет было пациенту Луи Вашкански?",
+       "Что изменилось в области трансплантологии с тех пор?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Hoy en la historia: 3 de diciembre de 1967 – El primer transplante de corazón del mundo",
+     "easy": "Hace 59 años se llevó a cabo una cirugía histórica.\nUn médico de Sudáfrica transplantó un corazón en el cuerpo de un hombre.\nSu nombre era Christiaan Barnard.\nLa cirugía se llevó a cabo en la ciudad de Ciudad del Cabo.\nEste fue el primer transplante de corazón del mundo.",
+     "medium": "El 3 de diciembre de 1967, hace 59 años, se llevó a cabo en el hospital Groote Schuur de Ciudad del Cabo, en Sudáfrica, una cirugía que sorprendió al mundo. El cirujano Dr. Christiaan Barnard realizó el primer transplante de corazón del mundo en el cuerpo de un hombre. Hasta entonces, un transplante así era considerado un sueño lejano. El paciente fue Louis Washkansky, de 53 años. La noticia sobre la cirugía le dio a Barnard fama mundial, y grupos de médicos en muchos países comenzaron a prepararse para cirugías similares. Desde entonces, el campo de los trans、plantes se ha desarrollado mucho, y hoy en día se transplantan muchos órganos que salvan vidas. Esta fecha también es señalada por el sitio Britannica en su lista de eventos del 3 de diciembre.",
+     "hard": "El 3 de diciembre de 1967, hace 59 años, se llevó a cabo en el hospital Groote Schuur de Ciudad del Cabo, en Sudáfrica, una cirugía que sorprendió a todo el mundo. El cirujano Dr. Christiaan Barnard, de 45 años, realizó allí el primer trasplante de corazón del mundo en un cuerpo humano. El paciente fue Louis Washkansky, de 53 años, y su corazón fue trasplantado de una donante. Hasta ese día, dicho trasplante se consideraba un sueño lejano, y los médicos sabían que el desafío médico era muy grande. La cirugía tuvo éxito desde el punto de vista técnico, y la noticia sobre ella se difundió rápidamente por todo el mundo. Barnard se convirtió en uno de los médicos más famosos de aquellos años, y en muchos países los equipos médicos comenzaron a prepararse para cirugías similares. Desde entonces, el campo de los trasplantes se ha desarrollado de manera excepcional: hoy en día se trasplantan corazones, riñones, hígados y otros órganos, salvando así muchas vidas humanas. Britannica señala que Barnard era un cirujano de Sudáfrica y que la cirugía se llevó a cabo en el hospital Groote Schuur. El acontecimiento es considerado uno de los momentos clave de la medicina en el siglo XX, y abrió el camino para muchos otros intentos en el campo en todo el mundo. El sitio web de Britannica, una de las fuentes de información más valoradas del mundo, enumera la cirugía de Barnard entre los eventos ocurridos el 3 de diciembre.",
+     "questions": [
+      "¿Recuerdan cuándo oyeron hablar por primera vez de un trasplante de corazón? ¿Qué pensaron entonces?",
+      "A su juicio, ¿qué hace que un médico se atreva a intentar algo completamente nuevo?",
+      "¿Qué innovaciones en la medicina han visto durante sus vidas?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se llevó a cabo la cirugía en Ciudad del Cabo?",
+       "¿Fue este el primer trasplante de corazón del mundo?",
+       "¿Se llamaba el médico Christiaan Barnard?"
+      ],
+      "medium": [
+       "¿En qué hospital se realizó la cirugía?",
+       "¿Cuántos años han pasado desde la cirugía?",
+       "¿Quién fue el paciente?"
+      ],
+      "hard": [
+       "¿Cuántos años tenía el Dr. Barnard en el momento de la cirugía?",
+       "¿Cuántos años tenía el paciente, Louis Washkansky?",
+       "¿Qué ha cambiado en el campo de los trasplantes desde entonces?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-03-birthdays-1",
@@ -241,7 +781,115 @@
     "אנה פרויד",
     "ג'וזף קונרד"
    ],
-   "ts": 1796251362
+   "ts": 1796251362,
+   "tr": {
+    "en": {
+     "title": "Born on this day: Anna Freud and Joseph Conrad",
+     "easy": "On December 3, two famous people were born.\nAnna Freud was born in Vienna.\nThe helped children who suffered.\nJoseph Conrad was a writer.\nHe wrote the book \"Lord Jim\".",
+     "medium": "Anna Freud was born on December 3, 1895 in Vienna, the capital of Austria. She was the youngest daughter of Sigmund Freud, who established psychoanalysis. Anna chose to specialize in children, and is considered one of the pioneers of child psychotherapy. Joseph Conrad was born on the same date, December 3, 1857, to a Polish family, in the city of Berdichev, which was then part of the Russian Empire. In his youth, he was a sailor at sea, and later became a writer. Conrad wrote in English, although it was not his mother tongue. Among his well-known books: \"Lord Jim\" from 1900, and \"Heart of Darkness\" from 1902. The Britannica website lists both of them among those born on December 3.",
+     "hard": "Anna Freud was born on December 3, 1895 in Vienna, the capital of Austria. She was the youngest daughter of Sigmund Freud, who established the theory of psychoanalysis. Anna specialized in working with children, and Britannica defines her as the founder of child psychoanalysis, a field dealing with understanding the inner world of children, and as one of the most prominent practitioners. In London, she established a center for child therapy, and she is considered to this day one of the pioneers of mental health treatment in early childhood. Joseph Conrad was born on the same date, December 3, 1857, to a Polish family, in the city of Berdichev, which was then part of the Russian Empire. In his youth, he spent many years at sea as a sailor, and only later became a writer. He wrote his books in English, which was his third language after Polish and French. At birth he was named Józef Teodor Konrad Korzeniowski, and changed his name for his writing to Joseph Conrad. He became one of the greatest writers in English. Among his well-known works: \"Lord Jim\" from 1900, and \"Heart of Darkness\" from 1902. Between these two figures there is a difference of about 38 years in birth dates, but both dealt, each in their own way, with the human soul: Anna Freud in therapy, and Conrad in literature. The Britannica website lists both of them among those born on December 3.",
+     "questions": [
+      "Do you remember a book you read and loved very much? What did you love about it?",
+      "In your opinion, how can one help a child who feels sad?",
+      "What language was spoken in your home when you were children?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was Anna Freud born in Vienna?",
+       "Was Joseph Conrad a writer?",
+       "Is the book \"Lord Jim\" by Conrad?"
+      ],
+      "medium": [
+       "Who was Anna Freud's father?",
+       "In what year was the book \"Heart of Darkness\" published?",
+       "In which language did Conrad write his books?"
+      ],
+      "hard": [
+       "In which city was Joseph Conrad born, and to which empire did it belong back then?",
+       "What did Conrad do in his youth before he became a writer?",
+       "In which year was Anna Freud born, and in which year was Conrad born?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "В этот день родились: Анна Фрейд и Джозеф Конрад",
+     "easy": "3 декабря родились два известных человека.\nАнна Фрейд родилась в Вене.\nОна помогала детям, которые страдали.\nДжозеф Конрад был писателем.\nОн написал книгу «Лорд Джим».",
+     "medium": "Анна Фрейд родилась 3 декабря 1895 года в Вене, столице Австрии. Она была младшей дочерью Зигмунда Фрейда, основателя психоанализа. Анна решила специализироваться на детях и считается одной из пионеров психологической помощи детям. Джозеф Конрад родился в ту же дату, 3 декабря 1857 года, в польской семье в городе Бердичеве, который тогда был частью Российской империи. В молодости он был матросом на море, а затем стал писателем. Конрад писал на английском языке, хотя он не был его родным языком. Среди его известных книг: «Лорд Джим» 1900 года и «Сердце тьмы» 1902 года. Сайт Британники причисляет их обоих к родившимся 3 декабря.",
+     "hard": "Анна Фрейд родилась 3 декабря 1895 года в Вене, столице Австрии. Она была младшей дочерью Зигмунда Фрейда, создателя учения психоанализа. Анна специализировалась на работе с детьми, и Британника определяет ее как основательницу детского психоанализа — области, занимающейся пониманием внутреннего мира детей, — и как одну из самых выдающихся ее практиков. В Лондоне она основала центр помощи детям и до сих пор считается одной из пионеров психологической помощи в раннем возрасте. Джозеф Конрад родился в ту же дату, 3 декабря 1857 года, в польской семье в городе Бердичеве, который тогда был частью Российской империи. В молодости он много лет ходил в море матросом и лишь потом стал писателем. Свои книги он писал на английском языке, который был для него третьим языком после польского и французского. При рождении его звали Юзеф Теодор Конрад Коженёвский, и он сменил свое имя на литературное имя Джозеф Конрад. Он стал одним из величайших писателей на английском языке. Среди его известных произведений: «Лорд Джим» 1900 года и «Сердце тьмы» 1902 года. Между этими двумя личностями разница в датах рождения составляет около 38 лет, но оба они занимались, каждый по-своему, человеческой душой: Анна Фрейд — лечением, а Конрад — литературой. Сайт Британники причисляет их обоих к родившимся 3 декабря.",
+     "questions": [
+      "Помните ли вы книгу, которую вы прочитали и очень полюбили? Что вам в ней понравилось?",
+      "Как по вашему, как можно помочь ребенку, который чувствует себя грустным?",
+      "На каком языке говорили у вас дома, когда вы были детьми?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Родилась ли Анна Фрейд в Вене?",
+       "Был ли Джозеф Конрад писателем?",
+       "Принадлежит ли книга «Лорд Джим» Конраду?"
+      ],
+      "medium": [
+       "Кто был отцом Анны Фрейд?",
+       "В каком году вышла книга «Сердце тьмы»?",
+       "На каком языке Конрад писал свои книги?"
+      ],
+      "hard": [
+       "В каком городе родился Джозеф Конрад и какой империи он тогда принадлежал?",
+       "Что Конрад делал в молодости, прежде чем стать писателем?",
+       "В каком году родилась Анна Фрейд и в каком году родился Конрад?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Nacidos en este día: Anna Freud y Joseph Conrad",
+     "easy": "El 3 de diciembre nacieron dos personas famosas.\nAnna Freud nació en Viena.\nElla ayudó a niños que sufrían.\nJoseph Conrad fue escritor.\nÉl escribió el libro \"Lord Jim\".",
+     "medium": "Anna Freud nació el 3 de diciembre de 1895 en Viena, capital de Austria. Fue la hija menor de Sigmund Freud, quien fundó el psicoanálisis. Anna decidió especializarse en niños y es considerada una de las pioneras del tratamiento psicológico en niños. Joseph Conrad nació en la misma fecha, 3 de diciembre de 1857, en una familia polaca, en la ciudad de Berdýchev, que entonces era parte del Imperio ruso. En su juventud fue marinero y luego se convirtió en escritor. Conrad escribió en inglés, a pesar de que no era su lengua materna. Entre sus libros conocidos: \"Lord Jim\" de 1900, y \"El corazón de las tinieblas\" de 1902. El sitio web de Britannica enumera a ambos entre los nacidos el 3 de diciembre.",
+     "hard": "Anna Freud nació el 3 de diciembre de 1895 en Viena, capital de Austria. Fue la hija menor de Sigmund Freud, quien fundó la teoría del psicoanálisis. Anna se especializó en el trabajo con niños, y Britannica la define como la fundadora del psicoanálisis infantil, un campo que se ocupa de comprender el mundo interior de los niños, y como una de las más destacadas en su práctica. En Londres fundó un centro para el tratamiento de niños, y hasta el día de hoy es considerada una de las pioneras del tratamiento psicológico en la primera infancia. Joseph Conrad nació en la misma fecha, 3 de diciembre de 1857, en una familia polaca, en la ciudad de Berdýchev, que entonces era parte del Imperio ruso. En su juventud pasó muchos años en el mar como marinero, y solo después se convirtió en escritor. Escribió sus libros en inglés, que era para él un tercer idioma después del polaco y el francés. Al nacer se llamó Józef Teodor Konrad Korzeniowski, y cambió su nombre por el nombre literario Joseph Conrad. Se convirtió en uno de los más grandes escritores en inglés. Entre sus obras conocidas: \"Lord Jim\" de 1900, y \"El corazón de las tinieblas\" de 1902. Entre estas dos personalidades hay una diferencia de unos 38 años en las fechas de nacimiento, pero ambos se ocuparon, cada uno a su manera, de la psique humana: Anna Freud en el tratamiento, y Conrad en la literatura. El sitio web de Britannica enumera a ambos entre los nacidos el 3 de diciembre.",
+     "questions": [
+      "¿Recuerdan un libro que hayan leído y les haya gustado mucho? ¿Qué les gustó de él?",
+      "A su juicio, ¿cómo se puede ayudar a un niño que se siente triste?",
+      "¿Qué idioma hablaban en su casa cuando eran niñas?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Nació Anna Freud en Viena?",
+       "¿Fue Joseph Conrad escritor?",
+       "¿Es el libro \"Lord Jim\" de Conrad?"
+      ],
+      "medium": [
+       "¿Quién fue el padre de Anna Freud?",
+       "¿En qué año se publicó el libro \"El corazón de las tinieblas\"?",
+       "¿En qué idioma escribió Conrad sus libros?"
+      ],
+      "hard": [
+       "¿En qué ciudad nació Joseph Conrad, y a qué imperio pertenecía entonces?",
+       "¿Qué hizo Conrad en su juventud antes de convertirse en escritor?",
+       "¿En qué año nació Anna Freud, y en qué año nació Conrad?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-02-israel-1",
@@ -1632,7 +2280,7 @@
      },
      "questions": [
       "Do you remember a period when a unity government was established in the country? What do you remember about it?",
-      "In your opinion, what is important for different parties to succeed in working together? Explain.",
+      "In your opinion, what is important in order for different parties to succeed in working together? Explain.",
       "How do you stay updated on the news, and what is important for you to know before elections?"
      ]
     },
@@ -1659,8 +2307,8 @@
       ]
      },
      "questions": [
-      "Вы помните период, когда в стране было создано правительство национального единства? Что вам из него запомнилось?",
-      "По вашему мнению, что важно, чтобы разные партии смогли работать вместе? Обоснуйте.",
+      "Вы помните период, когда в стране было создано правительство национального единства? Что вам из этого запомнилось?",
+      "По вашему мнению, что важно для того, чтобы разные партии могли успешно работать вместе? Обоснуйте.",
       "Как вы узнаете новости и что вам важно знать перед выборами?"
      ]
     },
@@ -1687,9 +2335,9 @@
       ]
      },
      "questions": [
-      "¿Ustedes recuerdan una época en la que se formó un gobierno de unidad en el país? ¿Qué recuerdan de ella?",
-      "En opinión de ustedes, ¿qué es importante para que diferentes partidos logren trabajar juntos? Expliquen su respuesta.",
-      "¿Cómo se mantienen informados de las noticias y qué es importante para ustedes saber antes de las elecciones?"
+      "¿Recuerdan una época en la que se estableció un gobierno de unidad en el país? ¿Qué recuerdan de ella?",
+      "En su opinión, ¿qué es importante para que diferentes partidos logren trabajar juntos? Expliquen su respuesta.",
+      "¿Cómo se mantienen informados de las noticias, y qué es importante para ustedes saber antes de unas elecciones?"
      ]
     }
    },
@@ -2073,8 +2721,8 @@
      },
      "questions": [
       "Do you remember this story from the news or from books? What do you remember?",
-      "When did you feel you needed to stand your ground? Tell us.",
-      "What is your opinion on silent protest as a way to achieve change? Explain."
+      "When did you feel that you needed to stand your ground? Tell about it.",
+      "What is your opinion about a quiet protest as a way to achieve change? Explain."
      ]
     },
     "ru": {
@@ -2101,8 +2749,8 @@
      },
      "questions": [
       "Вы помните эту историю из новостей или из книг? Что вам запомнилось?",
-      "Когда вы чувствовали, что должны отстаивать свое? Расскажите.",
-      "Что вы думаете о тихом протесте как способе добиться изменений? Обоснуйте."
+      "Когда вы чувствовали, что должны постоять за себя? Расскажите.",
+      "Что вы думаете о тихом протесте как о способе добиться изменений? Обоснуйте."
      ]
     },
     "es": {
@@ -2128,9 +2776,9 @@
       ]
      },
      "questions": [
-      "¿Ustedes recuerdan esta historia de las noticias o de los libros? ¿Qué es lo que recuerdan?",
-      "¿Cuándo sintieron que necesitaban hacerse valer? Cuéntennos.",
-      "¿Qué opinan de una protesta silenciosa como manera de lograr un cambio? Expliquen su respuesta."
+      "¿Recuerdan esta historia de las noticias o de los libros? ¿Qué recuerdan?",
+      "¿Cuándo sintieron que debían hacerse valer? Cuéntennos.",
+      "¿Qué opinan de una protesta silenciosa como forma de lograr un cambio? Expliquen su respuesta."
      ]
     }
    },
@@ -3162,8 +3810,8 @@
       ]
      },
      "questions": [
-      "¿Qué saben sobre Suiza y si la han visitado o han oído hablar de ella?",
-      "En opinión de ustedes, ¿debe un país neutral vender armas? Expliquen su respuesta.",
+      "¿Qué saben sobre Suiza, y si la han visitado o han oído hablar de ella?",
+      "¿Creen que un país neutral debe vender armas? Expliquen su respuesta.",
       "¿Qué producto suizo conocen?"
      ]
     }
@@ -5178,7 +5826,7 @@
      },
      "questions": [
       "Do you remember the Central Bus Station in Tel Aviv? What do you remember about it?",
-      "Do you think it is important to demolish old buildings? Explain.",
+      "Do you think it is important to dismantle old buildings? Explain.",
       "How did you travel by public transportation once, and where to?"
      ]
     },
@@ -5205,9 +5853,9 @@
       ]
      },
      "questions": [
-      "Помните ли вы Центральную станцию в Тель-Авиве? Что вам из нее запомнилось?",
+      "Вы помните Центральную автостанцию в Тель-Авиве? Что вам из этого запомнилось?",
       "Считаете ли вы, что важно сносить старые здания? Обоснуйте.",
-      "Как вы ездили когда-то на общественном транспорте и куда?"
+      "Как вы ездили на общественном транспорте раньше и куда?"
      ]
     },
     "es": {
@@ -5233,9 +5881,9 @@
       ]
      },
      "questions": [
-      "¿Ustedes recuerdan la Estación Central de Autobuses en Tel Aviv? ¿Qué recuerdan de ella?",
+      "¿Recuerdan la Estación Central de Autobuses en Tel Aviv? ¿Qué recuerdan de ella?",
       "¿Piensan que es importante demoler edificios antiguos? Expliquen su respuesta.",
-      "¿Cómo viajaban antes en transporte público y a dónde?"
+      "¿Cómo viajaban antes en transporte público, y a dónde?"
      ]
     }
    },
@@ -5768,9 +6416,9 @@
       ]
      },
      "questions": [
-      "Where were you on the day the state was established, or what were you told about it?",
-      "What do you remember from big street celebrations?",
-      "In your opinion, what is important for the younger generation to know about that period? Explain."
+      "Where were you on the day the state was established, or what did they tell you about it?",
+      "What do you remember from big celebrations in the street?",
+      "What is important for the younger generation to know about that period, in your opinion? Explain."
      ]
     },
     "ru": {
@@ -5798,7 +6446,7 @@
      "questions": [
       "Где вы были в день создания государства или что вам о нем рассказывали?",
       "Что вам запомнилось из больших празднеств на улице?",
-      "Что, по вашему мнению, важно молодому поколению знать о том периоде? Обоснуйте."
+      "Что, по вашему мнению, важно знать молодому поколению о той эпохе? Обоснуйте."
      ]
     },
     "es": {
@@ -5824,9 +6472,9 @@
       ]
      },
      "questions": [
-      "¿Dónde estaban el día en que se fundó el país o qué les contaron al respecto?",
+      "¿Dónde estaban el día en que se fundó el país, o qué les contaron sobre él?",
       "¿Qué recuerdan de las grandes celebraciones en la calle?",
-      "¿Qué es importante que la generación joven sepa sobre aquella época, en opinión de ustedes? Expliquen su respuesta."
+      "¿Qué es importante que la generación joven sepa sobre aquella época, en su opinión? Expliquen su respuesta."
      ]
     }
    },
@@ -6862,1186 +7510,6 @@
        "¿En qué ciudad nació Schulz?",
        "¿En qué años sirvió Schulz en el ejército?",
        "¿En qué año se estrenó la película de animación sobre su historieta?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-25-israel-1",
-   "topic": "israel",
-   "title": "ריקול לשיפודי פרגית קפואים: בתווית לא נכתב שיש בהם דגים",
-   "easy": "פורסם ריקול למוצר קפוא.\nהמוצר הוא שיפודי פרגית ברוטב ברביקיו.\nהיצרן הוא חברת מרינדו.\nבתווית לא נכתב שיש במוצר דגים.\nאבל יש בו דגים.\nמי שאלרגי לדגים לא יאכל אותו.",
-   "medium": "פורסם ריקול למוצר קפוא של חברת מרינדו: שיפודי פרגית במרינדת ברביקיו. ריקול הוא בקשה מהציבור להפסיק להשתמש במוצר, בגלל בעיה שנמצאה בו. הבעיה כאן היא טעות בתווית. ברשימת המרכיבים ובמידע על אלרגנים לא נכתב שיש במוצר דגים, אבל יש בו דגים. אלרגן הוא חומר שעלול לגרום תגובה אלרגית אצל אנשים רגישים. מי שאלרגי לדגים, או לחומרים אחרים שכתובים על התווית, התבקש לא לאכול את המוצר. מי שיש לו בבית שיפודים כאלה, כדאי שיבדוק את האריזה ויקרא את ההודעה המלאה.",
-   "hard": "ריקול למוצר קפוא שמשווק בישראל: \"שיפודי פרגית קפוא במרינדת ברביקיו\" של היצרן מרינדו בע\"מ. ההודעה פורסמה ב-23 בנובמבר 2026. לפי הפרסום, נפלה טעות בתווית האריזה: ברשימת המרכיבים ובמידע על אלרגנים לא צוין שיש במוצר דגים, אף על פי שהם נמצאים בו. אלרגן הוא חומר שעלול לעורר תגובה אלרגית, ולכן חשוב מאוד שהמידע על האריזה יהיה מלא ומדויק. אנשים שאלרגיים לדגים, וגם לאלרגנים אחרים שכן מופיעים בתווית, התבקשו שלא לצרוך את המוצר. מי שקנה את השיפודים צריך לבדוק את האריזה בבית, לוודא שמדובר באותו מוצר, ולא להגיש אותו לבני משפחה או לאורחים שרגישים לדגים. בפרסום לא נמסר מידע על מקרים של פגיעה בצרכנים. כדאי להסתכל על הודעות ריקול נוספות, ולבדוק תמיד את התווית כשיש במשפחה מי שרגיש למזון מסוים. ריקול הוא תהליך שבו היצרן מבקש מהציבור להפסיק להשתמש במוצר, כדי למנוע נזק. אצל אנשים אלרגיים, גם כמות קטנה של אלרגן עלולה לגרום לתגובה קשה, ולכן הודעות כאלה חשובות במיוחד. מי שמטפל באחרים, למשל במטבח של מוסד, כדאי שיעבור על המוצרים הקפואים ויוודא שהמוצר הזה לא נמצא שם.",
-   "questions": [
-    "האם יצא פעם שקראתם תווית על אריזה של מוצר מזון? מה חיפשתם בה?",
-    "האם יש במשפחה או בין החברים מי שרגיש למאכל מסוים? איך הוא נזהר?",
-    "למה לדעתכם חשוב שבתווית יהיה כתוב כל מה שיש במוצר?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם המוצר הוא שיפודי פרגית?",
-     "האם בתווית נכתב שיש במוצר דגים?",
-     "מי שאלרגי לדגים יאכל את המוצר או לא יאכל אותו?"
-    ],
-    "medium": [
-     "איזו חברה ייצרה את המוצר?",
-     "מה לא נכתב בתווית של המוצר?",
-     "מי התבקש לא לאכול את המוצר?"
-    ],
-    "hard": [
-     "מה שם המוצר שעליו פורסם הריקול?",
-     "איזו טעות נפלה בתווית האריזה?",
-     "באיזה תאריך פורסמה ההודעה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet — ריקול למוצר \"שיפודי פרגית קפוא במרינדת ברביקיו\" של היצרן מרינדו בע\"מ (23.11.2026)",
-     "url": "https://www.ynet.co.il/news/article/hjkfuygyqe"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-25",
-   "ts": 1795560440,
-   "tr": {
-    "en": {
-     "title": "Recall for frozen chicken thigh skewers: the label did not state that they contain fish",
-     "easy": "A recall was published for a frozen product.\nThe product is chicken thigh skewers in barbecue sauce.\nThe manufacturer is the company Marinado.\nThe label did not state that the product contains fish.\nBut it does contain fish.\nAnyone who is allergic to fish should not eat it.",
-     "medium": "A recall was published for a frozen product by the company Marinado: chicken thigh skewers in barbecue marinade. A recall is a request from the public to stop using a product, due to a problem found in it. The problem here is an error on the label. In the list of ingredients and in the allergen information, it was not written that the product contains fish, but it does contain fish. An allergen is a substance that can cause an allergic reaction in sensitive people. Anyone who is allergic to fish, or to other substances written on the label, was asked not to eat the product. Anyone who has such skewers at home should check the package and read the full notice.",
-     "hard": "Recall for a frozen product marketed in Israel: \"Frozen chicken thigh skewers in barbecue marinade\" by the manufacturer Marinado Ltd. The notice was published on 23 November 2026. According to the publication, an error occurred on the packaging label: in the list of ingredients and in the allergen information, it was not noted that the product contains fish, even though they are present in it. An allergen is a substance that might trigger an allergic reaction, and therefore it is very important that the information on the packaging is full and accurate. People who are allergic to fish, and also to other allergens that do appear on the label, were asked not to consume the product. Anyone who bought the skewers needs to check the packaging at home, make sure it is the same product, and not serve it to family members or guests who are sensitive to fish. In the publication, no information was given about cases of harm to consumers. It is worthwhile to look at additional recall notices, and always check the label when there is someone in the family who is sensitive to a specific food. A recall is a process in which the manufacturer asks the public to stop using a product, in order to prevent harm. In allergic people, even a small amount of an allergen can cause a severe reaction, and therefore such notices are particularly important. Anyone who cares for others, for example in an institutional kitchen, should go over the frozen products and make sure that this product is not there.",
-     "questions": [
-      "Has it ever happened that you read a label on a food product packaging? What did you look for in it?",
-      "Is there someone in the family or among friends who is sensitive to a specific food? How do they stay safe?",
-      "Why do you think it is important that everything in the product is written on the label?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Is the product chicken thigh skewers?",
-       "Did the label state that the product contains fish?",
-       "Will someone who is allergic to fish eat the product or not eat it?"
-      ],
-      "medium": [
-       "Which company manufactured the product?",
-       "What was not written on the product label?",
-       "Who was asked not to eat the product?"
-      ],
-      "hard": [
-       "What is the name of the product for which the recall was published?",
-       "What error occurred on the packaging label?",
-       "On what date was the notice published?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Отзыв замороженных шашлыков из куриного бедра: на этикетке не было написано, что в них есть рыба",
-     "easy": "Был опубликован отзыв замороженного продукта.\nПродукт — это шашлыки из куриного бедра в соусе барбекю.\nПроизводитель — компания Мариндо.\nНа этикетке не было написано, что в продукте есть рыба.\nНо рыба в нем есть.\nТот, у кого аллергия на рыбу, не будет есть его.",
-     "medium": "Был опубликован отзыв замороженного продукта компании Мариндо: шашлыки из куриного бедра в маринаде барбекю. Отзыв — это просьба к публике прекратить использование продукта из-за обнаруженной в нем проблемы. Проблема здесь заключается в ошибке на этикетке. В списке ингредиентов и в информации об аллергенах не было написано, что в продукте есть рыба, но рыба в нем есть. Аллерген — это вещество, которое может вызвать аллергическую реакцию у чувствительных людей. Всех, у кого аллергия на рыбу или на другие вещества, указанные на этикетке, попросили не есть продукт. У кого дома есть такие шашлыки, стоит проверить упаковку и прочитать полное сообщение.",
-     "hard": "Отзыв замороженного продукта, который реализуется в Израиле: «Замороженные шашлыки из куриного бедра в маринаде барбекю» производителя Мариндо б.м. Сообщение было опубликовано 23 ноября 2026 года. Согласно публикации, в этикетке упаковки вкралась ошибка: в списке ингредиентов и в информации об аллергенах не было указано, что в продукте есть рыба, несмотря на то, что она в нем находится. Аллерген — это вещество, которое может вызвать аллергическую реакцию, поэтому очень важно, чтобы информация на упаковке была полной и точной. Людей с аллергией на рыбу, а также на другие аллергены, которые действительно указаны на этикетке, попросили не употреблять продукт. Тот, кто купил шашлыки, должен проверить упаковку дома, убедиться, что речь идет о том же продукте, и не подавать его членам семьи или гостям, чувствительным к рыбе. В публикации не была передана информация о случаях нанесения вреда потребителям. Стоит посмотреть другие сообщения об отзыве и всегда проверять этикетку, когда в семье есть тот, кто чувствителен к определенной пище. Отзыв — это процесс, в ходе которого производитель просит публику прекратить использование продукта, чтобы предотвратить ущерб. У людей с аллергией даже небольшое количество аллергена может вызвать тяжелую реакцию, и поэтому такие сообщения особенно важны. Тот, кто ухаживает за другими, например, на кухне учреждения, пусть просмотрит замороженные продукты и убедится, что этого продукта там нет.",
-     "questions": [
-      "Случалось ли вам когда-нибудь читать этикетку на упаковке пищевого продукта? Что вы в ней искали?",
-      "Есть ли в семье или среди друзей тот, кто чувствителен к определенному блюду? Как он осторожничаю?",
-      "Почему, по вашему мнению, важно, чтобы на этикетке было написано все, что есть в продукте?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Является ли продукт шашлыками из куриного бедра?",
-       "Было ли написано на этикетке, что в продукте есть рыба?",
-       "Тот, у кого аллергия на рыбу, будет есть продукт или не будет есть его?"
-      ],
-      "medium": [
-       "Какая компания произвела продукт?",
-       "Что не было написано на этикетке продукта?",
-       "Кого попросили не есть продукт?"
-      ],
-      "hard": [
-       "Каково название продукта, на который был опубликован отзыв?",
-       "Какая ошибка вкралась в этикетку упаковки?",
-       "В какую дату было опубликовано сообщение?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Retirada del mercado de brochetas de contramlo de pollo congeladas: en la etiqueta no se escribió que contienen pescado",
-     "easy": "Se publicó una retirada del mercado para un producto congelado.\nEl producto son brochetas de contramuslo de pollo en salsa de barbacoa.\nEl fabricante es la empresa Marinado.\nEn la etiqueta no se escribió que hay pescado en el producto.\nPero sí lo hay.\nQuien sea alérgico al pescado no lo comerá.",
-     "medium": "Se publicó una retirada del mercado para un producto congelado de la empresa Marinado: brochetas de contramuslo de pollo en marinada de barbacoa. Una retirada del mercado es una solicitud al público para que deje de usar un producto, debido a un problema encontrado en él. El problema aquí es un error en la etiqueta. En la lista de ingredientes y en la información sobre alérgenos no se escribió que hay pescado en el producto, pero sí lo hay. Un alérgeno es una sustancia que puede causar una reacción alérgica en personas sensibles. Quien sea alérgico al pescado, o a otras sustancias escritas en la etiqueta, fue invitado a no comer el producto. Quien tenga en casa tales brochetas, le conviene revisar el paquete y leer el aviso completo.",
-     "hard": "Retirada del mercado para un producto congelado que se comercializa en Israel: \"Brochetas de contramuslo de pollo congeladas en marinada de barbacoa\" del fabricante Marinado S. A. El aviso se publicó el 23 de noviembre de 2026. Según la publicación, ocurrió un error en la etiqueta del empaque: en la lista de ingredientes y en la información sobre alérgenos no se indicó que hay pescado en el producto, a pesar de que está presente en él. Un alérgeno es una sustancia que puede desencadenar una reacción alérgica, por lo que es muy importante que la información en el empaque sea completa y precisa. Las personas alérgicas al pescado, y también a otros alérgenos que sí aparecen en la etiqueta, fueron invitadas a no consumir el producto. Quien compró las brochetas debe revisar el empaque en casa, cerciorarse de que se trata del mismo producto, y no servirlo a familiares o invitados que sean sensibles al pescado. En la publicación no se proporcionó información sobre casos de daños a los consumidores. Vale la pena mirar otros avisos de retirada del mercado, y revisar siempre la etiqueta cuando hay en la familia alguien que es sensible a cierto alimento. Una retirada del mercado es un proceso en el cual el fabricante pide al público que deje de usar un producto, para prevenir daños. En las personas alérgicas, incluso una pequeña cantidad de alérgeno puede causar una reacción grave, por lo que tales avisos son especialmente importantes. Quien cuida a otros, por ejemplo en la cocina de una institución, le conviene revisar los productos congelados y asegurarse de que este producto no se encuentra allí.",
-     "questions": [
-      "¿Les ha pasado alguna vez que han leído una etiqueta en un empaque de un producto alimenticio? ¿Qué buscaron en ella?",
-      "¿Hay en la familia o entre los amigos alguien que sea sensible a cierto alimento? ¿Cómo se cuida?",
-      "¿Por qué creen que es importante que en la etiqueta esté escrito todo lo que hay en el producto?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Es el producto brochetas de contramuslo de pollo?",
-       "¿Se escribió en la etiqueta que hay pescado en el producto?",
-       "¿Quien sea alérgico al pescado comerá el producto o no lo comerá?"
-      ],
-      "medium": [
-       "¿Qué empresa fabricó el producto?",
-       "¿Qué no se escribió en la etiqueta del producto?",
-       "¿Quién fue invitado a no comer el producto?"
-      ],
-      "hard": [
-       "¿Cuál es el nombre del producto sobre el cual se publicó la retirada del mercado?",
-       "¿Qué error ocurrió en la etiqueta del empaque?",
-       "¿En qué fecha se publicó el aviso?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-25-israel-2",
-   "topic": "israel",
-   "title": "מליאת הכנסת אישרה הקמה של ארבע ועדות מיוחדות",
-   "easy": "הכנסת הצביעה על ועדות חדשות.\nאושרו ארבע ועדות מיוחדות.\nבעד הצביעו 55 חברי כנסת.\nנגד הצביעו 36.\nאחת הוועדות עוסקת בנגב ובגליל.\nנועם תיבון יעמוד בראשה.",
-   "medium": "מליאת הכנסת אישרה את הקמתן של ארבע ועדות מיוחדות. ועדה מיוחדת היא ועדה שמוקמת לנושא מסוים, ונוספת לוועדות הקבועות של הכנסת. את ההקמה המליצה הוועדה המסדרת, ובהצבעה במליאה תמכו 55 חברי כנסת והתנגדו 36. הוועדות עוסקות במיגור הפשיעה והאלימות בחברה הערבית, בשוויון חברתי-כלכלי, בפיקוח על יישום חוק העמדה לדין בשל אירועי 7 באוקטובר, ובחיזוק הנגב והגליל. בראש הוועדה לחיזוק הנגב והגליל יעמוד חבר הכנסת נועם תיבון. הוועדות האלה נוספות לוועדות הקבועות שכבר פועלות בכנסת.",
-   "hard": "מליאת הכנסת אישרה בתחילת השבוע את הקמתן של ארבע ועדות מיוחדות, לפי המלצת הוועדה המסדרת. הוועדה המסדרת היא הוועדה שמסדירה את אופן עבודת הכנסת, בין השאר את הקמת הוועדות. ועדה מיוחדת מוקמת לנושא מסוים, ונוספת לוועדות הקבועות. ההצבעה במליאה הסתיימה ב-55 בעד ו-36 נגד. הוועדה למיגור הפשיעה והאלימות בחברה הערבית תהיה בראשות מנסור עבאס מהרע\"מ. הוועדה לשוויון חברתי-כלכלי תהיה בראשות יוסף ג'בארין מהרשימה המשותפת. הוועדה לפיקוח על יישום חוק העמדה לדין בשל אירועי טבח 7 באוקטובר תהיה בראשות חברת הכנסת יוליה מלינובסקי. הוועדה לפיקוח על חיזוק הנגב והגליל תהיה בראשות חבר הכנסת נועם תיבון. בכתבה לא פורטו תגובות של הצדדים להקמת הוועדות, ולכן אין כאן עמדות נוספות מעבר לתוצאות ההצבעה. חבר כנסת הוא נבחר ציבור שמייצג את הציבור בכנסת. ועדות הכנסת הן המקום שבו חברי הכנסת בוחנים נושאים לעומק, שומעים מומחים ומכינים הצעות חוק לפני שהן מגיעות להצבעה במליאה, ולכן הקמת ועדה חדשה קובעת באילו נושאים הכנסת תעסוק בהמשך. ההצבעה הסתיימה ברוב של 55 מול 36.",
-   "questions": [
-    "האם הייתם פעם בביקור בכנסת או ראיתם אותה בטלוויזיה? מה זכור לכם?",
-    "האם יש נושא שלדעתכם הכנסת צריכה לעסוק בו יותר? ולמה?",
-    "איך בחרו אצלכם בבית או בקהילה מי יעמוד בראש ועדה או ועד?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם הכנסת אישרה ארבע ועדות חדשות?",
-     "האם 55 חברי כנסת הצביעו בעד?",
-     "האם נועם תיבון יעמוד בראש הוועדה לנגב ולגליל?"
-    ],
-    "medium": [
-     "כמה ועדות מיוחדות אושרו?",
-     "מי המליץ להקים את הוועדות?",
-     "מי יעמוד בראש הוועדה לשוויון חברתי-כלכלי?"
-    ],
-    "hard": [
-     "כמה חברי כנסת הצביעו בעד וכמה נגד?",
-     "מי יעמוד בראש הוועדה למיגור הפשיעה והאלימות בחברה הערבית?",
-     "מהי ועדה מיוחדת, לפי הידיעה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet — מליאת הכנסת אישרה את הקמתן של 4 ועדות מיוחדות (24.11.2026)",
-     "url": "https://www.ynet.co.il/news/article/rkmy9vfyxx"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-25",
-   "ts": 1795560440,
-   "tr": {
-    "en": {
-     "title": "The Knesset plenum approved the establishment of four special committees",
-     "easy": "The Knesset voted on new committees.\nFour special committees were approved.\n55 Knesset members voted in favor.\n36 voted against.\nOne of the committees deals with the Negev and the Galilee.\nNoam Tibon will head it.",
-     "medium": "The Knesset plenum approved the establishment of four special committees. A special committee is a committee established for a specific topic, and is in addition to the permanent committees of the Knesset. The establishment was recommended by the House Committee, and in the vote in the plenum 55 Knesset members supported and 36 opposed. The committees deal with eradicating crime and violence in Arab society, socio-economic equality, oversight of the implementation of the law on prosecution due to the events of 7 October, and strengthening the Negev and the Galilee. Heading the committee for strengthening the Negev and the Galilee will be Knesset member Noam Tibon. These committees are in addition to the permanent committees already operating in the Knesset.",
-     "hard": "At the beginning of the week, the Knesset plenum approved the establishment of four special committees, according to the recommendation of the House Committee. The House Committee is the committee that regulates the manner of the Knesset's work, among other things the establishment of committees. A special committee is established for a specific topic, in addition to the permanent committees. The vote in the plenum ended with 55 in favor and 36 against. The Committee for Eradicating Crime and Violence in Arab Society will be headed by Mansour Abbas from Ra'am. The Committee for Socio-Economic Equality will be headed by Yousef Jabareen from the Joint List. The Committee for Oversight on the Implementation of the Law on Prosecution Due to the October 7 Massacre Events will be headed by Member of Knesset Yulia Malinovsky. The Committee for Oversight on Strengthening the Negev and the Galilee will be headed by Member of Knesset Noam Tibon. The article did not detail the reactions of the parties to the establishment of the committees, and therefore there are no additional positions here beyond the voting results. A Member of Knesset is an elected official who represents the public in the Knesset. The Knesset committees are the place where Members of Knesset examine topics in depth, hear experts, and prepare bills before they reach a vote in the plenum, and therefore the establishment of a new committee determines which topics the Knesset will deal with next. The vote ended with a majority of 55 against 36.",
-     "questions": [
-      "Have you ever visited the Knesset or seen it on television? What do you remember?",
-      "Is there a topic that you think the Knesset should deal with more? And why?",
-      "How did they choose at your home or in your community who would head a committee or council?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Did the Knesset approve four new committees?",
-       "Did 55 Members of Knesset vote in favor?",
-       "Will Noam Tibon head the committee for the Negev and the Galilee?"
-      ],
-      "medium": [
-       "How many special committees were approved?",
-       "Who recommended establishing the committees?",
-       "Who will head the Committee for Socio-Economic Equality?"
-      ],
-      "hard": [
-       "How many Members of Knesset voted in favor and how many against?",
-       "Who will head the Committee for Eradicating Crime and Violence in Arab Society?",
-       "What is a special committee, according to the report?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Пленарное заседание Кнессета утвердило создание четырех специальных комиссий",
-     "easy": "Кнессет проголосовал по новым комиссиям.\nБыли утверждены четыре специальные комиссии.\nЗа проголосовали 55 членов Кнессета.\nПротив проголосовали 36.\nОдна из комиссий занимается Негевом и Галилеей.\nНоэм Тивон возглавит ее.",
-     "medium": "Пленарное заседание Кнессета утвердило создание четырех специальных комиссий. Специальная комиссия — это комиссия, которая создается по определенной теме и добавляется к постоянным комиссиям Кнессета. Создание рекомендовала Организационная комиссия, и при голосовании на пленуме поддержали 55 членов Кнессета и возразили 36. Комиссии занимаются искоренением преступности и насилия в арабском обществе, социально-экономическим равенством, надзором за осуществлением закона о преследовании в судебном порядке из-за событий 7 октября и укреплением Негева и Галилеи. Во главе Комиссии по укреплению Негева и Галилеи встанет депутат Кнессета Ноэм Тивон. Эти комиссии добавляются к постоянным комиссиям, которые уже действуют в Кнессете.",
-     "hard": "Пленарное заседание Кнессета утвердило в начале недели создание четырех специальных комиссий по рекомендации Организационного комитета. Организационный комитет — это комитет, который упорядочивает работу Кнессета, в том числе создание комиссий. Специальная комиссия создается по определенной теме в дополнение к постоянным комиссиям. Голосование на пленуме завершилось со счетом 55 за и 36 против. Комиссию по искоренению преступности и насилия в арабском обществе возглавит Мансур Аббас из РААМ. Комиссию по социально-экономическому равенству возглавит Йосеф Джабарин из Объединенного списка. Комиссию по надзору за реализацией закона о судебном преследовании в связи с событиями резни 7 октября возглавит депутат Кнессета Юлия Малиновская. Комиссия по надзору за укреплением Негева и Галилеи будет действовать под руководством депутата Кнессета Ноэма Тивона. В статье не приводились реакции сторон на создание комиссий, поэтому здесь нет никаких дополнительных позиций, кроме результатов голосования. Депутат Кнессета — это избранный представитель общественности, который представляет народ в Кнессете. Комитеты Кнессета — это место, где депутаты Кнессета подробно изучают темы, заслушивают экспертов и готовят законопроекты до того, как они поступают на голосование пленума, поэтому создание нового комитета определяет, какими темами Кнессет будет заниматься в дальнейшем. Голосование завершилось с большинством 55 против 36.",
-     "questions": [
-      "Бывали ли вы когда-нибудь в Кнессете или видели его по телевизору? Что вам запомнилось?",
-      "Есть ли такая тема, которой, по вашему мнению, Кнессет должен заниматься больше? И почему?",
-      "Как у вас дома или в общине выбирали того, кто возглавит комитет или совет?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Утвердил ли Кнессет четыре новых комитета?",
-       "Проголосовали ли 55 депутатов Кнессета «за»?",
-       "Возглавит ли Ноэм Тивон комиссию по Негеву и Галилеи?"
-      ],
-      "medium": [
-       "Сколько специальных комиссий было утверждено?",
-       "Кто рекомендовал создать комиссии?",
-       "Кто возглавит комиссию по социально-экономическому равенству?"
-      ],
-      "hard": [
-       "Сколько депутатов Кнессета проголосовало «за» и сколько «против»?",
-       "Кто возглавит комиссию по искоренению преступности и насилия в арабском обществе?",
-       "Что такое специальная комиссия, согласно новостному сообщению?"
-      ]
-     }
-    },
-    "es": {
-     "title": "El pleno de la Knéset aprobó el establecimiento de cuatro comisiones especiales",
-     "easy": "La Knéset votó sobre nuevas comisiones.\nSe aprobaron cuatro comisiones especiales.\nA favor votaron 55 miembros de la Knéset.\nEn contra votaron 36.\nUna de las comisiones se ocupa del Néguev y de Galilea.\nNoam Tibón estará a su cabeza.",
-     "medium": "El pleno de la Knéset aprobó el establecimiento de cuatro comisiones especiales. Una comisión especial es una comisión que se establece para un tema determinado, y se suma a las comisiones permanentes de la Knéset. El establecimiento fue recomendado por la comisión de procedimiento, y en la votación en el pleno apoyaron 55 miembros de la Knéset y se opusieron 36. Las comisiones se ocupan de la erradicación de la criminalidad y la violencia en la sociedad árabe, de la igualdad socioeconómica, de la supervisión de la aplicación de la ley de procesamiento por los eventos del 7 de octubre, y del fortalecimiento del Néguev y de Galilea. A la cabeza de la comisión para el fortalecimiento del Néguev y de Galilea estará el miembro de la Knéset Noam Tibón. Estas comisiones se suman a las comisiones permanentes que ya operan en la Knéset.",
-     "hard": "El pleno de la Knéset aprobó a principios de semana la creación de cuatro comisiones especiales, según la recomendación de la Comisión de la Cámara. La Comisión de la Cámara es la comisión que regula la forma de trabajo de la Knéset, entre otras cosas la creación de las comisiones. Una comisión especial se establece para un tema determinado y se añade a las comisiones permanentes. La votación en el pleno terminó con 55 a favor y 36 en contra. La comisión para la erradicación del crimen y la violencia en la sociedad árabe estará encabezada por Mansour Abbas de Ra'am. La comisión para la igualdad socioeconómica estará encabezada por Yousef Jabareen de la Lista Árabe Unida. La comisión de supervisión de la aplicación de la ley de procesamiento por los eventos de la masacre del 7 de octubre estará encabezada por la diputada Yulia Malinovsky. La comisión de supervisión para el fortalecimiento del Néguev y Galilea estará encabezada por el diputado Noam Tibon. En el artículo no se detallaron las reacciones de las partes a la creación de las comisiones, por lo que no hay aquí más posturas que los resultados de la votación. Un diputado es un representante público que representa al público en la Knéset. Las comisiones de la Knéset son el lugar donde los diputados examinan los temas en profundidad, escuchan a expertos y preparan proyectos de ley antes de que lleguen a la votación en el pleno, por lo que la creación de una nueva comisión determina en qué temas se ocupará la Knéset más adelante. La votación terminó con una mayoría de 55 frente a 36.",
-     "questions": [
-      "¿Alguna vez han estado de visita en la Knéset o la han visto en la televisión? ¿Qué recuerdan?",
-      "¿Hay algún tema del que ustedes consideren que la Knéset debería ocuparse más? ¿Y por qué?",
-      "¿Cómo eligieron en su casa o en su comunidad quién estaría al frente de una comisión o comité?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Aprobó la Knéset cuatro nuevas comisiones?",
-       "¿Votaron 55 diputados a favor?",
-       "¿Estará Noam Tibon al frente de la comisión para el Néguev y Galilea?"
-      ],
-      "medium": [
-       "¿Cuántas comisiones especiales se aprobaron?",
-       "¿Quién recomendó establecer las comisiones?",
-       "¿Quién estará al frente de la comisión para la igualdad socioeconómica?"
-      ],
-      "hard": [
-       "¿Cuántos diputados votaron a favor y cuántos en contra?",
-       "¿Quién estará al frente de la comisión para la erradicación del crimen y la violencia en la sociedad árabe?",
-       "¿Qué es una comisión especial, según la noticia?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-25-world-1",
-   "topic": "world",
-   "title": "ראש עיריית ניו יורק קרע גיד אכילס במשחק כדורגל ידידותי",
-   "easy": "ראש עיריית ניו יורק הוא זוהראן ממדאני.\nהוא שיחק כדורגל עם עיתונאים.\nהוא כבש שער.\nאחר כך הוא נפל ונפצע ברגל ימין.\nהוא קרע את גיד אכילס.\nעכשיו הוא צריך מגף מיוחד.",
-   "medium": "זוהראן ממדאני, ראש עיריית ניו יורק, נפצע בגיל 35 במשחק כדורגל ידידותי מול קבוצת עיתונאים. הוא הגיע באיחור, בלי חימום, וכבש שער. כחמש דקות לפני סוף המשחק רץ אחרי הכדור, הניח את הרגל הימנית לא נכון ונפל. התברר שקרע את גיד אכילס, הגיד שמחבר את שריר השוק לעקב. למחרת הופיע בפני עיתונאים עם מגף רפואי וקביים, ואמר בהומור שהוא שכח שהוא בן 35. לפי לשכתו, יצטרך מגף שישה עד שמונה שבועות.",
-   "hard": "זוהראן ממדאני, ראש עיריית ניו יורק, קרע את גיד אכילס ברגל ימין במשחק כדורגל ידידותי מול קבוצת The Kickers, קבוצה חובבנית של עיתונאים המסקרים את העירייה. המשחק נערך במתחם כדורגל סגור בדרום מנהטן, ליד בניין העירייה, בשבוע שעבר. ממדאני הצטרף באיחור ובלי חימום, והבקיע שער זמן קצר אחרי שנכנס למגרש. כחמש דקות לפני סוף המשחק רץ אל הכדור, הניח את הרגל לא נכון והתמוטט. הדובר ג'ו קלבלו והעיתונאי דייוויד ברנד עזרו לו לרדת מהמגרש. למחרת הגיע ממדאני למסיבת עיתונאים עם מגף רפואי וקביים, ואמר: \"שכחתי שאני בן 35\". לפי לשכתו, הוא יזדקק למגף אורתופדי שישה עד שמונה שבועות, עדיין לא הוחלט אם יידרש ניתוח, והוא מעריך שיחזור לשחק כדורגל בעוד כתשעה חודשים. בנעוריו היה קפטן נבחרת הכדורגל של התיכון שלו בברונקס, והוא אוהד ארסנל. קרע בגיד אכילס הוא פציעה מוכרת בספורט, והיא מצריכה בדרך כלל מנוחה ארוכה ושיקום, ולכן ממדאני צפוי להסתובב זמן מה עם קביים. הידיעה פורסמה ב-21 בנובמבר, והיא זכתה לתשומת לב כי הפציעה קרתה בזמן משחק עם עיתונאים ולא בעבודה.",
-   "questions": [
-    "האם שיחקתם פעם בכדורגל או בספורט אחר? מה אהבתם בזה?",
-    "האם נפצעתם פעם בזמן פעילות ספורטיבית? מה עשיתם?",
-    "מה דעתכם על כך שאנשים בגיל מבוגר ממשיכים לשחק ספורט? איך כדאי להתכונן?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם ממדאני הוא ראש עיריית ניו יורק?",
-     "האם הוא כבש שער במשחק?",
-     "האם הוא קרע את גיד אכילס?"
-    ],
-    "medium": [
-     "עם מי שיחק ממדאני כדורגל?",
-     "איזה גיד נקרע לו?",
-     "כמה זמן הוא יצטרך מגף לפי הידיעה?"
-    ],
-    "hard": [
-     "מה אמר ממדאני על גילו במסיבת העיתונאים?",
-     "כמה זמן לפני סוף המשחק הוא נפצע?",
-     "בעוד כמה זמן הוא מעריך שיחזור לשחק כדורגל?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet — זוהראן ממדאני קרע את גיד אכילס במשחק כדורגל: \"שכחתי שאני בן 35\" (21.11.2026)",
-     "url": "https://www.ynet.co.il/news/article/rjxg081j7e"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-25",
-   "ts": 1795560440,
-   "tr": {
-    "en": {
-     "title": "The Mayor of New York tore his Achilles tendon in a friendly soccer match",
-     "easy": "The Mayor of New York is Zohran Mamdani.\nHe played soccer with journalists.\nHe scored a goal.\nAfterwards he fell and was injured in his right leg.\nHe tore his Achilles tendon.\nNow he needs a special boot.",
-     "medium": "Zohran Mamdani, Mayor of New York, was injured at the age of 35 in a friendly soccer match against a team of journalists. He arrived late, without a warm-up, and scored a goal. About five minutes before the end of the match he ran after the ball, placed his right leg incorrectly and fell. It turned out he tore his Achilles tendon, the tendon that connects the calf muscle to the heel. The next day he appeared before journalists with a medical boot and crutches, and said humorously that he forgot he was 35. According to his office, he will need a boot for six to eight weeks.",
-     "hard": "Zohran Mamdani, Mayor of New York, tore his Achilles tendon in his right leg during a friendly soccer match against The Kickers team, an amateur team of journalists who cover the city hall. The match took place in a closed soccer complex in lower Manhattan, near City Hall, last week. Mamdani joined late and without a warm-up, and scored a goal a short time after entering the field. About five minutes before the end of the match he ran toward the ball, placed his leg incorrectly and collapsed. Spokesperson Joe Calvello and journalist David Brand helped him off the field. The next day Mamdani arrived at a press conference with a medical boot and crutches, and said: \"I forgot I am 35\". According to his office, he will need an orthopedic boot for six to eight weeks, it has not yet been decided if surgery will be required, and he estimates he will return to play soccer in about nine months. In his youth he was captain of his high school soccer team in the Bronx, and he is an Arsenal fan. An Achilles tendon tear is a well-known injury in sports, and it usually requires a long rest and rehabilitation, and therefore Mamdani is expected to walk around with crutches for a while. The report was published on November 21, and it gained attention because the injury happened during a game with journalists and not at work.",
-     "questions": [
-      "Have you ever played soccer or another sport? What did you like about it?",
-      "Have you ever been injured during a sports activity? What did you do?",
-      "What do you think about older people continuing to play sports? How is it best to prepare?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Is Mamdani the Mayor of New York?",
-       "Did he score a goal in the match?",
-       "Did he tear his Achilles tendon?"
-      ],
-      "medium": [
-       "Who did Mamdani play football with?",
-       "Which tendon was torn?",
-       "How long will he need a boot according to the report?"
-      ],
-      "hard": [
-       "What did Mamdani say about his age at the press conference?",
-       "How long before the end of the match did he get injured?",
-       "In how much time does he estimate he will return to play football?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Мэр Нью-Йорка порвал ахиллов сухожилие во время товарищеского матча по футболу",
-     "easy": "Мэр Нью-Йорка — Зохран Мамдани.\nОн играл в футбол с журналистами.\nОн забил гол.\nПосле этого он упал и повредил правую ногу.\nОн порвал ахиллов сухожилие.\nТеперь ему нужен специальный ботинок.",
-     "medium": "Зохран Мамдани, мэр Нью-Йорка, получил травму в возрасте 35 лет во время товарищеского футбольного матча против команды журналистов. Он пришел с опозданием, без разминки и забил гол. Примерно за пять минут до конца матча побежал за мячом, неудачно поставил правую ногу и упал. Выяснилось, что он порвал ахиллов сухожилие — сухожилие, соединяющее икроножную мышцу с пяткой. На следующий день он появился перед журналистами в медицинском ботинке и на костылях, и в шутку сказал, что забыл, что ему 35 лет. По данным его канцелярии, ему потребуется ботинок на срок от 6 до 8 недель.",
-     "hard": "Зохран Мамдани, мэр Нью-Йорка, порвал ахиллов сухожилие на правой ноге во время товарищеского футбольного матча против команды The Kickers, любительской команды журналистов, освещающих работу мэрии. Матч проходил на закрытой футбольной площадке в Нижнем Манхэттене, рядом со зданием мэрии, на прошлой неделе. Мамдани присоединился с опозданием и без разминки, и забил гол вскоре после выхода на поле. Примерно за пять минут до окончания матча он побежал за мячом, неудачно поставил ногу и рухнул. Пресс-секретарь Джо Клавело и журналист Дэвид Бранд помогли ему уйти с поля. На следующий день Мамдани пришел на пресс-конференцию в медицинском ботинке и на костылях и сказал: «Я забыл, что мне 35 лет». По данным его канцелярии, ему потребуется ортопедический ботинок на срок от 6 до 8 недель, вопрос о необходимости операции еще не решен, и он рассчитывает вернуться к игре в футбол примерно через 9 месяцев. В юности он был капитаном футбольной команды своей школы в Бронксе и болеет за «Арсенал». Разрыв ахиллова сухожилия — известная в спорте травма, обычно требующая длительного отдыха и реабилитации, поэтому Мамдани какое-то время будет ходить с костылями. Новость была опубликована 21 ноября и привлекла внимание, потому что травма произошла во время игры с журналистами, а не на работе.",
-     "questions": [
-      "Вы когда-нибудь играли в футбол или занимались другим спортом? Что вам в этом нравилось?",
-      "Получали ли вы когда-нибудь травмы во время спортивных занятий? Что вы делали?",
-      "Что вы думаете о том, что люди старшего возраста продолжают заниматься спортом? Как стоит к этому готовиться?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Является ли Мамдани мэром Нью-Йорка?",
-       "Забил ли он гол в матче?",
-       "Порвал ли он ахиллов сухожилие?"
-      ],
-      "medium": [
-       "С кем Мамдани играл в футбол?",
-       "Какое сухожилие он порвал?",
-       "Сколько времени ему придется носить ботинок, судя по сообщению?"
-      ],
-      "hard": [
-       "Что Мамдани сказал о своем возрасте на пресс-конференции?",
-       "За сколько времени до окончания матча он получил травму?",
-       "Через какое время, по его оценкам, он вернется к игре в футбол?"
-      ]
-     }
-    },
-    "es": {
-     "title": "El alcalde de Nueva York se rompió el tendón de Aquiles en un partido de fútbol amistoso",
-     "easy": "El alcalde de Nueva York es Zohran Mamdani.\nJugó al fútbol con periodistas.\nMarcó un gol.\nDespués se cayó y se lesionó la pierna derecha.\nSe rompió el tendón de Aquiles.\nAhora necesita una bota especial.",
-     "medium": "Zohran Mamdani, alcalde de Nueva York, se lesionó a la edad de 35 años en un partido de fútbol amistoso contra un equipo de periodistas. Llegó tarde, sin calentamiento, y marcó un gol. Unos cinco minutos antes del final del partido corrió tras el balón, apoyó mal la pierna derecha y se cayó. Resultó que se rompió el tendón de Aquiles, el tendón que conecta el músculo de la pantorrilla con el talón. Al día siguiente apareció ante los periodistas con una bota ortopédica y muletas, y dijo con humor que se había olvidado de que tenía 35 años. Según su oficina, necesitará la bota de seis a ocho semanas.",
-     "hard": "Zohran Mamdani, alcalde de Nueva York, se rompió el tendón de Aquiles en la pierna derecha en un partido de fútbol amistoso contra el equipo The Kickers, un equipo amateur de periodistas que cubren el ayuntamiento. El partido se jugó en un complejo de fútbol cubierto en el sur de Manhattan, cerca del ayuntamiento, la semana pasada. Mamdani se unió tarde y sin calentamiento, y marcó un gol poco después de entrar al campo. Unos cinco minutos antes del final del partido corrió hacia el balón, apoyó mal la pierna y se desplomó. El portavoz Joe Clevely y el periodista David Brand le ayudaron a bajar del campo. Al día siguiente, Mamdani llegó a una rueda de prensa con una bota ortopédica y muletas, y dijo: \"Olvidé que tengo 35 años\". Según su oficina, necesitará la bota ortopédica de seis a ocho semanas, aún no se ha decidido si requerirá cirugía, y calcula que volverá a jugar al fútbol en unos nueve meses. En su juventud fue capitán del equipo de fútbol de su instituto en el Bronx, y es aficionado del Arsenal. La rotura del tendón de Aquiles es una lesión conocida en el deporte y suele requerir un largo descanso y rehabilitación, por lo que se espera que Mamdani ande un tiempo con muletas. La noticia se publicó el 21 de noviembre y llamó la atención porque la lesión ocurrió durante un partido con periodistas y no en el trabajo.",
-     "questions": [
-      "¿Han jugado alguna vez al fútbol o a otro deporte? ¿Qué les gustaba de eso?",
-      "¿Se han lesionado alguna vez durante una actividad deportiva? ¿Qué hicieron?",
-      "¿Qué opinan de que las personas de edad avanzada sigan practicando deporte? ¿Cómo conviene prepararse?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Es Mamdani el alcalde de Nueva York?",
-       "¿Marcó un gol en el partido?",
-       "¿Se rompió el tendón de Aquiles?"
-      ],
-      "medium": [
-       "¿Con quién jugaba Mamdani al fútbol?",
-       "¿Qué tendón se rompió?",
-       "¿Cuánto tiempo necesitará una bota según la noticia?"
-      ],
-      "hard": [
-       "¿Qué dijo Mamdani sobre su edad en la conferencia de prensa?",
-       "¿Cuánto tiempo antes del final del partido se lesionó?",
-       "¿En cuánto tiempo calcula que volverá a jugar al fútbol?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-25-weather-1",
-   "topic": "weather",
-   "title": "מזג האוויר: התקררות היום, ובתחילת השבוע הבא החורף צפוי לחזור",
-   "easy": "היום יהיה קצת יותר קר.\nבחוף ובצפון יורד גשם.\nבסוף השבוע מזג האוויר יהיה נעים.\nבתחילת השבוע הבא החורף חוזר.\nיהיה גשם וקר.\nהתחזית עוד עלולה להשתנות.",
-   "medium": "לפי השירות המטאורולוגי, היום, יום רביעי, תהיה ירידה בטמפרטורות, ובחוף ובצפון צפויים גשמים. בסוף השבוע מזג האוויר יהיה נאה. בתחילת השבוע הבא צפוי החורף לחזור, ולפי ההערכות זה יהיה לזמן ממושך. לדברי ד\"ר עמיר גבעתי, מנהל השירות המטאורולוגי, הגשם עשוי להתחיל ביום שני, ייתכן שדווקא בדרום, ולא מוציאים מכלל אפשרות גם שיטפונות. ביום שלישי צפויה מערכת חורפית עם קור וגשמים רחבים בצפון ובמרכז. כדאי לזכור שהתחזית רחוקה ועלולה להשתנות. כדאי לעקוב אחרי עדכוני התחזית במהלך השבוע.",
-   "hard": "לפי השירות המטאורולוגי, ביום רביעי 25 בנובמבר צפויה ירידה בטמפרטורות, ובחוף ובצפון צפויים גשמים. הכתבה, שפורסמה ב-24 בנובמבר, לא פירטה מספרי טמפרטורות או כמויות גשם. בסוף השבוע צפוי מזג אוויר נאה. אחריו, בתחילת השבוע הבא, החורף צפוי לחזור, וכנראה בגדול ולזמן ממושך. לדברי ד\"ר עמיר גבעתי, מנהל השירות המטאורולוגי, הגשם עשוי להתחיל לרדת ביום שני, אולי בדרום, ויש אפשרות לשיטפונות. ביום שלישי צפויה השפעה של מערכת חורפית עם טמפרטורות נמוכות וגשמים רחבים בצפון ובמרכז. אמצע השבוע הבא נמצא מחוץ לטווח התחזית כרגע, והתחזית עשויה להשתנות. כדאי להתעדכן שוב בתחזית לקראת סוף השבוע, ולהכין מעילים, מטריות ונעליים סגורות לקראת השבוע הבא, במיוחד לפני יציאה לטיולים או לפעילות בחוץ עם הדיירים. בעונת המעבר לחורף מזג האוויר משתנה במהירות, ולכן לא כדאי לסמוך על תחזית רחוקה יותר מכמה ימים, וכדאי לבדוק שוב ביום שבו מתכננים יציאה. מי שמטפל בקשישים צריך לדאוג לחימום נעים בחדרים, לבגדים חמים ולרצפה לא חלקלקה בכניסה למבנה. כדאי לעקוב אחרי העדכונים.",
-   "questions": [
-    "איזה מזג אוויר אתם הכי אוהבים? ולמה?",
-    "מה זכור לכם מהחורפים של פעם? איך התלבשתם כשירד גשם?",
-    "מה כדאי להכין לפני שיוצאים מהבית ביום גשום?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם היום יהיה קצת יותר קר?",
-     "האם בסוף השבוע מזג האוויר יהיה נעים?",
-     "האם החורף חוזר בתחילת השבוע הבא?"
-    ],
-    "medium": [
-     "איפה צפוי היום גשם?",
-     "איך יהיה מזג האוויר בסוף השבוע?",
-     "מתי צפוי החורף לחזור?"
-    ],
-    "hard": [
-     "מי מנהל השירות המטאורולוגי שצוטט בידיעה?",
-     "באיזה יום צפויה מערכת חורפית עם גשמים רחבים בצפון ובמרכז?",
-     "מדוע התחזית לאמצע השבוע הבא עלולה להשתנות?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet — השירות המטאורולוגי: גשם צפוי מחר בצפון, בשבוע הבא - החורף יחזור (24.11.2026)",
-     "url": "https://www.ynet.co.il/news/article/b126mnfkql"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-25",
-   "ts": 1795560440,
-   "tr": {
-    "en": {
-     "title": "Weather: Cooling down today, and at the beginning of next week winter is expected to return",
-     "easy": "Today it will be a bit colder.\nIn the coastal area and in the north, it is raining.\nOver the weekend, the weather will be pleasant.\nAt the beginning of next week, winter is returning.\nIt will be rainy and cold.\nThe forecast might still change.",
-     "medium": "According to the Meteorological Service, today, Wednesday, there will be a drop in temperatures, and in the coastal area and in the north, rains are expected. Over the weekend, the weather will be pleasant. At the beginning of next week, winter is expected to return, and according to estimates, this will be for a prolonged period. According to Dr. Amir Givati, director of the Meteorological Service, the rain may start on Monday, possibly precisely in the south, and floods are not ruled out either. On Tuesday, a winter system is expected with cold and widespread rains in the north and center. It is worth remembering that the forecast is distant and liable to change. It is worth following the forecast updates during the week.",
-     "hard": "According to the Meteorological Service, on Wednesday, November 25, a drop in temperatures is expected, and in the coastal area and in the north, rains are expected. The article, published on November 24, did not detail temperature numbers or rain amounts. Over the weekend, pleasant weather is expected. Following it, at the beginning of next week, winter is expected to return, and apparently in a big way and for a prolonged period. According to Dr. Amir Givati, director of the Meteorological Service, the rain may start falling on Monday, perhaps in the south, and there is a possibility of floods. On Tuesday, the impact of a winter system is expected with low temperatures and widespread rains in the north and center. The middle of next week is currently outside the forecast range, and the forecast may change. It is advisable to update oneself again on the forecast towards the weekend, and to prepare coats, umbrellas, and closed shoes for next week, especially before going out for trips or outdoor activities with the residents. In the transitional season to winter, the weather changes quickly, and therefore it is not worthwhile to rely on a forecast further away than a few days, and it is worthwhile to check again on the day an outing is planned. Those who care for the elderly should see to pleasant heating in the rooms, warm clothing, and a non-slippery floor at the entrance to the building. It is worthwhile to follow the updates.",
-     "questions": [
-      "What weather do you like the most? And why?",
-      "What do you remember from the winters of the past? How did you dress when it rained?",
-      "What should be prepared before leaving the house on a rainy day?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Will it be a bit colder today?",
-       "Will the weather be pleasant over the weekend?",
-       "Is winter returning at the beginning of next week?"
-      ],
-      "medium": [
-       "Where is rain expected today?",
-       "How will the weather be over the weekend?",
-       "When is winter expected to return?"
-      ],
-      "hard": [
-       "Who is the director of the Meteorological Service quoted in the report?",
-       "On which day is a winter system with widespread rains in the north and center expected?",
-       "Why might the forecast for the middle of next week change?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Погода: похолодание сегодня, а в начале следующей недели зима, как ожидается, вернется",
-     "easy": "Сегодня будет немного холоднее.\nНа побережье и на севере идет дождь.\nВ конце недели погода будет приятной.\nВ начале следующей недели зима возвращается.\nБудет дождливо и холодно.\nПрогноз еще может измениться.",
-     "medium": "По данным метеорологической службы, сегодня, в среду, температура понизится, а на побережье и на севере ожидаются дожди. В конце недели погода будет хорошей. В начале следующей недели ожидается возвращение зимы, и, по оценкам, это продлится долго. По словам доктора Амира Гивати, директора метеорологической службы, дождь может начаться в понедельник, возможно, именно на юге, и не исключена также вероятность наводнений. Во вторник ожидается зимняя система с холодами и обильными дождями на севере и в центре. Стоит помнить, что прогноз долгосрочный и может измениться. Стоит следить за обновлениями прогноза в течение недели.",
-     "hard": "По данным метеорологической службы, в среду 25 ноября ожидается понижение температуры, а на побережье и на севере ожидаются дожди. В статье, опубликованной 24 ноября, не уточнялись показатели температуры или объемы осадков. В конце недели ожидается хорошая погода. После этого, в начале следующей недели, зима, как ожидается, вернется, причем, судя по всему, всерьез и надолго. По словам доктора Амира Гивати, директора метеорологической службы, дождь может начать идти в понедельник, возможно на юге, и есть вероятность наводнений. Во вторник ожидается влияние зимней системы с низкими температурами и обильными дождями на севере и в центре. Середина следующей недели сейчас находится за пределами диапазона прогноза, и прогноз может измениться. Стоит снова ознакомиться с прогнозом ближе к концу недели и подготовить пальто, зонты и закрытую обувь к следующей неделе, особенно перед выходом на прогулки или для проведения мероприятий на свежем воздухе с постояльцами. В переходный сезон к зиме погода меняется быстро, поэтому не стоит полагаться на прогноз более чем на несколько дней вперед, и стоит проверить его снова в тот день, когда планируется выход. Те, кто ухаживает за пожилыми людьми, должны позаботиться о приятном обогреве в комнатах, теплой одежде и не скользком полу у входа в здание. Стоит следить за обновлениями.",
-     "questions": [
-      "Какую погоду вы любите больше всего? И почему?",
-      "Что вам запомнилось из зим прошлых лет? Как вы одевались, когда шел дождь?",
-      "Что стоит подготовить перед выходом из дома в дождливый день?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Будет ли сегодня немного холоднее?",
-       "Будет ли погода в конце недели приятной?",
-       "Вернется ли зима в начале следующей недели?"
-      ],
-      "medium": [
-       "Где сегодня ожидается дождь?",
-       "Какой будет погода в конце недели?",
-       "Когда ожидается возвращение зимы?"
-      ],
-      "hard": [
-       "Кто возглавляет метеорологическую службу, которая цитируется в сообщении?",
-       "В какой день ожидается зимняя система с обильными дождями на севере и в центре?",
-       "Почему прогноз на середину следующей недели может измениться?"
-      ]
-     }
-    },
-    "es": {
-     "title": "El tiempo: enfriamiento hoy, y a principios de la próxima semana se espera que vuelva el invierno",
-     "easy": "Hoy hará un poco más de frío.\nEn la costa y en el norte llueve.\nDurante el fin de semana el tiempo será agradable.\nA principios de la próxima semana vuelve el invierno.\nHará frío y lloverá.\nEl pronóstico todavía podría cambiar.",
-     "medium": "Según el Servicio Meteorológico, hoy, miércoles, habrá un descenso en las temperaturas, y en la costa y en el norte se esperan lluvias. Durante el fin de semana el tiempo será agradable. A principios de la próxima semana se espera que regrese el invierno, y según las estimaciones esto será por un tiempo prolongado. Según el Dr. Amir Givati, director del Servicio Meteorológico, la lluvia podría comenzar el lunes, posiblemente de hecho en el sur, y no se descarta la posibilidad de inundaciones. El martes se espera un sistema invernal con frío y lluvias generalizadas en el norte y en el centro. Conviene recordar que el pronóstico es lejano y puede cambiar. Conviene seguir las actualizaciones del pronóstico durante la semana.",
-     "hard": "Según el Servicio Meteorológico, el miércoles 25 de noviembre se espera un descenso en las temperaturas, y en la costa y en el norte se esperan lluvias. El artículo, publicado el 24 de noviembre, no detalló cifras de temperaturas ni cantidades de lluvia. Para el fin de semana se espera un tiempo agradable. Después, a principios de la próxima semana, el invierno se espera que regrese, y al parecer a lo grande y por un tiempo prolongado. Según el Dr. Amir Givati, director del Servicio Meteorológico, la lluvia podría comenzar a caer el lunes, tal vez en el sur, y existe la posibilidad de inundaciones. El martes se espera la influencia de un sistema invernal con temperaturas bajas y lluvias generalizadas en el norte y en el centro. Mitad de la próxima semana se encuentra fuera del rango del pronóstico en este momento, y el pronóstico puede cambiar. Conviene actualizarse nuevamente sobre el pronóstico hacia el fin de semana, y preparar abrigos, paraguas y zapatos cerrados para la próxima semana, especialmente antes de salir de excursión o a actividades al aire libre con los residentes. En la temporada de transición hacia el invierno el tiempo cambia rápidamente, por lo que no conviene confiar en un pronóstico de más de unos pocos días, y conviene revisar de nuevo el día en que se planea una salida. Quien cuida a personas mayores debe encargarse de una calefacción agradable en las habitaciones, ropa abrigada y un suelo que no resbale en la entrada del edificio. Conviene seguir las actualizaciones.",
-     "questions": [
-      "¿Qué tipo de tiempo les gusta más a ustedes? ¿Y por qué?",
-      "¿Qué recuerdan ustedes de los inviernos de antes? ¿Cómo se vestían cuando llovía?",
-      "¿Qué conviene preparar antes de salir de casa en un día lluvioso?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Hará hoy un poco más de frío?",
-       "¿Será agradable el tiempo durante el fin de semana?",
-       "¿Vuelve el invierno a principios de la próxima semana?"
-      ],
-      "medium": [
-       "¿Dónde se espera lluvia hoy?",
-       "¿Cómo estará el tiempo el fin de semana?",
-       "¿Cuándo se espera que regrese el invierno?"
-      ],
-      "hard": [
-       "¿Quién dirige el Servicio Meteorológico citado en la noticia?",
-       "¿Qué día se espera un sistema invernal con lluvias generalizadas en el norte y en el centro?",
-       "¿Por qué el pronóstico para mediados de la próxima semana podría cambiar?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-25-economy-1",
-   "topic": "economy",
-   "title": "בנק ישראל השאיר את הריבית ללא שינוי, על 3.25%",
-   "easy": "בנק ישראל החליט על הריבית.\nהריבית נשארה כמו שהייתה.\nהיא 3.25 אחוז.\nהאינפלציה, עליית המחירים, נמוכה.\nהשקל נחלש מול מטבעות אחרים.\nההחלטה הבאה תהיה בינואר.",
-   "medium": "בנק ישראל הודיע שהריבית במשק נשארת ללא שינוי, על 3.25%. ריבית היא המחיר של הלוואה, והיא משפיעה על ההלוואות והחסכונות של כולנו. ריבית הפריים, שלפיה נקבעות הלוואות רבות לאנשים פרטיים, נשארה על 4.75%. עליית המחירים השנתית ירדה ל-1.1%, בגבול התחתון של היעד של הממשלה, 1% עד 3%. למרות זאת בבנק ישראל המתינו, בין השאר כי השקל נחלש בחודשים האחרונים. ההחלטה הבאה על הריבית תפורסם בתחילת ינואר. ריבית נמוכה יותר בדרך כלל מוזילה הלוואות, וריבית גבוהה מייקרת אותן.",
-   "hard": "בנק ישראל הודיע ב-23 בנובמבר שהריבית במשק נשארת ללא שינוי, על 3.25%, וריבית הפריים נשארת על 4.75%. ההחלטה תאמה את רוב ההערכות של הכלכלנים בבנקים ובבתי ההשקעות. קצב האינפלציה השנתי ירד ל-1.1%, בגבול התחתון של יעד הממשלה, שהוא 1% עד 3%. בכל זאת לא הופחתה הריבית. לפי הכתבה, אחד השיקולים המרכזיים הוא החלשות השקל: מאז ספטמבר נחלש השקל בשיעור של 6% עד 8% מול המטבעות המובילים, וההשפעה צפויה להגיע בחודשים הקרובים למחירי מוצרים מיובאים, חומרי גלם, טיסות ושירותים. עוד נכתב שהצפי להעלאת ריבית בארצות הברית עשוי להחליש את השקל עוד, ושיש אי-ודאות פוליטית ותקציבית בישראל, כי טרם הוקמה ממשלה חדשה. ההחלטה הבאה על הריבית תפורסם בתחילת ינואר. בקצרה: כשהאינפלציה נמוכה אפשר בדרך כלל להוריד ריבית כדי לעודד פעילות כלכלית, אבל כשהשקל נחלש מחירי מוצרים מיובאים עלולים לעלות, ולכן בבנק ישראל זהירים. ההחלטות על הריבית מתקבלות כמה פעמים בשנה. מי שיש לו הלוואה או חיסכון יכול לעקוב אחרי ההחלטה הבאה. זה נושא שחשוב לעקוב אחריו.",
-   "questions": [
-    "איך אתם זוכרים את המחירים בחנויות ובסופר בעבר לעומת היום?",
-    "האם לקחתם פעם הלוואה או חסכתם בבנק? איך זה היה?",
-    "איך לדעתכם כדאי לנהל כסף בתקופה שבה המחירים משתנים?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם הריבית נשארה כמו שהייתה?",
-     "האם הריבית היא 3.25 אחוז?",
-     "האם ההחלטה הבאה תהיה בינואר?"
-    ],
-    "medium": [
-     "מי הודיע שהריבית לא משתנה?",
-     "לאיזה אחוז ירדה האינפלציה השנתית?",
-     "מה קרה לשקל מאז ספטמבר?"
-    ],
-    "hard": [
-     "מהי ריבית הפריים שנשארה ללא שינוי?",
-     "מהו יעד האינפלציה של הממשלה?",
-     "מה הסיבה המרכזית שבגללה לא הופחתה הריבית, לפי הידיעה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet — למרות שהאינפלציה בשפל: בנק ישראל הותיר את הריבית ללא שינוי (23.11.2026)",
-     "url": "https://www.ynet.co.il/economy/article/rkfbtbwyql"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-25",
-   "ts": 1795560440,
-   "tr": {
-    "en": {
-     "title": "Bank of Israel left the interest rate unchanged, at 3.25%",
-     "easy": "Bank of Israel decided on the interest rate.\nThe interest rate remained as it was.\nIt is 3.25 percent.\nInflation, the rise in prices, is low.\nThe shekel weakened against other currencies.\nThe next decision will be in January.",
-     "medium": "The Bank of Israel announced that the interest rate in the economy remains unchanged, at 3.25%. Interest is the price of a loan, and it affects the loans and savings of all of us. The prime interest rate, according to which many loans to private individuals are set, remained at 4.75%. The annual price increase dropped to 1.1%, at the lower limit of the government's target, 1% to 3%. Despite this, at the Bank of Israel they waited, among other things because the shekel has weakened in recent months. The next decision on the interest rate will be published in early January. A lower interest rate usually makes loans cheaper, and a higher interest rate makes them more expensive.",
-     "hard": "The Bank of Israel announced on November 23 that the interest rate in the economy remains unchanged at 3.25%, and the prime interest rate remains at 4.75%. The decision matched most of the forecasts of economists in banks and investment houses. The annual inflation rate dropped to 1.1%, at the lower limit of the government target, which is 1% to 3%. Still, the interest rate was not lowered. According to the article, one of the central considerations is the weakening of the shekel: since September, the shekel has weakened by 6% to 8% against leading currencies, and the impact is expected to reach the prices of imported products, raw materials, flights, and services in the coming months. It was also written that the expectation of an interest rate hike in the United States may weaken the shekel further, and that there is political and budgetary uncertainty in Israel, because a new government has not yet been formed. The next interest rate decision will be published in early January. In short: when inflation is low, it is usually possible to lower interest rates to encourage economic activity, but when the shekel weakens, the prices of imported products may rise, and therefore the Bank of Israel is cautious. Interest rate decisions are made several times a year. Anyone who has a loan or savings can follow the next decision. This is a topic that is important to follow.",
-     "questions": [
-      "How do you remember prices in stores and supermarkets in the past compared to today?",
-      "Have you ever taken a loan or saved money in a bank? How was it?",
-      "How do you think money should be managed during a period when prices are changing?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Did the interest rate remain as it was?",
-       "Is the interest rate 3.25 percent?",
-       "Will the next decision be in January?"
-      ],
-      "medium": [
-       "Who announced that the interest rate is not changing?",
-       "To what percentage did the annual inflation drop?",
-       "What happened to the shekel since September?"
-      ],
-      "hard": [
-       "What is the prime interest rate that remained unchanged?",
-       "What is the government's inflation target?",
-       "What is the main reason why the interest rate was not lowered, according to the report?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Банк Израиля оставил процентную ставку без изменений, на уровне 3.25%",
-     "easy": "Банк Израиля принял решение по процентной ставке.\nСтавка осталась прежней.\nОна составляет 3.25 процента.\nИнфляция, рост цен, низкая.\nШекель ослаб по отношению к другим валютам.\nСледующее решение будет в январе.",
-     "medium": "Банк Израиля объявил, что процентная ставка в экономике остается без изменений, на уровне 3.25%. Процентная ставка — это цена кредита, и она влияет на кредиты и сбережения всех нас. Прайм-ставка, по которой определяются многие кредиты для частных лиц, осталась на уровне 4.75%. Годовой рост цен снизился до 1.1%, у нижней границы целевого показателя правительства — от 1% до 3%. Несмотря на это, в Банке Израиля выждали, в том числе потому, что шекель в последние месяцы ослаб. Следующее решение по процентной ставке будет опубликовано в начале января. Более низкая процентная ставка обычно удешевляет кредиты, а более высокая — делает их дороже.",
-     "hard": "Банк Израиля сообщил 23 ноября, что процентная ставка в экономике остается без изменений, на уровне 3.25%, а прайм-ставка остается на уровне 4.75%. Это решение совпало с большинством прогнозов экономистов в банках и инвестиционных домах. Темп годовой инфляции снизился до 1.1%, находясь у нижней границы целевого показателя правительства, которая составляет от 1% до 3%. Тем не менее ставка не была снижена. Согласно статье, одним из центральных соображений является ослабление шекеля: с сентября шекель ослаб на 6%-8% по отношению к ведущим валютам, и ожидается, что в ближайшие месяцы это влияние дойдет до цен на импортируемые товары, сырье, полеты и услуги. Также написано, что прогноз повышения процентной ставки в Соединенных Штатах может еще больше ослабить шекель и что в Израиле существует политическая и бюджетная неопределенность, поскольку новое правительство еще не сформировано. Следующее решение по процентной ставке будет опубликовано в начале января. Кратко: когда инфляция низкая, обычно можно снизить процентную ставку, чтобы стимулировать экономическую активность, но когда шекель ослабевает, цены на импортируемые товары могут вырасти, и поэтому в Банке Израиля действуют осторожно. Решения по процентной ставке принимаются несколько раз в год. Тот, у кого есть ссуда или сбережения, может следить за следующим решением. Это тема, за которой важно следить.",
-     "questions": [
-      "Как вы помните цены в магазинах и в супермаркетах в прошлом по сравнению с сегодняшним днем?",
-      "Брали ли вы когда-нибудь ссуду или делали сбережения в банке? Как это было?",
-      "Как, по вашему мнению, следует управлять деньгами в период, когда цены меняются?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Осталась ли процентная ставка прежней?",
-       "Составляет ли процентная ставка 3.25 процента?",
-       "Будет ли следующее решение в январе?"
-      ],
-      "medium": [
-       "Кто сообщил, что процентная ставка не меняется?",
-       "До какого процента снизилась годовая инфляция?",
-       "Что произошло с шекелем с сентября?"
-      ],
-      "hard": [
-       "Какова прайм-ставка, которая осталась без изменений?",
-       "Каков целевой показатель инфляции правительства?",
-       "Какова главная причина, по которой процентная ставка не была снижена, согласно заметке?"
-      ]
-     }
-    },
-    "es": {
-     "title": "El Banco de Israel dejó el tipo de interés sin cambios, en el 3.25%",
-     "easy": "El Banco de Israel decidió sobre el tipo de interés.\nEl tipo de interés se quedó como estaba.\nEs el 3.25 por ciento.\nLa inflación, el aumento de los precios, es baja.\nEl séquel se debilitó frente a otras monedas.\nLa próxima decisión será en enero.",
-     "medium": "El Banco de Israel anunció que el tipo de interés en la economía se queda sin cambios, en el 3.25%. El tipo de interés es el precio de un préstamo, y afecta a los préstamos y ahorros de todos nosotros. El tipo de interés preferencial, según el cual se determinan muchos préstamos para personas particulares, se mantuvo en el 4.75%. El aumento anual de los precios bajó al 1.1%, en el límite inferior de la meta del gobierno, del 1% al 3%. A pesar de ello, en el Banco de Israel esperaron, entre otras cosas, porque el séquel se debilitó en los últimos meses. La próxima decisión sobre el tipo de interés se publicará a principios de enero. Un tipo de interés más bajo por lo general abaratatiza los préstamos, y un tipo de interés alto los encarece.",
-     "hard": "El Banco de Israel anunció el 23 de noviembre que el tipo de interés en la economía se mantiene sin cambios, en el 3.25%, y el tipo de interés preferencial se mantiene en el 4.75%. La decisión coincidió con la mayoría de las evaluaciones de los economistas en los bancos y las casas de inversión. La tasa de inflación anual bajó al 1.1%, en el límite inferior de la meta del gobierno, que es del 1% al 3%. A pesar de ello, el tipo de interés no se redujo. Según el artículo, una de las consideraciones centrales es el debilitamiento del séquel: desde septiembre, el séquel se ha debilitado entre un 6% y un 8% frente a las principales monedas, y se espera que el impacto llegue en los próximos meses a los precios de los productos importados, las materias primas, los vuelos y los servicios. También se escribió que la previsión de una subida de tipos de interés en Estados Unidos podría debilitar aún más al séquel, y que existe incertidumbre política y presupuestaria en Israel, ya que aún no se ha formado un nuevo gobierno. La próxima decisión sobre el tipo de interés se publicará a principios de enero. En resumen: cuando la inflación es baja, normalmente se puede bajar el tipo de interés para fomentar la actividad económica, pero cuando el séquel se debilita, los precios de los productos importados pueden subir, por lo que el Banco de Israel es prudente. Las decisiones sobre el tipo de interés se toman varias veces al año. Quien tenga un préstamo o un ahorro puede seguir la próxima decisión. Este es un tema importante que seguir.",
-     "questions": [
-      "¿Cómo recuerdan ustedes los precios en las tiendas y en el supermercado en el pasado en comparación con hoy?",
-      "¿Alguna vez tomaron ustedes un préstamo o ahorraron en el banco? ¿Cómo fue?",
-      "¿Cómo creen ustedes que conviene administrar el dinero en un período en el que los precios cambian?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Se quedó el tipo de interés como estaba?",
-       "¿Es el tipo de interés del 3.25 por ciento?",
-       "¿Será la próxima decisión en enero?"
-      ],
-      "medium": [
-       "¿Quién anunció que el tipo de interés no cambia?",
-       "¿A qué porcentaje bajó la inflación anual?",
-       "¿Qué le pasó al séquel desde septiembre?"
-      ],
-      "hard": [
-       "¿Cuál es el tipo de interés preferencial que se quedó sin cambios?",
-       "¿Cuál es la meta de inflación del gobierno?",
-       "¿Cuál es la razón central por la cual no se redujo el tipo de interés, según la noticia?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-25-transport-1",
-   "topic": "transport",
-   "title": "שרת התחבורה אישרה בעקרון: \"פליי דובאי\" תחזור לטוס לישראל",
-   "easy": "שרת התחבורה נתנה אור ירוק.\nחברת פליי דובאי תחזור לטוס לישראל.\nיש תנאי אחד.\nגורמי הביטחון צריכים לאשר.\nהקו הופסק עד אמצע דצמבר.\nעוד אין תאריך לטיסות.",
-   "medium": "שרת התחבורה, מירי רגב, אישרה את חזרת חברת התעופה \"פליי דובאי\" לישראל. האישור כפוף להחלטה סופית של גורמי הביטחון: המל\"ל, המוסד, השב\"כ וגורמים נוספים. הקו בין ישראל לדובאי הופסק לפני כחודשיים, ולפי הכתבה הוא מופסק עד אמצע דצמבר. ההחלטה התקבלה אחרי שיחות של משלחת ישראלית בבירת איחוד האמירויות, אבו דאבי, בראשות מנכ\"ל משרד התחבורה משה בן זקן. בכתבה לא פורטו תאריכים לחידוש הטיסות. עדיין אין החלטה סופית, ולכן כדאי להמתין להודעה רשמית.",
-   "hard": "שרת התחבורה מירי רגב נתנה אור ירוק לחזרת הטיסות של חברת \"פליי דובאי\" לישראל, כך דווח ב-23 בנובמבר. האישור כפוף להחלטה סופית של גורמי הביטחון: המל\"ל, המוסד, השב\"כ וגורמים נוספים, ולכן עדיין אין בטחון שהטיסות יחזרו. הקו בין ישראל לדובאי הופסק לפני כחודשיים, ולפי הכתבה הוא מופסק עד אמצע דצמבר. החלטת השרה התקבלה בעקבות שיחות שניהלה בבירת איחוד האמירויות, אבו דאבי, משלחת ישראלית בראשות מנכ\"ל משרד התחבורה, משה בן זקן. בכתבה לא פורטו תנאי הטיסות, לוחות זמנים מדויקים לחידוש הפעילות או מספרי טיסות. מי שמתכנן טיסה לדובאי צריך לבדוק עם חברת התעופה או עם סוכן הנסיעות לפני שהוא קונה כרטיס, כי המצב עשוי להשתנות. טיסות ישירות בין שתי מדינות תלויות באישורים של שתי הממשלות, ולכן גם אחרי אור ירוק עקרוני עשוי לעבור זמן עד שהטיסות יחזרו בפועל. עד אז אפשר לבדוק גם חברות תעופה אחרות, ולקרוא את ההודעות הרשמיות של משרד התחבורה. בינתיים, הדבר החשוב הוא לא לקבוע תוכניות לפני שיש הודעה רשמית על חידוש הטיסות, ולבדוק גם מה מדיניות הביטול והשינוי של חברת התעופה.",
-   "questions": [
-    "האם טסתם פעם לחו\"ל? לאן, ואיך זה היה?",
-    "מה אתם זוכרים מהטיסות הראשונות שלכם?",
-    "איך לדעתכם כדאי להתכונן לטיסה, במיוחד בגיל מבוגר?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם פליי דובאי היא חברת תעופה?",
-     "האם גורמי הביטחון צריכים לאשר?",
-     "האם יש כבר תאריך לטיסות?"
-    ],
-    "medium": [
-     "מי שרת התחבורה שאישרה את החזרה?",
-     "אילו גורמים צריכים לאשר סופית?",
-     "עד מתי הופסק הקו, לפי הכתבה?"
-    ],
-    "hard": [
-     "מי עמד בראש המשלחת הישראלית לאבו דאבי?",
-     "מה כתוב בכתבה על תאריכי חידוש הטיסות?",
-     "מדוע כדאי לבדוק עם חברת התעופה לפני רכישת כרטיס?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet — בכפוף להחלטת גורמי הביטחון: רגב אישרה חזרת \"פליי דובאי\" לישראל (23.11.2026)",
-     "url": "https://www.ynet.co.il/news/article/hyh6l1f1xl"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-25",
-   "ts": 1795560440,
-   "tr": {
-    "en": {
-     "title": "The Minister of Transportation approved in principle: flydubai will return to fly to Israel",
-     "easy": "The Minister of Transportation gave a green light.\nflydubai will return to fly to Israel.\nThere is one condition.\nSecurity officials need to approve.\nThe route was stopped until mid-December.\nThere is no date for flights yet.",
-     "medium": "The Minister of Transportation, Miri Regev, approved the return of the airline flydubai to Israel. The approval is subject to a final decision by security officials: the National Security Council, the Mossad, the Shin Bet, and additional officials. The route between Israel and Dubai was stopped about two months ago, and according to the article it is stopped until mid-December. The decision was made following talks by an Israeli delegation in the capital of the United Arab Emirates, Abu Dhabi, headed by the Director-General of the Ministry of Transportation Moshe Ben Zaken. The article did not detail dates for the renewal of flights. There is still no final decision, and therefore it is worthwhile to wait for an official announcement.",
-     "hard": "Minister of Transportation Miri Regev gave a green light for the return of flydubai flights to Israel, it was reported on November 23. The approval is subject to a final decision by security officials: the National Security Council, the Mossad, the Shin Bet, and additional officials, and therefore there is still no certainty that the flights will return. The route between Israel and Dubai was stopped about two months ago, and according to the article it is stopped until mid-December. The minister's decision was made following talks conducted in the capital of the United Arab Emirates, Abu Dhabi, by an Israeli delegation headed by the Director-General of the Ministry of Transportation, Moshe Ben Zaken. The article did not detail flight conditions, exact schedules for the renewal of activity, or flight numbers. Anyone planning a flight to Dubai needs to check with the airline or travel agent before buying a ticket, because the situation may change. Direct flights between two countries depend on the approvals of both governments, and therefore even after a-in-principle green light, time may pass until the flights actually return. Until then, you can also check other airlines, and read the official announcements of the Ministry of Transportation. In the meantime, the important thing is not to make plans before there is an official announcement on the renewal of flights, and to also check the airline's cancellation and change policy.",
-     "questions": [
-      "Have you ever flown abroad? Where to, and how was it?",
-      "What do you remember from your first flights?",
-      "How do you think one should prepare for a flight, especially at an older age?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Is flydubai an airline?",
-       "Do security officials need to approve?",
-       "Is there already a date for flights?"
-      ],
-      "medium": [
-       "Who is the Minister of Transportation that approved the return?",
-       "Which officials need to give final approval?",
-       "Until when was the line suspended, according to the article?"
-      ],
-      "hard": [
-       "Who headed the Israeli delegation to Abu Dhabi?",
-       "What is written in the article about the flight renewal dates?",
-       "Why is it worth checking with the airline before purchasing a ticket?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Министр транспорта утвердила принципиально: авиакомпания «Флай Дубай» вернется к полетам в Израиль",
-     "easy": "Министр транспорта дала зеленый свет.\nКомпания «Флай Дубай» вернется к полетам в Израиль.\nЕсть одно условие.\nСтруктуры безопасности должны дать утверждение.\nЛиния была прекращена до середины декабря.\nДаты полетов пока нет.",
-     "medium": "Министр транспорта Мири Регев утвердила возвращение авиакомпании «Флай Дубай» в Израиль. Утверждение обусловлено окончательным решением структур безопасности: СНБ, «Моссада», ШАБАКа и других структур. Линия между Израилем и Дубаем была прекращена около двух месяцев назад, и, согласно статье, она прекращена до середины декабря. Решение было принято после переговоров израильской делегации в столице Объединенных Арабских Эмиратов Абу-Даби во главе с генеральным директором министерства транспорта Моше Бен-Закенем. В статье не были детализированы даты возобновления полетов. Окончательного решения еще нет, поэтому стоит подождать официального сообщения.",
-     "hard": "Министр транспорта Мири Регев дала зеленый свет возвращению полетов компании «Флай Дубай» в Израиль, как сообщалось 23 ноября. Утверждение обусловлено окончательным решением структур безопасности: СНБ, «Моссада», ШАБАКа и других структур, поэтому до сих пор нет уверенности, что полеты вернутся. Линия между Израилем и Дубаем была прекращена около двух месяцев назад, и, согласно статье, она прекращена до середины декабря. Решение министра было принято в результате переговоров, которые провела в столице Объединенных Арабских Эмиратов Абу-Даби израильская делегация во главе с генеральным директором министерства транспорта Моше Бен-Закеном. В статье не были детализированы условия полетов, точные графики возобновления деятельности или номера рейсов. Тот, кто планирует полет в Дубай, должен проверить это с авиакомпанией или с турагентом перед тем, как купить билет, так как ситуация может измениться. Прямые полеты между двумя странами зависят от утверждений обоих правительств, и поэтому даже после принципиального зеленого света может пройти время, пока полеты фактически вернутся. До тех пор можно проверить и другие авиакомпании, а также почитать официальные сообщения министерства транспорта. Тем временем самое главное — не назначать планы до появления официального сообщения о возобновлении полетов, а также проверить, какова политика отмены и изменения авиакомпании.",
-     "questions": [
-      "Летали ли вы когда-нибудь за границу? Куда, и как это было?",
-      "Что вы помните из ваших первых полетов?",
-      "Как, по вашему мнению, стоит готовиться к полету, особенно в пожилом возрасте?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Является ли «Флай Дубай» авиакомпанией?",
-       "Должны ли структуры безопасности дать утверждение?",
-       "Есть ли уже дата для полетов?"
-      ],
-      "medium": [
-       "Кто министр транспорта, которая утвердила возвращение?",
-       "Какие структуры должны дать окончательное утверждение?",
-       "До каких пор была остановлена линия, согласно статье?"
-      ],
-      "hard": [
-       "Кто возглавлял израильскую делегацию в Абу-Даби?",
-       "Что написано в статье о датах возобновления полетов?",
-       "Почему стоит проверить информацию у авиакомпании перед покупкой билета?"
-      ]
-     }
-    },
-    "es": {
-     "title": "La ministra de Transportes aprobó en principio: \"Fly Dubai\" volverá a volar a Israel",
-     "easy": "La ministra de Transportes dio luz verde.\nLa compañía Fly Dubai volverá a volar a Israel.\nHay una condición.\nLos organismos de seguridad deben aprobar.\nLa línea se suspendió hasta mediados de diciembre.\nAún no hay fecha para los vuelos.",
-     "medium": "La ministra de Transportes, Miri Regev, aprobó el regreso de la compañía aérea \"Fly Dubai\" a Israel. La aprobación está sujeta a una decisión definitiva de los organismos de seguridad: el Consejo de Seguridad Nacional, el Mosad, el Shin Bet y otros organismos. La línea entre Israel y Dubái se suspendió hace unos dos meses, y según el artículo está suspendida hasta mediados de diciembre. La decisión se tomó tras conversaciones de una delegación israelí en la capital de los Emiratos Árabes Unidos, Abu Dabi, encabezada por el director general del Ministerio de Transportes, Moshé Ben Zaken. En el artículo no se detallaron fechas para la renovación de los vuelos. Aún no hay una decisión definitiva, por lo que conviene esperar a un anuncio oficial.",
-     "hard": "La ministra de Transportes Miri Regev dio luz verde al regreso de los vuelos de la compañía \"Fly Dubai\" a Israel, según se informó el 23 de noviembre. La aprobación está sujeta a una decisión definitiva de los organismos de seguridad: el Consejo de Seguridad Nacional, el Mosad, el Shin Bet y otros organismos, por lo que todavía no hay seguridad de que los vuelos regresen. La línea entre Israel y Dubái se suspendió hace unos dos meses, y según el artículo está suspendida hasta mediados de diciembre. La decisión de la ministra se tomó a raíz de conversaciones que mantuvo en la capital de los Emiratos Árabes Unidos, Abu Dabi, una delegación israelí encabezada por el director general del Ministerio de Transportes, Moshé Ben Zaken. En el artículo no se detallaron las condiciones de los vuelos, los horarios exactos para la renovación de la actividad o los números de vuelo. Quien planee un vuelo a Dubái debe consultar con la compañía aérea o con la agencia de viajes antes de comprar un billete, ya que la situación puede cambiar. Los vuelos directos entre ambos países dependen de las aprobaciones de ambos gobiernos, por lo que incluso después de una luz verde en principio puede pasar un tiempo hasta que los vuelos regresen de verdad. Hasta entonces se puede consultar también a otras compañías aéreas y leer los comunicados oficiales del Ministerio de Transportes. Mientras tanto, lo importante es no hacer planes antes de que haya un anuncio oficial sobre la renovación de los vuelos, y comprobar también cuál es la política de cancelación y modificación de la compañía aérea.",
-     "questions": [
-      "¿Han volado ustedes alguna vez al extranjero? ¿A dónde, y cómo fue?",
-      "¿Qué recuerdan ustedes de sus primeros vuelos?",
-      "¿Cómo creen ustedes que conviene prepararse para un vuelo, especialmente en la edad avanzada?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Es Fly Dubai una compañía aérea?",
-       "¿Deben aprobar los organismos de seguridad?",
-       "¿Hay ya una fecha para los vuelos?"
-      ],
-      "medium": [
-       "¿Quién es la ministra de Transportes que aprobó el regreso?",
-       "¿Qué organismos deben aprobar definitivamente?",
-       "¿Hasta cuándo se suspendió la línea, según el artículo?"
-      ],
-      "hard": [
-       "¿Quién encabezó la delegación israelí a Abu Dabi?",
-       "¿Qué dice el artículo sobre las fechas de reanudación de los vuelos?",
-       "¿Por qué conviene consultar con la compañía aérea antes de comprar un boleto?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-25-onthisday-1",
-   "topic": "onthisday",
-   "title": "היום בהיסטוריה, 25 בנובמבר: \"מלכודת העכבר\" חגגה 50 שנה על הבמה",
-   "easy": "ב-2002 חגגו הצגה בלונדון.\nהשם שלה \"מלכודת העכבר\".\nאגתה כריסטי כתבה אותה.\nההצגה עלתה כבר 50 שנה.\nזו הייתה ההצגה ה-20,807.\nהיה ערב חגיגי מלכותי.",
-   "medium": "ב-25 בנובמבר 2002 חגגו בלונדון חמישים שנה להצגה \"מלכודת העכבר\", מחזה מתח של הסופרת אגתה כריסטי. באותו ערב הוצגה ההצגה ה-20,807 שלה, בגאלה מלכותית, כלומר בערב חגיגי מיוחד. אם חגגו חמישים שנה ב-2002, ההצגה עלתה לראשונה ב-1952. מחזה שנשאר על הבמה כל כך הרבה שנים הוא דבר נדיר. אגתה כריסטי נחשבת לאחת הסופרות הנקראות ביותר בעולם, בזכות ספרי הבילוש שלה. כך אפשר לראות שסיפור טוב יכול להישאר אהוב שנים רבות, וקהל חדש מגיע אליו שוב ושוב.",
-   "hard": "ב-25 בנובמבר 2002 נערך בלונדון ערב חגיגי לרגל חמישים שנה להצגה \"מלכודת העכבר\" של הסופרת אגתה כריסטי. מדובר במחזה מתח, כלומר סיפור שבו מנסים לגלות מה קרה ומי אשם. באותו ערב הוצגה ההצגה ה-20,807 שלה, בגאלה מלכותית, ערב חגיגי מיוחד שמציינים אותו בבריטניה. אם חגגו חמישים שנה בשנת 2002, ההצגה עלתה לראשונה בשנת 1952, כלומר לפני 74 שנים. אגתה כריסטי נחשבת לאחת הסופרות הנקראות ביותר בעולם, והיא מפורסמת בעיקר בזכות ספרי הבילוש שלה. הצגה שנשארת על הבמה עשרות שנים היא דבר נדיר מאוד, כי רוב ההצגות יורדות אחרי עונה אחת או שתיים. עבור חובבי תיאטרון, זו דוגמה לכך שסיפור טוב יכול להמשיך לעניין קהל חדש שוב ושוב. מי שאוהבים סיפורי בלשים יכולים לחפש בספרייה ספר של אגתה כריסטי, ולנסות לנחש מי האשם. גם מי שלא ראה את ההצגה בלונדון מכיר סיפורי בילוש מספרים וסרטים, והיום אפשר לצפות בסרטי בילוש רבים גם בבית. נושא להתייעצות בקבוצה: אילו סיפורי בלשים אתם אוהבים, ולמה.",
-   "questions": [
-    "האם ראיתם פעם הצגה או סרט על פי ספר של אגתה כריסטי? מה זכור לכם?",
-    "מה הייתה ההצגה הראשונה שראיתם בחיים?",
-    "איך לדעתכם הצגה אחת יכולה להימשך חמישים שנה?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם \"מלכודת העכבר\" היא הצגה?",
-     "האם אגתה כריסטי כתבה אותה?",
-     "האם החגיגה הייתה בלונדון?"
-    ],
-    "medium": [
-     "באיזו שנה חגגו חמישים שנה להצגה?",
-     "איזו הצגה בסך הכל נערכה באותו ערב?",
-     "איזה סוג של ערב נערך?"
-    ],
-    "hard": [
-     "מי כתבה את \"מלכודת העכבר\"?",
-     "מהו מספר ההצגה שהוצגה בערב החגיגי?",
-     "מה כתוב על הערב החגיגי בידיעה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "בריטניקה — On This Day, November 25 (באנגלית)",
-     "url": "https://www.britannica.com/on-this-day/November-25"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-25",
-   "ts": 1795560440,
-   "tr": {
-    "en": {
-     "title": "Today in History, November 25: \"The Mousetrap\" celebrated 50 years on stage",
-     "easy": "In 2002 they celebrated a play in London.\nIts name is \"The Mousetrap\".\nAgatha Christie wrote it.\nDirective, the play has been running for 50 years.\nThis was the 20,807th performance.\nIt was a royal festive evening.",
-     "medium": "On November 25, 2002, London celebrated fifty years of the play \"The Mousetrap\", a suspense play by author Agatha Christie. That evening, its 20,807th performance was staged, in a royal gala, meaning a special festive evening. If they celebrated fifty years in 2002, the play premiered in 1952. A play that stays on stage for so many years is a rare thing. Agatha Christie is considered one of the most widely read authors in the world, thanks to her detective books. Thus we can see that a good story can remain loved for many years, and a new audience comes to it again and again.",
-     "hard": "On November 25, 2002, a festive evening was held in London to mark fifty years of the play \"The Mousetrap\" by author Agatha Christie. This is a suspense play, meaning a story where people try to figure out what happened and who is to blame. That evening, its 20,807th performance was staged, in a royal gala, a special festive evening celebrated in Britain. If they celebrated fifty years in the year 2002, the play premiered for the first time in the year 1952, meaning 74 years ago. Agatha Christie is considered one of the most widely read authors in the world, and she is famous mainly thanks to her detective books. A play that stays on stage for decades is a very rare thing, because most plays close after one or two seasons. For theater fans, this is an example of how a good story can continue to interest a new audience again and again. Those who love detective stories can look for a book by Agatha Christie in the library, and try to guess who is to blame. Even those who did not see the play in London know detective stories from books and movies, and today one can watch many detective movies at home as well. A topic for group discussion: What detective stories do you like, and why.",
-     "questions": [
-      "Have you ever seen a play or movie based on a book by Agatha Christie? What do you remember?",
-      "What was the first play you ever saw in your life?",
-      "How do you think a single play can last for fifty years?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Is \"The Mousetrap\" a play?",
-       "Did Agatha Christie write it?",
-       "Was the celebration in London?"
-      ],
-      "medium": [
-       "In what year did they celebrate fifty years of the play?",
-       "Which performance in total was held that evening?",
-       "What kind of evening was held?"
-      ],
-      "hard": [
-       "Who wrote \"The Mousetrap\"?",
-       "What is the number of the performance that was staged on the festive evening?",
-       "What is written about the festive evening in the news item?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Этот день в истории, 25 ноября: «Мышеловка» отметила 50 лет на сцене",
-     "easy": "В 2002 году в Лондоне праздновали спектакль.\nЕго название «Мышеловка».\nАгата Кристи написала его.\nСпектакль шёл уже 50 лет.\nЭто был 20,807-й спектакль.\nБыл праздничный королевский вечер.",
-     "medium": "25 ноября 2002 года в Лондоне отметили пятьдесят лет спектакля «Мышеловка», детективной пьесы писательницы Агаты Кристи. В тот вечер состоялся его 20,807-й показ в рамках королевского гала-представления, то есть особенного праздничного вечера. Если пятьдесят лет праздновали в 2002 году, то впервые спектакль вышел на сцену в 1952 году. Пьеса, которая остается на сцене так много лет — это редкое явление. Агата Кристи считается одной из самых читаемых писательниц в мире благодаря своим детективным книгам. Так можно увидеть, что хорошая история может оставаться любимой долгие годы, и новая публика приходит на нее снова и снова.",
-     "hard": "25 ноября 2002 года в Лондоне прошел праздничный вечер по случаю пятидесятилетия спектакля «Мышеловка» писательницы Агаты Кристи. Речь идет о детективной пьесе, то есть истории, в которой пытаются выяснить, что произошло и кто виноват. В тот вечер был показан его 20,807-й спектакль на королевском гала-представлении — особом праздничном вечере, который отмечают в Великобритании. Если пятьдесят лет праздновали в 2002 году, то впервые спектакль был поставлен в 1952 году, то есть 74 года назад. Агата Кристи считается одной из самых читаемых писательниц в мире, и она знаменита главным образом благодаря своим детективным книгам. Спектакль, который держится на сцене десятки лет — это очень редкое явление, потому что большинство спектаклей идут всего один или два сезона. Для любителей театра это пример того, как хорошая история может продолжать интересовать новую публику снова и снова. Те, кто любит детективные истории, могут поискать в библиотеке книгу Агаты Кристи и попытаться угадать, кто виноват. Даже те, кто не видел спектакля в Лондоне, знают детективные истории по книгам и фильмам, а сегодня можно смотреть множество детективных фильмов и дома. Тема для обсуждения в группе: какие детективные истории вы любите и почему.",
-     "questions": [
-      "Видели ли вы когда-нибудь спектакль или фильм по книге Агаты Кристи? Что вам запомнилось?",
-      "Каким был самый первый спектакль, который вы увидели в жизни?",
-      "Как, по вашему мнению, один спектакль может идти пятьдесят лет?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Является ли «Мышеловка» спектаклем?",
-       "Написала ли ее Агата Кристи?",
-       "Происходило ли празднование в Лондоне?"
-      ],
-      "medium": [
-       "В каком году праздновали пятьдесят лет спектаклю?",
-       "Какое по счету представление в целом состоялось в тот вечер?",
-       "Какой тип вечера был проведен?"
-      ],
-      "hard": [
-       "Кто написала «Мышеловку»?",
-       "Каков номер спектакля, который показывали в праздничный вечер?",
-       "Что написано о праздничном вечере в заметке?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Hoy en la historia, 25 de noviembre: \"La ratonera\" celebró 50 años en el escenario",
-     "easy": "En 2002 celebraron una obra de teatro en Londres.\nSu nombre es \"La ratonera\".\nAgatha Christie la escribió.\nLa obra lleva en cartelera ya 50 años.\nFue la función número 20,807.\nHubo una noche festiva real.",
-     "medium": "El 25 de noviembre de 2002 celebraron en Londres cincuenta años de la obra \"La ratonera\", una obra de misterio de la escritora Agatha Christie. Esa misma noche se presentó su función número 20,807, en una gala real, es decir, una noche festiva especial. Si celebraron cincuenta años en 2002, la obra se estrenó en 1952. Una obra que se mantiene en el escenario durante tantos años es algo poco común. Agatha Christie es considerada una de las escritoras más leídas del mundo, gracias a sus libros policiales. De este modo se puede ver que una buena historia puede seguir siendo amada durante muchos años, y un nuevo público llega a ella una y otra vez.",
-     "hard": "El 25 de noviembre de 2002 se celebró en Londres una noche festiva con motivo de los cincuenta años de la obra \"La ratonera\" de la escritora Agatha Christie. Se trata de una obra de misterio, es decir, una historia en la que se intenta descubrir qué pasó y quién es el culpable. Esa misma noche se presentó su función número 20,807, en una gala real, una noche festiva especial que se celebra en Gran Bretaña. Si celebraron cincuenta años en el año 2002, la obra se estrenó por primera vez en el año 1952, es decir, hace 74 años. Agatha Christie es considerada una de las escritoras más leídas del mundo, y es famosa principalmente gracias a sus libros policiales. Una obra que se mantiene en el escenario durante décadas es algo muy poco común, porque la mayoría de las obras se retiran después de una temporada o dos. Para los amantes del teatro, este es un ejemplo de que una buena historia puede seguir interesando a un público nuevo una y otra vez. Quienes aman las historias policiales pueden buscar en la biblioteca un libro de Agatha Christie, e intentar adivinar quién es el culpable. Incluso quienes no vieron la obra en Londres conocen historias policiales por libros y películas, y hoy en día se pueden ver muchas películas policiales también en casa. Un tema para consultar en grupo: qué historias policiales les gustan a ustedes, y por qué.",
-     "questions": [
-      "¿Han visto ustedes alguna vez una obra de teatro o una película basada en un libro de Agatha Christie? ¿Qué recuerdan?",
-      "¿Cuál fue la primera obra de teatro que vieron en su vida?",
-      "¿Cómo creen ustedes que una sola obra de teatro puede durar cincuenta años?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Es \"La ratonera\" una obra de teatro?",
-       "¿La escribió Agatha Christie?",
-       "¿La celebración fue en Londres?"
-      ],
-      "medium": [
-       "¿En qué año celebraron los cincuenta años de la obra?",
-       "¿Qué función en total se llevó a cabo esa misma noche?",
-       "¿Qué tipo de noche se llevó a cabo?"
-      ],
-      "hard": [
-       "¿Quién escribió \"La ratonera\"?",
-       "¿Cuál es el número de la obra que se presentó en la noche festiva?",
-       "¿Qué se escribe sobre la noche festiva en la noticia?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-25-birthdays-1",
-   "topic": "birthdays",
-   "title": "נולדו היום, 25 בנובמבר: ג'ו דימג'יו וניקולאי ואבילוב",
-   "easy": "היום נולדו שני אנשים מפורסמים.\nג'ו דימג'יו נולד ב-1914.\nהוא היה שחקן בייסבול אמריקאי.\nניקולאי ואבילוב נולד ב-1887.\nהוא היה מדען רוסי.\nהוא חקר צמחים וגנטיקה.",
-   "medium": "ג'ו דימג'יו, שנולד ב-25 בנובמבר 1914, היה שחקן בייסבול אמריקאי מפורסם. הוא שיחק בקבוצת ניו יורק ינקיז, והיה מהכוכבים הגדולים של הענף. ניקולאי ואבילוב, שנולד באותו תאריך ב-1887, היה גנטיקאי רוסי. גנטיקה היא תחום המדע שחוקר איך תכונות עוברות מהורים לילדים, בצמחים, בבעלי חיים ובבני אדם. ואבילוב עסק בצמחי מאכל, ואסף זרעים מאזורים רבים בעולם. בייסבול הוא משחק קבוצתי עם כדור ומחבט, אהוב מאוד בארצות הברית. הלידה של שניהם בתאריך הזה, אבל בהפרש של עשרות שנים.",
-   "hard": "ג'ו דימג'יו נולד ב-25 בנובמבר 1914 בארצות הברית, והיה שחקן בייסבול. הוא שיחק בקבוצת ניו יורק ינקיז ונחשב לאחד הכוכבים הגדולים של הענף בזמנו. בשנת 1941 קבע שיא מפורסם: הוא פגע בכדור במשך 56 משחקים רצופים. עד היום זכור השיא הזה כאחד ההישגים הגדולים בבייסבול. ניקולאי ואבילוב נולד באותו תאריך בשנת 1887 ברוסיה, והיה גנטיקאי. גנטיקה היא תחום המדע שחוקר איך תכונות עוברות מדור לדור. ואבילוב נסע לארצות רבות ואסף צמחים וזרעים, כדי להבין מאיפה הגיעו צמחי המאכל הנפוצים, כמו חיטה. את האוסף הגדול שלו שמרו בעיר סנט פטרסבורג, ועל פי אותו רעיון מקימים היום בנקי זרעים בעולם. תאריכי הלידה אומתו מול אתר בריטניקה. בייסבול הוא משחק קבוצתי עם כדור ומחבט, אהוב מאוד בארצות הברית. חיטה היא אחד מצמחי המאכל החשובים בעולם, והלחם שאנחנו אוכלים עשוי ממנה. כך אפשר לראות איך שני אנשים שנולדו באותו יום בשנה, אחד בעולם הספורט ואחד בעולם המדע, השאירו חותם בתחומים שונים לגמרי. שניהם מוכרים עד היום.",
-   "questions": [
-    "האם אתם מכירים ספורטאי שאהבתם בנעורים? מי היה?",
-    "איזה צמח או מאכל גידלתם או אהבתם בילדותכם?",
-    "מה דעתכם על כך שמדענים אוספים זרעים כדי לשמור אותם לדורות הבאים?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם ג'ו דימג'יו היה שחקן בייסבול?",
-     "האם ניקולאי ואבילוב היה מדען?",
-     "האם הם נולדו ב-25 בנובמבר?"
-    ],
-    "medium": [
-     "באיזו קבוצה שיחק דימג'יו?",
-     "באיזו שנה נולד ואבילוב?",
-     "מה אסף ואבילוב?"
-    ],
-    "hard": [
-     "כמה משחקים רצופים פגע דימג'יו בכדור בשנת 1941?",
-     "באיזו עיר שמרו את אוסף הזרעים של ואבילוב?",
-     "מהי גנטיקה, לפי הידיעה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "בריטניקה — On This Day, November 25: Featured Biographies (באנגלית)",
-     "url": "https://www.britannica.com/on-this-day/November-25"
-    }
-   ],
-   "verified": false,
-   "date": "2026-11-25",
-   "ts": 1795560440,
-   "people": [
-    "ג'ו דימג'יו",
-    "ניקולאי ואבילוב"
-   ],
-   "tr": {
-    "en": {
-     "title": "Born today, November 25: Joe DiMaggio and Nikolai Vavilov",
-     "easy": "Two famous people were born today.\nJoe DiMaggio was born in 1914.\nHe was an American baseball player.\nNikolai Vavilov was born in 1887.\nHe was a Russian scientist.\nHe researched plants and genetics.",
-     "medium": "Joe DiMaggio, who was born on November 25, 1914, was a famous American baseball player. He played for the New York Yankees team, and was one of the biggest stars of the sport. Nikolai Vavilov, who was born on the same date in 1887, was a Russian geneticist. Genetics is the field of science that studies how traits are passed from parents to children, in plants, in animals, and in human beings. Vavilov dealt with food crops, and collected seeds from many areas in the world. Baseball is a team game with a ball and a bat, very loved in the United States. The birth of both of them is on this date, but with a gap of decades.",
-     "hard": "Joe DiMaggio was born on 25 November 1914 in the United States, and was a baseball player. He played for the New York Yankees team and was considered one of the biggest stars of the sport in his time. In 1941 he set a famous record: he hit the ball in 56 consecutive games. To this day this record is remembered as one of the greatest achievements in baseball. Nikolai Vavilov was born on the same date in 1887 in Russia, and was a geneticist. Genetics is the field of science that researches how traits pass from generation to generation. Vavilov traveled to many countries and collected plants and seeds, in order to understand where common food plants, like wheat, came from. His large collection was kept in the city of Saint Petersburg, and based on that same idea seed banks are being established today around the world. The birth dates were verified against the Britannica website. Baseball is a team game with a ball and a bat, very loved in the United States. Wheat is one of the most important food plants in the world, and the bread we eat is made from it. Thus one can see how two people born on the same day of the year, one in the world of sports and one in the world of science, left a mark in completely different fields. Both are known to this day.",
-     "questions": [
-      "Do you know an athlete you loved in your youth? Who was it?",
-      "What plant or food did you grow or love in your childhood?",
-      "What do you think about scientists collecting seeds to save them for future generations?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Was Joe DiMaggio a baseball player?",
-       "Was Nikolai Vavilov a scientist?",
-       "Were they born on 25 November?"
-      ],
-      "medium": [
-       "Which team did DiMaggio play for?",
-       "In what year was Vavilov born?",
-       "What did Vavilov collect?"
-      ],
-      "hard": [
-       "How many consecutive games did DiMaggio hit the ball in 1941?",
-       "In which city was Vavilov's seed collection kept?",
-       "What is genetics, according to the report?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Родились сегодня, 25 ноября: Джо Ди Маджо и Николай Вавилов",
-     "easy": "Сегодня родились два известных человека.\nДжо Ди Маджо родился в 1914.\nОн был американским игроком в бейсбол.\nНиколай Вавилов родился в 1887.\nОн был русским ученым.\nОн исследовал растения и генетику.",
-     "medium": "Джо Ди Маджо, родившийся 25 ноября 1914, был известным американским бейсболистом. Он играл в команде Нью-Йорк Янкиз и был одной из величайших звезд этого вида спорта. Николай Вавилов, родившийся в ту же дату в 1887, был русским генетиком. Генетика — это область науки, которая исследует, как признаки передаются от родителей к детям у растений, животных и людей. Вавилов занимался пищевыми растениями и собирал семена во многих регионах мира. Бейсбол — это командная игра с мячом и битой, очень любимая в Соединенных Штатах. Рождение обоих в эту дату, но с разницей в десятки лет.",
-     "hard": "Джо Димадио родился 25 ноября 1914 года в Соединенных Штатах и был игроком в бейсбол. Он играл в команде Нью-Йорк Янкиз и считался одной из величайших звезд этого вида спорта в свое время. В 1941 году он установил знаменитый рекорд: он отбивал мяч в 56 матчах подряд. По сей день этот рекорд помнят как одно из величайших достижений в бейсболе. Николай Вавилов родился в ту же дату в 1887 году в России и был генетиком. Генетика — это область науки, которая изучает, как признаки передаются из поколения в поколение. Вавилов ездил во многие страны и собирал растения и семена, чтобы понять, откуда появились распространенные пищевые растения, такие как пшеница. Его большую коллекцию сохранили в городе Санкт-Петербург, и по той же идее сегодня создают банки семян по всему миру. Даты рождения были проверены по сайту Британка. Бейсбол — это командная игра с мячом и битой, очень любимая в Соединенных Штатах. Пшеница — одно из важнейших пищевых растений в мире, и хлеб, который мы едим, делается из нее. Так можно увидеть, как два человека, родившиеся в один и тот же день года, один из мира спорта, а другой из мира науки, оставили след в совершенно разных областях. Оба они известны по сей день.",
-     "questions": [
-      "Знаете ли вы спортсмена, которого вы любили в юности? Кто это был?",
-      "Какое растение или еду вы выращивали или любили в вашем детстве?",
-      "Что вы думаете о том, что ученые собирают семена, чтобы сохранить их для будущих поколений?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Был ли Джо Димадио игроком в бейсбол?",
-       "Был ли Николай Вавилов ученым?",
-       "Родились ли они 25 ноября?"
-      ],
-      "medium": [
-       "В какой команде играл Димадио?",
-       "В каком году родился Вавилов?",
-       "Что собирал Вавилов?"
-      ],
-      "hard": [
-       "В скольких матчах подряд Димадио отбивал мяч в 1941 году?",
-       "В каком городе сохранили коллекцию семян Вавилова?",
-       "Что такое генетика, согласно сообщению?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Nacidos hoy, 25 de noviembre: Joe DiMaggio y Nikolái Vavílov",
-     "easy": "Hoy nacieron dos personas famosas.\nJoe DiMaggio nació en 1914.\nÉl era un jugador de béisbol estadounidense.\nNikolái Vavílov nació en 1887.\nÉl era un científico ruso.\nÉl investigó plantas y genética.",
-     "medium": "Joe DiMaggio, que nació el 25 de noviembre de 1914, fue un famoso jugador de béisbol estadounidense. Él jugó en el equipo New York Yankees, y fue una de las grandes estrellas de esta disciplina. Nikolái Vavílov, que nació en la misma fecha en 1887, fue un genetista ruso. La genética es el campo de la ciencia que investiga cómo se transmiten los rasgos de padres a hijos, en plantas, en animales y en seres humanos. Vavílov se ocupó de plantas alimenticias y recolectó semillas de muchas regiones del mundo. El béisbol es un juego en equipo con pelota y bate, muy querido en Estados Unidos. El nacimiento de ambos es en esta misma fecha, pero con una diferencia de décadas.",
-     "hard": "Joe DiMaggio nació el 25 de noviembre de 1914 en Estados Unidos y fue jugador de béisbol. Jugó en el equipo de los New York Yankees y es considerado uno de los grandes astros de este deporte en su época. En el año 1941 estableció un récord famoso: conectó de hit durante 56 partidos consecutivos. Hasta hoy este récord es recordado como uno de los mayores logros en el béisbol. Nikolái Vavílov nació en la misma fecha en el año 1887 en Rusia y fue genetista. La genética es el campo de la ciencia que investiga cómo los rasgos pasan de generación en generación. Vavílov viajó a muchos países y recolectó plantas y semillas para entender de dónde provienen las plantas comestibles comunes, como el trigo. Su gran colección se guardó en la ciudad de San Petersburgo, y basándose en esa misma idea hoy se establecen bancos de semillas en el mundo. Las fechas de nacimiento fueron verificadas en el sitio de la Enciclopedia Británica. El béisbol es un juego en equipo con pelota y bate, muy querido en Estados Unidos. El trigo es una de las plantas comestibles más importantes del mundo, y el pan que comemos está hecho de él. Así se puede ver cómo dos personas que nacieron el mismo día del año, una en el mundo del deporte y otra en el mundo de la ciencia, dejaron su huella en campos completamente diferentes. Ambos son reconocidos hasta el día de hoy.",
-     "questions": [
-      "¿Conocen a algún deportista que les haya gustado en su juventud? ¿Quién era?",
-      "¿Qué planta o comida cultivaron o les gustó en su infancia?",
-      "¿Qué opinan de que los científicos recojan semillas para guardarlas para las próximas generaciones?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Fue Joe DiMaggio jugador de béisbol?",
-       "¿Fue Nikolái Vavílov científico?",
-       "¿Nacieron el 25 de noviembre?"
-      ],
-      "medium": [
-       "¿En qué equipo jugó DiMaggio?",
-       "¿En qué año nació Vavílov?",
-       "¿Qué recolectó Vavílov?"
-      ],
-      "hard": [
-       "¿En cuántos partidos consecutivos conectó DiMaggio la pelota en el año 1941?",
-       "¿En qué ciudad se guardó la colección de semillas de Vavílov?",
-       "¿Qué es la genética, según la noticia?"
       ]
      }
     }
