@@ -42,7 +42,115 @@
    ],
    "verified": true,
    "date": "2026-12-03",
-   "ts": 1796272786
+   "ts": 1796272786,
+   "tr": {
+    "en": {
+     "title": "Before you click: A sophisticated WhatsApp message leading to a spoofed website",
+     "easy": "A WhatsApp message can look real.\nIt comes in the name of a person you know.\nIt asks to vote for a girl in a contest.\nThe link leads to a fake website.\nYou must not enter a verification code name.\nIf there is doubt, call the sender.",
+     "medium": "In recent days, a sophisticated WhatsApp message has spread in Israel. The message arrives as if from a known person, and addresses you by your name. It asks to vote for a girl named Maya in a contest, where the prize is study funding. The link leads to a spoofed website, which asks to enter a phone number and a WhatsApp verification code. Whoever enters the code gives the attackers access to the account, and they can send messages in their name to all contacts. The Israel National Cyber Directorate recommends not entering verification codes on such websites, and checking with the sender in a separate conversation. You can also check a suspicious link on the \"ClickCheck\" service of the Directorate.",
+     "hard": "According to an article published in Israel Hayom on November 29, many Israelis fell into the trap of a particularly sophisticated WhatsApp message. The message is sent as if from a contact or acquaintance, and addresses the recipient by their first name. In the example brought in the article, it asks to vote for a girl named Maya, the daughter of a seeming acquaintance, in a contest where the prize is study funding. The link leads to a website that looks normal and reliable, and to which pictures of the girl were attached. The website asks to enter a phone number and confirm the vote using a WhatsApp verification code. Connecting the account gives the attackers full access to it, and they can send malicious messages in the user's name to his contacts, and therefore even a message from a known person might be part of the scam. This website has already been taken down. In early November, the Israel National Cyber Directorate warned of a similar wave, in which recipients were asked to vote for \"the most talented ballet dancer\". The Cyber Directorate recommends not connecting the account for the purpose of voting, not entering verification codes and not scanning QR codes on external websites. Whoever already connected the account needs to enter WhatsApp settings, choose \"Linked devices\" and disconnect unfamiliar devices, and afterwards warn the contacts. You can check a suspicious link on the Cyber Directorate's \"ClickCheck\" service, and get help at the 119 hotline.",
+     "questions": [
+      "Did you ever receive a message that looked strange from a known person? What did you do?",
+      "How do you check if a message is real before you click on a link?",
+      "In your opinion, how can one help friends who are less familiar with the phone to be careful?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Can the message arrive in the name of a known person?",
+       "Is it allowed to enter a verification code on such a website?",
+       "Is it worthwhile to check with the sender in a separate conversation?"
+      ],
+      "medium": [
+       "What does the message ask?",
+       "What does the spoofed website ask to enter?",
+       "Which Cyber Directorate service checks suspicious links?"
+      ],
+      "hard": [
+       "On what date was the article published?",
+       "What needs to be done by whoever already connected the account?",
+       "What was the message that the Cyber Directorate warned about in early November?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Прежде чем нажимать: хитроумное сообщение в WhatsApp, ведущее на поддельный сайт",
+     "easy": "Сообщение в WhatsApp может выглядеть настоящим.\nОно приходит от человека, которого вы знаете.\nВ нем просят проголосовать за девочку на конкурсе.\nСсылка ведет на поддельный сайт.\nНельзя вводить проверочный код.\nЕсли есть сомнения, звонят отправителю.",
+     "medium": "В последние дни в Израиле распространилось хитроумное сообщение в WhatsApp. Сообщение приходит якобы от знакомого человека и обращается к вам по имени. В нем просят проголосовать за девочку по имени Майя в конкурсе, где призом является финансирование учебы. Ссылка ведет на поддельный сайт, который просит ввести номер телефона и проверочный код WhatsApp. Тот, кто вводит код, дает злоумышленникам доступ к аккаунту, и они могут отправлять сообщения от его имени всем контактам. Национальное управление кибербезопасности рекомендует не вводить проверочные коды на таких сайтах и проверять информацию с отправителем в отдельном разговоре. Подозрательную ссылку также можно проверить в сервисе «Клик-чек» управления.",
+     "hard": "Согласно статье, опубликованной в «Исраэль ха-йом» 29 ноября, многие израильтяне попались на удочку особенно хитроумного сообщения в WhatsApp. Сообщение отправляется якобы от контакта или знакомого и обращается к адресату по имени. В примере, приведенном в статье, оно просит проголосовать за девочку по имени Майя, дочь якобы знакомого, в конкурсе, где призом является финансирование учебы. Ссылка ведет на сайт, который выглядит обычным и надежным, и к нему прикреплены фотографии девочки. Сайт просит ввести номер телефона и подтвердить голосование с помощью проверочного кода WhatsApp. Подключение аккаунта дает злоумышленникам полный доступ к нему, и они могут отправлять вредоносные сообщения от имени пользователя его контактам, поэтому даже сообщение от знакомого человека может быть частью мошенничества. Этот сайт уже удален из сети. В начале ноября Национальное управление кибербезопасности предупреждало об аналогичной волне, в которой адресатов просили проголосовать за «самую талантливую артистку балета». Управление кибербезопасности рекомендует не подключать аккаунт ради голосования, не вводить проверочные коды и не сканировать QR-коды на сторонних сайтах. Тот, кто уже подключил аккаунт, должен зайти в настройки WhatsApp, выбрать «Связанные устройства» и отключить незнакомые устройства, а затем предупредить свои контакты. Подозрательную ссылку можно проверить в сервисе «Клик-чек» управления кибербезопасности и получить помощь по телефону 119.",
+     "questions": [
+      "Получали ли вы когда-нибудь странное сообщение от знакомого человека? Что вы сделали?",
+      "Как вы проверяете, настоящее ли сообщение, прежде чем нажать на ссылку?",
+      "Как, по вашему мнению, можно помочь подругам, которые меньше знакомы с телефоном, быть осторожными?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Может ли сообщение прийти от имени знакомого человека?",
+       "Разрешено ли вводить проверочный код на таком сайте?",
+       "Стоит ли проверить информацию с отправителем в отдельном разговоре?"
+      ],
+      "medium": [
+       "О чем просит сообщение?",
+       "Что поддельный сайт просит ввести?",
+       "Какой сервис управления кибербезопасности проверяет подозрительные ссылки?"
+      ],
+      "hard": [
+       "Какого числа была опубликована статья?",
+       "Что должен сделать тот, кто уже подключил аккаунт?",
+       "Каким было сообщение, о котором предупреждало Национальное управление кибербезопасности в начале ноября?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Antes de hacer clic: un mensaje de WhatsApp sofisticado que lleva a un sitio web falso",
+     "easy": "Un mensaje de WhatsApp puede parecer real.\nLlega en nombre de una persona que conocen.\nPide votar por una niña en un concurso.\nEl enlace lleva a un sitio falso.\nEstá prohibido ingresar un código de verificación.\nSi hay dudas, se llama al remitente.",
+     "medium": "En los últimos días se ha extendido en Israel un mensaje de WhatsApp sofisticado. El mensaje llega como si fuera de una persona conocida y se dirige a ustedes por su nombre. Pide votar por una niña llamada Maya en un concurso en el que el premio es la financiación de estudios. El enlace lleva a un sitio web falso que pide ingresar un número de teléfono y un código de verificación de WhatsApp. Quien ingresa el código da a los atacantes acceso a la cuenta, y ellos pueden enviar mensajes en su nombre a todos los contactos. La Dirección Nacional Cibernética recomienda no ingresar códigos de verificación en tales sitios web y verificar con el remitente en una conversación separada. También se puede comprobar un enlace sospechoso en el servicio \"Click Check\" de la dirección.",
+     "hard": "Según un artículo publicado en Israel Hayom el 29 de noviembre, muchos israelíes han caído en la trampa de un mensaje de WhatsApp especialmente sofisticado. El mensaje se envía como si fuera de un contacto o conocido, y se dirige al destinatario por su nombre de pila. En el ejemplo citado en el artículo, pide votar por una niña llamada Maya, supuestamente hija de un conocido, en un concurso en el que el premio es la financiación de estudios. El enlace lleva a un sitio web que parece normal y fiable, al que se adjuntaron fotos de la niña. El sitio web pide ingresar un número de teléfono y confirmar la votación mediante un código de verificación de WhatsApp. Conectar la cuenta da a los atacantes acceso completo a ella, y pueden enviar mensajes maliciosos en nombre del usuario a sus contactos, por lo que incluso un mensaje de una persona conocida puede ser parte de la estafa. Este sitio web ya ha sido dado de baja. A principios de noviembre, la Dirección Nacional Cibernética advirtió sobre una ola similar en la que se pidió a los destinatarios votar por \"la bailarina de ballet más talentosa\". La dirección cibernética recomienda no conectar la cuenta para votar, no ingresar códigos de verificación y no escanear códigos QR en sitios web externos. Quien ya haya conectado la cuenta debe ingresar a la configuración de WhatsApp, seleccionar \"Dispositivos vinculados\" y desconectar los dispositivos desconocidos, y luego advertir a los contactos. Se puede comprobar un enlace sospechoso en el servicio \"Click Check\" de la Dirección Cibernética y obtener ayuda en la línea directa 119.",
+     "questions": [
+      "¿Alguna vez recibieron un mensaje que parecía extraño de una persona conocida? ¿Qué hicieron?",
+      "¿Cómo comprueban si un mensaje es real antes de hacer clic en un enlace?",
+      "En su opinión, ¿cómo se puede ayudar a las amigas que conocen menos el teléfono a tener cuidado?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Puede el mensaje llegar en nombre de una persona conocida?",
+       "¿Está permitido ingresar un código de verificación en un sitio web así?",
+       "¿Conviene verificar con el remitente en una conversación separada?"
+      ],
+      "medium": [
+       "¿Qué pide el mensaje?",
+       "¿Qué pide ingresar el sitio web falso?",
+       "¿Qué servicio de la Dirección Cibernética comprueba enlaces sospechosos?"
+      ],
+      "hard": [
+       "¿En qué fecha se publicó el artículo?",
+       "¿Qué debe hacer quien ya conectó la cuenta?",
+       "¿Cuál fue el mensaje sobre el cual advirtió la Dirección Cibernética a principios de noviembre?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-03-israel-1",
@@ -2318,9 +2426,9 @@
       ]
      },
      "questions": [
-      "Do you remember a period when a unity government was established in the country? What do you remember about it?",
-      "In your opinion, what is important in order for different parties to succeed in working together? Explain.",
-      "How do you stay updated on the news, and what is important for you to know before elections?"
+      "Do you remember a period when a unity government was established in the country? What do you remember from it?",
+      "In your opinion, what is important for different parties to succeed in working together? Explain.",
+      "How do you update yourselves on the news, and what is important for you to know before elections?"
      ]
     },
     "ru": {
@@ -2346,8 +2454,8 @@
       ]
      },
      "questions": [
-      "Вы помните период, когда в стране было создано правительство национального единства? Что вам из этого запомнилось?",
-      "По вашему мнению, что важно для того, чтобы разные партии могли успешно работать вместе? Обоснуйте.",
+      "Помните ли вы период, когда в стране было создано правительство национального единства? Что вам запомнилось из этого времени?",
+      "Как вы считаете, что важно для того, чтобы разные партии смогли работать вместе? Аргументируйте.",
       "Как вы узнаете новости и что вам важно знать перед выборами?"
      ]
     },
@@ -2374,9 +2482,9 @@
       ]
      },
      "questions": [
-      "¿Recuerdan una época en la que se estableció un gobierno de unidad en el país? ¿Qué recuerdan de ella?",
-      "En su opinión, ¿qué es importante para que diferentes partidos logren trabajar juntos? Expliquen su respuesta.",
-      "¿Cómo se mantienen informados de las noticias, y qué es importante para ustedes saber antes de unas elecciones?"
+      "¿Recuerdan una época en la que se estableció un gobierno de unidad en el país? ¿Qué recuerdan de él?",
+      "En su opinión, ¿qué es importante para que diferentes partidos logren trabajar juntos? Justifiquen.",
+      "¿Cómo se mantien al tanto de las noticias y qué es importante para ustedes saber antes de unas elecciones?"
      ]
     }
    },
@@ -2760,8 +2868,8 @@
      },
      "questions": [
       "Do you remember this story from the news or from books? What do you remember?",
-      "When did you feel that you needed to stand your ground? Tell about it.",
-      "What is your opinion about a quiet protest as a way to achieve change? Explain."
+      "When did you feel that you need to stand your ground? Tell us.",
+      "What is your opinion on a silent protest as a way to achieve change? Explain."
      ]
     },
     "ru": {
@@ -2787,9 +2895,9 @@
       ]
      },
      "questions": [
-      "Вы помните эту историю из новостей или из книг? Что вам запомнилось?",
-      "Когда вы чувствовали, что должны постоять за себя? Расскажите.",
-      "Что вы думаете о тихом протесте как о способе добиться изменений? Обоснуйте."
+      "Помните ли вы эту историю из новостей или из книг? Что вам запомнилось?",
+      "Когда вы чувствовали, что вам нужно постоять за себя? Расскажите.",
+      "Что вы думаете о тихом протесте как о способе добиться изменений? Аргументируйте."
      ]
     },
     "es": {
@@ -2816,8 +2924,8 @@
      },
      "questions": [
       "¿Recuerdan esta historia de las noticias o de los libros? ¿Qué recuerdan?",
-      "¿Cuándo sintieron que debían hacerse valer? Cuéntennos.",
-      "¿Qué opinan de una protesta silenciosa como forma de lograr un cambio? Expliquen su respuesta."
+      "¿Cuándo sintieron que necesitaban hacerse valer? Cuéntennos.",
+      "¿Qué opinan de una protesta silenciosa como forma de lograr un cambio? Justifiquen."
      ]
     }
    },
@@ -3793,9 +3901,9 @@
       ]
      },
      "questions": [
-      "What do you know about Switzerland, and have you visited it or heard about it?",
+      "What do you know about Switzerland, and if you visited it or heard about it?",
       "In your opinion, should a neutral country sell weapons? Explain.",
-      "Which Swiss product do you know?"
+      "What Swiss product do you know?"
      ]
     },
     "ru": {
@@ -3821,8 +3929,8 @@
       ]
      },
      "questions": [
-      "Что вы знаете о Швейцарии, и бывали ли вы в ней или слышали о ней?",
-      "Должна ли, по вашему мнению, нейтральная страна продавать оружие? Обоснуйте.",
+      "Что вы знаете о Швейцарии, бывали ли вы в ней или слышали о ней?",
+      "Должна ли, по вашему мнению, нейтральная страна продавать оружие? Аргументируйте.",
       "Какой швейцарский продукт вы знаете?"
      ]
     },
@@ -3849,8 +3957,8 @@
       ]
      },
      "questions": [
-      "¿Qué saben sobre Suiza, y si la han visitado o han oído hablar de ella?",
-      "¿Creen que un país neutral debe vender armas? Expliquen su respuesta.",
+      "¿Qué saben sobre Suiza y si la han visitado o han oído hablar de ella?",
+      "En su opinión, ¿debe un país neutral vender armas? Justifiquen.",
       "¿Qué producto suizo conocen?"
      ]
     }
@@ -5864,9 +5972,9 @@
       ]
      },
      "questions": [
-      "Do you remember the Central Bus Station in Tel Aviv? What do you remember about it?",
+      "Do you remember the Central Bus Station in Tel Aviv? What do you remember from it?",
       "Do you think it is important to dismantle old buildings? Explain.",
-      "How did you travel by public transportation once, and where to?"
+      "How did you travel once by public transportation, and where to?"
      ]
     },
     "ru": {
@@ -5892,9 +6000,9 @@
       ]
      },
      "questions": [
-      "Вы помните Центральную автостанцию в Тель-Авиве? Что вам из этого запомнилось?",
-      "Считаете ли вы, что важно сносить старые здания? Обоснуйте.",
-      "Как вы ездили на общественном транспорте раньше и куда?"
+      "Помните ли вы Центральную станцию в Тель-Авиве? Что вам запомнилось из этого?",
+      "Считаете ли вы, что важно сносить старые здания? Аргументируйте.",
+      "Как вы ездили когда-то на общественном транспорте и куда?"
      ]
     },
     "es": {
@@ -5920,9 +6028,9 @@
       ]
      },
      "questions": [
-      "¿Recuerdan la Estación Central de Autobuses en Tel Aviv? ¿Qué recuerdan de ella?",
-      "¿Piensan que es importante demoler edificios antiguos? Expliquen su respuesta.",
-      "¿Cómo viajaban antes en transporte público, y a dónde?"
+      "¿Recuerdan la Estación Central de Autobuses de Tel Aviv? ¿Qué recuerdan de ella?",
+      "¿Creen que es importante demoler edificios antiguos? Justifiquen.",
+      "¿Cómo viajaban antes en transporte público y a dónde?"
      ]
     }
    },
@@ -6485,7 +6593,7 @@
      "questions": [
       "Где вы были в день создания государства или что вам о нем рассказывали?",
       "Что вам запомнилось из больших празднеств на улице?",
-      "Что, по вашему мнению, важно знать молодому поколению о той эпохе? Обоснуйте."
+      "Что, по вашему мнению, важно знать молодому поколению о той эпохе? Аргументируйте."
      ]
     },
     "es": {
@@ -6511,1046 +6619,10 @@
       ]
      },
      "questions": [
-      "¿Dónde estaban el día en que se fundó el país, o qué les contaron sobre él?",
+      "¿Dónde estaban el día en que se fundó el Estado o qué les contaron sobre él?",
       "¿Qué recuerdan de las grandes celebraciones en la calle?",
-      "¿Qué es importante que la generación joven sepa sobre aquella época, en su opinión? Expliquen su respuesta."
+      "En su opinión, ¿qué es importante que la generación joven sepa sobre aquella época? Justifiquen."
      ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-26-israel-1",
-   "topic": "israel",
-   "title": "ריקול לסרדינים: נמצא בהם ארסן",
-   "easy": "משרד הבריאות הודיע על ריקול.\nריקול הוא החזרת מוצר מהחנויות.\nמדובר בסרדינים בקופסאות שימורים.\nבבדיקה נמצא בהם ארסן גבוה.\nכדאי לבדוק את הקופסאות בבית.",
-   "medium": "משרד הבריאות הודיע על ריקול, כלומר החזרה של מוצרים מהחנויות, למוצרי סרדינים של חברה שמייבאת אותם לישראל. הסיבה: בבדיקת איכות של היצרן עצמו נמצאה בהם כמות גבוהה של ארסן, חומר שאינו טוב לבריאות. הריקול כולל שלושה מוצרים: סרדינים בשמן חמניות, סרדינים ברוטב עגבניות וסרדינים בשמן חמניות עם צ'ילי. מי שקנה סרדינים כאלה כדאי שיבדוק בבית את הקופסאות, את משקל המוצר ואת תאריך התפוגה שמודפס עליהן. הריקול נועד להגן על הציבור, ומי שרוצה פרטים נוספים יכול לפנות למשרד הבריאות.",
-   "hard": "משרד הבריאות פרסם הודעה על ריקול, כלומר החזרה מהמדפים, של מוצרי סרדינים של חברת \"אוניברסל נ.ח.ה יבוא ושיווק בע\"מ\". לפי ההודעה, בקרת האיכות של היצרן עצמו מצאה בסרדינים רמות גבוהות של ארסן. הריקול חל על שלושה מוצרים. הראשון הוא סרדינים בשמן חמניות במשקל 124 גרם, שתאריך התפוגה שלו הוא 23 בספטמבר 2028. השני הוא סרדינים ברוטב עגבניות במשקל 125 גרם, ותאריך התפוגה שלו הוא 24 בספטמבר 2028. השלישי הוא סרדינים בשמן חמניות עם צ'ילי במשקל 124 גרם, גם הוא עם תאריך תפוגה של 24 בספטמבר 2028. בהודעה פורטו גם הברקודים של המוצרים, והם מודפסים על האריזות. מי שיש לו בבית קופסאות כאלה יכול להשוות את המשקל, את תאריך התפוגה ואת הברקוד שעל האריזה לפרטים שפורסמו, ולבדוק אם המוצר שלו נכלל בריקול. ההודעה פורסמה ביום שלישי, 24 בנובמבר. ריקול הוא צעד שבו מוציאים מוצר מהמדפים כדי שלא יגיע לצרכנים, וחשוב לבדוק את האריזות בארון ובמזווה. מי שאינו בטוח אם המוצר שלו נכלל בריקול יכול לשאול את הרוקח או לפנות למשרד הבריאות.",
-   "questions": [
-    "האם בבית שלכם אוכלים סרדינים או דגים משומרים? באילו מאכלים משתמשים בהם?",
-    "האם אתם נוהגים לקרוא את התוויות על האריזות ולבדוק תאריך תפוגה? ספרו.",
-    "האם לדעתכם חשוב שחברות יפרסמו ריקול כשנמצאת בעיה במוצר? הסבירו למה."
-   ],
-   "qlevels": {
-    "easy": [
-     "האם משרד הבריאות הודיע על ריקול?",
-     "האם מדובר בסרדינים?",
-     "האם בבדיקה נמצא ארסן?"
-    ],
-    "medium": [
-     "איזו חברה מייבאת את הסרדינים?",
-     "מה נמצא בסרדינים בבדיקת האיכות של היצרן?",
-     "כמה מוצרים נכללים בריקול?"
-    ],
-    "hard": [
-     "מה תאריך התפוגה של הסרדינים ברוטב עגבניות?",
-     "מה משקל הסרדינים בשמן חמניות עם צ'ילי?",
-     "מי מצא את הארסן, לפי ההודעה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet: עקב הימצאות ארסן: ריקול למוצרי סרדינים של \"אוניברסל נ.ח.ה יבוא ושיווק בע\"מ\" (24.11.2026)",
-     "url": "https://www.ynet.co.il/news/article/hksww7qymg"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-26",
-   "ts": 1795646965,
-   "tr": {
-    "en": {
-     "title": "Recall for sardines: Arsenic was found in them",
-     "easy": "The Ministry of Health announced a recall.\nA recall is the return of a product from stores.\nThese are canned sardines.\nIn a test, high arsenic was found in them.\nIt is worth checking the cans at home.",
-     "medium": "The Ministry of Health announced a recall, meaning the return of products from stores, for sardine products from a company that imports them to Israel. The reason: in a quality test by the manufacturer itself, a high amount of arsenic was found in them, a substance that is not good for health. The recall includes three products: sardines in sunflower oil, sardines in tomato sauce, and sardines in sunflower oil with chili. Anyone who bought such sardines should check the cans, the product weight, and the expiration date printed on them at home. The recall is intended to protect the public, and anyone who wants more details can contact the Ministry of Health.",
-     "hard": "The Ministry of Health published a notice about a recall, meaning the return from the shelves, of sardine products by the company \"Universal N.H.H. Import and Marketing Ltd.\". According to the notice, the manufacturer's own quality control found high levels of arsenic in the sardines. The recall applies to three products. The first is sardines in sunflower oil weighing 124 grams, whose expiration date is 23 September 2028. The second is sardines in tomato sauce weighing 125 grams, and its expiration date is 24 September 2028. The third is sardines in sunflower oil with chili weighing 124 grams, also with an expiration date of 24 September 2028. The notice also detailed the barcodes of the products, and they are printed on the packages. Anyone who has such cans at home can compare the weight, expiration date, and barcode on the package to the published details, and check if their product is included in the recall. The notice was published on Tuesday, 24 November. A recall is a step in which a product is removed from the shelves so that it does not reach consumers, and it is important to check the packages in the cupboard and pantry. Anyone who is not sure if their product is included in the recall can ask the pharmacist or contact the Ministry of Health.",
-     "questions": [
-      "Do you eat sardines or canned fish in your home? In which dishes are they used?",
-      "Do you make a habit of reading the labels on packages and checking the expiration date? Tell us.",
-      "Do you think it is important for companies to announce a recall when a problem is found in a product? Explain why."
-     ],
-     "qlevels": {
-      "easy": [
-       "Did the Ministry of Health announce a recall?",
-       "Are these sardines?",
-       "Was arsenic found in the test?"
-      ],
-      "medium": [
-       "Which company imports the sardines?",
-       "What was found in the sardines in the manufacturer's quality test?",
-       "How many products are included in the recall?"
-      ],
-      "hard": [
-       "What is the expiration date of the sardines in tomato sauce?",
-       "What is the weight of the sardines in sunflower oil with chili?",
-       "Who found the arsenic, according to the notice?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Отзыв сардин: в них обнаружен мышьяк",
-     "easy": "Министерство здравоохранения объявило об отзыве.\nОтзыв — это возврат товара из магазинов.\nРечь идет о сардинах в консервных банках.\nВ ходе проверки в них было обнаружено большое количество мышьяка.\nСтоит проверить банки дома.",
-     "medium": "Министерство здравоохранения объявило об отзыве, то есть возврате товаров из магазинов, сардин компании, которая импортирует их в Израиль. Причина: в ходе проверки качества самим производителем в них было обнаружено большое количество мышьяка, вещества, которое вредно для здоровья. Отзыв включает три продукта: сардины в подсолнечном масле, сардины в томатном соусе и сардины в подсолнечном масле с чили. Тот, кто купил такие сардины, может проверить дома банки, вес продукта и напечатанный на них срок годности. Отзыв призван защитить общественность, а тот, кто хочет получить дополнительную информацию, может обратиться в Министерство здравоохранения.",
-     "hard": "Министерство здравоохранения опубликовало сообщение об отзыве, то есть возврате с полок магазинов, сардин компании «Универсель Н.Х.А. Явуа ве-Шивук бе-ам». Согласно сообщению, контроль качества самого производителя обнаружил в сардинах высокий уровень мышьяка. Отзыв распространяется на три продукта. Первый — сардины в подсолнечном масле весом 124 грамма, срок годности которых 23 сентября 2028. Второй — сардины в томатном соусе весом 125 граммов, и их срок годности 24 сентября 2028. Третий — сардины в подсолнечном масле с чили весом 124 грамма, также со сроком годности 24 сентября 2028. В сообщении также были подробно указаны штрихкоды продуктов, и они напечатаны на упаковках. Тот, у кого дома есть такие банки, может сравнить вес, срок годности и штрихкод на упаковке с опубликованными данными и проверить, подпадает ли его продукт под отзыв. Сообщение было опубликовано во вторник, 24 ноября. Отзыв — это мера, при которой продукт изымается с полок, чтобы он не дошел до потребителей, и важно проверить упаковки в шкафу и в кладовой. Тот, кто не уверен, подпадает ли его продукт под отзыв, может спросить фармацевта или обратиться в Министерство здравоохранения.",
-     "questions": [
-      "Едят ли в вашем доме сардины или консервированную рыбу? В каких блюдах их используют?",
-      "Привыкли ли вы читать этикетки на упаковках и проверять срок годности? Расскажите.",
-      "Считаете ли вы важным, чтобы компании объявляли об отзыве, когда в продукте обнаруживается проблема? Объясните почему."
-     ],
-     "qlevels": {
-      "easy": [
-       "Объявило ли Министерство здравоохранения об отзыве?",
-       "Речь идет о сардинах?",
-       "Обнаружен ли в ходе проверки мышьяк?"
-      ],
-      "medium": [
-       "Какая компания импортирует сардины?",
-       "Что было обнаружено в сардинах при проверке качества производителем?",
-       "Сколько продуктов подпадает под отзыв?"
-      ],
-      "hard": [
-       "Каков срок годности сардин в томатном соусе?",
-       "Каков вес сардин в подсолнечном масле с чили?",
-       "Кто нашел мышьяк, согласно сообщению?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Retirada de sardinas: se encontró arsénico en ellas",
-     "easy": "El Ministerio de Salud anunció una retirada.\nRetirada es la devolución de un producto de las tiendas.\nSe trata de sardinas en latas de conserva.\nEn un análisis se encontró en ellas una alta cantidad de arsénico.\nConviene revisar las latas en casa.",
-     "medium": "El Ministerio de Salud anunció una retirada, es decir, la devolución de productos de las tiendas, de productos de sardinas de una empresa que los importa a Israel. El motivo: en una prueba de calidad del propio fabricante se encontró en ellos una alta cantidad de arsénico, una sustancia que no es buena para la salud. La retirada incluye tres productos: sardinas en aceite de girasol, sardinas en salsa de tomate y sardinas en aceite de girasol con chile. Quien haya comprado este tipo de sardinas debe revisar en casa las latas, el peso del producto y la fecha de caducidad impresa en ellas. La retirada tiene como objetivo proteger al público, y quien quiera más detalles puede dirigirse al Ministerio de Salud.",
-     "hard": "El Ministerio de Salud publicó un aviso sobre una retirada, es decir, la retirada de los estantes, de productos de sardinas de la empresa \"Universal N.H.H. Import and Marketing Ltd.\". Según el aviso, el control de calidad del propio fabricante encontró en las sardinas altos niveles de arsénico. La retirada se aplica a tres productos. El primero son sardinas en aceite de girasol con un peso de 124 gramos, cuya fecha de caducidad es el 23 de septiembre de 2028. El segundo son sardinas en salsa de tomate con un peso de 125 gramos, y su fecha de caducidad es el 24 de septiembre de 2028. El tercero son sardinas en aceite de girasol con chile con un peso de 124 gramos, también con una fecha de caducidad del 24 de septiembre de 2028. En el aviso también se detallaron los códigos de barras de los productos, y están impresos en los envases. Quien tenga en casa latas de este tipo puede comparar el peso, la fecha de caducidad y el código de barras del envase con los detalles publicados, y comprobar si su producto está incluido en la retirada. El aviso se publicó el martes 24 de noviembre. Una retirada es una medida en la que se saca un producto de los estantes para que no llegue a los consumidores, y es importante revisar los envases en el armario y en la despensa. Quien no esté seguro de si su producto está incluido en la retirada puede preguntar al farmacéutico o dirigirse al Ministerio de Salud.",
-     "questions": [
-      "¿Comen sardinas o pescado en conserva en su casa? ¿En qué platos los usan?",
-      "¿Tienen la costumbre de leer las etiquetas de los envases y comprobar la fecha de caducidad? Cuéntennos.",
-      "¿Les parece importante que las empresas publiquen una retirada cuando se encuentra un problema en un producto? Expliquen por qué."
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Anunció el Ministerio de Salud una retirada?",
-       "¿Se trata de sardinas?",
-       "¿Se encontró arsénico en el análisis?"
-      ],
-      "medium": [
-       "¿Qué empresa importa las sardinas?",
-       "¿Qué se encontró en las sardinas en el análisis de calidad del fabricante?",
-       "¿Cuántos productos se incluyen en la retirada?"
-      ],
-      "hard": [
-       "¿Cuál es la fecha de caducidad de las sardinas en salsa de tomate?",
-       "¿Cuál es el peso de las sardinas en aceite de girasol con chile?",
-       "¿Quién encontró el arsénico, según el aviso?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-26-israel-2",
-   "topic": "israel",
-   "title": "ועדה בכנסת אישרה לקריאה ראשונה ביטול חוק התקשורת",
-   "easy": "ועדה בכנסת קיימה הצבעה.\nהיא דנה בביטול חוק התקשורת.\nהחוק הוצע על ידי השר קרעי.\nבוועדה היו שבעה בעד ושישה נגד.\nההצעה עברה לקריאה ראשונה.",
-   "medium": "ביום רביעי בבוקר התכנסה בכנסת ועדה מיוחדת שדנה בהצעה לבטל את חוק התקשורת של שר התקשורת שלמה קרעי, שנקרא גם חוק השידורים. בהצבעה תמכו שבעה חברי כנסת בביטול החוק, ושישה התנגדו. בכך אושרה ההצעה לקריאה ראשונה, שהיא השלב הראשון בדרך של חוק במליאת הכנסת. בדיון התקיים ויכוח חריף. השר קרעי האשים את הייעוץ המשפטי של הכנסת בפגיעה פוליטית, והוא הורחק מהישיבה אחרי שלוש קריאות לסדר. חברי כנסת מהקואליציה ביקרו גם את החלטת יו\"ר הכנסת להוציא את המליאה להפסקה.",
-   "hard": "ביום רביעי, 25 בנובמבר, אישרה הוועדה המיוחדת של הכנסת לקריאה ראשונה את ההצעה לבטל את חוק השידורים, הקרוי גם חוק התקשורת של שר התקשורת שלמה קרעי. בהצבעה תמכו שבעה חברי כנסת, ושישה התנגדו. את החוק אישרה הכנסת ביולי האחרון, לפני פיזורה, ובשבוע שעבר עברה ההצעה לבטלו בקריאה טרומית. לפי הכתבה, החוק נועד לאפשר הקמה של ערוצי חדשות חדשים כמעט בלי רגולציה, והוא מבטל הפרדה בין בעלי ערוצים לבין חברות חדשות. בספטמבר אשתקד הזהירה היועצת המשפטית לממשלה, גלי בהרב-מיארה, שההצעה יוצרת סיכון לתקשורת חופשית. בדיון הסוער האשים השר קרעי את הייעוץ המשפטי של הכנסת בפגיעה פוליטית, והוא הורחק אחרי שלוש קריאות לסדר. יו\"ר הכנסת הוציא את המליאה להפסקה כדי לאפשר את ההצבעה בוועדה, כי לפי התקנון אסור לקיים הצבעות בוועדה ובמליאה בו זמנית. חברי הכנסת שמחה רוטמן ואופיר כץ מהקואליציה ביקרו את המהלך. הכתבה עוסקת בהליך חקיקה בלבד, וההצעה עדיין לא אושרה סופית. כדי שתהפוך לחוק היא צריכה לעבור עוד קריאות במליאת הכנסת.",
-   "questions": [
-    "האם אתם עוקבים אחרי החדשות מהכנסת? מה מעניין אתכם יותר?",
-    "איך הייתם מתארים ויכוח טוב לעומת ויכוח שהולך ומתחמם? ספרו על מקרה שזכור לכם.",
-    "מה דעתכם על כך שחוקים משתנים כשמתחלפת הממשלה? הסבירו."
-   ],
-   "qlevels": {
-    "easy": [
-     "האם הוועדה אישרה את ההצעה?",
-     "האם החוק הוצע על ידי השר קרעי?",
-     "האם בוועדה היו שבעה בעד?"
-    ],
-    "medium": [
-     "איזו ועדה אישרה את ההצעה ובאיזה יום?",
-     "כמה חברי כנסת תמכו וכמה התנגדו?",
-     "מה קרה לשר קרעי בדיון?"
-    ],
-    "hard": [
-     "לאיזה שלב בחקיקה אושרה ההצעה?",
-     "מתי אושר החוק המקורי בכנסת?",
-     "למה אי אפשר היה להצביע בוועדה ובמליאה בו זמנית?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet: הוועדה אישרה לקריאה ראשונה את ההצעה לביטול חוק התקשורת של קרעי (25.11.2026)",
-     "url": "https://www.ynet.co.il/news/article/hkyjzmvjqx"
-    },
-    {
-     "title": "ynet: קודמה ההצעה לביטול חוק השידורים, קרעי הורחק (25.11.2026)",
-     "url": "https://www.ynet.co.il/news/article/rydq4mvjmx"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-26",
-   "ts": 1795646965,
-   "tr": {
-    "en": {
-     "title": "A Knesset committee approved for first reading the cancellation of the Communications Law",
-     "easy": "A committee in the Knesset held a vote.\nIt discussed the cancellation of the Communications Law.\nThe law was proposed by Minister Karhi.\nIn the committee there were 7 in favor and 6 against.\nThe proposal passed to a first reading.",
-     "medium": "On Wednesday morning, a special committee convened in the Knesset to discuss the proposal to cancel the Communications Law of Minister of Communications Shlomo Karhi, which is also called the Broadcasting Law. In the vote, 7 Knesset members supported the cancellation of the law, and 6 opposed. Thus, the proposal was approved for a first reading, which is the first stage on the path of a law in the Knesset plenum. A sharp argument took place during the discussion. Minister Karhi accused the Knesset's legal counsel of political harm, and he was expelled from the meeting after 3 calls to order. Coalition Knesset members also criticized the decision of the Knesset Speaker to send the plenum to a recess.",
-     "hard": "On Wednesday, November 25, the special committee of the Knesset approved for a first reading the proposal to cancel the broadcasting law, also called the communications law of Communications Minister Shlomo Karhi. Seven Knesset members supported the vote, and six opposed it. The Knesset approved the law last July, before its dispersal, and last week the proposal to cancel it passed a preliminary reading. According to the article, the law was intended to allow the establishment of new news channels with almost no regulation, and it cancels the separation between channel owners and news companies. In September of last year, the Attorney General, Gali Baharav-Miara, warned that the proposal creates a risk to a free press. In the stormy discussion, Minister Karhi accused the Knesset's legal counsel of political bias, and he was removed after three calls to order. The Knesset Speaker sent the plenum to a recess to allow the vote in the committee, because according to the regulations it is forbidden to hold votes in the committee and the plenum at the same time. Knesset members Simcha Rothman and Ofir Katz from the coalition criticized the move. The article deals with the legislative process only, and the proposal has not yet been finally approved. In order for it to become a law, it must pass more readings in the Knesset plenum.",
-     "questions": [
-      "Do you follow the news from the Knesset? What interests you more?",
-      "How would you describe a good argument compared to an argument that is heating up? Tell about an incident you remember.",
-      "What do you think about the fact that laws change when the government changes? Explain."
-     ],
-     "qlevels": {
-      "easy": [
-       "Did the committee approve the proposal?",
-       "Was the law proposed by Minister Karhi?",
-       "Were there seven in favor in the committee?"
-      ],
-      "medium": [
-       "Which committee approved the proposal and on what day?",
-       "How many Knesset members supported and how many opposed?",
-       "What happened to Minister Karhi in the discussion?"
-      ],
-      "hard": [
-       "To which legislative stage was the proposal approved?",
-       "When was the original law approved in the Knesset?",
-       "Why was it impossible to vote in the committee and the plenum at the same time?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Комиссия в Кнессете утвердила к первому чтению отмену закона о связи",
-     "easy": "Комиссия в Кнессете провела голосование.\nОна обсудила отмену закона о связи.\nЗакон был предложен министром Кархи.\nВ комиссии было семь за и шесть против.\nПредложение перешло к первому чтению.",
-     "medium": "В среду утром в Кнессете собралась специальная комиссия, которая обсудила предложение отменить закон о связи министра связи Шломо Кархи, который также называется законом о вещании. При голосовании семь депутатов Кнессета поддержали отмену закона, а шесть выступили против. Тем самым предложение было утверждено к первому чтению, которое является первым этапом на пути прохождения закона на пленарном заседании Кнессета. На обсуждении разгорелся острый спор. Министр Кархи обвинил юридическую службу Кнессета в политическом ущербе, и он был удален с заседания после трех призывов к порядку. Депутаты Кнессета от коалиции также подвергли критике решение спикера Кнессета отправить пленум на перерыв.",
-     "hard": "В среду, 25 ноября, специальная комиссия Кнессета утвердила в первом чтении предложение об отмене закона о трансляциях, также называемого законом о связи министра связи Шломо Караи. За голосовали семь депутатов Кнессета, а шесть возражали. Закон был утвержден Кнессетом в июле прошлого года, перед его роспуском, а на прошлой неделе предложение об его отмене прошло предварительное чтение. Согласно статье, закон призван разрешить создание новых новостных каналов практически без регулирования и отменяет разделение между владельцами каналов и новостными компаниями. В сентябре прошлого года юридический советник правительства Гали Бахарав-Миара предупредила, что предложение создает риск для свободной прессы. На бурных дебатах министр Караи обвинил юридическую службу Кнессета в политическом ущербе, и он был удален после трех замечаний к порядку. Председатель Кнессета объявил перерыв в пленуме, чтобы позволить провести голосование в комиссии, так как согласно регламенту запрещено проводить голосования в комиссии и на пленуме одновременно. Депутаты Кнессета Симха Ротман и Офир Кац из коалиции критиковали этот шаг. Статья касается исключительно законодательной процедуры, и предложение еще не утверждено окончательно. Чтобы оно стало законом, ему предстоит пройти еще чтения на пленуме Кнессета.",
-     "questions": [
-      "Следите ли вы за новостями из Кнессета? Что вас интересует больше?",
-      "Как бы вы описали хороший спор по сравнению со спором, который накаляется? Расскажите о случае, который вам запомнился.",
-      "Что вы думаете о том, что законы меняются при смене правительства? Объясните."
-     ],
-     "qlevels": {
-      "easy": [
-       "Утвердила ли комиссия предложение?",
-       "Был ли закон предложен министром Караи?",
-       "Было ли в комиссии семь голосов за?"
-      ],
-      "medium": [
-       "Какая комиссия утвердила предложение и в какой день?",
-       "Сколько депутатов Кнессета поддержали и сколько возражали?",
-       "Что произошло с министром Караи на дебатах?"
-      ],
-      "hard": [
-       "Для какого этапа законодательного процесса было утверждено предложение?",
-       "Когда был утвержден первоначальный закон в Кнессете?",
-       "Почему нельзя было голосовать в комиссии и на пленуме одновременно?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Una comisión de la Knéset aprobó para su primera lectura la anulación de la ley de comunicación",
-     "easy": "Una comisión de la Knéset celebró una votación.\nDebatió la anulación de la ley de comunicación.\nLa ley fue propuesta por el ministro Karhi.\nEn la comisión hubo siete a favor y seis en contra.\nLa propuesta pasó a primera lectura.",
-     "medium": "El miércoles por la mañana se reunió en la Knéset una comisión especial que debatió la propuesta de anular la ley de comunicación del ministro de Comunicaciones Shlomo Karhi, llamada también la ley de transmisiones. En la votación, siete miembros de la Knéset apoyaron la anulación de la ley, y seis se opusieron. Con esto se aprobó la propuesta para su primera lectura, que es la primera etapa en el camino de una ley en el pleno de la Knéset. En el debate se produjo una fuerte discusión. El ministro Karhi acusó al asesoramiento jurídico de la Knéset de perjuicio político, y fue expulsado de la sesión tras tres llamadas al orden. Miembros de la Knéset de la coalición también criticaron la decisión del presidente de la Knéset de enviar el pleno a un receso.",
-     "hard": "El miércoles 25 de noviembre, la comisión especial de la Knéset aprobó en primera lectura la propuesta para anular la ley de transmisiones, también llamada ley de comunicaciones del ministro de Comunicaciones Shlomo Karhi. En la votación apoyaron siete diputados y seis se opusieron. La ley fue aprobada por la Knéset el pasado mes de julio, antes de su disolución, y la semana pasada la propuesta para anularla pasó en lectura preliminar. Según el reportaje, la ley pretende permitir el establecimiento de nuevos canales de noticias casi sin regulación, y anula la separación entre los propietarios de canales y las empresas de noticias. En septiembre del año pasado, la fiscal general del Gobierno, Gali Baharav-Miara, advirtió que la propuesta genera un riesgo para la libertad de prensa. En el tempestuoso debate, el ministro Karhi acusó a la asesoría jurídica de la Knéset de perjuicio político, y fue expulsado tras tres llamadas al orden. El presidente de la Knéset ordenó un receso en el pleno para permitir la votación en la comisión, ya que según el reglamento está prohibido realizar votaciones en la comisión y en el pleno al mismo tiempo. Los diputados Simcha Rothman y Ofir Katz de la coalición criticaron la medida. El reportaje trata únicamente sobre el procedimiento legislativo, y la propuesta todavía no ha sido aprobada definitivamente. Para que se convierta en ley debe pasar más lecturas en el pleno de la Knéset.",
-     "questions": [
-      "¿Siguen ustedes las noticias de la Knéset? ¿Qué les interesa más?",
-      "¿Cómo describirían ustedes un buen debate en comparación con uno que se va calentando? Cuéntennos sobre un caso que recuerden.",
-      "¿Qué opinan ustedes de que las leyes cambien cuando cambia el Gobierno? Expliquen."
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Aprobó la comisión la propuesta?",
-       "¿Fue la ley propuesta por el ministro Karhi?",
-       "¿Había siete a favor en la comisión?"
-      ],
-      "medium": [
-       "¿Qué comisión aprobó la propuesta y en qué día?",
-       "¿Cuántos diputados apoyaron y cuántos se opusieron?",
-       "¿Qué le pasó al ministro Karhi en el debate?"
-      ],
-      "hard": [
-       "¿A qué etapa de la legislación se aprobó la propuesta?",
-       "¿Cuándo se aprobó la ley original en la Knéset?",
-       "¿Por qué no se podía votar en la comisión y en el pleno al mismo tiempo?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-26-world-1",
-   "topic": "world",
-   "title": "דרום קוריאה: אזעקות בטלפונים נגד העתקות במבחן הגדול",
-   "easy": "בדרום קוריאה יש מבחן ענק.\nבערך חצי מיליון תלמידים ניגשו אליו.\nחששו שיעתיקו בעזרת בינה מלאכותית.\nלכן שלחו התרעה לכל הטלפונים.\nאחרי זה שר החינוך התפטר.",
-   "medium": "בדרום קוריאה התקיימה ביום חמישי בשבוע שעבר בחינה ארצית גדולה לקבלה לאוניברסיטאות, שנקראת \"סונונג\". אליה ניגשו כחצי מיליון תלמידים. לפני כן התגלה שנבחן בבחינה אחרת העתיק בעזרת מצלמה זעירה ובינה מלאכותית. לכן הכפילו את מספר המשגיחים והתלמידים הורשו להגיע רק עם עפרונות. בנוסף נשלחו שלוש התרעות לכל הטלפונים בארץ כדי לגלות מכשירים מוסתרים. במהלך הבחינה נרשמו 111 חשדות להפרת הכללים. ביום ראשון התפטר שר החינוך של דרום קוריאה. הממשלה הציעה פרס כספי למי שימסור מידע על רמאות.",
-   "hard": "בדרום קוריאה התקיימה ביום חמישי, 19 בנובמבר, הבחינה הארצית לקבלה לאוניברסיטאות, \"סונונג\", שנמשכת כשמונה עד תשע שעות. אליה ניגשו כחצי מיליון תלמידים. כמה ימים קודם הודה אדם בן 34, שהגיע למקום הראשון בבחינת הסמכה לראיית חשבון, שהסתיר על גופו מצלמה זעירה, צילם את השאלות והעביר אותן לבינה מלאכותית. בעקבות זאת הכפילו הרשויות את מספר המשגיחים, חסמו רשתות אינטרנט אלחוטי ציבוריות ליד מקומות הבחינה, והתירו לתלמידים להגיע רק עם עפרונות. תלמידים בבגדים עם כפתורים התבקשו לכסות אותם במדבקות. ביום הבחינה נשלחו שלוש התרעות לכל הטלפונים בין השעות 8:00 ל-15:00, כדי לחשוף מכשירים שהוברחו. זו הפעם הראשונה שבה השתמשו במערכת ההתרעות הלאומית למטרה כזאת. לפי משרד החינוך נרשמו 111 חשדות להפרת הכללים, וכמעט מחציתם התגלו בזכות ההתרעות. ביום ראשון, 22 בנובמבר, התפטר שר החינוך, צ'וי קיו-ג'ין, ואמר שהוא לוקח אחריות. התוצאות יפורסמו ב-11 בדצמבר. הממשלה הציעה פרס של לפחות 75 אלף דולר למי שימסור מידע על רמאות, ובנוסף מקדמים הצעה להרחיב את תקופת ההרחקה מבחינות למשתמשים בבינה מלאכותית לעשר שנים.",
-   "questions": [
-    "האם התלמידים שלכם או הנכדים שלכם נבחנים במבחנים גדולים? איך מתכוננים?",
-    "האם לדעתכם אפשר לבדוק מבחנים בלי להפריע לתלמידים? הסבירו.",
-    "איך נבחנו בזמן שלכם, בבית הספר או בצבא? ספרו."
-   ],
-   "qlevels": {
-    "easy": [
-     "האם המבחן התקיים בדרום קוריאה?",
-     "האם ניגשו אליו כחצי מיליון תלמידים?",
-     "האם שר החינוך התפטר?"
-    ],
-    "medium": [
-     "כמה תלמידים ניגשו לבחינה?",
-     "מה הורשו התלמידים להביא איתם לבחינה?",
-     "כמה התרעות נשלחו לטלפונים?"
-    ],
-    "hard": [
-     "כמה חשדות להפרת הכללים נרשמו בבחינה?",
-     "מה שם שר החינוך שהתפטר?",
-     "מתי יפורסמו התוצאות?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet: אזעקות בטלפונים, שר החינוך התפטר: סערת ענק בדרום קוריאה בגלל העתקות AI בפסיכומטרי (22.11.2026)",
-     "url": "https://www.ynet.co.il/news/article/hyx2aox1xe"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-26",
-   "ts": 1795646965,
-   "tr": {
-    "en": {
-     "title": "South Korea: Phone alerts against cheating in the big exam",
-     "easy": "In South Korea there is a huge exam.\nAbout half a million students took it.\nThere was a fear they would cheat using artificial intelligence.\nTherefore, an alert was sent to all phones.\nAfter that, the Minister of Education resigned.",
-     "medium": "In South Korea, a large nationwide university entrance exam called \"Suneung\" took place on Thursday last week. About half a million students took it. Before that, it was discovered that an examinee in another exam cheated using a tiny camera and artificial intelligence. Therefore, the number of proctors was doubled and students were allowed to arrive only with pencils. In addition, three alerts were sent to all phones in the country to discover hidden devices. During the exam, 111 suspicions of rule violations were recorded. On Sunday, the Minister of Education of South Korea resigned. The government offered a cash reward to anyone who provides information on cheating.",
-     "hard": "In South Korea, on Thursday, November 19, the nationwide university entrance exam, \"Suneung\", took place, lasting about eight to nine hours. About half a million students took it. A few days earlier, a 34-year-old man, who reached first place in a certified public accounting exam, admitted that he hid a tiny camera on his body, filmed the questions, and transferred them to artificial intelligence. Following this, the authorities doubled the number of proctors, blocked public Wi-Fi networks near the exam locations, and permitted students to arrive only with pencils. Students in clothes with buttons were asked to cover them with stickers. On the exam day, three alerts were sent to all phones between 8:00 and 15:00, to expose smuggled devices. This is the first time the national alert system was used for such a purpose. According to the Ministry of Education, 111 suspicions of rule violations were recorded, and almost half of them were discovered thanks to the alerts. On Sunday, November 22, the Minister of Education, Choi Kyu-jin, resigned and said he takes responsibility. The results will be published on December 11. The government offered a reward of at least 75 thousand dollars to anyone who provides information on cheating, and in addition is promoting a proposal to extend the suspension period from exams for users of artificial intelligence to ten years.",
-     "questions": [
-      "Do your students or your grandchildren take big exams? How do they prepare?",
-      "Do you think it is possible to monitor exams without disturbing students? Explain.",
-      "How were you tested in your time, at school or in the army? Tell."
-     ],
-     "qlevels": {
-      "easy": [
-       "Did the exam take place in South Korea?",
-       "Did about half a million students take it?",
-       "Did the Minister of Education resign?"
-      ],
-      "medium": [
-       "How many students took the exam?",
-       "What were the students allowed to bring with them to the exam?",
-       "How many alerts were sent to phones?"
-      ],
-      "hard": [
-       "How many suspicions of rule violations were recorded in the exam?",
-       "What is the name of the Minister of Education who resigned?",
-       "When will the results be published?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Южная Корея: сирены в телефонах против списывания на важном экзамене",
-     "easy": "В Южной Корее проходит огромный экзамен.\nК нему приступили примерно полмиллиона учеников.\nОпасались, что будут списывать с помощью искусственного интеллекта.\nПоэтому разослали предупреждение на все телефоны.\nПосле этого министр образования подал в отставку.",
-     "medium": "В Южной Корее в четверг на прошлой неделе состоялся большой общенациональный экзамен для поступления в университеты, который называется \"Су능\". К нему приступили около полумиллиона учеников. Перед этим обнаружилось, что сдававший другой экзамен списал с помощью крошечной камеры и искусственного интеллекта. Поэтому число наблюдателей удвоили, а ученикам разрешили приходить только с карандашами. Кроме того, на все телефоны в стране были отправлены три предупреждения для обнаружения скрытых устройств. Во время экзамена было зафиксировано 111 подозрений в нарушении правил. В воскресенье министр образования Южной Кореи подал в отставку. Правительство предложило денежную премию тому, кто предоставит информацию о мошенничестве.",
-     "hard": "В Южной Корее в четверг, 19 ноября, состоялся общенациональный экзамен для поступления в университеты, \"Су능\", который длится около восьми-девяти часов. К нему приступили около полумиллиона учеников. За несколько дней до этого 34-летний человек, занявший первое место на экзамене на получение сертификата бухгалтера, признался, что скрыл на своем теле крошечную камеру, сфотографировал вопросы и передал их искусственному интеллекту. Вследствие этого власти удвоили число наблюдателей, заблокировали общественные беспроводные сети интернета возле мест проведения экзаменов и разрешили ученикам приходить только с карандашами. Учеников в одежде с пуговицами попросили закрыть их наклейками. В день экзамена на все телефоны были отправлены три предупреждения в период с 8:00 до 15:00, чтобы выявить пронесенные устройства. Это первый случай, когда национальная система оповещения использовалась для такой цели. По данным министерства образования, было зафиксировано 111 подозрений в нарушении правил, и почти половина из них была обнаружена благодаря оповещениям. В воскресенье, 22 ноября, министр образования Чхве Гю Джин подал в отставку, заявив, что берет на себя ответственность. Результаты будут опубликованы 11 декабря. Правительство предложило премию в размере по меньшей мере 75 тысяч долларов тому, кто предоставит информацию о мошенничестве, а кроме того, продвигает предложение о продлении срока отстранения от экзаменов для пользователей искусственного интеллекта до десяти лет.",
-     "questions": [
-      "Сдают ли ваши дети или ваши внуки большие экзамены? Как они готовятся?",
-      "Можно ли, по вашему мнению, проверять экзамены, не мешая ученикам? Объясните.",
-      "Как вы сдавали экзамены в ваше время, в школе или в армии? Расскажите."
-     ],
-     "qlevels": {
-      "easy": [
-       "Проходил ли экзамен в Южной Корее?",
-       "Приступили ли к нему около полумиллиона учеников?",
-       "Ушел ли министр образования в отставку?"
-      ],
-      "medium": [
-       "Сколько учеников пришли на экзамен?",
-       "Что разрешили ученикам взять с собой на экзамен?",
-       "Сколько оповещений было отправлено на телефоны?"
-      ],
-      "hard": [
-       "Сколько подозрений на нарушение правил было зафиксировано на экзамене?",
-       "Как звали министра образования, который ушел в отставку?",
-       "Когда будут опубликованы результаты?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Corea del Sur: alertas en los teléfonos contra las trampas en el gran examen",
-     "easy": "En Corea del Sur hay un examen enorme.\nCasi medio millón de alumnos se presentaron a él.\nTemían que copiaran con la ayuda de inteligencia artificial.\nPor eso enviaron una advertencia a todos los teléfonos.\nDespués de eso, el ministro de Educación dimitió.",
-     "medium": "En Corea del Sur se celebró el jueves de la semana pasada un gran examen nacional de acceso a las universidades, llamado \"Suneung\". A él se presentaron casi medio millón de alumnos. Antes de eso se descubrió que un examinando en otra prueba copió con la ayuda de una cámara diminuta e inteligencia artificial. Por ello se duplicó el número de vigilantes y a los alumnos se les permitió llegar solo con lápices. Además se enviaron tres alertas a todos los teléfonos del país para detectar aparatos ocultos. Durante el examen se registraron 111 sospechas de infracción de las normas. El domingo dimitió el ministro de Educación de Corea del Sur. El Gobierno ofreció un premio en dinero a quien entregara información sobre trampas.",
-     "hard": "En Corea del Sur se celebró el jueves 19 de noviembre el examen nacional de acceso a las universidades, \"Suneung\", que dura entre ocho y nueve horas. A él se presentaron casi medio millón de alumnos. Unos días antes, un hombre de 34 años, que había llegado al primer puesto en un examen de certificación en contabilidad, admitió que había ocultado en su cuerpo una cámara diminuta, fotografió las preguntas y las transmitió a la inteligencia artificial. A raíz de ello, las autoridades duplicaron el número de vigilantes, bloquearon redes de internet inalámbrico público cerca de los lugares de examen, y permitieron a los alumnos llegar solo con lápices. A los alumnos con ropa con botones se les pidió que los cubrieran con pegatinas. El día del examen se enviaron tres alertas a todos los teléfonos entre las 8:00 y las 15:00, para exponer aparatos introducidos de contrabando. Esta es la primera vez que se utiliza el sistema de alertas nacionales para un propósito así. Según el Ministerio de Educación se registraron 111 sospechas de infracción de las normas, y casi la mitad de ellas se descubrieron gracias a las alertas. El domingo 22 de noviembre dimitió el ministro de Educación, Choi Kyu-jin, y dijo que asume la responsabilidad. Los resultados se publicarán el 11 de diciembre. El Gobierno ofreció un premio de al menos 75 mil dólares a quien entregue información sobre trampas, y además promueven una propuesta para ampliar el período de expulsión de exámenes para los usuarios de inteligencia artificial a diez años.",
-     "questions": [
-      "¿Se examinan sus alumnos o sus nietos en grandes exámenes? ¿Cómo se preparan?",
-      "¿Creen ustedes que se pueden revisar exámenes sin molestar a los alumnos? Expliquen.",
-      "¿Cómo se examinaban ustedes en su época, en la escuela o en el ejército? Cuéntennos."
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Se celebró el examen en Corea del Sur?",
-       "¿Se presentaron a él casi medio millón de alumnos?",
-       "¿Dimitió el ministro de Educación?"
-      ],
-      "medium": [
-       "¿Cuántos alumnos se presentaron al examen?",
-       "¿Qué se les permitió a los alumnos traer consigo al examen?",
-       "¿Cuántas alertas se enviaron a los teléfonos?"
-      ],
-      "hard": [
-       "¿Cuántas sospechas de violación de las normas se registraron en el examen?",
-       "¿Cómo se llama el ministro de Educación que dimitió?",
-       "¿Cuándo se publicarán los resultados?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-26-weather-1",
-   "topic": "weather",
-   "title": "מזג האוויר: סוף שבוע נאה, ובשבוע הבא החורף חוזר",
-   "easy": "בסוף השבוע יהיה מזג אוויר נאה.\nבתחילת השבוע הבא יתחיל גשם.\nהחורף צפוי לחזור.\nיהיה קר יותר.\nכדאי להכין מעיל ומטרייה.",
-   "medium": "לפי השירות המטאורולוגי, בסוף השבוע יהיה מזג אוויר נאה. בתחילת השבוע הבא החורף צפוי לחזור, ככל הנראה באופן כללי ולזמן ממושך. מנהל השירות, ד\"ר עמיר גבעתי, אמר שהגשם יתחיל לרדת ביום שני, כנראה בדרום, ושיש אפשרות לשיטפונות. מיום שלישי צפויה מערכת חורפית עם טמפרטורות נמוכות וגשמים נרחבים בצפון ובמרכז. התחזית לאמצע השבוע הבא עוד לא ברורה, ויכולים להיות בה שינויים. כדאי להכין מעיל ומטרייה, ולנסוע בזהירות ביום הגשם. בסוף השבוע כדאי לנצל את הימים הנעימים לטיול קצר או להליכה.",
-   "hard": "לפי התחזית שפרסם השירות המטאורולוגי בשבוע הזה, מזג האוויר בסוף השבוע, ביום שישי ובשבת, צפוי להיות נאה. בתחילת השבוע הבא, לפי התחזית, החורף חוזר, ככל הנראה באופן כללי ולזמן ממושך. מנהל השירות המטאורולוגי, ד\"ר עמיר גבעתי, אמר שהגשם יתחיל לרדת ביום שני, כנראה בדרום הארץ, ושיש אפשרות לשיטפונות. בהמשך, מיום שלישי, צפויה להשפיע על הארץ מערכת חורפית עם טמפרטורות נמוכות וגשמים נרחבים בצפון ובמרכז. בתחזית פורסמו תיאורים בלבד, בלי מספרים של טמפרטורות. אמצע השבוע הבא נמצא כרגע מחוץ לטווח התחזית, ויכולים להיות שינויים. מי שמתכנן יציאה מהבית בימים הקרובים יכול לנצל את סוף השבוע הנעים, ולהכין מעיל ומטרייה לקראת הגשם. בימים גשומים כדאי לנסוע בזהירות ולהימנע מלחצות נחלים וואדיות. השינוי מהימים הנעימים לחורף יכול להיות חד, ולכן כדאי להתכונן כבר בסוף השבוע: לבדוק שיש בבית מעילים חמים ומטריות, ולוודא שהחימום תקין. מי שיוצא לדרך בימי הגשם צריך לתכנן זמן נסיעה ארוך יותר מהרגיל, ולהתעדכן בתחזית שוב ביום ראשון. חשוב גם לשמור על חימום הבית ועל שתייה חמה.",
-   "questions": [
-    "איך אתם אוהבים את מזג האוויר בחורף? מה עושים בבית ביום גשום?",
-    "מה אתם זוכרים מגשם גדול או משיטפון בשנים עברו?",
-    "אילו בגדים ומאכלים מזכירים לכם את החורף?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם בסוף השבוע יהיה מזג אוויר נאה?",
-     "האם החורף צפוי לחזור?",
-     "האם הגשם יתחיל ביום שני?"
-    ],
-    "medium": [
-     "מי אמר שהגשם יתחיל ביום שני?",
-     "באיזה אזור יתחיל הגשם, כנראה?",
-     "מאיזה יום צפויה מערכת חורפית?"
-    ],
-    "hard": [
-     "מה שם מנהל השירות המטאורולוגי?",
-     "באילו אזורים צפויים גשמים נרחבים מיום שלישי?",
-     "איזה חלק מהשבוע הבא עוד לא ברור בתחזית?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet: השירות המטאורולוגי: גשם צפוי מחר בצפון, בשבוע הבא - החורף יחזור (24.11.2026)",
-     "url": "https://www.ynet.co.il/news/article/b126mnfkql"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-26",
-   "ts": 1795646965,
-   "tr": {
-    "en": {
-     "title": "Weather: Fine weekend, and next week winter returns",
-     "easy": "Over the weekend the weather will be fine.\nAt the beginning of next week rain will start.\nWinter is expected to return.\nIt will be colder.\nIt is worthwhile to prepare a coat and an umbrella.",
-     "medium": "According to the Meteorological Service, over the weekend the weather will be fine. At the beginning of next week winter is expected to return, apparently in a general way and for a prolonged period. The director of the service, Dr. Amir Givati, said that the rain will start falling on Monday, probably in the south, and that there is a possibility of floods. From Tuesday a winter system is expected with low temperatures and widespread rains in the north and in the center. The forecast for the middle of next week is not yet clear, and there could be changes in it. It is worthwhile to prepare a coat and an umbrella, and to drive carefully on the rainy day. Over the weekend it is worthwhile to take advantage of the pleasant days for a short trip or a walk.",
-     "hard": "According to the forecast published by the Meteorological Service this week, the weather over the weekend, on Friday and Saturday, is expected to be fine. At the beginning of next week, according to the forecast, winter is returning, apparently in a general way and for a prolonged period. The director of the Meteorological Service, Dr. Amir Givati, said that the rain will start falling on Monday, probably in the south of the country, and that there is a possibility of floods. Afterwards, from Tuesday, a winter system with low temperatures and widespread rains in the north and in the center is expected to affect the country. Descriptions only were published in the forecast, without numbers of temperatures. The middle of next week is currently outside the forecast range, and changes can occur. Whoever is planning to go out of the house in the coming days can take advantage of the pleasant weekend, and prepare a coat and an umbrella ahead of the rain. On rainy days it is worthwhile to drive carefully and avoid crossing streams and wadis. The change from the pleasant days to winter can be sharp, and therefore it is worthwhile to prepare already over the weekend: to check that there are warm coats and umbrellas at home, and to make sure that the heating is functioning properly. Whoever hits the road on rainy days needs to plan a longer travel time than usual, and to update themselves with the forecast again on Sunday. It is also important to maintain the heating of the house and warm drinking.",
-     "questions": [
-      "How do you like the weather in winter? What do you do at home on a rainy day?",
-      "What do you remember from heavy rain or from a flood in past years?",
-      "What clothes and foods remind you of winter?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Will the weather be nice over the weekend?",
-       "Is winter expected to return?",
-       "Will the rain start on Monday?"
-      ],
-      "medium": [
-       "Who said the rain will start on Monday?",
-       "In which area will the rain probably start?",
-       "From which day is a winter system expected?"
-      ],
-      "hard": [
-       "What is the name of the director of the Meteorological Service?",
-       "In which areas are widespread rains expected from Tuesday?",
-       "Which part of next week is still unclear in the forecast?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Погода: прекрасные выходные, а на следующей неделе возвращается зима",
-     "easy": "В выходные будет прекрасная погода.\nВ начале следующей недели начнется дождь.\nОжидается возвращение зимы.\nСтанет холоднее.\nСтоит подготовить пальто и зонт.",
-     "medium": "По данным метеорологической службы, в выходные дни будет прекрасная погода. В начале следующей недели зима, как ожидается, вернется, судя по всему, в целом и надолго. Директор службы, доктор Амир Гивати, сообщил, что дождь начнет идти в понедельник, вероятнее всего на юге, и существует вероятность наводнений. Со вторника ожидается зимняя система с низкими температурами и обильными осадками на севере и в центре. Прогноз на середину следующей недели пока не ясен, и в нем возможны изменения. Стоит приготовить пальто и зонт, а в дождливый день вести машину осторожно. В выходные стоит воспользоваться приятными днями для короткой поездки или прогулки.",
-     "hard": "Согласно прогнозу, опубликованному метеорологической службой на этой неделе, погода в выходные дни, в пятницу и субботу, ожидается прекрасной. В начале следующей недели, согласно прогнозу, зима возвращается, судя по всему, в целом и надолго. Директор метеорологической службы, доктор Амир Гивати, сообщил, что дождь начнет идти в понедельник, вероятнее всего на юге страны, и существует вероятность наводнений. В дальнейшем, начиная со вторника, на страну начнет влиять зимняя система с низкими температурами и обильными осадками на севере и в центре. В прогнозе были опубликованы только описания, без цифр температур. Середина следующей недели в настоящее время находится вне диапазона прогноза, и возможны изменения. Тот, кто планирует выход из дома в ближайшие дни, может воспользоваться приятными выходными и приготовить пальто и зонт к дождю. В дождливые дни стоит ездить осторожно и избегать пересечения ручьев и вади. Переход от приятных дней к зиме может быть резким, поэтому стоит подготовиться уже в выходные: проверить, есть ли дома теплая одежда и зонты, и убедиться, что отопление исправно. Тот, кто отправляется в путь в дождливые дни, должен запланировать время в пути дольше обычного и снова следить за прогнозом в воскресенье. Также важно поддерживать отопление дома и пить горячие напитки.",
-     "questions": [
-      "Как вы любите погоду зимой? Что вы делаете дома в дождливый день?",
-      "Что вы помните из сильных дождей или наводнений прошлых лет?",
-      "Какие одежда и еда напоминают вам о зиме?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Будет ли в выходные дни прекрасная погода?",
-       "Ожидается ли возвращение зимы?",
-       "Начнется ли дождь в понедельник?"
-      ],
-      "medium": [
-       "Кто сказал, что дождь начнется в понедельник?",
-       "В каком районе начнется дождь, судя по всему?",
-       "С какого дня ожидается зимняя система?"
-      ],
-      "hard": [
-       "Как зовут директора метеорологической службы?",
-       "В каких районах ожидаются обильные осадки со вторника?",
-       "Какая часть следующей недели еще не ясна в прогнозе?"
-      ]
-     }
-    },
-    "es": {
-     "title": "El tiempo: fin de semana agradable, y la próxima semana vuelve el invierno",
-     "easy": "El fin de semana habrá buen tiempo.\nAl principio de la próxima semana empezará a llover.\nSe espera que vuelva el invierno.\nHará más frío.\nConviene preparar abrigo y paraguas.",
-     "medium": "Según el Servicio Meteorológico, el fin de semana habrá buen tiempo. Al principio de la próxima semana se espera que vuelva el invierno, al parecer de forma general y por un tiempo prolongado. El director del servicio, el Dr. Amir Givati, dijo que la lluvia empezará a caer el lunes, probablemente en el sur, y que existe la posibilidad de inundaciones. A partir del martes se espera un sistema invernal con bajas temperaturas y lluvias extensas en el norte y en el centro. El pronóstico para mediados de la próxima semana aún no está claro y puede haber cambios en él. Conviene preparar abrigo y paraguas, y conducir con cuidado el día de lluvia. El fin de semana conviene aprovechar los días agradables para un pequeño paseo o una caminata.",
-     "hard": "Según el pronóstico publicado por el Servicio Meteorológico esta semana, el tiempo del fin de semana, el viernes y el sábado, se espera que sea agradable. Al principio de la próxima semana, según el pronóstico, vuelve el invierno, al parecer de forma general y por un tiempo prolongado. El director del Servicio Meteorológico, el Dr. Amir Givati, dijo que la lluvia empezará a caer el lunes, probablemente en el sur del país, y que existe la posibilidad de inundaciones. Más adelante, a partir del martes, se espera que afecte al país un sistema invernal con bajas temperaturas y lluvias extensas en el norte y en el centro. En el pronóstico se publicaron solo descripciones, sin números de temperaturas. Mediados de la próxima semana se encuentra actualmente fuera del alcance del pronóstico y puede haber cambios. Quien planee salir de casa en los próximos días puede aprovechar el fin de semana agradable y preparar abrigo y paraguas de cara a la lluvia. En los días lluviosos conviene conducir con cuidado y evitar cruzar arroyos y uadis. El cambio de los días agradables al invierno puede ser brusco, por lo que conviene prepararse ya el fin de semana: comprobar que hay en casa abrigos de abrigo y paraguas, y verificar que la calefacción funciona bien. Quien se ponga en camino en los días de lluvia debe planificar un tiempo de viaje más largo de lo habitual y actualizarse con el pronóstico de nuevo el domingo. También es importante mantener la calefacción de la casa y bebidas calientes.",
-     "questions": [
-      "¿Cómo les gusta a ustedes el tiempo en invierno? ¿Qué hacen en casa en un día lluvioso?",
-      "¿Qué recuerdan ustedes de una gran lluvia o de una inundación en años anteriores?",
-      "¿Qué prendas y comidas les recuerdan a ustedes el invierno?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Habrá buen tiempo el fin de semana?",
-       "¿Se espera que vuelva el invierno?",
-       "¿Empezará la lluvia el lunes?"
-      ],
-      "medium": [
-       "¿Quién dijo que la lluvia empezará el lunes?",
-       "¿En qué zona empezará la lluvia, probablemente?",
-       "¿A partir de qué día se espera un sistema invernal?"
-      ],
-      "hard": [
-       "¿Cómo se llama el director del Servicio Meteorológico?",
-       "¿En qué zonas se esperan lluvias extensas a partir del martes?",
-       "¿Qué parte de la próxima semana aún no está clara en el pronóstico?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-26-tech-1",
-   "topic": "tech",
-   "title": "בדובאי נפתחת תחנה למוניות מעופפות",
-   "easy": "בדובאי הוקמה תחנה למוניות אוויר.\nהמוניות חשמליות ועולות אנכית.\nאפשר יהיה להזמין באפליקציית אובר.\nהנסיעה תיקח פחות מעשר דקות.\nברכב היא לוקחת שלושים וחמש דקות.",
-   "medium": "בדובאי הוקמה התחנה הראשונה למוניות אוויר, שנקראת ורטיפורט. התחנה נמצאת במרינה של דובאי ותחבר אותה לתחנה ראשית ליד שדה התעופה הבינלאומי. הכלים חשמליים, ממריאים ונוחתים אנכית, ומגיעים למהירות של עד כ-320 קמ\"ש. הנסיעה אמורה לקחת פחות מעשר דקות, לעומת כ-35 דקות ברכב. אפשר יהיה להזמין טיסה באפליקציית אובר, והשירות ייקרא \"אובר אייר\". מועד תחילת הטיסות עדיין לא פורסם. בהמשך מתוכננות תחנות נוספות במרכז דובאי ובפאלם ג'ומיירה. החברה שתפעיל את הטיסות היא Joby Aviation, והיא מבצעת טיסות ניסוי בדובאי מאז יוני 2025.",
-   "hard": "לפי ynet, בדובאי הוקמה התחנה הראשונה למוניות אוויר, הנקראת ורטיפורט, כלומר תחנה להמראה ונחיתה אנכית. התחנה תפעל במרינה של דובאי ותחבר בינה לבין תחנה ראשית ליד נמל התעופה הבינלאומי של דובאי. חברת Skyports קיבלה את האישור לתפעל את התחנה, וחברת Joby Aviation תפעיל את הטיסות בכלי טיס חשמליים שממריאים ונוחתים אנכית. הרשות לתעופה אזרחית אישרה הפעלה מסחרית, ולפי הכתבה זה הנתיב הקבוע הראשון בעולם למוניות אוויר בין שתי תחנות. הכלים מגיעים למהירות של עד כ-320 קמ\"ש, והמעבר בין שתי התחנות אורך פחות מעשר דקות, לעומת כ-35 דקות ברכב. אפשר יהיה להזמין טיסה באפליקציית אובר, והשירות ייקרא \"אובר אייר\". התחנה מתוכננת לקיבולת של כ-84 אלף נוסעים בשנה. בהמשך מתוכננות תחנות נוספות במרכז דובאי ובפאלם ג'ומיירה. מועד תחילת הטיסות לא פורסם, והפעילות תתחיל אחרי שיתקבלו כל האישורים התפעוליים. הכלים מוגדרים כבעלי אפס פליטות מזהמות וברמות רעש נמוכות. Joby מבצעת טיסות ניסוי מאוישות בדובאי מאז יוני 2025, ובנובמבר 2025 השלימה טיסה ראשונה בין שתי נקודות באיחוד האמירויות.",
-   "questions": [
-    "האם הייתם מעיזים לטוס במונית מעופפת? למה כן או לא?",
-    "איך נראו הנסיעות שלכם בעבר, באוטובוס, ברכבת או בטיסה? ספרו.",
-    "איזה המצאה חדשה בתחבורה הייתם רוצים לראות בישראל?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם הוקמה תחנה למוניות אוויר?",
-     "האם המוניות חשמליות?",
-     "האם אפשר יהיה להזמין באפליקציית אובר?"
-    ],
-    "medium": [
-     "באיזו עיר הוקמה התחנה?",
-     "כמה זמן אורכת הנסיעה בין שתי התחנות?",
-     "איך יזמינו את הטיסה?"
-    ],
-    "hard": [
-     "מה המהירות המרבית של הכלים?",
-     "מי תפעיל את הטיסות?",
-     "כמה נוסעים בשנה מתוכננת התחנה לקלוט?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet: \"אובר אייר\" כבר כאן: תחנת המוניות האוויריות הראשונה הוקמה בדובאי (18.11.2026)",
-     "url": "https://www.ynet.co.il/news/article/bkpjbuorze"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-26",
-   "ts": 1795646965,
-   "tr": {
-    "en": {
-     "title": "A station for flying taxis is opening in Dubai",
-     "easy": "An air taxi station has been established in Dubai.\nThe taxis are electric and take off vertically.\nIt will be possible to book using the Uber app.\nThe ride will take less than ten minutes.\nBy car it takes thirty-five minutes.",
-     "medium": "The first air taxi station, called a vertiport, has been established in Dubai. The station is located in the Dubai Marina and will connect it to a main station near the international airport. The vehicles are electric, take off and land vertically, and reach speeds of up to about 320 km/h. The ride is supposed to take less than ten minutes, compared to about 35 minutes by car. It will be possible to book a flight through the Uber app, and the service will be called \"Uber Air\". The launch date for the flights has not yet been published. Additional stations are planned later in downtown Dubai and on the Palm Jumeirah. The company that will operate the flights is Joby Aviation, and it has been conducting test flights in Dubai since June 2025.",
-     "hard": "According to ynet, the first air taxi station in Dubai, called a vertiport, meaning a station for vertical takeoff and landing, has been established. The station will operate in the Dubai Marina and connect it to a main station near the Dubai International Airport. Skyports received approval to operate the station, and Joby Aviation will operate the flights in electric aircraft that take off and land vertically. The Civil Aviation Authority approved commercial operation, and according to the article, this is the world's first regular air taxi route between two stations. The vehicles reach speeds of up to about 320 km/h, and the transit between the two stations takes less than ten minutes, compared to about 35 minutes by car. It will be possible to book a flight using the Uber app, and the service will be called \"Uber Air\". The station is planned for a capacity of about 84 thousand passengers a year. Additional stations are planned later in downtown Dubai and on the Palm Jumeirah. The date for the start of flights has not been published, and activity will begin after all operational approvals are received. The vehicles are defined as having zero polluting emissions and low noise levels. Joby has been performing manned test flights in Dubai since June 2025, and in November 2025 completed a first flight between two points in the United Arab Emirates.",
-     "questions": [
-      "Would you dare to fly in a flying taxi? Why or why not?",
-      "What did your travels look like in the past, by bus, train, or flight? Tell us.",
-      "What new invention in transportation would you like to see in Israel?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Was an air taxi station established?",
-       "Are the taxis electric?",
-       "Will it be possible to book using the Uber app?"
-      ],
-      "medium": [
-       "In which city was the station established?",
-       "How long does the trip between the two stations take?",
-       "How will they book the flight?"
-      ],
-      "hard": [
-       "What is the maximum speed of the vehicles?",
-       "Who will operate the flights?",
-       "How many passengers a year is the station planned to accommodate?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "В Дубае открывается станция для летающих такси",
-     "easy": "В Дубае создана станция воздушных такси.\nТакси электрические и поднимаются вертикально.\nМожно будет заказать через приложение Uber.\nПоездка займет меньше десяти минут.\nНа автомобиле она занимает тридцать пять минут.",
-     "medium": "В Дубае создана первая станция воздушных такси, которая называется вертипорт. Станция находится в районе Дубай Марина и соединит его с главной станцией возле международного аэропорта. Аппараты электрические, взлетают и садятся вертикально, и развивают скорость до примерно 320 км/ч. Поездка должна занять меньше десяти минут по сравнению с примерно 35 минутами на машине. Заказать полет можно будет через приложение Uber, и услуга будет называться «Убер Эйр». Дата начала полетов еще не опубликована. В дальнейшем планируются дополнительные станции в центре Дубая и на Пальме Джумейра. Компанией, которая будет осуществлять полеты, является Joby Aviation, и она выполняет испытательные полеты в Дубае с июня 2025 года.",
-     "hard": "По данным ynet, в Дубае создана первая станция воздушных такси, называемая вертипорт, то есть станция для вертикальных взлета и посадки. Станция будет действовать в Дубай Марина и соединит ее с главной станцией рядом с международным аэропортом Дубая. Компания Skyports получила разрешение на эксплуатацию станции, а компания Joby Aviation будет выполнять полеты на электрических летательных аппаратах с вертикальными взлетом и посадкой. Управление гражданской авиации утвердило коммерческую эксплуатацию, и, согласно статье, это первый в мире постоянный маршрут воздушного такси между двумя станциями. Аппараты развивают скорость до примерно 320 км/ч, а поездка между двумя станциями занимает менее десяти минут по сравнению с примерно 35 минутами на автомобиле. Заказать полет можно будет через приложение Uber, и услуга будет называться «Убер Эйр». Станция рассчитана на пропускную способность около 84 тысяч пассажиров в год. В дальнейшем планируются дополнительные станции в центре Дубая и на Пальме Джумейра. Дата начала полетов не опубликована, и деятельность начнется после получения всех эксплуатационных разрешений. Аппараты характеризуются как имеющие нулевые загрязняющие выбросы и низкий уровень шума. Joby выполняет пилотируемые испытательные полеты в Дубае с июня 2025 года, а в ноябре 2025 года завершила первый полет между двумя точками в Объединенных Арабских Эмиратах.",
-     "questions": [
-      "Осмелились ли бы вы полететь на летающем такси? Почему да или нет?",
-      "Как выглядели ваши поездки в прошлом: на автобусе, на поезде или на самолете? Расскажите.",
-      "Какое новое изобретение в сфере транспорта вы хотели бы увидеть в Израиле?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Была ли создана станция для воздушных такси?",
-       "Электрические ли такси?",
-       "Можно ли будет заказать через приложение Uber?"
-      ],
-      "medium": [
-       "В каком городе была создана станция?",
-       "Сколько времени длится поездка между двумя станциями?",
-       "Как будут заказывать полет?"
-      ],
-      "hard": [
-       "Какова максимальная скорость аппаратов?",
-       "Кто будет выполнять полеты?",
-       "Сколько пассажиров в год станция планирует принимать?"
-      ]
-     }
-    },
-    "es": {
-     "title": "En Dubái se abre una estación para taxis voladores",
-     "easy": "En Dubái se estableció una estación para taxis aéreos.\nLos taxis son eléctricos y ascienden verticalmente.\nSe podrá pedir en la aplicación de Uber.\nEl trayecto tomará menos de diez minutos.\nEn vehículo toma treinta y cinco minutos.",
-     "medium": "En Dubái se estableció la primera estación para taxis aéreos, que se llama vertipuerto. La estación está en el puerto deportivo de Dubái y la conectará con una estación principal junto al aeropuerto internacional. Los vehículos son eléctricos, despegan y aterrizan verticalmente, y alcanzan una velocidad de hasta unos 320 km/h. El trayecto debe tomar menos de diez minutos, en comparación con unos 35 minutos en vehículo. Se podrá pedir un vuelo en la aplicación de Uber, y el servicio se llamará \"Uber Air\". La fecha de inicio de los vuelos aún no ha sido publicada. Más adelante se planean estaciones adicionales en el centro de Dubái y en Palm Jumeirah. La empresa que operará los vuelos es Joby Aviation, y realiza vuelos de prueba en Dubái desde junio de 2025.",
-     "hard": "Según ynet, en Dubái se estableció la primera estación de taxis aéreos, llamada vertipuerto, es decir, una estación para despegue y aterrizaje vertical. La estación funcionará en el puerto deportivo de Dubái y conectará este con una estación principal cerca del Aeropuerto Internacional de Dubái. La empresa Skyports recibió la autorización para operar la estación, y la empresa Joby Aviation operará los vuelos en aeronaves eléctricas que despegan y aterrizan de forma vertical. La Autoridad de Aviación Civil aprobó la operación comercial, y según el artículo esta es la primera ruta fija del mundo para taxis aéreos entre dos estaciones. Los vehículos alcanzan una velocidad de hasta unos 320 km/h, y el trayecto entre ambas estaciones toma menos de diez minutos, en comparación con unos 35 minutos en automóvil. Se podrá reservar un vuelo en la aplicación de Uber, y el servicio se llamará \"Uber Air\". La estación está diseñada para una capacidad de unos 84 mil pasajeros al año. Más adelante se planean estaciones adicionales en el centro de Dubái y en Palm Jumeirah. La fecha de inicio de los vuelos no fue publicada, y la actividad comenzará después de que se obtengan todas las aprobaciones operativas. Los vehículos se definen como de cero emisiones contaminantes y con bajos niveles de ruido. Joby realiza vuelos de prueba tripulados en Dubái desde junio de 2025, y en noviembre de 2025 completó un primer vuelo entre dos puntos en los Emiratos Árabes Unidos.",
-     "questions": [
-      "¿Se atreverían ustedes a volar en un taxi volador? ¿Por qué sí o por qué no?",
-      "¿Cómo eran los viajes de ustedes en el pasado, en autobús, en tren o en avión? Cuéntennos.",
-      "¿Qué nuevo invento en el transporte les gustaría a ustedes ver en Israel?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Se estableció una estación para taxis aéreos?",
-       "¿Son eléctricos los taxis?",
-       "¿Se podrá reservar en la aplicación de Uber?"
-      ],
-      "medium": [
-       "¿En qué ciudad se estableció la estación?",
-       "¿Cuánto tiempo dura el viaje entre ambas estaciones?",
-       "¿Cómo se reservará el vuelo?"
-      ],
-      "hard": [
-       "¿Cuál es la velocidad máxima de los vehículos?",
-       "¿Quién operará los vuelos?",
-       "¿Cuántos pasajeros al año se planea que reciba la estación?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-26-sport-1",
-   "topic": "sport",
-   "title": "דני אבדיה קלע 31 נקודות מול פילדלפיה",
-   "easy": "דני אבדיה שיחק בליגת ה-NBA.\nהוא קלע 31 נקודות.\nהקבוצה שלו, פורטלנד, ניצחה.\nהיא ניצחה את פילדלפיה.\nגם לברון ג'יימס שיחק במשחק.",
-   "medium": "דני אבדיה, שחקן הכדורסל הישראלי של פורטלנד, קלע 31 נקודות בניצחון על פילדלפיה בליגת ה-NBA. התוצאה הסופית הייתה 128 מול 111. אבדיה קלע 25 נקודות כבר במחצית הראשונה. הוא קלע גם חמש שלשות, ובנוסף נתן שבע בישולים לחבריו. בקבוצה של פילדלפיה שיחק לברון ג'יימס, והוא קלע 23 נקודות. אבדיה קלע הכי הרבה נקודות בקבוצה של פורטלנד במשחק. זו הופעה מרשימה, ושלוש נקודות בלבד פחות משיא הנקודות שלו העונה, שעומד על 34 נקודות.",
-   "hard": "פורטלנד טרייל בלייזרס ניצחה בחוץ את פילדלפיה סיקסרס 128:111 בליגת ה-NBA, והשחקן הישראלי דני אבדיה היה הסקורר הראשי של הקבוצה עם 31 נקודות. בסיום המחצית הראשונה התוצאה הייתה שוויון, 69:69, ואבדיה כבר צבר 25 נקודות במחצית הזאת. בסך הכול הוא קלע 12 מ-19 זריקות מהשדה, וחמש שלשות מתוך תשע ניסיונות. הוא גם הוסיף שבע בישולים ושלושה ריבאונדים. שיא הנקודות שלו העונה הוא 34, והוא נקבע מוקדם בנובמבר מול פיניקס. לפי הכתבה, זה הניצחון ה-11 של פורטלנד העונה. בצד של פילדלפיה קלע לברון ג'יימס 23 נקודות וטייריס מקסי קלע 22. דונובן קלינגן ממערך פורטלנד סיים משחק עם 15 נקודות ו-18 ריבאונדים. הניצחון הגיע אחרי הפסד לניו יורק ניקס במשחק הקודם של פורטלנד. סקוט הנדרסון קלע 17 נקודות. הסיקסרס, שניצחו חמישה משחקים ברציפות לפני כן, הפסידו הפעם. כ-80 אחוז מהנקודות של אבדיה הגיעו במחצית הראשונה. הוא איבד את הכדור חמש פעמים וחטף כדור אחד. המשחק הבא של פורטלנד הוא מול סן אנטוניו.",
-   "questions": [
-    "האם אתם אוהבים לצפות בספורט? באיזה ענף ואיזו קבוצה?",
-    "האם זכור לכם ספורטאי ישראלי שהצליח בחו\"ל? ספרו על כך.",
-    "מה לדעתכם עוזר לספורטאי להמשיך להתאמן ולהצליח?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם דני אבדיה קלע 31 נקודות?",
-     "האם פורטלנד ניצחה?",
-     "האם לברון ג'יימס שיחק במשחק?"
-    ],
-    "medium": [
-     "נגד איזו קבוצה שיחק אבדיה?",
-     "מה הייתה התוצאה הסופית?",
-     "כמה נקודות קלע אבדיה במחצית הראשונה?"
-    ],
-    "hard": [
-     "כמה שלשות קלע אבדיה מתוך כמה ניסיונות?",
-     "מה שיא הנקודות של אבדיה העונה ומול איזו קבוצה נקבע?",
-     "כמה נקודות קלע לברון ג'יימס?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet: הופעת ענק לדני אבדיה - פורטלנד הביסה את פילדלפיה ולברון ג'יימס (24.11.2026)",
-     "url": "https://www.ynet.co.il/sport/worldbasketball/article/rkj4ecf1xg"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-26",
-   "ts": 1795646965,
-   "tr": {
-    "en": {
-     "title": "Deni Avdija scored 31 points against Philadelphia",
-     "easy": "Deni Avdija played in the NBA league.\nHe scored 31 points.\nHis team, Portland, won.\nIt won against Philadelphia.\nLeBron James also played in the game.",
-     "medium": "Deni Avdija, the Israeli basketball player for Portland, scored 31 points in a win against Philadelphia in the NBA league. The final score was 128 to 111. Avdija scored 25 points already in the first half. He also scored five three-pointers, and in addition gave seven assists to his teammates. LeBron James played on the Philadelphia team, and he scored 23 points. Avdija scored the most points on the Portland team in the game. This is an impressive performance, and only three points less than his points record this season, which stands at 34 points.",
-     "hard": "The Portland Trail Blazers won away against the Philadelphia 76ers 128:111 in the NBA league, and Israeli player Deni Avdija was the team's leading scorer with 31 points. At the end of the first half the score was a tie, 69:69, and Avdija had already accumulated 25 points in this half. In total he scored 12 out of 19 shots from the field, and five three-pointers out of nine attempts. He also added seven assists and three rebounds. His points record this season is 34, and it was set early in November against Phoenix. According to the article, this is Portland's 11th win this season. On Philadelphia's side LeBron James scored 23 points and Tyrese Maxey scored 22. Donovan Clingan from the Portland lineup finished the game with 15 points and 18 rebounds. The win came after a loss to the New York Knicks in Portland's previous game. Scoot Henderson scored 17 points. The 76ers, who had won five games in a row before that, lost this time. About 80 percent of Avdija's points came in the first half. He turned the ball over five times and stole one ball. Portland's next game is against San Antonio.",
-     "questions": [
-      "Do you like to watch sports? In which sport and which team?",
-      "Do you remember an Israeli athlete who succeeded abroad? Tell us about it.",
-      "What in your opinion helps an athlete continue to train and succeed?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Did Deni Avdija score 31 points?",
-       "Did Portland win?",
-       "Did LeBron James play in the game?"
-      ],
-      "medium": [
-       "Against which team did Avdija play?",
-       "What was the final score?",
-       "How many points did Avdija score in the first half?"
-      ],
-      "hard": [
-       "How many three-pointers did Avdija score out of how many attempts?",
-       "What is Avdija's points record this season and against which team was it set?",
-       "How many points did LeBron James score?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Дени Авдия набрал 31 очко против Филадельфии",
-     "easy": "Дени Авдия играл в лиге НБА.\nОн набрал 31 очко.\nЕго команда, Портленд, выиграла.\nОна победил Филадельфию.\nЛеброн Джеймс тоже играл в матче.",
-     "medium": "Дени Авдия, израильский баскетболист Портленда, набрал 31 очко в победном матче против Филадельфии в лиге НБА. Окончательный счет составил 128 против 111. Авдия набрал 25 очков уже в первой половине. Он также забил пять трехочковых и, кроме того, отдал семь результативных передач своим партнерам по команде. За команду Филадельфии играл Леброн Джеймс, и он набрал 23 очка. Авдия набрал больше всех очков в команде Портленда в матче. Это впечатляющее выступление, всего на три очка меньше его личного рекорда результативности в этом сезоне, который составляет 34 очка.",
-     "hard": "Портленд Трейл Блейзерс победил на выезде Филадельфию Севенти Сиксерс со счетом 128:111 в лиге НБА, и израильский игрок Дени Авдия был главным бомбардиром команды с 31 очком. По окончании первой половины счет был ничейным, 69:69, и Авдия уже набрал 25 очков за эту половину. В общей сложности он забил 12 из 19 бросков с игры и пять трехочковых из девяти попыток. Он также добавил семь передач и три подбора. Его рекорд по очкам в этом сезоне составляет 34, и он был установлен в начале ноября против Финикса. Согласно статье, это 11-я победа Портленда в сезоне. На стороне Филадельфии Леброн Джеймс набрал 23 очка, а Тайриз Макси набрал 22. Донован Клинген из состава Портленда завершил матч с 15 очками и 18 подборами. Победа последовала за поражением от Нью-Йорк Никс в предыдущем матче Портленда. Скут Хендерсон набрал 17 очков. Сиксерс, выигравшие пять матчей подряд до этого, на этот раз проиграли. Около 80 процентов очков Авдии пришлись на первую половину. Он потерял мяч пять раз и перехватил один мяч. Следующий матч Портленда — против Сан-Антонио.",
-     "questions": [
-      "Любите ли вы смотреть спорт? В каком виде спорта и какую команду?",
-      "Помните ли вы израильского спортсмена, который преуспел за рубежом? Расскажите об этом.",
-      "Что, по вашему мнению, помогает спортсмену продолжать тренироваться и преуспевать?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Набрал ли Дени Авдия 31 очко?",
-       "Победил ли Портленд?",
-       "Играл ли Леброн Джеймс в матче?"
-      ],
-      "medium": [
-       "Против какой команды играл Авдия?",
-       "Каким был окончательный счет?",
-       "Сколько очков набрал Авдия в первой половине?"
-      ],
-      "hard": [
-       "Сколько трехочковых забил Авдия из скольких попыток?",
-       "Каков рекорд очков Авдии в этом сезоне и против какой команды он был установлен?",
-       "Сколько очков набрал Леброн Джеймс?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Deni Avdija anotó 31 puntos frente a Filadelfia",
-     "easy": "Deni Avdija jugó en la liga de la NBA.\nÉl anotó 31 puntos.\nSu equipo, Portland, ganó.\nEllos le ganaron a Filadelfia.\nTambién LeBron James jugó en el partido.",
-     "medium": "Deni Avdija, el jugador de baloncesto israelí de Portland, anotó 31 puntos en la victoria sobre Filadelfia en la liga de la NBA. El resultado final fue de 128 frente a 111. Avdija anotó 25 puntos ya en la primera mitad. Él anotó también cinco triples, y además dio siete asistencias a sus compañeros. En el equipo de Filadelfia jugó LeBron James, y él anotó 23 puntos. Avdija anotó la mayor cantidad de puntos en el equipo de Portland en el partido. Esta es una actuación impresionante, y tan solo tres puntos menos que su récord de puntos de esta temporada, que se sitúa en 34 puntos.",
-     "hard": "Portland Trail Blazers le ganó como visitante a Philadelphia 76ers por 128:111 en la liga de la NBA, y el jugador israelí Deni Avdija fue el máximo anotador del equipo con 31 puntos. Al finalizar la primera mitad el resultado era de empate, 69:69, y Avdija ya había acumulado 25 puntos en esta mitad. En total anotó 12 de 19 tiros de campo, y cinco triples de nueve intentos. Él también sumó siete asistencias y tres rebotes. Su récord de puntos esta temporada es 34, y fue establecido a principios de noviembre frente a Phoenix. Según el artículo, esta es la victoria número 11 de Portland esta temporada. Del lado de Filadelfia, LeBron James anotó 23 puntos y Tyrese Maxey anotó 22. Donovan Clingan de la plantilla de Portland terminó el partido con 15 puntos y 18 rebotes. La victoria llegó tras una derrota ante los New York Knicks en el partido anterior de Portland. Scoot Henderson anotó 17 puntos. Los 76ers, que habían ganado cinco partidos seguidos antes de eso, perdieron esta vez. Cerca del 80 por ciento de los puntos de Avdija llegaron en la primera mitad. Él perdió el balón cinco veces y robó un balón. El siguiente partido de Portland es contra San Antonio.",
-     "questions": [
-      "¿Les gusta a ustedes ver deportes? ¿En qué disciplina y qué equipo?",
-      "¿Recuerdan ustedes a algún deportista israelí que haya tenido éxito en el extranjero? Cuéntennos sobre ello.",
-      "¿Qué creen ustedes que le ayuda a un deportista a seguir entrenando y teniendo éxito?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Anotó Deni Avdija 31 puntos?",
-       "¿Ganó Portland?",
-       "¿Jugó LeBron James en el partido?"
-      ],
-      "medium": [
-       "¿Contra qué equipo jugó Avdija?",
-       "¿Cuál fue el resultado final?",
-       "¿Cuántos puntos anotó Avdija en la primera mitad?"
-      ],
-      "hard": [
-       "¿Cuántos triples anotó Avdija de cuántos intentos?",
-       "¿Cuál es el récord de puntos de Avdija esta temporada y contra qué equipo se estableció?",
-       "¿Cuántos puntos anotó LeBron James?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-26-birthdays-1",
-   "topic": "birthdays",
-   "title": "נולדו ב-26 בנובמבר: צ'ארלס שולץ, יוצר \"הבוגרים הקטנים\" (Peanuts)",
-   "easy": "צ'ארלס שולץ נולד בשנת 1922.\nהוא נולד בארצות הברית.\nהוא צייר קומיקס מפורסם.\nשם הקומיקס הוא Peanuts.\nבקומיקס יש את סנופי הכלב.",
-   "medium": "צ'ארלס שולץ נולד ב-26 בנובמבר 1922 בעיר מיניאפוליס שבמדינת מינסוטה, בארצות הברית. אביו היה ספר. שולץ שירת בצבא בין 1943 ל-1945, ואחר כך עבד כמדריך ציור וכקריקטוריסט. בשנת 1950 החל לפרסם את רצועת הקומיקס Peanuts, שבה ילדים קטנים והכלב סנופי. מהדמויות בה: צ'רלי בראון, סאלי, לוסי, לינוס שגורר איתו שמיכה, ושרודר שאוהב לנגן בטהובן בפסנתר צעצוע. הקומיקס הפך לאחד המצליחים בארצות הברית במחצית השנייה של המאה העשרים. הקומיקס עובד לטלוויזיה ולבמה. שולץ נפטר בשנת 2000.",
-   "hard": "צ'ארלס שולץ נולד ב-26 בנובמבר 1922 במיניאפוליס, מינסוטה, בארצות הברית. אביו היה ספר, ואחרי סיום התיכון ב-1940 למד ציור בבית ספר להכשרה בהתכתבות. בין 1943 ל-1945 שירת בצבא. אחרי כן עבד כמדריך בבית ספר לציור, ובהמשך ציור קריקטורות עבור עיתונים ועבור המגזין Saturday Evening Post. בשנת 1950 החל לפרסם את רצועת הקומיקס שנקראה בתחילה \"Li'l Folks\", ובהמשך Peanuts, על קבוצת ילדים קטנים. הדמויות שלו הפכו מפורסמות: צ'רלי בראון, האדם הממוצע הרגיש והביישן. סנופי, כלב ביגל בעל חלומות תהילה. סאלי, אחותו הקטנה של צ'רלי. לוסי, הדמות הקפדנית. לינוס, אחיה, שגורר שמיכת ביטחון לכל מקום. ושרודר, שאוהב לנגן בטהובן על פסנתר צעצוע. הקומיקס עובד לטלוויזיה ולבמה, וב-2015 יצא סרט אנימציה מבוסס עליו. שולץ נפטר בשנת 2000, בגיל 77. שולץ גם כתב את התסריטים לשני סרטי אנימציה באורך מלא, וב-1980 השתתף בכתיבת הספר \"Charlie Brown, Snoopy and Me\". בשנת 1999 הודיע על פרישה, ונפטר בשנתו בלילה שלפני פרסום הרצועה האחרונה שלו. סנופי נחשב לאחת הדמויות האהובות ביותר בקומיקס.",
-   "questions": [
-    "האם הכרתם את סנופי או את צ'רלי בראון? איפה פגשתם אותם?",
-    "האם קראתם קומיקס בילדותכם? איזה זכור לכם?",
-    "איזו דמות מהקומיקס הכי מזכירה לכם מישהו מהמשפחה?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם שולץ נולד בארצות הברית?",
-     "האם הוא צייר קומיקס?",
-     "האם יש בקומיקס כלב בשם סנופי?"
-    ],
-    "medium": [
-     "באיזו שנה נולד שולץ?",
-     "איך נקראת רצועת הקומיקס המפורסמת שלו?",
-     "מה אוהב לנגן שרודר?"
-    ],
-    "hard": [
-     "באיזו עיר נולד שולץ?",
-     "באילו שנים שירת שולץ בצבא?",
-     "באיזו שנה יצא סרט האנימציה על הקומיקס שלו?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "Britannica: Charles Schulz (באנגלית)",
-     "url": "https://www.britannica.com/biography/Charles-Schulz"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-26",
-   "ts": 1795646965,
-   "people": [
-    "צ'ארלס שולץ"
-   ],
-   "tr": {
-    "en": {
-     "title": "Born on November 26: Charles Schulz, creator of \"Peanuts\"",
-     "easy": "Charles Schulz was born in 1922.\nHe was born in the United States.\nHe was a famous comic strip artist.\nThe name of the comic strip is Peanuts.\nThe comic strip features Snoopy the dog.",
-     "medium": "Charles Schulz was born on November 26, 1922 in the city of Minneapolis in the state of Minnesota, in the United States. His father was a barber. Schulz served in the army between 1943 and 1945, and afterwards worked as a drawing instructor and as a cartoonist. In 1950 he began publishing the comic strip Peanuts, which featured small children and Snoopy the dog. Among its characters: Charlie Brown, Sally, Lucy, Linus who drags a blanket with him, and Schroeder who loves to play Beethoven on a toy piano. The comic strip became one of the most successful in the United States in the second half of the twentieth century. The comic strip was adapted for television and the stage. Schulz passed away in the year 2000.",
-     "hard": "Charles Schulz was born on November 26, 1922 in Minneapolis, Minnesota, in the United States. His father was a barber, and after finishing high school in 1940 he studied drawing at a correspondence training school. Between 1943 and 1945 he served in the army. Afterwards he worked as an instructor at a drawing school, and later drawing cartoons for newspapers and for the Saturday Evening Post magazine. In 1950 he began publishing the comic strip initially called \"Li'l Folks\", and later Peanuts, about a group of small children. His characters became famous: Charlie Brown, the sensitive and shy average person. Snoopy, a beagle dog with dreams of glory. Sally, Charlie's little sister. Lucy, the strict character. Linus, her brother, who drags a security blanket everywhere. And Schroeder, who loves to play Beethoven on a toy piano. The comic strip was adapted for television and the stage, and in 2015 an animated film based on it was released. Schulz passed away in the year 2000, at the age of 77. Schulz also wrote the scripts for two full-length animated films, and in 1980 participated in writing the book \"Charlie Brown, Snoopy and Me\". In 1999 he announced his retirement, and passed away in his sleep the night before the publication of his final strip. Snoopy is considered one of the most beloved characters in comics.",
-     "questions": [
-      "Did you know Snoopy or Charlie Brown? Where did you meet them?",
-      "Did you read comics in your childhood? Which ones do you remember?",
-      "Which comic book character most reminds you of someone in the family?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Was Schulz born in the United States?",
-       "Is he a comic book artist?",
-       "Is there a dog named Snoopy in the comics?"
-      ],
-      "medium": [
-       "In what year was Schulz born?",
-       "What is his famous comic strip called?",
-       "What does Schroeder love to play?"
-      ],
-      "hard": [
-       "In what city was Schulz born?",
-       "In what years did Schulz serve in the army?",
-       "In what year was the animated film about his comics released?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Родились 26 ноября: Чарльз Шульц, создатель комикса «Мелюзга» (Peanuts)",
-     "easy": "Чарльз Шульц родился в 1922 году.\nОн родился в Соединенных Штатах.\nОн был известным художником комиксов.\nКомикс называется Peanuts.\nВ комиксе есть собака Снупи.",
-     "medium": "Чарльз Шульц родился 26 ноября 1922 года в городе Миннеаполис в штате Миннесота, в Соединенных Штатах. Его отец был парикмахером. Шульц служил в армии с 1943 по 1945 год, а затем работал преподавателем рисования и карикатуристом. В 1950 году он начал публиковать серию комиксов Peanuts, в которой участвуют маленькие дети и собака Снупи. Среди ее персонажей: Чарли Браун, Салли, Люси, Линус, который таскает за собой одеяло, и Шредер, который любит играть Бетховена на игрушечном пианино. Комикс стал одним из самых успешных в Соединенных Штатах во второй половине двадцатого века. Комикс был адаптирован для телевидения и сцены. Шульц скончался в 2000 году.",
-     "hard": "Чарльз Шульц родился 26 ноября 1922 года в Миннеаполисе, штата Миннесота, в Соединенных Штатах. Его отец был парикмахером, а после окончания школы в 1940 году он изучал рисование в школе заочного обучения. С 1943 по 1945 год служил в армии. После этого он работал преподавателем в школе рисования, а затем рисовал карикатуры для газет и журнала Saturday Evening Post. В 1950 году он начал публиковать серию комиксов, которая сначала называлась «Li'l Folks», а позже Peanuts, о группе маленьких детей. Его персонажи стали знаменитыми: Чарли Браун, чувствительный и застенчивый обычный человек. Снупи, пес породы бигль, у которого есть мечты о славе. Салли, младшая сестра Чарли. Люси, строгий персонаж. Линус, ее брат, который повсюду таскает за собой защитное одеяло. И Шредер, который любит играть Бетховена на игрушечном пианино. Комикс был адаптирован для телевидения и сцены, а в 2015 году вышел анимационный фильм на его основе. Шульц скончался в 2000 году, в возрасте 77 лет. Шульц также написал сценарии для двух полнометражных анимационных фильмов, а в 1980 году участвовал в написании книги «Charlie Brown, Snoopy and Me». В 1999 году он объявил о выходе на пенсию и скончался во сне за ночь до публикации своего последнего выпуска. Снупи считается одним из самых любимых персонажей в комиксах.",
-     "questions": [
-      "Вы были знакомы со Снупи или Чарли Брауном? Где вы с ними встречались?",
-      "Читали ли вы комиксы в детстве? Какие из них вам запомнились?",
-      "Какой персонаж из комиксов больше всего напоминает вам кого-то из семьи?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Родился ли Шульц в Соединенных Штатах?",
-       "Был ли он художником комиксов?",
-       "Есть ли в комиксе собака по имени Снупи?"
-      ],
-      "medium": [
-       "В каком году родился Шульц?",
-       "Как называется его знаменитая серия комиксов?",
-       "Что любит играть Шредер?"
-      ],
-      "hard": [
-       "В каком городе родился Шульц?",
-       "В какие годы Шульц служил в армии?",
-       "В каком году вышел анимационный фильм по его комиксу?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Nacidos el 26 de noviembre: Charles Schulz, creador de «Peanuts» (Carlitos y Snoopy)",
-     "easy": "Charles Schulz nació en el año 1922.\nNació en Estados Unidos.\nFue un dibujante de historietas famoso.\nEl nombre de la historieta es Peanuts.\nEn la historieta está el perro Snoopy.",
-     "medium": "Charles Schulz nació el 26 de noviembre de 1922 en la ciudad de Minneapolis, en el estado de Minnesota, en Estados Unidos. Su padre era barbero. Schulz sirvió en el ejército entre 1943 y 1945, y después trabajó como instructor de dibujo y como caricaturista. En el año 1950 comenzó a publicar la tira cómica Peanuts, en la que aparecen niños pequeños y el perro Snoopy. Entre los personajes de la misma están: Charlie Brown, Sally, Lucy, Linus, que arrastra consigo una mantita, y Schroeder, al que le gusta tocar a Beethoven en un piano de juguete. La historieta se convirtió en una de las más exitosas en Estados Unidos en la segunda mitad del siglo XX. La historieta fue adaptada a la televisión y a los escenarios. Schulz falleció en el año 2000.",
-     "hard": "Charles Schulz nació el 26 de noviembre de 1922 en Minneapolis, Minnesota, en Estados Unidos. Su padre era barbero, y tras terminar la secundaria en 1940 estudió dibujo en una escuela de formación por correspondencia. Entre 1943 y 1945 sirvió en el ejército. Después trabajó como instructor en una escuela de dibujo, y más adelante dibujando caricaturas para periódicos y para la revista Saturday Evening Post. En el año 1950 comenzó a publicar la tira cómica llamada al principio «Li'l Folks», y más tarde Peanuts, sobre un grupo de niños pequeños. Sus personajes se volvieron famosos: Charlie Brown, el hombre corriente sensible y tímido. Snoopy, un perro beagle con sueños de gloria. Sally, la hermana pequeña de Charlie. Lucy, el personaje estricto. Linus, su hermano, que arrastra una manta de seguridad a todas partes. Y Schroeder, al que le gusta tocar a Beethoven en un piano de juguete. La historieta fue adaptada a la televisión y a los escenarios, y en 2015 se estrenó una película de animación basada en ella. Schulz falleció en el año 2000, a la edad de 77 años. Schulz también escribió los guiones para dos películas de animación de largometraje, y en 1980 participó en la redacción del libro «Charlie Brown, Snoopy and Me». En el año 1999 anunció su retirada, y falleció mientras dormía la noche antes de la publicación de su última tira. Snoopy es considerado uno de los personajes más queridos en las historietas.",
-     "questions": [
-      "¿Conocían a Snoopy o a Charlie Brown? ¿Dónde los conocieron?",
-      "¿Leían historietas en su infancia? ¿Cuál recuerdan?",
-      "¿Qué personaje de la historieta les recuerda más a alguien de la familia?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Nació Schulz en Estados Unidos?",
-       "¿Fue dibujante de historietas?",
-       "¿Hay en la historieta un perro llamado Snoopy?"
-      ],
-      "medium": [
-       "¿En qué año nació Schulz?",
-       "¿Cómo se llama su famosa tira cómica?",
-       "¿Qué le gusta tocar a Schroeder?"
-      ],
-      "hard": [
-       "¿En qué ciudad nació Schulz?",
-       "¿En qué años sirvió Schulz en el ejército?",
-       "¿En qué año se estrenó la película de animación sobre su historieta?"
-      ]
-     }
     }
    },
    "audio": [
