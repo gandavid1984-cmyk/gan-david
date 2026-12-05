@@ -42,7 +42,115 @@
    ],
    "verified": true,
    "date": "2026-12-06",
-   "ts": 1796510774
+   "ts": 1796510774,
+   "tr": {
+    "en": {
+     "title": "Eisenkot is holding talks to form a government, and the mandate ends at midnight on Sunday night",
+     "easy": "Gadi Eisenkot is trying to form a new government.\nHe is holding talks with several parties.\nHis mandate ends at midnight between Sunday and Monday.\nHe can announce that he succeeded in forming a government.\nOr ask the president for another 14 days.",
+     "medium": "Gadi Eisenkot, chairman of the Yashar party, is trying to form a new government. His mandate to form the government ends at midnight between Sunday and Monday. According to ynet, on Saturday evening discussions were held with him on the question of whether to announce in the coming days that he has succeeded in forming a government. If he does not announce, he will be able to ask President Isaac Herzog for an extension of up to 14 days. Eisenkot said he prefers to exhaust all options and form as broad a government as possible. He met with the leaders of the change bloc and is holding talks with United Torah Judaism. Representatives of United Torah Judaism said there would be no answer before the end of Shabbat. The article contains no response from Netanyahu or Likud.",
+     "hard": "Gadi Eisenkot, chairman of the Yashar party, is trying to form a new government, and his mandate to form the government ends at midnight between Sunday and Monday. According to an article published on ynet on Saturday, December 5, discussions were held with him on the question of whether to announce in the coming days that he has succeeded in forming a government. If he does not announce, he will be able to ask President Isaac Herzog for an extension of up to 14 days. Eisenkot wrote in a statement that the announcement is not the test, but rather the ability to maintain a stable government over time, and that he wants as broad a government as possible. He met with the leaders of the change bloc at a hotel in Herzliya, and is holding talks with United Torah Judaism, in which education budgets and the status quo are being discussed. Ya'akov Asher from United Torah Judaism said that there would be no answer until the end of Shabbat, because the party's rabbis have not yet responded. According to the article, 6 Knesset members from the BeYachad faction, who split from party chairman Naftali Bennett, are mentioned as partners of Eisenkot. The alternative government he is considering would rely on the abstention of the Joint List. The article contains no response from Netanyahu, Likud, or President Herzog, so their position on the matter is unknown.",
+     "questions": [
+      "Do you remember the formation of a new government in the past? How was it?",
+      "In your opinion, why is it important to listen to several sides before deciding? Explain.",
+      "What would you want every government to take care of first and foremost?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is Eisenkot trying to form a government?",
+       "Does the mandate end at midnight or at noon?",
+       "Can he ask the president for another 14 days?"
+      ],
+      "medium": [
+       "Who is trying to form a government?",
+       "When does his mandate end?",
+       "Who is the president of the state who can grant an extension?"
+      ],
+      "hard": [
+       "How many days of extension can the president grant?",
+       "What issues are on the agenda in the talks with United Torah Judaism?",
+       "On the abstention of which party would the alternative government Eisenkot is considering be based?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Айзенкот ведет переговоры о формировании правительства, а срок мандата истекает в полночь в ночь на понедельник",
+     "easy": "Гади Айзенкот пытается сформировать новое правительство.\nОн ведет переговоры с несколькими партиями.\nЕго мандат истекает в полночь в ночь с воскресенья на понедельник.\nОн может объявить, что ему удалось сформировать правительство.\nИли попросить у президента еще 14 дней.",
+     "medium": "Гади Айзенкот, председатель партии «Яшар», пытается сформировать новое правительство. Его мандат на формирование правительства истекает в полночь в ночь с воскресенья на понедельник. По данным ynet, в субботу вечером у него проходили обсуждения вопроса о том, объявлять ли в ближайшие дни, что ему удалось сформировать правительство. Если он не объявит, то сможет попросить у президента страны Ицхака Герцога отсрочку на срок до 14 дней. Айзенкот сказал, что предпочитает исчерпать все возможности и сформировать как можно более широкое правительство. Он встретился с лидерами «блока перемен» и ведет переговоры с «Яхадут ха-Тора». Представители «Яхадут ха-Тора» сообщили, что ответа не будет до исхода субботы. В статье нет реакции Нетаниягу или «Ликуда».",
+     "hard": "Гади Айзенкот, председатель партии «Яшар», пытается сформировать новое правительство, и его мандат на формирование правительства истекает в полночь в ночь с воскресенья на понедельник. Согласно статье, опубликованной на ynet в субботу, 5 декабря, у него проходили обсуждения вопроса о том, объявлять ли в ближайшие дни, что ему удалось сформировать правительство. Если он не объявит, то сможет попросить у президента страны Ицхака Герцога отсрочку на срок до 14 дней. Айзенкот написал в заявлении, что объявление — это не главное испытание, главное — способность поддерживать стабильное правительство в течение долгого времени, и что он хочет как можно более широкое правительство. Он встретился с лидерами «блока перемен» в отеле в Герцлии и ведет переговоры с «Яхадут ха-Тора», на которых обсуждаются бюджеты на образование и статус-кво. Яаков Ашер из «Яхадут ха-Тора» сообщил, что ответа не будет до исхода субботы, так как раввины партии еще не дали ответ. Согласно статье, 6 депутатов Кнессета от фракции «Бэяхад», отделившиеся от председателя партии Нафтали Беннета, упоминаются как партнеры Айзенкота. Альтернативное правительство, которое он рассматривает, будет опираться на воздержание «Объединенного списка». В статье нет реакции Нетаниягу, «Ликуда» или президента Герцога, поэтому неизвестно, какова их позиция по этому вопросу.",
+     "questions": [
+      "Помните ли вы формирование нового правительства в прошлом? Как это было?",
+      "Как вы считаете, почему важно выслушать несколько сторон, прежде чем принимать решение? Объясните свое мнение.",
+      "О чем бы вам хотелось, чтобы любое правительство заботилось в первую очередь?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Пытается ли Айзенкот сформировать правительство?",
+       "Мандат истекает в полночь или в полдень?",
+       "Может ли он попросить у президента еще 14 дней?"
+      ],
+      "medium": [
+       "Кто пытается сформировать правительство?",
+       "Когда истекает его мандат?",
+       "Кто президент страны, который может дать отсрочку?"
+      ],
+      "hard": [
+       "Сколько дней отсрочки может дать президент?",
+       "Какие темы стоят на повестке дня на переговорах с «Яхадут ха-Тора»?",
+       "На воздержании какой партии будет основываться альтернативное правительство, которое рассматривает Айзенкот?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Eisenkot mantiene contactos para formar gobierno, y el mandato termina a la medianoche del domingo",
+     "easy": "Gadi Eisenkot intenta formar un nuevo gobierno.\nMantiene conversaciones con varios partidos.\nSu mandato termina a la medianoche entre el domingo y el lunes.\nPuede anunciar que logró formar gobierno.\nO pedirle al presidente otros 14 días.",
+     "medium": "Gadi Eisenkot, presidente de el partido Yashar, intenta formar un nuevo gobierno. Su mandato para formar el gobierno termina a la medianoche entre el domingo y el lunes. Según ynet, el sábado por la noche se llevaron a cabo consultas en su entorno sobre si anunciar en los próximos días que logró formar gobierno. Si no lo anuncia, podrá pedirle al presidente del Estado, Isaac Herzog, una prórroga de hasta 14 días. Eisenkot dijo que prefiere agotar las posibilidades y formar un gobierno lo más amplio posible. Se reunió con los líderes del bloque del cambio y mantiene conversaciones con Judaísmo de la Torá. Representantes de Judaísmo de la Torá informaron que no habrá respuesta antes del final del shabat. En el artículo no hay respuesta de Netanyahu ni de Likud.",
+     "hard": "Gadi Eisenkot, presidente de el partido Yashar, intenta formar un nuevo gobierno, y su mandato para formar el gobierno termina a la medianoche entre el domingo y el lunes. Según un artículo publicado en ynet el sábado, 5 de diciembre, se llevaron a cabo consultas en su entorno sobre si anunciar en los próximos días que logró formar gobierno. Si no lo anuncia, podrá pedirle al presidente del Estado, Isaac Herzog, una prórroga de hasta 14 días. Eisenkot escribió en un comunicado que el anuncio no es la verdadera prueba, sino la capacidad de sostener un gobierno estable a lo largo del tiempo, y que desea un gobierno lo más amplio posible. Se reunió con los líderes del bloque del cambio en un hotel en Herzliya, y mantiene conversaciones con Judaísmo de la Torá, en las que se debaten los presupuestos de educación y el statu quo. Yaakov Asher, de Judaísmo de la Torá, informó que no habrá respuesta hasta el final del shabat, ya que los rabinos del partido aún no han respondido. Según el artículo, 6 miembros de la Knéset de la facción Bejájad, que se separaron del presidente del partido Naftali Bennett, son mencionados como socios de Eisenkot. El gobierno alternativo que está considerando se basaría en la abstención de la Lista Conjunta. En el artículo no hay respuesta de Netanyahu, de Likud ni del presidente Herzog, por lo que no se conoce su postura sobre el tema.",
+     "questions": [
+      "¿Recuerdan ustedes la formación de un nuevo gobierno en el pasado? ¿Cómo fue?",
+      "En su opinión, ¿por qué es importante escuchar a varias partes antes de tomar una decisión? Expliquen su respuesta.",
+      "¿De qué les gustaría a ustedes que se ocupara todo gobierno en primer lugar?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Intenta Eisenkot formar gobierno?",
+       "¿El mandato termina a la medianoche o al mediodía?",
+       "¿Puede pedirle al presidente otros 14 días?"
+      ],
+      "medium": [
+       "¿Quién intenta formar gobierno?",
+       "¿Cuándo termina su mandato?",
+       "¿Quién es el presidente del Estado que puede otorgar una prórroga?"
+      ],
+      "hard": [
+       "¿Cuántos días de prórroga puede otorgar el presidente?",
+       "¿Qué temas están sobre la mesa en las conversaciones con Judaísmo de la Torá?",
+       "¿En la abstención de qué partido se basaría el gobierno alternativo que Eisenkot está considerando?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-06-world-1",
@@ -81,7 +189,115 @@
    ],
    "verified": true,
    "date": "2026-12-06",
-   "ts": 1796510774
+   "ts": 1796510774,
+   "tr": {
+    "en": {
+     "title": "Trump granted a pardon to jazz singer Billie Holiday, who passed away in 1959",
+     "easy": "The US President granted a pardon to Billie Holiday.\nShe was a famous jazz singer.\nShe was convicted in 1947.\nShe passed away in 1959.\nThe US Department of Justice announced this.",
+     "medium": "US President Donald Trump granted a pardon to Billie Holiday, the legendary jazz singer, who passed away more than 60 years ago. The US Department of Justice announced this. Holiday was convicted in 1947 of drug possession and sentenced to 1 year and 1 day in prison. She passed away in 1959, at the age of 44. The report was published in a ynet article from New York. The pardon is 1 of 63 pardons and commutations of prison sentences signed by Trump this week. The article does not include a response from Trump or the Holiday family, and does not state the exact date of signing.",
+     "hard": "U.S. President Donald Trump granted a pardon to Billie Holiday, the legendary jazz singer, nearly 80 years after she was convicted. The U.S. Department of Justice announced this, and ynet reported on it from New York on Saturday, December 5. Holiday was convicted in 1947 of drug possession and sentenced to 1 year and 1 day in prison. She passed away in 1959, at age 44, and is considered one of the greatest jazz singers of the 20th century. According to the article, she struggled for many years with drug and alcohol addiction. The article notes that some claim U.S. authorities also harassed her because of the song \"Strange Fruit\", a protest song about the lynching of Black people in the U.S. This is a claim by others, and not a fact established in the article. The pardon is 1 of 63 pardons and commutations of prison sentences signed by Trump this week, according to the Department of Justice. The article contains no response from Trump, Holiday's family, or any other party, and the only source for the pardon is the announcement by the Department of Justice. The article does not state the exact signing date, only mentioning that it took place during the week. This is a pardon granted after the singer's death.",
+     "questions": [
+      "Have you ever heard a song by Billie Holiday or another jazz singer? How did you feel?",
+      "In your opinion, is there any point in righting a wrong even many years later? Explain.",
+      "What style of music do you like to listen to most?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was Billie Holiday a jazz singer?",
+       "Did she pass away in 1959 or in 2000?",
+       "Did the U.S. Department of Justice announce the pardon?"
+      ],
+      "medium": [
+       "Who granted a pardon to Billie Holiday?",
+       "In what year was she convicted?",
+       "How old was she when she passed away?"
+      ],
+      "hard": [
+       "How long was Holiday sentenced to prison for in 1947?",
+       "How many pardons and commutations of prison sentences did Trump sign this week?",
+       "Which song is mentioned in the article, and what is the claim of those who mention it?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Трамп помиловал джазовую певицу Билли Холидей, скончавшуюся в 1959 году",
+     "easy": "Президент США помиловал Билли Холидей.\nОна была известной джазовой певицей.\nОна была осуждена в 1947 году.\nОна скончалась в 1959 году.\nМинистерство юстиции США сообщило об этом.",
+     "medium": "Президент США Дональд Трамп помиловал Билли Холидей, легендарную джазовую певицу, которая скончалась более 60 лет назад. Министерство юстиции США сообщило об этом. Холидей была осуждена в 1947 году за хранение наркотиков и приговорена к 1 году и 1 дню тюремного заключения. Она скончалась в 1959 году в возрасте 44 лет. Новость была опубликована в статье ynet из Нью-Йорка. Это помилование — одно из 63 помилований и смягчений тюремных сроков, которые Трамп подписал на этой неделе. В статье не приводится реакция Трампа или семьи Холидей и не указывается точная дата подписания.",
+     "hard": "Президент США Дональд Трамп помиловал Билли Холидей, легендарную джазовую певицу, почти через 80 лет после того, как она была осуждена. Министерство юстиции США сообщило об этом, а ynet сообщил об этом из Нью-Йорка в субботу, 5 декабря. Холидей была осуждена в 1947 году за хранение наркотиков и приговорена к 1 году и 1 дню тюремного заключения. Она скончалась в 1959 году в возрасте 44 лет и считается одной из величайших джазовых певиц 20 века. Согласно статье, она много лет боролась с наркотической и алкогольной зависимостью. В статье отмечается, что некоторые утверждают, будто власти США преследовали её также из-за песни «Strange Fruit» — песни протеста против судов Линча над чернокожими в США. Это утверждение других людей, а не факт, установленный в статье. Это помилование — одно из 63 помилований и смягчений тюремных сроков, которые Трамп подписал на этой неделе, по данным Министерства юстиции. В статье нет реакции Трампа, семьи Холидей или какой-либо другой стороны, и единственным источником информации о помиловании является сообщение Министерства юстиции. В статье не указывается точная дата подписания, а лишь говорится, что это произошло в течение недели. Речь идёт о помиловании, предоставленном после смерти певицы.",
+     "questions": [
+      "Слышали ли вы когда-нибудь песню Билли Холидей или другой джазовой певицы? Что вы почувствовали?",
+      "По вашему мнению, есть ли смысл исправлять несправедливость даже много лет спустя? Обоснуйте свой ответ.",
+      "Какой музыкальный стиль вы больше всего любите слушать?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Была ли Билли Холидей джазовой певицей?",
+       "Она скончалась в 1959 году или в 2000 году?",
+       "Сообщило ли Министерство юстиции США о помиловании?"
+      ],
+      "medium": [
+       "Кто помиловал Билли Холидей?",
+       "В каком году она была осуждена?",
+       "Сколько лет ей было, когда она скончалась?"
+      ],
+      "hard": [
+       "К какому сроку заключения была приговорена Холидей в 1947 году?",
+       "Сколько помилований и смягчений тюремных сроков подписал Трамп на этой неделе?",
+       "Какая песня упоминается в статье, и каково утверждение тех, кто её упоминает?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Trump otorgó un indulto a la cantante de jazz Billie Holiday, quien falleció en 1959",
+     "easy": "El presidente de EE. UU. otorgó un indulto a Billie Holiday.\nElla fue una famosa cantante de jazz.\nFue condenada en el año 1947.\nFalleció en el año 1959.\nEl Departamento de Justicia de EE. UU. informó sobre esto.",
+     "medium": "El presidente de EE. UU., Donald Trump, otorgó un indulto a Billie Holiday, la legendaria cantante de jazz, quien falleció hace más de 60 años. El Departamento de Justicia de EE. UU. informó sobre esto. Holiday fue condenada en el año 1947 por posesión de drogas y sentenciada a 1 año de prisión y 1 día. Falleció en el año 1959, a la edad de 44 años. La noticia fue publicada en un artículo de ynet desde Nueva York. El indulto es uno de los 63 indultos y reducciones de penas de prisión que Trump firmó esta semana. El artículo no incluye una respuesta de Trump ni de la familia de Holiday, y no menciona la fecha exacta de la firma.",
+     "hard": "El presidente de EE. UU., Donald Trump, otorgó el indulto a Billie Holiday, la legendaria cantante de jazz, casi 80 años después de que fuera condenada. El Departamento de Justicia de EE. UU. lo anunció, e ynet informó sobre ello desde Nueva York el sábado 5 de diciembre. Holiday fue condenada en el año 1947 por posesión de drogas y sentenciada a 1 año y 1 día de prisión. Ella falleció en el año 1959, a los 44 años, y es considerada una de las más grandes cantantes de jazz del siglo 20. Según el artículo, luchó durante muchos años contra la adicción a las drogas y al alcohol. El artículo señala que hay quienes afirman que las autoridades de EE. UU. la persiguieron también a causa de la canción «Strange Fruit», una canción de protesta contra los linchamientos de personas negras en EE. UU. Esta es una afirmación de otros, y no un hecho determinado en el artículo. El indulto es 1 de 63 indultos y conmutaciones de penas de prisión firmados por Trump esta semana, según el Departamento de Justicia. En el artículo no hay ninguna reacción de Trump, de la familia Holiday ni de ninguna otra parte, y la única fuente sobre el indulto es el comunicado del Departamento de Justicia. El artículo no menciona la fecha exacta de la firma y solo cuenta que se realizó durante la semana. Se trata de un indulto otorgado tras la muerte de la cantante.",
+     "questions": [
+      "¿Han escuchado alguna vez una canción de Billie Holiday o de otra cantante de jazz? ¿Cómo se sintieron?",
+      "En su opinión, ¿tiene sentido corregir una injusticia incluso muchos años después? Expliquen su respuesta.",
+      "¿Qué estilo de música es el que más les gusta escuchar?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Fue Billie Holiday una cantante de jazz?",
+       "¿Falleció en el año 1959 o en el año 2000?",
+       "¿Anunció el Departamento de Justicia de EE. UU. el indulto?"
+      ],
+      "medium": [
+       "¿Quién otorgó el indulto a Billie Holiday?",
+       "¿En qué año fue condenada?",
+       "¿Cuántos años tenía cuando falleció?"
+      ],
+      "hard": [
+       "¿A cuánto tiempo de prisión fue sentenciada Holiday en el año 1947?",
+       "¿Cuántos indultos y conmutaciones de penas de prisión firmó Trump esta semana?",
+       "¿Qué canción se menciona en el artículo y cuál es la afirmación de quienes la mencionan?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-06-weather-1",
@@ -120,7 +336,115 @@
    ],
    "verified": true,
    "date": "2026-12-06",
-   "ts": 1796510774
+   "ts": 1796510774,
+   "tr": {
+    "en": {
+     "title": "Heavy rain, thunderstorms, and snow on Mount Hermon: The forecast for the coming days",
+     "easy": "In the coming days it will be rainy and cold.\nToday the rain intensifies from the north to the northern Negev.\nSnow will fall on Mount Hermon.\nThe sea will be stormy on Monday.\nThere is a concern of flooding along the coast.",
+     "medium": "According to a forecast published on ynet on Saturday, winter is in full swing and the cold will be above average for the season at least until Tuesday. On Sunday, the rains intensify and fall heavily from the north to the northern Negev. Snow will fall on Mount Hermon. There is a concern of flooding along the coastal plain and flash floods in the streams of the Judean Desert and the Dead Sea. Strong westerly winds are expected along the coast. On Monday, occasional rain and isolated thunderstorms are expected, and the Mediterranean Sea will be rough to stormy, with waves of up to 4.5 meters. On Tuesday, there will be another slight drop in temperatures.",
+     "hard": "According to a forecast published on ynet on Saturday morning, December 5, winter is in full swing and the cold will be above average for the season at least until Tuesday. On Sunday, the rains intensify again and fall heavily from the north to the northern Negev, with snow on Mount Hermon. There is a concern of flooding along the coastal plain and flash floods in the streams of the northern Dead Sea and the Judean Desert, and strong westerly winds along the coast. On Monday, occasional rain, isolated thunderstorms, and strong winds are expected in most areas of the country, and the Mediterranean Sea will be rough to stormy, with waves of up to 4.5 meters. On Tuesday, there will be another slight drop in temperatures, local rain mainly in the center, and light snow on Mount Hermon, and perhaps also in the northern Golan Heights. In the forecast published on Saturday, temperature ranges appeared: in Jerusalem 8 to 10 degrees, in Tel Aviv 12 to 16, in Haifa 12 to 17, in Be'er Sheva 11 to 16, and in Eilat 13 to 20. According to the forecast, on Saturday and in the 24 hours following it, 50 to 100 mm of rain are expected in Ashdod, in Tel Aviv and Lod 35 to 50 mm, in Haifa 15 to 25 mm, and in Jerusalem, Safed, and Tiberias 5 to 15 mm. The article does not state explicit behavioral recommendations.",
+     "questions": [
+      "How do you like rainy days? What do you do on them?",
+      "In your opinion, why is it important to check the forecast before leaving the house? Explain.",
+      "What hot food do you like most in the winter?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Will it be colder than usual?",
+       "Will snow fall on Mount Hermon?",
+       "Will the sea be calm or stormy on Monday?"
+      ],
+      "medium": [
+       "What wave height is expected on Monday?",
+       "Where is there a concern of flooding?",
+       "Until which day will the cold be above average?"
+      ],
+      "hard": [
+       "How many millimeters of rain are expected in Ashdod according to the forecast?",
+       "What was the temperature range published for Jerusalem?",
+       "What change in temperatures is expected on Tuesday?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Сильный дождь, грозы и снег на Хермоне: прогноз на ближайшие дни",
+     "easy": "В ближайшие дни будет дождливо и холодно.\nСегодня дождь усилится от севера до северного Негева.\nНа Хермоне выпадет снег.\nМоре будет штормовым в понедельник.\nЕсть опасение затоплений на побережье.",
+     "medium": "Согласно прогнозу, опубликованному на ynet в субботу, зима в самом разгаре, а холод будет выше среднего для этого сезона как минимум до вторника. В воскресенье дожди усилятся и будут идти с большой интенсивностью от севера до северного Негева. На Хермоне выпадет снег. Есть опасение затоплений на Прибрежной равнине и паводков в ручьях Иудейской пустыни и Мёртвого моря. Вдоль побережья ожидаются сильные западные ветры. В понедельник ожидаются временами дождь и единичные грозы, а Средиземное море будет от неспокойного до штормового, с волнами высотой до 4.5 метров. Во вторник произойдёт ещё одно небольшое понижение температуры.",
+     "hard": "Согласно прогнозу, опубликованному на ynet в субботу утром, 5 декабря, зима в самом разгаре, а холод будет выше среднего для этого сезона как минимум до вторника. В воскресенье дожди снова усилятся и будут идти с большой интенсивностью от севера до северного Негева, со снегом на Хермоне. Есть опасение затоплений на Прибрежной равнине и паводков в ручьях севера Мёртвого моря и Иудейской пустыни, а также сильных западных ветров вдоль побережья. В понедельник ожидаются временами дождь, единичные грозы и сильный ветер в большинстве районов страны, а Средиземное море будет от неспокойного до штормового, с волнами высотой до 4.5 метров. Во вторник произойдёт ещё одно небольшое понижение температуры, пройдёт локальный дождь в основном в центре и лёгкий снег на Хермоне, а возможно, и на севере Голанских высот. В опубликованном в субботу прогнозе приводились диапазоны температур: в Иерусалиме от 8 до 10 градусов, в Тель-Авиве от 12 до 16, в Хайфе от 12 до 17, в Беэр-Шеве от 11 до 16 и в Эйлате от 13 до 20. Согласно прогнозу, в субботу и в последующие сутки в Ашдоде ожидается от 50 до 100 мм дождя, в Тель-Авиве и Лоде от 35 до 50 мм, в Хайфе от 15 до 25 мм, а в Иерусалиме, Цфате и Тверии от 5 до 15 мм. В статье не приводятся конкретные рекомендации по поведению.",
+     "questions": [
+      "Нравятся ли вам дождливые дни? Что вы делаете в такие дни?",
+      "По вашему мнению, почему важно узнавать прогноз погоды перед выходом из дома? Обоснуйте свой ответ.",
+      "Какое горячее блюдо вы больше всего любите зимой?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Будет ли холоднее обычного?",
+       "Выпадет ли снег на Хермоне?",
+       "Море будет спокойным или штормовым в понедельник?"
+      ],
+      "medium": [
+       "Какая высота волн ожидается в понедельник?",
+       "Где есть опасение затоплений?",
+       "До какого дня холод будет выше среднего?"
+      ],
+      "hard": [
+       "Сколько миллиметров дождя ожидается в Ашдоде по прогнозу?",
+       "Какой диапазон температур был опубликован для Иерусалима?",
+       "Какое изменение температуры ожидается во вторник?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Lluvia intensa, tormentas eléctricas y nieve en el Hermón: el pronóstico para los próximos días",
+     "easy": "En los próximos días estará lluvioso y frío.\nHoy la lluvia se intensifica desde el norte hasta el norte del Néguev.\nEn el Hermón caerá nieve.\nEl mar estará tormentoso el lunes.\nHay temor de inundaciones en la costa.",
+     "medium": "Según el pronóstico publicado en ynet el sábado, el invierno está en su apogeo y el frío estará por encima del promedio para la temporada al menos hasta el martes. El domingo las lluvias se intensifican y caen con fuerza desde el norte hasta el norte del Néguev. En el Hermón caerá nieve. Hay temor de inundaciones en la llanura costera y de crecidas en los arroyos del desierto de Judea y el mar Muerto. A lo largo de la costa se esperan vientos del oeste intensos. El lunes se esperan lluvias de vez en cuando y tormentas eléctricas aisladas, y el mar Mediterráneo estará agitado a tormentoso, con olas de hasta 4.5 metros. El martes habrá un ligero descenso adicional de las temperaturas.",
+     "hard": "Según el pronóstico publicado en ynet el sábado por la mañana, 5 de diciembre, el invierno está en su apogeo y el frío estará por encima del promedio para la temporada al menos hasta el martes. El domingo las lluvias se intensifican nuevamente y caen con fuerza desde el norte hasta el norte del Néguev, con nieve en el Hermón. Hay temor de inundaciones en la llanura costera y de crecidas en los arroyos del norte del mar Muerto y el desierto de Judea, y vientos del oeste intensos a lo largo de la costa. El lunes se esperan lluvias de vez en cuando, tormentas eléctricas aisladas y vientos fuertes en la mayoría de las zonas del país, y el mar Mediterráneo estará agitado a tormentoso, con olas de hasta 4.5 metros. El martes habrá un ligero descenso adicional de las temperaturas, lluvia local principalmente en el centro, y nieve ligera en el Hermón, y tal vez también en el norte de los Altos del Golán. En el pronóstico publicado el sábado aparecieron rangos de temperatura: en Jerusalén de 8 a 10 grados, en Tel Aviv de 12 a 16, en Haifa de 12 a 17, en Beersheva de 11 a 16 y en Eilat de 13 a 20. Según el pronóstico, el sábado y en la jornada siguiente se esperan en Ashdod de 50 a 100 mm de lluvia, en Tel Aviv y en Lod de 35 a 50 mm, en Haifa de 15 a 25 mm, y en Jerusalén, en Safed y en Tiberíades de 5 a 15 mm. El artículo no menciona recomendaciones de comportamiento explícitas.",
+     "questions": [
+      "¿Cómo les gustan los días lluviosos? ¿Qué hacen en ellos?",
+      "En su opinión, ¿por qué es importante informarse sobre el pronóstico antes de salir de casa? Expliquen su respuesta.",
+      "¿Qué comida caliente es la que más les gusta en invierno?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Hará más frío de lo habitual?",
+       "¿Caerá nieve en el Hermón?",
+       "¿El mar estará tranquilo o tormentoso el lunes?"
+      ],
+      "medium": [
+       "¿Qué altura de olas se espera el lunes?",
+       "¿Dónde hay temor de inundaciones?",
+       "¿Hasta qué día el frío estará por encima del promedio?"
+      ],
+      "hard": [
+       "¿Cuántos milímetros de lluvia se esperan en Ashdod según el pronóstico?",
+       "¿Cuál es el rango de temperaturas publicado para Jerusalén?",
+       "¿Qué cambio se espera en las temperaturas el martes?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-06-holidays-1",
@@ -159,7 +483,115 @@
    ],
    "verified": true,
    "date": "2026-12-06",
-   "ts": 1796510774
+   "ts": 1796510774,
+   "tr": {
+    "en": {
+     "title": "Hanukkah: The story, the lighting, and the customs of the holiday",
+     "easy": "Hanukkah lasts 8 days.\nIt started on Friday evening.\n1 candle is added every day.\nTonight, 3 candles are lit.\nPeople eat fried potato pancakes and doughnuts.",
+     "medium": "Hanukkah lasts 8 days. It started on Friday evening, December 4, and will end on Saturday night, December 12. The holiday commemorates the victory of the Hasmoneans over the Greeks and the rededication of the Temple. According to tradition, a small jug of oil was found that was enough for 1 day, and it burned for 8 days. 1 candle is lit on the first day, and 1 candle is added each day. On the third evening, tonight, 3 candles are lit. People eat foods fried in oil, like potato pancakes and doughnuts, and it is customary to give extra charity and give Hanukkah money to children. It is a holiday of joy.",
+     "hard": "Hanukkah lasts 8 days. According to an article in Maariv, it started on Friday evening, December 4, and will end on Saturday night, December 12. The holiday is dedicated to thanksgiving and praise for the victory of the Hasmoneans over the Greeks, the rededication of the Temple, and the miracle of the oil jug. According to tradition, the Hasmoneans rekindled the menorah and found a small, pure jug of oil, sealed with the seal of the High Priest, that was enough for 1 day. It burned for 8 days, until they prepared new oil. 1 candle is lit on the first day and 1 candle is added each day, and on the third evening, tonight, 3 candles are lit. The Hanukkah menorah is placed on the left side of the doorway or on the windowsill, to publicize the miracle. A special helper candle (shamash) is also lit. The lighting is done from left to right, and the candles are placed on the right side of the Hanukkah menorah. In prayer, \"Al HaNissim\" (\"For the Miracles\") and Hallel are recited, and eulogies and fasting are forbidden. People eat foods fried in oil, like potato pancakes and doughnuts, give generously to charity, and customarily give Hanukkah money to children. According to the article, the holiday is a time of joy and thanksgiving, and the lighting is intended to publicize the miracle to everyone around. The candles must burn for at least 1/2 hour after nightfall.",
+     "questions": [
+      "Which Hanukkah custom do you remember from your childhood home?",
+      "In your opinion, why is it important to light the Hanukkah menorah in a place where it can be seen? Explain.",
+      "What is the most delicious doughnut or latke you have eaten?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Does Hanukkah last 8 days?",
+       "Tonight, do we light 3 candles or 8 candles?",
+       "Do people eat doughnuts on Hanukkah?"
+      ],
+      "medium": [
+       "Who did the Hasmoneans defeat?",
+       "How long did the jar of oil last, according to tradition?",
+       "Where do you place the menorah?"
+      ],
+      "hard": [
+       "On what date does the holiday end?",
+       "What was special about the jar of oil found in the Temple?",
+       "What customs are there on Hanukkah besides the lighting?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Ханука: история, зажигание свечей и праздничные обычаи",
+     "easy": "Ханука длится 8 дней.\nОна началась в пятницу вечером.\nКаждый день добавляют по 1 свече.\nСегодня вечером зажигают 3 свечи.\nЕдят оладьи и жареные пончики.",
+     "medium": "Ханука длится 8 дней. Она началась в пятницу вечером, 4 декабря, и завершится на исходе субботы, 12 декабря. Праздник напоминает о победе Хасмонеев над греками и об освящении Храма. Согласно традиции, был найден маленький кувшинчик с маслом, которого хватало на 1 день, а оно горело 8 дней. В 1-й день зажигают 1 свечу и добавляют по свече каждый день. В 3-й вечер, сегодня, зажигают 3 свечи. Едят блюда, жаренные в масле, такие как оладьи и пончики, а также принято больше жертвовать на благотворительность и дарить детям ханукальные деньги. Это праздник радости.",
+     "hard": "Ханука длится 8 дней. Согласно статье в «Маарив», она началась в пятницу вечером, 4 декабря, и завершится на исходе субботы, 12 декабря. Праздник посвящен благодарению и прославлению за победу Хасмонеев над греками, за освящение Храма и за чудо с кувшинчиком масла. По традиции, Хасмонеи заново зажгли менору и нашли маленький кувшинчик с чистым маслом, запечатанный печатью первосвященника, которого хватало на 1 день. Оно горело 8 дней, пока не приготовили новое масло. В 1-й день зажигают 1 свечу и добавляют по свече каждый день, а в 3-й вечер, сегодня, зажигают 3 свечи. Ханукию ставят слева от входа или на подоконник, чтобы возвестить о чуде. Зажигают также особую служебную свечу — шамаш. Зажигание свечей выполняют слева направо, а устанавливают их в правой части ханукии. В молитве произносят благодарственный отрывок «За чудеса» и хвалебные псалмы Алель, при этом запрещены траурные речи и пост. Едят блюда, жаренные в масле, такие как оладьи и пончики, щедро раздают пожертвования и дарят детям ханукальные деньги. Согласно статье, эти праздничные дни наполнены радостью и благодарностью, а зажигание свечей призвано возвестить о чуде всем окружающим. Свечи должны гореть не менее 30 минут после появления звезд.",
+     "questions": [
+      "Какой ханукальный обычай вы помните из дома своего детства?",
+      "Как вы думаете, почему важно зажигать ханукию на видном месте? Обоснуйте свой ответ.",
+      "Какой самый вкусный пончик или оладьи вы когда-либо пробовали?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Длится ли Ханука 8 дней?",
+       "Сегодня вечером зажигают 3 свечи или 8 свечей?",
+       "Едят ли пончики на Хануку?"
+      ],
+      "medium": [
+       "Кого победили Хасмонеи?",
+       "На сколько времени хватило кувшинчика с маслом, согласно традиции?",
+       "Где ставят ханукию?"
+      ],
+      "hard": [
+       "Какого числа заканчивается праздник?",
+       "Что было особенного в кувшинчике с маслом, найденном в Храме?",
+       "Какие обычаи существуют на Хануку, кроме зажигания свечей?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Janucá: la historia, el encendido y las costumbres durante los días de la fiesta",
+     "easy": "Janucá dura 8 días.\nComenzó el viernes por la noche.\nSe agrega 1 vela cada día.\nEsta noche se encienden 3 velas.\nSe comen buñuelos de papa y rosquillas fritas.",
+     "medium": "Janucá dura 8 días. Comenzó el viernes por la noche, 4 de diciembre, y terminará el sábado por la noche, 12 de diciembre. La fiesta recuerda la victoria de los asmoneos sobre los griegos y la inauguración del Templo. Según la tradición, se encontró una pequeña vasija de aceite que alcanzaba para 1 día, y ardió durante 8 días. Se enciende 1 vela el primer día y se agrega 1 vela cada día. En la tercera noche, esta noche, se encienden 3 velas. Se comen alimentos fritos en aceite, como buñuelos de papa y rosquillas, y se acostumbra a dar más caridad y dar a los niños dinero de Janucá. Es una fiesta de alegría.",
+     "hard": "Janucá dura 8 días. Según un artículo de Maariv, comenzó el viernes por la noche, 4 de diciembre, y terminará el sábado por la noche, 12 de diciembre. La fiesta está dedicada al agradecimiento y a la alabanza por la victoria de los asmoneos sobre los griegos, por la inauguración del Templo y por el milagro de la vasija de aceite. Según la tradición, los asmoneos volvieron a encender la menorá y encontraron una pequeña y pura vasija de aceite, sellada con el sello del sumo sacerdote, que alcanzaba para 1 día. Ardió durante 8 días, hasta que prepararon aceite nuevo. Se enciende 1 vela el primer día y se agrega 1 vela cada día, y en la tercera noche, esta noche, se encienden 3 velas. La januquiá se coloca en el lado izquierdo de la entrada o en el alféizar de la ventana, para difundir el milagro. También se enciende una vela sirviente especial. El encendido se realiza de izquierda a derecha, y las velas se colocan en la derecha de la januquiá. En la oración se dice «Al Hanisim» y el Halel, y está prohibido el elogio fúnebre y el ayuno. Se comen alimentos fritos en aceite, como buñuelos de papa y rosquillas, se da mucha caridad y se acostumbra a dar a los niños dinero de Janucá. Según el artículo, la fiesta son días de alegría y agradecimiento, y el encendido tiene como fin difundir el milagro a todos los que nos rodean. Las velas deben arder al menos media hora después de la salida de las estrellas.",
+     "questions": [
+      "¿Qué costumbre de Janucá recuerdan de la casa de su infancia?",
+      "En su opinión, ¿por qué es importante encender la janukiá en un lugar donde se vea? Expliquen su respuesta.",
+      "¿Cuál es la sufganiá o levivá más rica que han comido?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Janucá dura 8 días?",
+       "¿Esta noche se encienden 3 velas u 8 velas?",
+       "¿Se comen buñuelos en Janucá?"
+      ],
+      "medium": [
+       "¿A quién vencieron los asmoneos?",
+       "¿Cuánto tiempo duró la vasija de aceite, según la tradición?",
+       "¿Dónde se coloca el candelabro de Janucá?"
+      ],
+      "hard": [
+       "¿En qué fecha termina la fiesta?",
+       "¿Qué tenía de especial la vasija de aceite que se encontró en el Templo?",
+       "¿Qué costumbres hay en Janucá aparte del encendido?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-06-birthdays-1",
@@ -201,7 +633,115 @@
    "ts": 1796510774,
    "people": [
     "אירה גרשווין"
-   ]
+   ],
+   "tr": {
+    "en": {
+     "title": "Born today: Ira Gershwin, lyricist of his brother's songs",
+     "easy": "Ira Gershwin was born in New York.\nHe was born on December 6, 1896.\nHe wrote lyrics for songs.\nHis brother George wrote the melodies.\nHe passed away in 1983.",
+     "medium": "Ira Gershwin was born on December 6, 1896, in Manhattan's Lower East Side, New York, to Jewish parents who immigrated from Russia. He became famous as a lyricist for songs and musicals. His younger brother, George, asked him to write lyrics for his melodies. The two worked together on more than 20 musicals and films. Their songs include \"The Man I Love\", \"I Got Rhythm\", and \"Embraceable You\". Early in his career, he wrote under a pen name so as not to rely on his brother's name. Ira Gershwin passed away in 1983.",
+     "hard": "Ira Gershwin was born on December 6, 1896, in the Lower East Side of Manhattan, New York, to Jewish parents who immigrated from Russia. He became famous as a lyricist for songs and musicals. His younger brother, composer George Gershwin, asked him to write lyrics for his melodies, and the two worked together on more than 20 Broadway musicals and films, until George's death in 1937. The first song they wrote together was \"The Real American Folk Song\" from 1918. Among the famous songs Ira wrote lyrics for: \"The Man I Love\", \"I Got Rhythm\", \"Embraceable You\", \"A Foggy Day\", and \"Fascinating Rhythm\". Early in his career, he wrote under the pen name Arthur Francis, so as not to lean on his brother's reputation. He also wrote lyrics for other composers, including Kurt Weill and Harold Arlen. In 1959, he published a book in which he collected the lyrics to his songs and added notes to them. Among the honors he received was the Pulitzer Prize. He passed away in 1983. He was born to immigrant parents, and became one of the best-known lyricists of Broadway musicals.",
+     "questions": [
+      "Which old song do you like to sing the most? Tell about a memory connected to it.",
+      "In your opinion, what is more important in a song, the lyrics or the melody? Explain.",
+      "Have you ever worked together with a brother, sister, or friend? How was it?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was Ira Gershwin born in New York?",
+       "Did he write lyrics or melodies?",
+       "Did his brother George write the melodies?"
+      ],
+      "medium": [
+       "When was Ira Gershwin born?",
+       "What was his brother's name?",
+       "In what year did he pass away?"
+      ],
+      "hard": [
+       "How many musicals and films did the brothers write together, and until what year?",
+       "What was the first song they wrote together, and in what year?",
+       "What pen name did Ira use early in his career, and why?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Родились в этот день: Айра Гершвин, автор слов к песням своего брата",
+     "easy": "Айра Гершвин родился в Нью-Йорке.\nОн родился 6 декабря 1896 года.\nОн писал слова к песням.\nЕго брат Джордж сочинял мелодии.\nОн скончался в 1983 году.",
+     "medium": "Айра Гершвин родился 6 декабря 1896 года в Нижнем Ист-Сайде на Манхэттене, в Нью-Йорке, у еврейских родителей, эмигрировавших из России. Он прославился как автор слов к песням и мюзиклам. Его младший брат Джордж попросил его написать слова к своей музыке. Вдвоем они работали более чем над 20 мюзиклами и фильмами. Среди их песен — «The Man I Love», «I Got Rhythm» и «Embraceable You». В начале своего пути он писал под псевдонимом, чтобы не опираться на известное имя брата. Айра Гершвин скончался в 1983 году.",
+     "hard": "Айра Гершвин родился 6 декабря 1896 года в Нижнем Ист-Сайде на Манхэттене, в Нью-Йорке, у еврейских родителей, эмигрировавших из России. Он прославился как автор текстов к песням и мюзиклам. Его младший брат, композитор Джордж Гершвин, попросил его писать стихи к своим мелодиям, и они вдвоем работали над более чем 20 бродвейскими мюзиклами и фильмами, вплоть до смерти Джорджа в 1937 году. Первой совместной песней стала «The Real American Folk Song» 1918 года. Среди знаменитых песен, для которых Айра написал стихи: «The Man I Love», «I Got Rhythm», «Embraceable You», «A Foggy Day» и «Fascinating Rhythm». В начале творческого пути он писал под псевдонимом Артур Фрэнсис, чтобы не опираться на известность брата. Он писал тексты и для других композиторов, включая Курта Вайля и Гарольда Арлена. В 1959 году он опубликовал книгу, в которой собрал тексты своих песен и сопроводил их комментариями. Среди полученных им наград — Пулитцеровская премия. Он умер в 1983 году. Он родился в семье иммигрантов и стал одним из самых известных авторов текстов бродвейских мюзиклов.",
+     "questions": [
+      "Какую старую песню вы больше всего любите петь? Расскажите о воспоминании, связанном с ней.",
+      "Как вы считаете, что важнее в песне — слова или музыка? Объясните.",
+      "Работали ли вы когда-нибудь вместе с братом, сестрой или другом? Как это было?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Родился ли Айра Гершвин в Нью-Йорке?",
+       "Он писал слова или музыку?",
+       "Писал ли его брат Джордж музыку?"
+      ],
+      "medium": [
+       "Когда родился Айра Гершвин?",
+       "Как звали его брата?",
+       "В каком году он умер?"
+      ],
+      "hard": [
+       "Сколько мюзиклов и фильмов братья написали вместе, и до какого года?",
+       "Какой была первая песня, которую они написали вместе, и в каком году?",
+       "Какой псевдоним использовал Айра в начале своего пути и почему?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Nacieron hoy: Ira Gershwin, el autor de las letras de las canciones de su hermano",
+     "easy": "Ira Gershwin nació en Nueva York.\nNació el 6 de diciembre de 1896.\nEscribió letras para canciones.\nSu hermano George escribió las melodías.\nFalleció en el año 1983.",
+     "medium": "Ira Gershwin nació el 6 de diciembre de 1896 en el Lower East Side de Manhattan, en Nueva York, de padres judíos que emigraron de Rusia. Se hizo famoso como autor de letras de canciones y comedias musicales. Su hermano menor, George, le pidió que escribiera letras para sus melodías. Los dos trabajaron juntos en más de 20 comedias musicales y películas. Sus canciones incluyen \"The Man I Love\", \"I Got Rhythm\" y \"Embraceable You\". Al principio de su carrera escribió con un seudónimo, para no apoyarse en el nombre de su hermano. Ira Gershwin falleció en el año 1983.",
+     "hard": "Ira Gershwin nació el 6 de diciembre de 1896 en el Lower East Side de Manhattan, en Nueva York, de padres judíos que emigraron de Rusia. Se hizo famoso como letrista de canciones y musicales. Su hermano menor, el compositor George Gershwin, le pidió que escribiera letras para sus melodías, y ambos trabajaron juntos en más de 20 musicales de Broadway y películas, hasta la muerte de George en 1937. La primera canción que escribieron juntos es \"The Real American Folk Song\" de 1918. Entre las canciones famosas para las que Ira escribió las letras están: \"The Man I Love\", \"I Got Rhythm\", \"Embraceable You\", \"A Foggy Day\" y \"Fascinating Rhythm\". Al principio de su carrera escribió bajo el seudónimo de Arthur Francis, para no apoyarse en la reputación de su hermano. También escribió letras para otros compositores, incluidos Kurt Weill y Harold Arlen. En 1959 publicó un libro en el que reunió las letras de sus canciones y añadió notas sobre ellas. Entre los reconocimientos que recibió figura el Premio Pulitzer. Murió en 1983. Nació de padres inmigrantes y se convirtió en uno de los letristas más conocidos de los musicales de Broadway.",
+     "questions": [
+      "¿Qué canción vieja les gusta más cantar? Cuénten-nos sobre el recuerdo relacionado con ella.",
+      "En opinión de ustedes, ¿qué es más importante en una canción, la letra o la melodía? Expliquen su respuesta.",
+      "¿Trabajaron alguna vez juntos con un hermano, una hermana o un amigo? ¿Cómo fue?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Nació Ira Gershwin en Nueva York?",
+       "¿Escribió letras o melodías?",
+       "¿Escribió su hermano George las melodías?"
+      ],
+      "medium": [
+       "¿Cuándo nació Ira Gershwin?",
+       "¿Cómo se llamaba su hermano?",
+       "¿En qué año falleció?"
+      ],
+      "hard": [
+       "¿Cuántos musicales y películas escribieron los hermanos juntos, y hasta qué año?",
+       "¿Cuál fue la primera canción que escribieron juntos, y en qué año?",
+       "¿Qué seudónimo usó Ira al principio de su camino, y por qué?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-04-israel-1",
@@ -344,7 +884,8 @@
     ],
     "ru": [
      "easy",
-     "medium"
+     "medium",
+     "hard"
     ],
     "es": [
      "easy",
@@ -930,7 +1471,9 @@
      "hard"
     ],
     "ru": [
-     "easy"
+     "easy",
+     "medium",
+     "hard"
     ],
     "es": [
      "easy",
@@ -1381,6 +1924,7 @@
      "hard"
     ],
     "ru": [
+     "easy",
      "medium",
      "hard"
     ],
@@ -3812,9 +4356,9 @@
       ]
      },
      "questions": [
-      "Do you remember a period when a unity government was established in the country? What do you remember from it?",
+      "Do you remember a time when a unity government was formed in Israel? What do you remember from it?",
       "In your opinion, what is important for different parties to succeed in working together? Explain.",
-      "How do you update yourselves on the news, and what is important for you to know before elections?"
+      "How do you stay updated on the news, and what is important for you to know before elections?"
      ]
     },
     "ru": {
@@ -3840,8 +4384,8 @@
       ]
      },
      "questions": [
-      "Вы помните период, когда в стране было создано правительство национального единства? Что вам из него запомнилось?",
-      "По вашему мнению, что важно для того, чтобы разные партии смогли работать вместе? Обоснуйте.",
+      "Помните ли вы время, когда в стране создавалось правительство национального единства? Что вам из этого запомнилось?",
+      "Как вы считаете, что необходимо разным партиям, чтобы успешно работать вместе? Объясните.",
       "Как вы узнаете новости и что вам важно знать перед выборами?"
      ]
     },
@@ -3868,9 +4412,9 @@
       ]
      },
      "questions": [
-      "¿Recuerdan una época en la que se estableció un gobierno de unidad en el país? ¿Qué recuerdan de él?",
-      "En su opinión, ¿qué es importante para que diferentes partidos logren trabajar juntos? Expliquen su respuesta.",
-      "¿Cómo se ponen al día con las noticias, y qué es lo que les importa saber antes de unas elecciones?"
+      "¿Recuerdan una época en la que se estableció en el país un gobierno de unidad? ¿Qué recuerdan de ella?",
+      "En opinión de ustedes, ¿qué es importante para que diferentes partidos logren trabajar juntos? Expliquen su respuesta.",
+      "¿Cómo se ponen al día con las noticias, y qué es importante para ustedes saber antes de unas elecciones?"
      ]
     }
    },
@@ -4254,8 +4798,8 @@
      },
      "questions": [
       "Do you remember this story from the news or from books? What do you remember?",
-      "When did you feel that you needed to stand your ground? Tell us.",
-      "What is your opinion on a quiet protest as a way to achieve change? Explain."
+      "When did you feel that you needed to stand up for yourselves? Tell about it.",
+      "What do you think about quiet protest as a way to achieve change? Explain."
      ]
     },
     "ru": {
@@ -4281,9 +4825,9 @@
       ]
      },
      "questions": [
-      "Вы помните эту историю из новостей или из книг? Что вам запомнилось?",
-      "Когда вы чувствовали, что должны отстаивать свое мнение? Расскажите.",
-      "Что вы думаете о мирном протесте как о способе добиться перемен? Обоснуйте."
+      "Помните ли вы эту историю из новостей или из книг? Что вам запомнилось?",
+      "Когда вы чувствовали, что должны настоять на своем? Расскажите.",
+      "Что вы думаете о мирном протесте как о способе добиться перемен? Объясните."
      ]
     },
     "es": {
@@ -4309,8 +4853,8 @@
       ]
      },
      "questions": [
-      "¿Recuerdan esta historia de las noticias o de los libros? ¿Qué es lo que recuerdan?",
-      "¿Cuándo sintieron que necesitaban hacerse respetar y defender lo suyo? Cuéntennos.",
+      "¿Recuerdan esta historia de las noticias o de los libros? ¿Qué recuerdan?",
+      "¿Cuándo sintieron que tenían que hacerse respetar? Cuénten-nos.",
       "¿Qué opinan de una protesta silenciosa como forma de lograr un cambio? Expliquen su respuesta."
      ]
     }
@@ -5288,8 +5832,8 @@
      },
      "questions": [
       "What do you know about Switzerland, and have you visited it or heard about it?",
-      "Do you think a neutral country should sell weapons? Explain.",
-      "What Swiss product do you know?"
+      "In your opinion, should a neutral country sell weapons? Explain.",
+      "Which Swiss product do you know?"
      ]
     },
     "ru": {
@@ -5315,9 +5859,9 @@
       ]
      },
      "questions": [
-      "Что вы знаете о Швейцарии, и бывали ли вы в ней или слышали о ней?",
-      "Должна ли, по вашему мнению, нейтральная страна продавать оружие? Обоснуйте.",
-      "Какой швейцарский продукт вы знаете?"
+      "Что вы знаете о Швейцарии, бывали ли вы там или слышали о ней?",
+      "Как вы считаете, должна ли нейтральная страна продавать оружие? Объясните.",
+      "Какой швейцарский товар вам знаком?"
      ]
     },
     "es": {
@@ -5343,8 +5887,8 @@
       ]
      },
      "questions": [
-      "¿Qué saben sobre Suiza, y si la han visitado o han oído hablar de ella?",
-      "En su opinión, ¿debería un país neutral vender armas? Expliquen su respuesta.",
+      "¿Qué saben sobre Suiza, y si la visitaron o escucharon hablar de ella?",
+      "En opinión de ustedes, ¿debe un país neutral vender armas? Expliquen su respuesta.",
       "¿Qué producto suizo conocen?"
      ]
     }
@@ -7124,891 +7668,6 @@
        "¿De qué hay que cuidarse con las velas de Hanukkah después de que están encendidas?"
       ]
      }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-27-israel-1",
-   "topic": "israel",
-   "title": "נשיא המדינה יעניק את \"עיטור הנשיא\" לתשעה אישים מהעולם",
-   "easy": "נשיא המדינה הודיע על עיטור מיוחד.\nשמו \"עיטור הנשיא\".\nהוא יינתן לתשעה אישים מהעולם.\nהם תרמו למדינת ישראל ולעם היהודי.\nהטקס ייערך בבית הנשיא.\nהטקס יהיה בתחילת שנת 2027.",
-   "medium": "נשיא המדינה יצחק הרצוג הודיע שיעניק את \"עיטור הנשיא\" לתשעה אישים מרחבי העולם. העיטור ניתן על תרומה למדינת ישראל ולעם היהודי. המקבלים פועלים בתחומי החינוך, הפילנתרופיה (תרומה כספית למען הכלל), הפילוסופיה, הפוליטיקה הבינלאומית והמנהיגות היהודית. הם מגיעים מארצות הברית, קנדה, צרפת, גרמניה, בריטניה, רומניה ואיטליה. הטקס הרשמי ייערך בבית הנשיא בתחילת שנת 2027. הידיעה פורסמה ב-25 בנובמבר. העיטור הוא אות הוקרה מטעם נשיא המדינה לאנשים שפועלים למען ישראל ולמען העם היהודי, בארץ ובעולם. בכתבה לא פורט נימוק אישי לכל אחד מהמקבלים.",
-   "hard": "נשיא המדינה יצחק הרצוג הודיע ב-25 בנובמבר 2026 שיעניק את \"עיטור הנשיא\" לתשעה אישים מרחבי העולם, על תרומתם למדינת ישראל ולעם היהודי. העיטור הוא אות הוקרה מטעם הנשיא לאנשים שפועלים למען ישראל ולמען העם היהודי, בארץ ובעולם. לפי הפרסום, המקבלים פועלים בתחומי החינוך, הפילנתרופיה, הפילוסופיה, הפוליטיקה הבינלאומית והמנהיגות היהודית, והם באים משבע מדינות: ארצות הברית, קנדה, צרפת, גרמניה, בריטניה, רומניה ואיטליה. בין המקבלים נמנים, לפי הרשימה שפורסמה: סטני הויר, מייק אוונס, צ'ארלס ברונפמן, ברנאר-אנרי לוי, שרלוטה קנובלוך, ג'רלד רונסון, חיים סבן, סילביו וקסלר ויוהנה ארביב פרוג'ה. הטקס הרשמי ייערך בבית הנשיא בירושלים בתחילת שנת 2027. בכתבה לא פורט נימוק אישי לכל אחד מהמקבלים, אלא הנימוק הכללי של תרומה לישראל ולעם היהודי. הכתבה פורסמה באתר ynet, וכתב אותה איתמר אייכנר. המקבלים מגיעים משבע מדינות שונות, ולכן מדובר באנשים מקהילות ומעולמות שונים. העיטור משקף הוקרה על פעילות למען ישראל והעם היהודי גם מחוץ לגבולותיה. פרטים נוספים על הפעילות של כל אחד מהמקבלים לא נמסרו בכתבה. מי שרוצה ללמוד עוד יכול לעקוב אחר הודעות בית הנשיא בחודשים הקרובים, לקראת הטקס.",
-   "questions": [
-    "איזה עיטור או פרס קיבלתם פעם, או נתתם למישהו?",
-    "מה לדעתכם צריך לעשות אדם כדי שיקבלו אותו להוקרה? ספרו למה.",
-    "מי הוא אדם שתרם לעם ישראל, לדעתכם?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם העיטור יינתן לתשעה אישים?",
-     "האם הטקס ייערך בבית הנשיא?",
-     "האם נשיא המדינה הוא שהודיע על העיטור?"
-    ],
-    "medium": [
-     "מי הודיע על העיטור?",
-     "כמה אישים יקבלו אותו?",
-     "מתי ייערך הטקס?"
-    ],
-    "hard": [
-     "על מה ניתן העיטור, לפי הכתבה?",
-     "מאילו מדינות מגיעים המקבלים?",
-     "באילו תחומים פועלים המקבלים?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet – \"עיטור הנשיא\" יוענק לתשעה אישים מרחבי העולם על תרומתם לישראל ולעם היהודי, 25.11.2026",
-     "url": "https://www.ynet.co.il/news/article/syzzz8ekqx"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-27",
-   "ts": 1795733116,
-   "tr": {
-    "en": {
-     "title": "The President of the State will grant the \"President's Medal\" to nine figures from the world",
-     "easy": "The President of the State announced a special medal.\nIts name is \"President's Medal\".\nIt will be given to nine figures from the world.\nThey contributed to the State of Israel and the Jewish people.\nThe ceremony will be held at the President's Residence.\nThe ceremony will be at the beginning of the year 2027.",
-     "medium": "President of the State Isaac Herzog announced that he will grant the \"President's Medal\" to nine figures from around the world. The medal is given for a contribution to the State of Israel and the Jewish people. The recipients operate in the fields of education, philanthropy (financial contribution for the public good), philosophy, international politics and Jewish leadership. They come from the United States, Canada, France, Germany, Britain, Romania and Italy. The official ceremony will be held at the President's Residence at the beginning of the year 2027. The item was published on November 25. The medal is a badge of honor on behalf of the President of the State to people who operate for Israel and for the Jewish people, in the country and around the world. The article did not detail a personal justification for each of the recipients.",
-     "hard": "President of the State Isaac Herzog announced on November 25, 2026 that he will grant the \"President's Medal\" to nine figures from around the world, for their contribution to the State of Israel and the Jewish people. The medal is a badge of honor on behalf of the President to people who operate for Israel and for the Jewish people, in the country and around the world. According to the publication, the recipients operate in the fields of education, philanthropy, philosophy, international politics and Jewish leadership, and they come from seven countries: the United States, Canada, France, Germany, Britain, Romania and Italy. Among the recipients are, according to the published list: Steny Hoyer, Mike Evans, Charles Bronfman, Bernard-Henri Lévy, Charlotte Knobloch, Gerald Ronson, Haim Saban, Silviu Wexler and Johanna Arbib Perugia. The official ceremony will be held at the President's Residence in Jerusalem at the beginning of the year 2027. The article did not detail a personal justification for each of the recipients, but rather the general justification of a contribution to Israel and the Jewish people. The article was published on the ynet website, and it was written by Itamar Eichner. The recipients come from seven different countries, and therefore these are people from different communities and worlds. The medal reflects recognition of activity for Israel and the Jewish people also outside its borders. Additional details about the activity of each of the recipients were not provided in the article. Whoever wants to learn more can follow the announcements of the President's Residence in the coming months, ahead of the ceremony.",
-     "questions": [
-      "What medal or prize did you get once, or give to someone?",
-      "What in your opinion does a person need to do in order for them to receive recognition? Tell why.",
-      "Who is a person who contributed to the people of Israel, in your opinion?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Will the medal be given to nine figures?",
-       "Will the ceremony be held at the President's Residence?",
-       "Is the President of the State the one who announced the medal?"
-      ],
-      "medium": [
-       "Who announced the medal?",
-       "How many figures will receive it?",
-       "When will the ceremony be held?"
-      ],
-      "hard": [
-       "For what is the medal given, according to the article?",
-       "From which countries do the recipients come?",
-       "In which fields do the recipients operate?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Президент государства вручит «Президентский знак отличия» девяти деятелям из разных стран",
-     "easy": "Президент государства объявил об особом знаке отличия.\nОн называется «Президентский знак отличия».\nОн будет вручен девяти деятелям из разных стран.\nОни внесли вклад в Государство Израиль и еврейский народ.\nЦеремония пройдет в Резиденции президента.\nЦеремония состоится в начале 2027 года.",
-     "medium": "Президент государства Ицхак Герцог объявил, что вручит «Президентский знак отличия» девяти деятелям со всего мира. Знак отличия вручается за вклад в Государство Израиль и еврейский народ. Награжденные действуют в сферах образования, филантропии (денежных пожертвований на общественное благо), философии, международной политики и еврейского лидерства. Они родом из США, Канады, Франции, Германии, Великобритании, Румынии и Италии. Официальная церемония пройдет в Резиденции президента в начале 2027 года. Эта новость была опубликована 25 ноября. Знак отличия представляет собой почетную награду от имени президента государства людям, которые действуют на благо Израиля и еврейского народа, в стране и за рубежом. В заметке не приводилось личного обоснования для каждого из награжденных.",
-     "hard": "Президент государства Ицхак Герцог объявил 25 ноября 2026 года, что вручит «Президентский знак отличия» девяти деятелям со всего мира за их вклад в Государство Израиль и еврейский народ. Знак отличия представляет собой почетную награду от имени президента людям, которые действуют на благо Израиля и еврейского народа, в стране и за рубежом. Согласно публикации, награжденные действуют в сферах образования, филантропии, философии, международной политики и еврейского лидерства, и они родом из семи стран: США, Канады, Франции, Германии, Великобритании, Румынии и Италии. Среди награжденных, согласно опубликованному списку, значатся: Стени Хойер, Майк Эванс, Чарльз Бронфман, Бернар-Анри Леви, Шарлота Кноблох, Джеральд Ронсон, Хаим Сабан, Сильвиу Векслер и Йохана Арвив Перуджа. Официальная церемония пройдет в Резиденции президента в Иерусалиме в начале 2027 года. В заметке не приводилось личного обоснования для каждого из награжденных, а было указано общее обоснование в виде вклада в Израиль и еврейский народ. Заметка была опубликована на сайте ynet, ее автор — Итамар Айхнер. Награжденные приезжают из семи разных стран, поэтому речь идет о людях из разных общин и миров. Знак отличия отражает признание деятельности на благо Израиля и еврейского народа также за пределами его границ. Дополнительные сведения о деятельности каждого из награжденных в заметке не сообщались. Те, кто хочет узнать больше, могут следить за сообщениями Резиденции президента в ближайшие месяцы в преддверии церемонии.",
-     "questions": [
-      "Какой знак отличия или приз вы когда-либо получали или дарили кому-либо?",
-      "Что, по вашему мнению, должен сделать человек, чтобы его удостоили награды? Расскажите почему.",
-      "Кто, по вашему мнению, является человеком, внесшим вклад в еврейский народ?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Будет ли знак отличия вручен девяти деятелям?",
-       "Будет ли церемония проводиться в Резиденции президента?",
-       "Именно президент ли государства объявил о знаке отличия?"
-      ],
-      "medium": [
-       "Кто объявил о знаке отличия?",
-       "Сколько деятелей получат его?",
-       "Когда пройдет церемония?"
-      ],
-      "hard": [
-       "За что вручается знак отличия, согласно заметке?",
-       "Из каких стран родом награжденные?",
-       "В каких сферах действуют награжденные?"
-      ]
-     }
-    },
-    "es": {
-     "title": "El presidente del Estado otorgará la \"Medalla del Presidente\" a nueve personalidades del mundo",
-     "easy": "El presidente del Estado anunció una medalla especial.\nSe llama \"Medalla del Presidente\".\nSerá entregada a nueve personalidades del mundo.\nEllos contribuyeron al Estado de Israel y al pueblo judío.\nLa ceremonia se llevará a cabo en la Residencia del Presidente.\nLa ceremonia será a principios del año 2027.",
-     "medium": "El presidente del Estado, Isaac Herzog, anunció que otorgará la \"Medalla del Presidente\" a nueve personalidades de todo el mundo. La medalla se otorga por la contribución al Estado de Israel y al pueblo judío. Los galardonados actúan en los campos de la educación, la filantropía (contribución financiera para el bien público), la filosofía, la política internacional y el liderazgo judío. Provienen de Estados Unidos, Canadá, Francia, Alemania, Gran Bretaña, Rumania e Italia. La ceremonia oficial se llevará a cabo en la Residencia del Presidente a principios del año 2027. La noticia fue publicada el 25 de noviembre. La medalla es un reconocimiento de parte del presidente del Estado a personas que actúan por el bien de Israel y del pueblo judío, en el país y en el mundo. En el artículo no se detalló un motivo personal para cada uno de los galardonados.",
-     "hard": "El presidente del Estado, Isaac Herzog, anunció el 25 de noviembre de 2026 que otorgará la \"Medalla del Presidente\" a nueve personalidades de todo el mundo, por su contribución al Estado de Israel y al pueblo judío. La medalla es un reconocimiento de parte del presidente a personas que actúan por el bien de Israel y del pueblo judío, en el país y en el mundo. Según la publicación, los galardonados actúan en los campos de la educación, la filantropía, la filosofía, la política internacional y el liderazgo judío, y provienen de siete países: Estados Unidos, Canadá, Francia, Alemania, Gran Bretaña, Rumania e Italia. Entre los galardonados se encuentran, según la lista publicada: Steny Hoyer, Mike Evans, Charles Bronfman, Bernard-Henri Lévy, Charlotte Knobloch, Gerald Ronson, Haim Saban, Silvio Wexler y Johanna Arbib Perugia. La ceremonia oficial se llevará a cabo en la Residencia del Presidente en Jerusalén a principios del año 2027. En el artículo no se detalló un motivo personal para cada uno de los galardonados, sino el motivo general de contribución a Israel y al pueblo judío. El artículo fue publicado en el sitio web ynet, y lo escribió Itamar Eichner. Los galardonados provienen de siete países diferentes, por lo que se trata de personas de diferentes comunidades y mundos. La medalla refleja el reconocimiento por la actividad en favor de Israel y del pueblo judío también fuera de sus fronteras. No se entregaron más detalles sobre la actividad de cada uno de los galardonados en el artículo. Quien quiera aprender más puede seguir los anuncios de la Residencia del Presidente en los próximos meses, de cara a la ceremonia.",
-     "questions": [
-      "¿Qué medalla o premio recibieron alguna vez, o le dieron a alguien?",
-      "¿Qué creen ustedes que debe hacer una persona para que la reciban para un reconocimiento? Cuéntennos por qué.",
-      "¿Quién es una persona que contribuyó al pueblo de Israel, según ustedes?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿La medalla será entregada a nueve personalidades?",
-       "¿La ceremonia se llevará a cabo en la Residencia del Presidente?",
-       "¿Es el presidente del Estado quien anunció la medalla?"
-      ],
-      "medium": [
-       "¿Quién anunció la medalla?",
-       "¿Cuántas personalidades la recibirán?",
-       "¿Cuándo se llevará a cabo la ceremonia?"
-      ],
-      "hard": [
-       "¿Por qué se otorga la medalla, según el artículo?",
-       "¿De qué países provienen los galardonados?",
-       "¿En qué campos actúan los galardonados?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-27-israel-2",
-   "topic": "israel",
-   "title": "תל אביב: בינואר יתחיל פירוק הגשר המערבי בתחנה המרכזית",
-   "easy": "עיריית תל אביב הודיעה על שינוי.\nבינואר יתחילו לפרק גשר.\nזה הגשר המערבי בתחנה המרכזית.\nהעבודה תימשך עד אפריל 2027.\nבהמשך יפרקו גם גשרים נוספים.\nיהיו חסימות תנועה זמניות.",
-   "medium": "עיריית תל אביב הודיעה שבינואר יתחיל פירוק הזרוע המערבית של הגשרים בתחנה המרכזית. לפי העירייה, העבודות יימשכו מינואר עד אפריל 2027, ובהמשך יפורקו גם הזרועות הצפונית והדרומית. העירייה מסרה שהגשרים הפכו עם השנים למפגע סביבתי ותכנוני, בין היתר בגלל רעש וזיהום אוויר. העבודה תכלול ניסור, פירוק בהדרגה והקמת הגנות זמניות. העירייה מסרה גם שבמהלך העבודות צפויות חסימות תנועה זמניות. במקביל יקודם תכנון מחדש של רחוב החרש, שאמור להפוך מרחוב תפעולי לרחוב עירוני.",
-   "hard": "עיריית תל אביב-יפו הודיעה ב-26 בנובמבר 2026 שבחודש ינואר יתחיל פירוק הזרוע המערבית של הגשרים בתחנה המרכזית. לפי העירייה, העבודות לפירוק הגשר המערבי יתקיימו בין ינואר לאפריל 2027, ובהמשך יפורקו גם הזרועות הצפונית והדרומית, אך מועדים לכך לא נמסרו. בעירייה אמרו שהגשרים \"הפכו לאורך השנים למפגע סביבתי ותכנוני\", בין היתר בשל רעש וזיהום אוויר. במקביל יקודם תכנון מחדש של רחוב החרש, שאמור להפוך מרחוב תפעולי לרחוב עירוני, כחלק מהמשך שדרת הקריה. שיטת העבודה כוללת ניסור, פירוק הדרגתי, הקמת מערכות הגנה זמניות ושימוש בציוד מכני כבד. לפי העירייה, במהלך העבודות צפויות חסימות תנועה זמניות. פרטים על מסלולי התנועה והתחבורה הציבורית לא נמסרו בהודעה. הידיעה פורסמה בעמוד המבזקים של אתר ynet ב-26 בנובמבר 2026, וכתבה אותה סיון חילאי. בכתבה מופיעה רק עמדת העירייה, ולא תגובות של גורמים אחרים, כמו משרדי ממשלה, תושבים או נהגים. גם עלות הפרויקט ומספר הגשרים המדויק לא פורטו. מי שמתכנן נסיעה באזור בחודשים הקרובים צריך לעקוב אחר הודעות העירייה על חסימות התנועה.",
-   "questions": [
-    "האם אתם זוכרים את התחנה המרכזית בתל אביב? מה זכור לכם ממנה?",
-    "האם אתם חושבים שחשוב לפרק מבנים ישנים? נמקו.",
-    "איך נסעתם פעם בתחבורה ציבורית, ולאן?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם הפירוק יתחיל בינואר?",
-     "הגשר שיפורק הוא המערבי או הצפוני?",
-     "האם יהיו חסימות תנועה זמניות?"
-    ],
-    "medium": [
-     "מי הודיעה על הפירוק?",
-     "איזה גשר יפורק קודם?",
-     "עד מתי יימשכו העבודות?"
-    ],
-    "hard": [
-     "מה אמרה העירייה על הגשרים?",
-     "אילו זרועות יפורקו בהמשך?",
-     "מה יתוכנן מחדש במקביל, ומה אמור לקרות לרחוב הזה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet – עיריית תל אביב: בינואר יחל פירוק הגשר המערבי בתחנה המרכזית, 26.11.2026",
-     "url": "https://www.ynet.co.il/news/article/bkw7auryqe"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-27",
-   "ts": 1795733116,
-   "tr": {
-    "en": {
-     "title": "Tel Aviv: In January the dismantling of the western bridge at the Central Bus Station will begin",
-     "easy": "The Tel Aviv Municipality announced a change.\nIn January they will begin to dismantle a bridge.\nThis is the western bridge at the Central Bus Station.\nThe work will continue until April 2027.\nLater they will also dismantle additional bridges.\nThere will be temporary traffic blockages.",
-     "medium": "The Tel Aviv Municipality announced that in January the dismantling of the western arm of the bridges at the Central Bus Station will begin. According to the municipality, the works will continue from January to April 2027, and later the northern and southern arms will also be dismantled. The municipality stated that the bridges have become over the years an environmental and planning nuisance, among other things because of noise and air pollution. The work will include sawing, gradual dismantling and setting up temporary protections. The municipality also stated that during the works temporary traffic blockages are expected. In parallel, the replanning of HaHeres Street will be promoted, which is supposed to turn from an operational street into an urban street.",
-     "hard": "The Tel Aviv-Yafo Municipality announced on November 26, 2026, that in the month of January the dismantling of the western arm of the bridges at the Central Bus Station will begin. According to the municipality, the works to dismantle the western bridge will take place between January and April 2027, and later the northern and southern arms will also be dismantled, but dates for this were not provided. The municipality said that the bridges \"have over the years become an environmental and planning hazard\", among other things due to noise and air pollution. At the same time, the redesign of HaHeres Street will be promoted, which is supposed to turn from an operational street into an urban street, as part of the continuation of the HaKirya Boulevard. The work method includes sawing, gradual dismantling, the establishment of temporary protection systems and the use of heavy mechanical equipment. According to the municipality, temporary traffic blockades are expected during the works. Details on traffic routes and public transportation were not provided in the announcement. The news was published in the flash news section of the ynet website on November 26, 2026, and was written by Sivan Hilai. The report features only the municipality's position, and not responses from other parties, such as government ministries, residents or drivers. Also, the cost of the project and the exact number of bridges were not detailed. Anyone planning a trip in the area in the coming months should follow the municipality's announcements regarding traffic blockades.",
-     "qlevels": {
-      "easy": [
-       "Will the dismantling begin in January?",
-       "Is the bridge that will be dismantled the western one or the northern one?",
-       "Will there be temporary traffic blockades?"
-      ],
-      "medium": [
-       "Who announced the dismantling?",
-       "Which bridge will be dismantled first?",
-       "Until when will the works continue?"
-      ],
-      "hard": [
-       "What did the municipality say about the bridges?",
-       "Which arms will be dismantled later?",
-       "What will be redesigned at the same time, and what is supposed to happen to this street?"
-      ]
-     },
-     "questions": [
-      "Do you remember the Central Bus Station in Tel Aviv? What do you remember from it?",
-      "Do you think it is important to dismantle old structures? Explain.",
-      "How did you travel once on public transportation, and where to?"
-     ]
-    },
-    "ru": {
-     "title": "Тель-Авив: в январе начнется демонтаж западного моста на Центральной автостанции",
-     "easy": "Мэрия Тель-Авива объявила об изменении.\nВ январе начнется демонтаж моста.\nЭто западный мост на Центральной автостанции.\nРабота продлится до апреля 2027 года.\nВ дальнейшем демонтируют и другие мосты.\nБудут временные перекрытия движения.",
-     "medium": "Мэрия Тель-Авива объявила, что в январе начнется демонтаж западного ответвления мостов на Центральной автостанции. По данным мэрии, работы продлятся с января по апрель 2027 года, а в дальнейшем будут демонтированы также северное и южное ответвления. Мэрия сообщила, что с годами мосты превратились в экологическую и градостроительную проблему, в том числе из-за шума и загрязнения воздуха. Работа будет включать распиловку, поэтапный демонтаж и возведение временных защитных сооружений. Мэрия также сообщила, что во время работ ожидаются временные перекрытия движения. Параллельно будет продвигаться перепланировка улицы Ха-Хереш, которая должна превратиться из технической улицы в городскую.",
-     "hard": "Муниципалитет Тель-Авив-Яффо сообщил 26 ноября 2026 года, что в январе начнется демонтаж западной ветки мостов на Центральной станции. По данным муниципалитета, работы по демонтажу западного моста пройдут в период с января по апрель 2027 года, а в дальнейшем будут демонтированы также северная и южная ветки, однако сроки для этого не сообщались. В муниципалитете заявили, что мосты «за прошедшие годы превратились в экологическую и градостроительную помеху», в том числе из-за шума и загрязнения воздуха. Параллельно будет продвигаться перепланировка улицы Ха-Хереш, которая должна превратиться из технической улицы в городскую, как часть продолжения бульвара Ха-Кирия. Метод работы включает распиливание, постепенный демонтаж, возведение временных защитных сооружений и использование тяжелой механической техники. По сообщению муниципалитета, во время работ ожидаются временные перекрытия движения. Подробности о маршрутах движения и общественного транспорта в сообщении не приводились. Заметка была опубликована на странице срочных новостей сайта ynet 26 ноября 2026 года, ее автор — Сиван Хилай. В заметке приводится только позиция муниципалитета, а не мнения других сторон, таких как министерства правительства, жители или водители. Стоимость проекта и точное количество мостов также не детализировались. Те, кто планирует поездку в этот район в ближайшие месяцы, должны следить за сообщениями муниципалитета о перекрытиях движения.",
-     "qlevels": {
-      "easy": [
-       "Начнется ли демонтаж в январе?",
-       "Мост, который будут демонтировать, — западный или северный?",
-       "Будут ли временные перекрытия движения?"
-      ],
-      "medium": [
-       "Кто объявил о демонтаже?",
-       "Какой мост демонтируют первым?",
-       "До какого времени продлятся работы?"
-      ],
-      "hard": [
-       "Что муниципалитет сказал о мостах?",
-       "Какие ветки будут демонтированы позднее?",
-       "Что будет перепланировано параллельно и что должно произойти с этой улицей?"
-      ]
-     },
-     "questions": [
-      "Помните ли вы Центральную автостанцию в Тель-Авиве? Что вам из нее запомнилось?",
-      "Считаете ли вы важным сносить старые здания? Обоснуйте.",
-      "Как вы ездили раньше на общественном транспорте и куда?"
-     ]
-    },
-    "es": {
-     "title": "Tel Aviv: en enero comenzará el desmantelamiento del puente occidental en la Estación Central",
-     "easy": "La Municipalidad de Tel Aviv anunció un cambio.\nEn enero comenzarán a desmantelar un puente.\nEste es el puente occidental en la Estación Central.\nEl trabajo continuará hasta abril de 2027.\nMás adelante también desmantelarán puentes adicionales.\nHabrá cortes de tráfico temporales.",
-     "medium": "La Municipalidad de Tel Aviv anunció que en enero comenzará el desmantelamiento del brazo occidental de los puentes en la Estación Central. Según la municipalidad, las obras continuarán desde enero hasta abril de 2027, y más adelante también se desmantelarán los brazos norte y sur. La municipalidad informó que los puentes se convirtieron con los años en un perjuicio ambiental y de planificación, entre otras cosas debido al ruido y la contaminación del aire. El trabajo incluirá corte, desmantelamiento gradual y el establecimiento de protecciones temporales. La municipalidad también informó que durante los trabajos se esperan cortes de tráfico temporales. Al mismo tiempo, se promoverá una nueva planificación de la calle HaHeres, que se supone que pasará de ser una calle operativa a una calle urbana.",
-     "hard": "El Ayuntamiento de Tel Aviv-Yafo anunció el 26 de noviembre de 2026 que en el mes de enero comenzará el desmantelamiento del brazo occidental de los puentes en la Estación Central. Según el ayuntamiento, las obras para desmontar el puente occidental se llevarán a cabo entre enero y abril de 2027, y más adelante también se desmontarán los brazos norte y sur, pero no se dieron fechas para ello. En el ayuntamiento dijeron que los puentes \"se han convertido a lo largo de los años en una molestia ambiental y de planificación\", entre otras cosas debido al ruido y la contaminación del aire. En paralelo, se impulsará una nueva planificación de la calle HaHeres, que debe pasar de ser una calle operativa a una calle urbana, como parte de la continuación del bulevar HaKiriya. El método de trabajo incluye corte con sierra, desmantelamiento gradual, establecimiento de sistemas de protección temporales y uso de equipo mecánico pesado. Según el ayuntamiento, durante las obras se esperan cortes de tráfico temporales. En el anuncio no se dieron detalles sobre las rutas de tránsito y el transporte público. La noticia fue publicada en la página de noticias de última hora del sitio ynet el 26 de noviembre de 2026, y fue escrita por Sivan Hilai. En la noticia aparece únicamente la postura del ayuntamiento, y no reacciones de otras partes, como ministerios gubernamentales, residentes o conductores. Tampoco se detallaron el costo del proyecto ni el número exacto de puentes. Quien planee viajar por la zona en los próximos meses debe seguir los anuncios del ayuntamiento sobre los cortes de tráfico.",
-     "qlevels": {
-      "easy": [
-       "¿El desmantelamiento empezará en enero?",
-       "¿El puente que será desmontado es el occidental o el norte?",
-       "¿Habrá cortes de tráfico temporales?"
-      ],
-      "medium": [
-       "¿Quién anunció el desmantelamiento?",
-       "¿Qué puente será desmontado primero?",
-       "¿Hasta cuándo continuarán las obras?"
-      ],
-      "hard": [
-       "¿Qué dijo el ayuntamiento sobre los puentes?",
-       "¿Qué brazos serán desmontados más adelante?",
-       "¿Qué se planificará de nuevo en paralelo, y qué se supone que ocurra con esta calle?"
-      ]
-     },
-     "questions": [
-      "¿Recuerdan la Estación Central de Autobuses de Tel Aviv? ¿Qué recuerdan de ella?",
-      "¿Piensan que es importante demoler edificios antiguos? Expliquen su respuesta.",
-      "¿Cómo viajaban antes en transporte público, y a dónde?"
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-27-world-1",
-   "topic": "world",
-   "title": "חולה אלצהיימר נעלם מהבית ונמצא מנגן בפסנתר, 160 ק\"מ משם",
-   "easy": "פרנק בן 78 גר במרילנד, בארצות הברית.\nהוא חולה באלצהיימר.\nיום אחד הוא לקח את הרכב של בתו.\nהוא ביקש להגיע לבית ילדותו.\nהוא נמצא בפילדלפיה, ליד פסנתר.\nשם הוא ניגן על הדשא.",
-   "medium": "פרנק גרו, בן 78 מהעיירה בואי שבמרילנד, חולה באלצהיימר כשש שנים. ביום חמישי הוא לקח את מכוניתה של בתו, מאז האבחון לא נהג, ונסע לחפש את בית ילדותו בנוריסטאון שבפנסילבניה. הוא טעה בדרך ונמצא בפילדלפיה, יותר מ-160 קילומטרים מביתו. אדם שחזר לביתו ראה אותו, שאל לשלומו, ומצא בתוך הרכב חשבונית שעליה מספר טלפון. כך הוא התקשר לבת. פרנק התיישב ליד פסנתר שהושאר מחוץ לבית שכן, וניגן עליו. אחותו החזירה אותו הביתה באותו ערב.",
-   "hard": "פרנק גרו, בן 78 מהעיירה בואי שבמרילנד בארצות הברית, חולה באלצהיימר כשש שנים. לפי בתו, מגי הנקין, ביום חמישי בשבוע שעבר היא יצאה מהבית לכמה דקות, וכשחזרה גילתה שאביה והמכונית שלה נעלמו, אף שלא נהג מאז שאובחן. הוא ביקש לחזור לבית ילדותו בנוריסטאון שבפנסילבניה, אך טעה בדרך והגיע לצפון-מזרח פילדלפיה, יותר מ-160 קילומטרים מהבית. המשטרה פתחה בחיפושים, ומסוקים סייעו בהם. אנג'לו טורס, בן 65, חזר לביתו, ראה אדם מבוגר ושאל לשלומו. כשראה לוחיות רישוי ממרילנד, חיפש ברכב ומצא חשבונית של סוכנות רכב. בסביבות 13:00 הוא התקשר למספר שעליה והבת ענתה. בינתיים פרנק התיישב ליד פסנתר שהשאיר שכן לפינוי וניגן עליו. לדברי הבת, הוא מנגן עשרות שנים. טורס צילם אותו. בערב אחותו, מנוריסטאון, החזירה אותו הביתה. לדברי הבת, פרנק לא תמיד מזהה היום את בני משפחתו ומתקשה לכתוב את שמו. הוא לא זכר מה קרה והופתע לשמוע שהגיע לפילדלפיה. בסרטון שצילם טורס נשמע הצלם אומר לו: \"בראבו, פרנק, בראבו!\". הסיפור פורסם בכלי תקשורת רבים בארצות הברית.",
-   "questions": [
-    "האם יש לכם זיכרון של מנגינה שאתם אוהבים? איזו?",
-    "מה אתם חושבים על כך שהידיים של פרנק זכרו לנגן?",
-    "איך אפשר לעזור לאדם מבוגר שאיבד את דרכו?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם פרנק בן 78?",
-     "פרנק נמצא בפילדלפיה או בניו יורק?",
-     "האם פרנק ניגן בפסנתר?"
-    ],
-    "medium": [
-     "מי מצא את פרנק?",
-     "איזה כלי נגינה ניגן פרנק?",
-     "כמה זמן הוא חולה באלצהיימר?"
-    ],
-    "hard": [
-     "איך הצליח אנג'לו טורס ליצור קשר עם הבת?",
-     "לאן ביקש פרנק להגיע, ולאן הגיע בפועל?",
-     "מי החזירה את פרנק הביתה ובאיזו שעה בערך?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet – חולה אלצהיימר נעלם מביתו - ואותר 160 ק\"מ משם, מנגן בפסנתר, 26.11.2026",
-     "url": "https://www.ynet.co.il/news/article/sj00ymj8jxg"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-27",
-   "ts": 1795733116,
-   "tr": {
-    "en": {
-     "title": "An Alzheimer's patient disappeared from home and was found playing the piano, 160 km away",
-     "easy": "Frank, 78, lives in Maryland, in the United States.\nHe is an Alzheimer's patient.\nOne day he took his daughter's car.\nHe asked to get to his childhood home.\nHe was found in Philadelphia, next to a piano.\nThere he played on the grass.",
-     "medium": "Frank Grau, 78, from the town of Bowie in Maryland, has been sick with Alzheimer's for about six years. On Thursday he took his daughter's car, has not driven since the diagnosis, and drove to look for his childhood home in Norristown in Pennsylvania. He lost his way and was found in Philadelphia, more than 160 kilometers from his home. A man who returned to his home saw him, asked how he was, and found inside the car an invoice with a phone number on it. That is how he called the daughter. Frank sat down next to a piano that was left outside a neighbor's house, and played on it. His sister brought him back home that same evening.",
-     "hard": "Frank Grau, 78, from the town of Bowie in Maryland in the United States, has been sick with Alzheimer's for about six years. According to his daughter, Maggie Henkin, on Thursday last week she left the house for a few minutes, and when she returned discovered that her father and her car had disappeared, even though he had not driven since he was diagnosed. He asked to return to his childhood home in Norristown in Pennsylvania, but lost his way and arrived in northeast Philadelphia, more than 160 kilometers from home. The police opened searches, and helicopters assisted in them. Angelo Torres, 65, returned to his home, saw an elderly person and asked how he was. When he saw Maryland license plates, he searched in the car and found an invoice from a car dealership. Around 13:00 he called the number on it and the daughter answered. Meanwhile Frank sat down next to a piano that a neighbor left for disposal and played on it. According to the daughter, he has been playing for decades. Torres photographed him. In the evening his sister, from Norristown, brought him back home. According to the daughter, Frank does not always recognize his family members today and has difficulty writing his name. He did not remember what happened and was surprised to hear that he arrived in Philadelphia. In the video that Torres filmed, the photographer is heard saying to him: \"Bravo, Frank, bravo!\". The story was published in many media outlets in the United States.",
-     "questions": [
-      "Do you have a memory of a tune that you love? Which one?",
-      "What do you think about the fact that Frank's hands remembered how to play?",
-      "How can one help an elderly person who has lost their way?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Is Frank 78?",
-       "Was Frank found in Philadelphia or in New York?",
-       "Did Frank play the piano?"
-      ],
-      "medium": [
-       "Who found Frank?",
-       "Which musical instrument did Frank play?",
-       "How long has he been sick with Alzheimer's?"
-      ],
-      "hard": [
-       "How did Angelo Torres manage to contact the daughter?",
-       "Where did Frank ask to go, and where did he actually arrive?",
-       "Who brought Frank home and at about what time?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Больной болезнью Альцгеймера пропал из дома и был найден играющим на пианино в 160 км оттуда",
-     "easy": "78-летний Франк живет в Мэриленде, в США.\nОн болен болезнью Альцгеймера.\nОднажды он взял машину своей дочери.\nОн попросил отвезти его в дом своего детства.\nОн был найден в Филадельфии, рядом с пианино.\nТам он играл на траве.",
-     "medium": "Франк Гру, 78 лет, из городка Боуи в Мэриленде, болеет болезнью Альцгеймера около шести лет. В четверг он взял машину своей дочери — с момента постановки диагноза он не водил — и поехал искать дом своего детства в Норристауне в Пенсильвании. Он сбился с пути и был найден в Филадельфии, более чем в 160 километрах от своего дома. Человек, вернувшийся домой, увидел его, поинтересовался его самочувствием и нашел внутри машины квитанцию с номером телефона. Так он позвонил дочке. Франк сел у пианино, оставленного возле соседнего дома, и сыграл на нем. Сестра вернула его домой тем же вечером.",
-     "hard": "Франк Гру, 78 лет, из городка Боуи в Мэриленде в США, болеет болезнью Альцгеймера около шести лет. По словам его дочери, Маги Хенкин, в четверг на прошлой неделе она вышла из дома на несколько минут и, вернувшись, обнаружила, что ее отец и ее машина исчезли, хотя он не водил машину с тех пор, как ему поставили диагноз. Он попросил вернуться в дом своего детства в Норристауне в Пенсильвании, но сбился с пути и добрался до северо-востока Филадельфии, более чем в 160 километрах от дома. Полиция начала поиски, и в них помогали вертолеты. Анджело Торрес, 65 лет, вернулся домой, увидел пожилого человека и поинтересовался его самочувствием. Увидев номерные знаки Мэриленда, он заглянул в машину и нашел квитанцию автосалона. Около 13:00 он позвонил по указанному на ней номеру, и дочь ответила. Тем временем Франк уселся за пианино, оставленное соседом для вывоза, и сыграл на нем. По словам дочери, он играет уже десятки лет. Торрес сфотографировал его. Вечером сестра из Норристауна вернула его домой. По словам дочери, Франк сегодня не всегда узнает членов своей семьи и с трудом пишет свое имя. Он не помнил, что произошло, и был удивлен, услышав, что добрался до Филадельфии. На видео, снятом Торресом, слышно, как фотограф говорит ему: «Браво, Франк, браво!». История была опубликована во многих средствах массовой информации в США.",
-     "questions": [
-      "Есть ли у вас в памяти мелодия, которую вы любите? Какая?",
-      "Что вы думаете о том, что руки Франка помнили, как играть?",
-      "Как можно помочь пожилому человеку, который потерял дорогу?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Франку 78 лет?",
-       "Франк найден в Филадельфии или в Нью-Йорке?",
-       "Играл ли Франк на пианино?"
-      ],
-      "medium": [
-       "Кто нашел Франка?",
-       "На каком музыкальном инструменте играл Франк?",
-       "Как долго он болеет болезнью Альцгеймера?"
-      ],
-      "hard": [
-       "Как Анджело Торрес смог связаться с дочерью?",
-       "Куда просил отвезти его Франк и куда он попал на самом деле?",
-       "Кто вернул Франка домой и примерно в каком часу?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Un enfermo de alzhéimer desapareció de su casa y fue encontrado tocando el piano, a 160 km de allí",
-     "easy": "Frank, de 78 años, vive en Maryland, en Estados Unidos.\nÉl está enfermo de alzhéimer.\nUn día tomó el auto de su hija.\nÉl pidió llegar a la casa de su infancia.\nFue encontrado en Filadelfia, junto a un piano.\nAllí tocó en el césped.",
-     "medium": "Frank Grow, de 78 años de la localidad de Bowie en Maryland, está enfermo de alzhéimer desde hace unos 6 años. El jueves tomó el automóvil de su hija, no había conducido desde el diagnóstico, y viajó a buscar la casa de su infancia en Norristown en Pensilvania. Se equivocó de camino y fue encontrado en Filadelfia, a más de 160 kilómetros de su casa. Una persona que regresó a su casa lo vio, le preguntó cómo estaba y encontró dentro del automóvil una factura en la que hay un número de teléfono. Así llamó a la hija. Frank se sentó junto a un piano que fue dejado fuera de la casa de un vecino, y tocó en él. Su hermana lo devolvió a la casa esa misma tarde.",
-     "hard": "Frank Grow, de 78 años de la localidad de Bowie en Maryland en Estados Unidos, está enfermo de alzhéimer desde hace unos 6 años. Según su hija, Meg Henkin, el jueves de la semana pasada ella salió de la casa por unos minutos, y al regresar descubrió que su padre y su automóvil habían desaparecido, a pesar de que no había conducido desde que fue diagnosticado. Él pidió regresar a la casa de su infancia en Norristown en Pensilvania, pero se equivocó de camino y llegó al noreste de Filadelfia, a más de 160 kilómetros de la casa. La policía inició búsquedas, y helicópteros ayudaron en ellas. Angelo Torres, de 65 años, regresó a su casa, vio a una persona mayor y le preguntó cómo estaba. Cuando vio matrículas de Maryland, buscó en el automóvil y encontró una factura de una agencia de automóviles. Alrededor de las 13:00 llamó al número que estaba en ella y la hija contestó. Mientras tanto Frank se sentó junto a un piano que un vecino dejó para desechar y tocó en él. Según la hija, él toca desde hace décadas. Torres lo fotografió. Por la noche su hermana, de Norristown, lo devolvió a la casa. Según la hija, Frank no siempre reconoce hoy a los miembros de su familia y le cuesta escribir su nombre. Él no recordaba lo que pasó y se sorprendió al escuchar que llegó a Filadelfia. En el video que fotografió Torres se escucha al fotógrafo decirle: \"¡Bravo, Frank, bravo!\". La historia fue publicada en muchos medios de comunicación en Estados Unidos.",
-     "questions": [
-      "¿Tienen ustedes el recuerdo de una melodía que les guste? ¿Cuál?",
-      "¿Qué piensan ustedes sobre el hecho de que las manos de Frank recordaran cómo tocar?",
-      "¿Cómo se puede ayudar a una persona mayor que perdió su camino?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Frank tiene 78 años?",
-       "¿Frank fue encontrado en Filadelfia o en Nueva York?",
-       "¿Frank tocó el piano?"
-      ],
-      "medium": [
-       "¿Quién encontró a Frank?",
-       "¿Qué instrumento musical tocó Frank?",
-       "¿Cuánto tiempo está enfermo de alzhéimer?"
-      ],
-      "hard": [
-       "¿Cómo logró Angelo Torres ponerse en contacto con la hija?",
-       "¿A dónde pidió Frank llegar, y a dónde llegó realmente?",
-       "¿Quién devolvió a Frank a casa y a qué hora aproximadamente?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-27-weather-1",
-   "topic": "weather",
-   "title": "מזג האוויר בסוף השבוע: נעים בשישי ובשבת, קריר יותר ביום ראשון",
-   "easy": "בירושלים יהיה נעים בסוף השבוע.\nביום שישי עד 23 מעלות.\nבשבת עד 24 מעלות.\nביום ראשון יהיה קריר יותר.\nביום ראשון עד 18 מעלות.",
-   "medium": "לפי תחזית אתר ynet לירושלים, סוף השבוע יהיה נעים. ביום שישי, 27 בנובמבר, הטמפרטורה תנוע בין 14 ל-23 מעלות. בשבת תהיה עלייה קלה, בין 13 ל-24 מעלות. ביום ראשון צפויה ירידה בטמפרטורות, בין 12 ל-18 מעלות. כדאי ללבוש שכבות: בבוקר ובערב קריר יותר ובצהריים נעים. התחזית מתעדכנת מדי יום, ולכן כדאי לבדוק אותה שוב לפני שיוצאים. בדף התחזית לא נמסרה כמות משקעים לשבת ולראשון, ולכן כדאי לעקוב אחר עדכונים. תיהנו מהיום!",
-   "hard": "לפי תחזית אתר ynet לירושלים, שעודכנה ב-27 בנובמבר 2026, סוף השבוע יהיה נעים יחסית לעונה. ביום שישי הטמפרטורה בעיר תנוע בין 14 ל-23 מעלות. בשבת צפויה עלייה קלה, בין 13 ל-24 מעלות. ביום ראשון צפויה ירידה, ובין 12 ל-18 מעלות. בדף התחזית לא נמסרה כמות משקעים לשבת ולראשון. הנתונים מתייחסים לירושלים בלבד, ובערים אחרות, ובמיוחד בחוף, הטמפרטורות עשויות להיות שונות. כדאי ללבוש בגדים בשכבות, כי בבוקר ובערב קריר יותר מאשר בצהריים, ולבדוק את התחזית המעודכנת לפני כל יציאה מהבית. ירושלים נמצאת בהרים, ולכן בדרך כלל קריר בה יותר מאשר בעיר החוף. בימים כאלה כדאי לצאת לטיול קצר בשעות הנעימות ביותר, לשתות מים גם כשלא חם, ולהצטייד בשכבת בגד נוספת לערב. מי שמתכנן נסיעה לצפון או לדרום צריך לבדוק את התחזית של היעד עצמו. התחזית שנקראה היא תחזית לשלושה ימים, ולכן אפשר להתכונן היטב לסוף השבוע, אבל כדאי לבדוק שוב ביום ראשון לקראת תחילת השבוע. בהצלחה ושבת שלום לכל המדריכות והמשתתפים.",
-   "questions": [
-    "מה אתם אוהבים לעשות ביום נעים כזה?",
-    "איך אתם מתלבשים ביום שהבוקר קריר והצהריים חמים?",
-    "מה מזג האוויר שאתם הכי אוהבים? ולמה?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם בשבת יהיה עד 24 מעלות?",
-     "האם ביום ראשון יהיה קריר יותר?",
-     "ביום שישי יהיה עד 23 מעלות או עד 30?"
-    ],
-    "medium": [
-     "מה הטמפרטורה המקסימלית בשבת בירושלים?",
-     "מתי צפויה ירידה בטמפרטורות?",
-     "איזה אתר פרסם את התחזית?"
-    ],
-    "hard": [
-     "מה טווח הטמפרטורות ביום שישי?",
-     "מה טווח הטמפרטורות ביום ראשון?",
-     "למה כדאי ללבוש בגדים בשכבות?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet – תחזית מזג אוויר יומית בירושלים, עודכן 27.11.2026",
-     "url": "https://www.ynet.co.il/weather/jerusalem"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-27",
-   "ts": 1795733116,
-   "tr": {
-    "en": {
-     "title": "The weather for the weekend: pleasant on Friday and Saturday, cooler on Sunday",
-     "easy": "In Jerusalem it will be pleasant over the weekend.\nOn Friday up to 23 degrees.\nOn Saturday up to 24 degrees.\nOn Sunday it will be cooler.\nOn Sunday up to 18 degrees.",
-     "medium": "According to the ynet website forecast for Jerusalem, the weekend will be pleasant. On Friday, November 27, the temperature will range between 14 and 23 degrees. On Saturday there will be a slight rise, between 13 and 24 degrees. On Sunday a drop in temperatures is expected, between 12 and 18 degrees. It is advisable to dress in layers: in the morning and evening it is cooler and at noon pleasant. The forecast is updated daily, so it is worthwhile to check it again before going out. On the forecast page no precipitation amount was given for Saturday and Sunday, so it is worthwhile to follow updates. Enjoy the day!",
-     "hard": "According to the ynet website forecast for Jerusalem, which was updated on November 27 2026, the weekend will be relatively pleasant for the season. On Friday the temperature in the city will range between 14 and 23 degrees. On Saturday a slight rise is expected, between 13 and 24 degrees. On Sunday a drop is expected, and between 12 and 18 degrees. On the forecast page no precipitation amount was given for Saturday and Sunday. The data refer to Jerusalem only, and in other cities, especially on the coast, the temperatures may be different. It is worthwhile to dress in clothes in layers, because in the morning and evening it is cooler than at noon, and to check the updated forecast before every exit from home. Jerusalem is located in the mountains, and therefore it is usually cooler there than in the coastal city. On such days it is worthwhile to go out for a short walk during the most pleasant hours, to drink water even when it is not hot, and to equip oneself with an additional clothing layer for the evening. Anyone planning a trip to the north or south needs to check the forecast of the destination itself. The forecast that was read is a three-day forecast, and therefore it is possible to prepare well for the weekend, but it is worthwhile to check again on Sunday toward the beginning of the week. Good luck and Shabbat shalom to all the instructors and participants.",
-     "questions": [
-      "What do you like to do on such a pleasant day?",
-      "How do you dress on a day when the morning is cool and midday is warm?",
-      "What weather do you like the most? And why?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Will it be up to 24 degrees on Saturday?",
-       "Will it be cooler on Sunday?",
-       "On Friday will it be up to 23 degrees or up to 30?"
-      ],
-      "medium": [
-       "What is the maximum temperature on Saturday in Jerusalem?",
-       "When is a drop in temperatures expected?",
-       "Which website published the forecast?"
-      ],
-      "hard": [
-       "What is the temperature range on Friday?",
-       "What is the temperature range on Sunday?",
-       "Why is it worthwhile to dress in clothes in layers?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Погода на выходных: приятно в пятницу и субботу, прохладнее в воскресенье",
-     "easy": "В Иерусалиме в выходные будет приятно.\nВ пятницу до 23 градусов.\nВ субботу до 24 градусов.\nВ воскресенье будет прохладнее.\nВ воскресенье до 18 градусов.",
-     "medium": "Согласно прогнозу сайта ynet для Иерусалима, выходные будут приятными. В пятницу, 27 ноября, температура будет колебаться от 14 до 23 градусов. В субботу ожидается небольшое потепление, от 13 до 24 градусов. В воскресенье ожидается понижение температуры, от 12 до 18 градусов. Стоит одеваться слоями: утром и вечером прохладнее, а днем приятно. Прогноз обновляется ежедневно, поэтому стоит проверить его снова перед выходом. На странице прогноза не было сообщено количество осадков на субботу и воскресенье, поэтому стоит следить за обновлениями. Приятного вам дня!",
-     "hard": "Согласно прогнозу сайта ynet для Иерусалима, обновленному 27 ноября 2026 года, выходные будут относительно приятными для этого сезона. В пятницу температура в городе будет колебаться от 14 до 23 градусов. В субботу ожидается небольшое повышение, от 13 до 24 градусов. В воскресенье ожидается понижение, от 12 до 18 градусов. На странице прогноза не было сообщено количество осадков на субботу и воскресенье. Данные относятся только к Иерусалиму, а в других городах, и особенно на побережье, температуры могут отличаться. Стоит одеваться в одежду по слоям, так как утром и вечером прохладнее, чем днем, и проверять обновленный прогноз перед каждым выходом из дома. Иерусалим находится в горах, поэтому обычно там прохладнее, чем в прибрежном городе. В такие дни стоит выйти на короткую прогулку в самые приятные часы, пить воду, даже когда не жарко, и запастись дополнительным слоем одежды на вечер. Тот, кто планирует поездку на север или юг, должен проверить прогноз для самого места назначения. Прочитанный прогноз — это прогноз на три дня, поэтому можно хорошо подготовиться к выходным, но стоит проверить снова в воскресенье ближе к началу недели. Успехов и шабат шалом всем инструкторам и участникам.",
-     "questions": [
-      "Что вы любите делать в такой приятный день?",
-      "Как вы одеваетесь в день, когда утром прохладно, а днем тепло?",
-      "Какую погоду вы любите больше всего? И почему?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Будет ли в субботу до 24 градусов?",
-       "Будет ли в воскресенье прохладнее?",
-       "В пятницу будет до 23 градусов или до 30?"
-      ],
-      "medium": [
-       "Какая максимальная температура в субботу в Иерусалиме?",
-       "Когда ожидается понижение температуры?",
-       "Какой сайт опубликовал прогноз?"
-      ],
-      "hard": [
-       "Каков диапазон температур в пятницу?",
-       "Каков диапазон температур в воскресенье?",
-       "Почему стоит одеваться в одежду по слоям?"
-      ]
-     }
-    },
-    "es": {
-     "title": "El tiempo el fin de semana: agradable el viernes y el sábado, más fresco el domingo",
-     "easy": "En Jerusalén estará agradable el fin de semana.\nEl viernes hasta 23 grados.\nEl sábado hasta 24 grados.\nEl domingo estará más fresco.\nEl domingo hasta 18 grados.",
-     "medium": "Según el pronóstico del sitio web ynet para Jerusalén, el fin de semana será agradable. El viernes, 27 de noviembre, la temperatura oscilará entre 14 y 23 grados. El sábado habrá un ligero aumento, entre 13 y 24 grados. El domingo se espera un descenso en las temperaturas, entre 12 y 18 grados. Conviene vestirse en capas: por la mañana y por la noche está más fresco y al mediodía agradable. El pronóstico se actualiza todos los días, por lo que conviene revisarlo nuevamente antes de salir. En la página del pronóstico no se indicó la cantidad de precipitaciones para el sábado y el domingo, por lo que conviene seguir las actualizaciones. ¡Disfruten del día!",
-     "hard": "Según el pronóstico del sitio web ynet para Jerusalén, actualizado el 27 de noviembre de 2026, el fin de semana será relativamente agradable para la temporada. El viernes la temperatura en la ciudad oscilará entre 14 y 23 grados. El sábado se espera un ligero aumento, entre 13 y 24 grados. El domingo se espera un descenso, y entre 12 y 18 grados. En la página del pronóstico no se indicó la cantidad de precipitaciones para el sábado y el domingo. Los datos se refieren únicamente a Jerusalén, y en otras ciudades, especialmente en la costa, las temperaturas pueden ser diferentes. Conviene vestirse con ropa en capas, porque por la mañana y por la noche está más fresco que al mediodía, y revisar el pronóstico actualizado antes de cada salida de casa. Jerusalén se encuentra en las montañas, por lo que por lo general hace más fresco allí que en la ciudad costera. En días como este conviene salir a dar un paseo corto en las horas más agradables, beber agua incluso cuando no hace calor, y llevar una capa de ropa adicional para la tarde-noche. Quien planee un viaje al norte o al sur debe consultar el pronóstico del destino en sí. El pronóstico que se leyó es un pronóstico para tres días, por lo que es posible prepararse bien para el fin de semana, pero conviene consultar de nuevo el domingo hacia el comienzo de la semana. ¡Mucho éxito y Shabat Shalom a todas las guías y los participantes!",
-     "questions": [
-      "¿Qué les gusta hacer a ustedes en un día agradable como este?",
-      "¿Cómo se visten ustedes en un día en que la mañana es fresca y el mediodía caluroso?",
-      "¿Qué tiempo es el que más les gusta a ustedes? ¿Y por qué?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿El sábado habrá hasta 24 grados?",
-       "¿El domingo estará más fresco?",
-       "¿El viernes habrá hasta 23 grados o hasta 30?"
-      ],
-      "medium": [
-       "¿Cuál es la temperatura máxima el sábado en Jerusalén?",
-       "¿Cuándo se espera un descenso en las temperaturas?",
-       "¿Qué sitio web publicó el pronóstico?"
-      ],
-      "hard": [
-       "¿Cuál es el rango de temperaturas el viernes?",
-       "¿Cuál es el rango de temperaturas el domingo?",
-       "¿Por qué conviene vestirse con ropa en capas?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-27-birthdays-1",
-   "topic": "birthdays",
-   "title": "נולדו ביום הזה: חיים ויצמן, נשיאה הראשון של מדינת ישראל",
-   "easy": "חיים ויצמן נולד ב-27 בנובמבר 1874.\nנולד בכפר מוטול.\nמוטול נמצאת היום בבלארוס.\nהוא היה מדען וכימאי.\nהוא היה נשיא ישראל הראשון.\nהוא נפטר בשנת 1952.",
-   "medium": "חיים ויצמן נולד ב-27 בנובמבר 1874 בכפר מוטול, שהיה אז באימפריה הרוסית והיום בבלארוס. הוא למד כימיה בגרמניה ובשווייץ, קיבל דוקטורט באוניברסיטת פריבורג בשנת 1900, ולימד באוניברסיטת מנצ'סטר מ-1904. בשנת 1916 פיתח תהליך להפקת אצטון מתירס. הוא היה ממנהיגי התנועה הציונית ופעל לקראת הצהרת בלפור בשנת 1917. בשנת 1934 ייסד את מכון סיף ברחובות, שנקרא היום מכון ויצמן. בשנת 1949 נבחר לנשיא הראשון של מדינת ישראל, והוא נפטר ברחובות בשנת 1952.",
-   "hard": "חיים ויצמן נולד ב-27 בנובמבר 1874 בכפר מוטול, שהיה אז באימפריה הרוסית והיום בבלארוס. לפי האנציקלופדיה בריטניקה, הוא למד כימיה בגרמניה ובשווייץ, קיבל תואר דוקטור באוניברסיטת פריבורג בשנת 1900, לימד באוניברסיטת ז'נבה, ומשנת 1904 לימד באוניברסיטת מנצ'סטר שבבריטניה. בשנת 1916 פיתח תהליך להפקת אצטון מתירס. לצד המדע היה ממנהיגי התנועה הציונית: פעל במגעים שהובילו להצהרת בלפור מנובמבר 1917, עמד בראש ההסתדרות הציונית העולמית משנת 1920, ובשנת 1934 ייסד את מכון סיף ברחובות, שנקרא היום מכון ויצמן למדע. מספטמבר 1948 עמד בראש מועצת המדינה הזמנית, ובפברואר 1949 נבחר לנשיא הראשון של מדינת ישראל. הוא כיהן בתפקיד עד פטירתו ברחובות ב-9 בנובמבר 1952, בגיל 77. ויצמן היה אחד האנשים המעטים ששילבו עבודה מדעית ופעילות מדינית. לפי בריטניקה, תהילתו הגדולה ביותר הייתה בזירה המדינית. בשנת 2026 ימלאו 152 שנה להולדתו. הדוקטורט שלו בכימיה ותפקידיו הציבוריים נמנים בין עיקרי חייו. הוא נולד בכפר קטן במזרח אירופה, והגיע בסופו של דבר לראשות המדינה היהודית הצעירה, בדרך שעברה דרך מעבדות, אוניברסיטאות ומשא ומתן מדיני.",
-   "questions": [
-    "מה אתם זוכרים על נשיאים של מדינת ישראל?",
-    "האם ביקרתם פעם ברחובות או במכון ויצמן? מה ראיתם?",
-    "מי הוא אדם שאתם מעריכים על שילוב של מדע ועשייה?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם ויצמן נולד ב-1874?",
-     "מוטול נמצאת היום בבלארוס או בפולין?",
-     "האם ויצמן היה נשיא ישראל הראשון?"
-    ],
-    "medium": [
-     "באיזו שנה נבחר ויצמן לנשיא?",
-     "מה הוא למד באוניברסיטה?",
-     "איפה נפטר ויצמן?"
-    ],
-    "hard": [
-     "באיזו שנה קיבל ויצמן דוקטורט, ובאיזו אוניברסיטה?",
-     "איזה תהליך פיתח בשנת 1916?",
-     "איזה מכון ייסד בשנת 1934?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "Britannica – Chaim Weizmann (באנגלית)",
-     "url": "https://www.britannica.com/biography/Chaim-Weizmann"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-27",
-   "ts": 1795733116,
-   "people": [
-    "חיים ויצמן"
-   ],
-   "tr": {
-    "en": {
-     "title": "Born on this day: Chaim Weizmann, the first president of the State of Israel",
-     "easy": "Chaim Weizmann was born on November 27 1874.\nBorn in the village of Motol.\nMotol is located today in Belarus.\nHe was a scientist and chemist.\nHe was the first president of Israel.\nHe passed away in the year 1952.",
-     "medium": "Chaim Weizmann was born on November 27 1874 in the village of Motol, which was then in the Russian Empire and today in Belarus. He studied chemistry in Germany and Switzerland, received a doctorate at the University of Fribourg in the year 1900, and taught at the University of Manchester from 1904. In the year 1916 he developed a process for producing acetone from corn. He was among the leaders of the Zionist movement and acted toward the Balfour Declaration in the year 1917. In the year 1934 he founded the Sieff Institute in Rehovot, which is called today the Weizmann Institute. In the year 1949 he was elected as the first president of the State of Israel, and he passed away in Rehovot in the year 1952.",
-     "hard": "Chaim Weizmann was born on November 27, 1874 in the village of Motol, which was then in the Russian Empire and today is in Belarus. According to the Encyclopædia Britannica, he studied chemistry in Germany and Switzerland, received a doctoral degree from the University of Fribourg in 1900, taught at the University of Geneva, and from 1904 taught at the University of Manchester in Britain. In 1916 he developed a process for producing acetone from corn. Alongside science, he was one of the leaders of the Zionist movement: he was active in the contacts that led to the Balfour Declaration of November 1917, headed the World Zionist Organization from 1920, and in 1934 founded the Daniel Sieff Research Institute in Rehovot, which is called today the Weizmann Institute of Science. From September 1948 he headed the Provisional State Council, and in February 1949 he was elected as the first president of the State of Israel. He served in the position until his passing in Rehovot on November 9, 1952, at the age of 77. Weizmann was one of the few people who combined scientific work and political activity. According to Britannica, his greatest fame was in the political arena. In 2026 it will be 152 years since his birth. His doctorate in chemistry and his public roles are among the highlights of his life. He was born in a small village in Eastern Europe, and eventually reached the leadership of the young Jewish state, on a path that passed through laboratories, universities and political negotiations.",
-     "questions": [
-      "What do you remember about presidents of the State of Israel?",
-      "Have you ever visited Rehovot or the Weizmann Institute? What did you see?",
-      "Who is a person you appreciate for a combination of science and action?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Was Weizmann born in 1874?",
-       "Is Motol located today in Belarus or in Poland?",
-       "Was Weizmann Israel's first president?"
-      ],
-      "medium": [
-       "In what year was Weizmann elected president?",
-       "What did he study at the university?",
-       "Where did Weizmann pass away?"
-      ],
-      "hard": [
-       "In what year did Weizmann receive a doctorate, and at which university?",
-       "What process did he develop in 1916?",
-       "Which institute did he found in 1934?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Родились в этот день: Хаим Вейцман, первый президент Государства Израиль",
-     "easy": "Хаим Вейцман родился 27 ноября 1874 года.\nРодился в деревне Мотоль.\nМотоль находится сегодня в Беларуси.\nОн был ученым и химиком.\nОн был первым президентом Израиля.\nОн скончался в 1952 году.",
-     "medium": "Хаим Вейцман родился 27 ноября 1874 года в деревне Мотоль, которая тогда находилась в Российской империи, а сегодня в Беларуси. Он изучал химию в Германии и Швейцарии, получил докторскую степень в Университете Фрибура в 1900 году и преподавал в Манчестерском университете с 1904 года. В 1916 году разработал процесс получения ацетона из кукурузы. Он был одним из лидеров сионистского движения и работал над Декларацией Бальфура в 1917 году. В 1934 году основал научно-исследовательский институт Зива в Реховоте, который сегодня называется Институт Вейцмана. В 1949 году был избран первым президентом Государства Израиль, и он скончался в Реховоте в 1952 году.",
-     "hard": "Хаим Вейцман родился 27 ноября 1874 года в деревне Мотоль, которая тогда находилась в Российской империи, а сегодня в Беларуси. Согласно Британской энциклопедии, он изучал химию в Германии и Швейцарии, получил степень доктора в Фрибурском университете в 1900 году, преподавал в Женевском университете, а с 1904 года преподавал в Манчестерском университете в Великобритании. В 1916 году он разработал процесс получения ацетона из кукурузы. Наряду с наукой он был одним из лидеров сионистского движения: вел переговоры, приведшие к Декларации Бальфура в ноябре 1917 года, возглавлял Всемирную сионистскую организацию с 1920 года, а в 1934 году основал в Реховоте Научно-исследовательский институт Зиф, который сегодня называется Научным институтом Вейцмана. С сентября 1948 года он возглавлял Временный государственный совет, а в феврале 1949 года был избран первым президентом Государства Израиль. Он занимал эту должность до своей кончины в Реховоте 9 ноября 1952 года в возрасте 77 лет. Вейцман был одним из немногих людей, совмещавших научную работу и политическую деятельность. Согласно Британской энциклопедии, его величайшая слава была на политической арене. В 2026 году исполнится 152 года со дня его рождения. Его докторская степень по химии и его общественные должности относятся к числу главных вех его жизни. Он родился в маленькой деревне в Восточной Европе и в конце концов возглавил молодое еврейское государство, пройдя путь через лаборатории, университеты и политические переговоры.",
-     "questions": [
-      "Что вы помните о президентах Государства Израиль?",
-      "Вы когда-нибудь бывали в Реховоте или в Институте Вейцмана? Что вы видели?",
-      "Какого человека вы цените за сочетание науки и созидания?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Родился ли Вейцман в 1874 году?",
-       "Мотоль находится сегодня в Беларуси или в Польше?",
-       "Был ли Вейцман первым президентом Израиля?"
-      ],
-      "medium": [
-       "В каком году Вейцман был избран президентом?",
-       "Что он изучал в университете?",
-       "Где скончался Вейцман?"
-      ],
-      "hard": [
-       "В каком году Вейцман получил докторскую степень и в каком университете?",
-       "Какой процесс он разработал в 1916 году?",
-       "Какой институт был основан в 1934 году?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Nacidos en este día: Jaim Weizmann, el primer presidente del Estado de Israel",
-     "easy": "Jaim Weizmann nació el 27 de noviembre de 1874.\nNació en la aldea de Motol.\nMotol se encuentra hoy en Bielorrusia.\nFue científico y químico.\nFue el primer presidente de Israel.\nFalleció en el año 1952.",
-     "medium": "Jaim Weizmann nació el 27 de noviembre de 1874 en la aldea de Motol, que entonces estaba en el Imperio ruso y hoy en Bielorrusia. Estudió química en Alemania y en Suiza, obtuvo un doctorado en la Universidad de Friburgo en el año 1900, y enseñó en la Universidad de Mánchester a partir de 1904. En 1916 desarrolló un proceso para la producción de acetona a partir de maíz. Fue uno de los líderes del movimiento sionista y trabajó hacia la Declaración Balfour en el año 1917. En 1934 fundó el Instituto Sieff en Rehovot, que hoy se llama Instituto Weizmann. En 1949 fue elegido primer presidente del Estado de Israel, y falleció en Rehovot en el año 1952.",
-     "hard": "Jaim Weizmann nació el 27 de noviembre de 1874 en el pueblo de Motol, que entonces estaba en el Imperio ruso y hoy en Bielorrusia. Según la Enciclopedia Británica, estudió química en Alemania y en Suiza, obtuvo un doctorado en la Universidad de Friburgo en el año 1900, enseñó en la Universidad de Ginebra, y a partir de 1904 enseñó en la Universidad de Mánchester en Gran Bretaña. En 1916 desarrolló un proceso para la producción de acetona a partir de maíz. Junto a la ciencia fue uno de los líderes del movimiento sionista: actuó en las gestiones que llevaron a la Declaración Balfour de noviembre de 1917, estuvo al frente de la Organización Sionista Mundial a partir de 1920, y en el año 1934 fundó el Instituto Sieff en Rehovot, que hoy se llama Instituto Weizmann de Ciencias. A partir de septiembre de 1948 estuvo al frente del Consejo de Estado Provisional, y en febrero de 1949 fue elegido como el primer presidente del Estado de Israel. Ocupó el cargo hasta su fallecimiento en Rehovot el 9 de noviembre de 1952, a la edad de 77. Weizmann fue una de las pocas personas que combinaron el trabajo científico y la actividad política. Según la Británica, su mayor gloria estuvo en la esfera política. En el año 2026 se cumplirán 152 años de su nacimiento. Su doctorado en química y sus cargos públicos se cuentan entre lo principal de su vida. Nació en un pequeño pueblo en el este de Europa, y llegó al fin a la cabeza del joven Estado judío, en un camino que pasó por laboratorios, universidades y negociaciones políticas.",
-     "questions": [
-      "¿Qué recuerdan ustedes sobre los presidentes del Estado de Israel?",
-      "¿Visitaron ustedes alguna vez Rehovot o el Instituto Weizmann? ¿Qué vieron?",
-      "¿Quién es una persona a la que ustedes aprecian por la combinación de ciencia y obra?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Nació Weizmann en 1874?",
-       "¿Motol se encuentra hoy en Bielorrusia o en Polonia?",
-       "¿Fue Weizmann el primer presidente de Israel?"
-      ],
-      "medium": [
-       "¿En qué año fue elegido Weizmann como presidente?",
-       "¿Qué estudió él en la universidad?",
-       "¿Dónde falleció Weizmann?"
-      ],
-      "hard": [
-       "¿En qué año recibió Weizmann su doctorado, y en qué universidad?",
-       "¿Qué proceso desarrolló en el año 1916?",
-       "¿Qué instituto fundó en el año 1934?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-27-history-1",
-   "topic": "history",
-   "title": "בעוד יומיים: 79 שנה להחלטת האו\"ם על חלוקת ארץ ישראל",
-   "easy": "ב-29 בנובמבר 1947 הצביעו באו\"ם.\nהם הצביעו על חלוקת ארץ ישראל.\n33 מדינות היו בעד.\n13 מדינות היו נגד.\nבתל אביב חגגו ברחובות.\nהיום מציינים 79 שנה לאותו יום.",
-   "medium": "ב-29 בנובמבר 1947 אישרה עצרת האו\"ם ברוב של 33 קולות נגד 13 את תוכנית החלוקה, החלטה 181. ההחלטה עסקה בחלוקת ארץ ישראל לשתי מדינות, יהודית וערבית. הרעיון עלה לראשונה לדיון בשנות ה-30, בהצעות ועדת פיל. לפי ההחלטה, המנדט הבריטי יסתיים עד 1 במאי 1948. בתל אביב רקדו ושרו ברחובות, ועיתונאי תיאר כך: העיר \"הייתה שיכורת ניצחון\". ביום ראשון, 29 בנובמבר 2026, ימלאו 79 שנה להחלטה. ההצבעה התקיימה בעצרת הכללית של האו\"ם.",
-   "hard": "ב-29 בנובמבר 1947, כ\"ט בנובמבר, אישרה עצרת האו\"ם ברוב של 33 קולות נגד 13 את תוכנית החלוקה, הידועה כהחלטה 181. ההחלטה עסקה בחלוקת ארץ ישראל לשתי מדינות, יהודית וערבית, לפי התפלגות האוכלוסייה במקומות שונים. הרעיון של חלוקה עלה לראשונה לדיון בינלאומי רציני בשנות ה-30, בהמלצות ועדת פיל. אחרי מלחמת העולם השנייה, כשבריטניה החליטה לוותר על המנדט, הקים האו\"ם ועדה מיוחדת, אונסק\"ופ, שעל בסיס המלצותיה התקבלה ההחלטה. לפי ההחלטה, המנדט הבריטי יסתיים עד 1 במאי 1948, ובריטניה תשלים את פינוי כוחותיה בתוך שלושה חודשים נוספים. הכתב דוד גלעדי מ\"ידיעות אחרונות\" תיאר את החגיגות בתל אביב: ריקודים, שירה, הרמת דגלים ואלפים שסבבו במעגלות. ביום ראשון הקרוב, 29 בנובמבר 2026, ימלאו 79 שנה להחלטה. הכתבה פורסמה ב-29 בנובמבר 2013, שישים ושש שנים אחרי ההצבעה. לפי הכתבה, החגיגות בארץ ישראל לא נמשכו זמן רב. העיתונאי תיאר ש\"תל-אביב לא נתנה תנומה לעיניה\" באותו לילה, וכך נחגג אחד הימים המרכזיים בדרך להקמת המדינה. זהו יום שנחקק בזיכרון ההיסטורי.",
-   "questions": [
-    "איפה הייתם ביום שבו הוקמה המדינה, או מה סיפרו לכם עליו?",
-    "מה זכור לכם מחגיגות גדולות ברחוב?",
-    "מה חשוב שהדור הצעיר ידע על התקופה ההיא, לדעתכם? נמקו."
-   ],
-   "qlevels": {
-    "easy": [
-     "האם 33 מדינות היו בעד ההחלטה?",
-     "ההחלטה התקבלה ב-1947 או ב-1957?",
-     "האם חגגו בתל אביב ברחובות?"
-    ],
-    "medium": [
-     "איזה גוף אישר את ההחלטה?",
-     "כמה מדינות היו בעד וכמה נגד?",
-     "איפה חגגו, לפי הכתבה?"
-    ],
-    "hard": [
-     "מה מספר ההחלטה, ומה היא קבעה?",
-     "איזו ועדה הוקמה על ידי האו\"ם לפני ההחלטה?",
-     "עד מתי אמור היה להסתיים המנדט הבריטי לפי ההחלטה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet – היום ההיסטורי: 66 שנה לכ\"ט בנובמבר, 29.11.2013",
-     "url": "https://www.ynet.co.il/articles/0,7340,L-4459264,00.html"
-    }
-   ],
-   "verified": true,
-   "date": "2026-11-27",
-   "ts": 1795733116,
-   "tr": {
-    "en": {
-     "title": "In two days: 79 years since the UN resolution on the partition of the Land of Israel",
-     "easy": "On November 29, 1947, they voted at the UN.\nThey voted on the partition of the Land of Israel.\n33 countries were in favor.\n13 countries were against.\nIn Tel Aviv they celebrated in the streets.\nToday marks 79 years since that day.",
-     "medium": "On November 29, 1947, the United Nations Assembly approved the Partition Plan, Resolution 181, by a majority of 33 votes against 13. The resolution dealt with the division of the Land of Israel into two states, Jewish and Arab. The idea first came up for discussion in the 1930s, in the proposals of the Peel Commission. According to the resolution, the British mandate would end by May 1, 1948. In Tel Aviv, they danced and sang in the streets, and a journalist described it this way: the city \"was Victory Drunkenness\". On Sunday, November 29, 2026, it will be 79 years since the decision. The vote was held at the UN General Assembly.",
-     "hard": "On November 29, 1947, the 29th of November, the United Nations Assembly approved by a majority of 33 votes against 13 the partition plan, known as Resolution 181. The resolution dealt with the division of the Land of Israel into two states, Jewish and Arab, according to the distribution of the population in different places. The idea of ​​partition first came up for serious international discussion in the 1930s, in the recommendations of the Peel Commission. After World War II, when Britain decided to give up the mandate, the UN established a special committee, UNESCO, on the basis of whose recommendations the decision was made. According to the decision, the British mandate will end by May 1, 1948, and Britain will complete the withdrawal of its forces within another three months. Reporter David Giladi from \"Yediot Ahronoth\" described the celebrations in Tel Aviv: dancing, singing, raising flags and thousands going around in carts. This coming Sunday, November 29, 2026, it will be 79 years since the decision. The article was published on November 29, 2013, sixty-six years after the vote. According to the article, the celebrations in the Land of Israel did not last long. The journalist described that \"Tel Aviv did not let its eyes sleep\" that night, and thus one of the key days on the way to the establishment of the state was celebrated. This is a day etched in historical memory.",
-     "qlevels": {
-      "easy": [
-       "Were 33 countries in favor of the decision?",
-       "Was the decision made in 1947 or in 1957?",
-       "Did they celebrate in the streets in Tel Aviv?"
-      ],
-      "medium": [
-       "Which body approved the decision?",
-       "How many countries were in favor and how many against?",
-       "Where did they celebrate, according to the article?"
-      ],
-      "hard": [
-       "What is the number of the resolution, and what did it determine?",
-       "Which committee was established by the UN before the resolution?",
-       "By when was the British Mandate supposed to end according to the resolution?"
-      ]
-     },
-     "questions": [
-      "Where were you on the day the state was established, or what did they tell you about it?",
-      "What do you remember from big street celebrations?",
-      "What is important for the younger generation to know about that period, in your opinion? Explain."
-     ]
-    },
-    "ru": {
-     "title": "Через два дня: 79 лет со дня решения ООН о разделе Эрец-Исраэль",
-     "easy": "29 ноября 1947 года в ООН прошло голосование.\nОни голосовали за раздел Эрец-Исраэль.\n33 государства были за.\n13 государств были против.\nВ Тель-Авиве праздновали на улицах.\nСегодня отмечается 79 лет со дня того дня.",
-     "medium": "29 ноября 1947 года Генеральная Ассамблея ООН большинством в 33 голоса против 13 утвердила план раздела, резолюцию 181. Резолюция касалась раздела Эрец-Исраэль на два государства, еврейское и арабское. Эта идея впервые поднялась на обсуждение в 30-х годах в предложениях комиссии Пиля. Согласно резолюции, британский мандат завершился бы к 1 мая 1948 года. В Тель-Авиве танцевали и пели на улицах, а один журналист описал это так: город «был пьян от победы». В воскресенье, 29 ноября 2026 года, исполнится 79 лет со дня принятия резолюции. Голосование состоялось на Генеральной Ассамблее ООН.",
-     "hard": "29 ноября 1947 года, 29 кислева, Генеральная Ассамблея ООН большинством в 33 голоса против 13 утвердила план раздела, известный как резолюция 181. Резолюция касалась раздела Эрец-Исраэль на два государства, еврейское и арабское, в соответствии с распределением населения в разных местах. Идея раздела впервые поднялась для серьезного международного обсуждения в 30-х годах в рекомендациях комиссии Пиля. После Второй мировой войны, когда Великобритания решила отказаться от мандата, ООН создала специальную комиссию UNSCOP, на основе рекомендаций которой и было принято решение. Согласно резолюции, британский мандат должен был завершиться к 1 мая 1948 года, а Великобритания завершить вывод своих сил в течение трех дополнительных месяцев. Корреспондент Давид Гилади из «Едиот ахронот» описал празднования в Тель-Авиве: танцы, пение, поднятие флагов и тысячи людей, ходивших кругами. В ближайшее воскресенье, 29 ноября 2026 года, исполнится 79 лет со дня принятия резолюции. Статья была опубликована 29 ноября 2013 года, через шестьдесят шесть лет после голосования. Согласно статье, празднования в Эрец-Исраэль продолжались недолго. Журналист описал, что «Тель-Авив не сомкнул глаз» в ту ночь, и так праздновался один из главных дней на пути к созданию государства. Это день, который запечатлелся в исторической памяти.",
-     "qlevels": {
-      "easy": [
-       "Было ли 33 государства за резолюцию?",
-       "Резолюция была принята в 1947 или в 1957 году?",
-       "Праздновали ли в Тель-Авиве на улицах?"
-      ],
-      "medium": [
-       "Какой орган утвердил резолюцию?",
-       "Сколько государств было за и сколько против?",
-       "Где праздновали, согласно репортажу?"
-      ],
-      "hard": [
-       "Каков номер резолюции и что в ней определялось?",
-       "Какая комиссия была создана ООН до принятия резолюции?",
-       "До какого момента должен был завершиться британский мандат согласно резолюции?"
-      ]
-     },
-     "questions": [
-      "Где вы были в день создания государства или что вам об этом рассказывали?",
-      "Что вам запомнилось из больших празднеств на улице?",
-      "Что, по вашему мнению, важно знать молодому поколению о той эпохе? Обоснуйте."
-     ]
-    },
-    "es": {
-     "title": "En dos días: 79 años de la decisión de la ONU sobre la partición de la Tierra de Israel",
-     "easy": "El 29 de noviembre de 1947 votaron en la ONU.\nVotaron sobre la partición de la Tierra de Israel.\n33 países estuvieron a favor.\n13 países estuvieron en contra.\nEn Tel Aviv celebraron en las calles.\nHoy se conmemoran 79 años de aquel día.",
-     "medium": "El 29 de noviembre de 1947 aprobó la Asamblea de la ONU por una mayoría de 33 votos contra 13 el plan de partición, la resolución 181. La resolución trató sobre la partición de la Tierra de Israel en dos Estados, uno judío y uno árabe. La idea surgió por primera vez para debate en los años 30, en las propuestas de la comisión Peel. Según la resolución, el Mandato británico terminará antes del 1 de mayo de 1948. En Tel Aviv bailaron y cantaron en las calles, y un periodista lo describió así: la ciudad \"estaba ebria de victoria\". El domingo 29 de noviembre de 2026 se cumplirán 79 años de la resolución. La votación se llevó a cabo en la Asamblea General de la ONU.",
-     "hard": "El 29 de noviembre de 1947, Jet zei b'Noviembre, aprobó la Asamblea de la ONU por una mayoría de 33 votos contra 13 el plan de partición, conocido como la resolución 181. La resolución trató sobre la partición de la Tierra de Israel en dos Estados, uno judío y uno árabe, según la distribución de la población en distintos lugares. La idea de una partición surgió por primera vez para debate internacional serio en los años 30, en las recomendaciones de la comisión Peel. Después de la Segunda Guerra Mundial, cuando Gran Bretaña decidió renunciar al Mandato, la ONU estableció una comisión especial, UNSCOP, sobre cuya base de recomendaciones se adoptó la resolución. Según la resolución, el Mandato británico terminará antes del 1 de mayo de 1948, y Gran Bretaña completará la evacuación de sus fuerzas dentro de otros tres meses. El corresponsal David Giladi de \"Yedioth Ahronoth\" describió las celebraciones en Tel Aviv: bailes, cantos, izamiento de banderas y miles que rondaban en círculos. El próximo domingo, 29 de noviembre de 2026, se cumplirán 79 años de la resolución. El reportaje fue publicado el 29 de noviembre de 2013, sesenta y seis años después de la votación. Según el reportaje, las celebraciones en la Tierra de Israel no duraron mucho tiempo. El periodista describió que \"Tel Aviv no dio sueño a sus ojos\" en aquella noche, y así se celebró uno de los días centrales en el camino hacia el establecimiento del Estado. Este es un día que quedó grabado en la memoria histórica.",
-     "qlevels": {
-      "easy": [
-       "¿Estuvieron 33 países a favor de la resolución?",
-       "¿Se adoptó la resolución en 1947 o en 1957?",
-       "¿Celebraron en Tel Aviv en las calles?"
-      ],
-      "medium": [
-       "¿Qué órgano aprobó la resolución?",
-       "¿Cuántos países estuvieron a favor y cuántos en contra?",
-       "¿Dónde celebraron, según el artículo?"
-      ],
-      "hard": [
-       "¿Cuál es el número de la resolución y qué estableció?",
-       "¿Qué comisión fue creada por la ONU antes de la resolución?",
-       "¿Hasta cuándo se suponía que terminaría el Mandato británico según la resolución?"
-      ]
-     },
-     "questions": [
-      "¿Dónde estaban el día en que se fundó el Estado, o qué les contaron sobre él?",
-      "¿Qué recuerdan de las grandes celebraciones en la calle?",
-      "En su opinión, ¿qué es importante que la generación joven sepa sobre aquella época? Expliquen su respuesta."
-     ]
     }
    },
    "audio": [
