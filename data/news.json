@@ -46,7 +46,115 @@
    ],
    "verified": true,
    "date": "2026-12-07",
-   "ts": 1796597487
+   "ts": 1796597487,
+   "tr": {
+    "en": {
+     "title": "Gadi Eisenkot announced to the President: I have succeeded in forming a government",
+     "easy": "Gadi Eisenkot announced to President Herzog on Sunday.\nHe said that he succeeded in forming a government.\nThe announcement came before his time ran out.\nThe swearing-in is planned for Wednesday.\nThere is still no final decision on the date.\nLikud criticized the move, and Yair Lapid welcomed it.",
+     "medium": "On Sunday evening, Gadi Eisenkot, chairman of the Yashar party, announced to the President of the State, Isaac Herzog, that he succeeded in putting together a government. The announcement came less than three hours before the mandate he received expired, after about four weeks of negotiations. Eisenkot said he will bring the 38th government for the approval of the Knesset, and that his hand is also extended to Likud and the Haredim. The swearing-in is planned for Wednesday, but there is no final decision on the date. The Knesset Speaker, Matan Kahana, will notify the members of the Knesset and set a date for presenting the government in the plenum within seven days. President Herzog said that it is important to have a broad and stable government. Likud criticized the move, and Yair Lapid welcomed it.",
+     "hard": "On Sunday evening, less than three hours before the mandate he received from President Isaac Herzog expired, Gadi Eisenkot, chairman of Yashar!, announced that he succeeded in putting together a government. According to him, he is bringing the 38th government for the approval of the Knesset, and its base is four \"Change and Correction\" parties which he defined as the basis for an emergency government. The declaration came after about four weeks of negotiations. The swearing-in is planned for Wednesday, but according to the report there is no final decision, and the date might be affected by the negotiations with the Haredim. The Knesset Speaker, Matan Kahana, is notifying the 120 members of the Knesset and setting a date for the plenum within seven days. According to the report, a minority government that does not need 61 votes is also possible: it can be established with the abstention of the Joint List and outside support from Ra'am, if United Torah Judaism does not join in the first stage. Eisenkot said his hand is extended to Likud and the Haredim, that he is continuing negotiations with the Haredim, and that he will not compromise on strengthening the IDF. President Herzog said that it is important to have a broad and stable government. Likud criticized the fact that the government will be a minority government, and Yair Lapid expressed support. Shas called for a unity government. According to the report, coalition agreements are submitted to the Knesset Secretary within three days of signing.",
+     "questions": [
+      "Do you remember the establishment of a government in the past? How did you feel then?",
+      "In your opinion, why is it important for the government to have representatives from different groups? Explain.",
+      "What would you like a new government to do for the elderly?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did Eisenkot announce to the president that he succeeded in forming a government?",
+       "Is the swearing-in planned for Wednesday or for Friday?",
+       "Did Likud criticize the move?"
+      ],
+      "medium": [
+       "Who is the president to whom Eisenkot announced?",
+       "On which day is the swearing-in planned?",
+       "Who is the Knesset Speaker who sets a date for the plenum?"
+      ],
+      "hard": [
+       "How long did the negotiations last before the declaration?",
+       "Within how many days is a date for the plenum set?",
+       "Which parties can enable a minority government, according to the report?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Гади Айзенкот сообщил президенту: мне удалось сформировать правительство",
+     "easy": "Гади Айзенкот сообщил президенту Герцогу в воскресенье.\nОн сказал, что сумел сформировать правительство.\nСообщение поступило до того, как истекло его время.\nПриведение к присяге запланировано на среду.\nОкончательного решения о дате пока нет.\n«Ликуд» раскритиковал этот шаг, а Лапид приветствовал его.",
+     "medium": "В воскресенье вечером Гади Айзенкот, председатель партии «Яшар», сообщил президенту страны Ицхаку Герцогу, что ему удалось сформировать правительство. Сообщение поступило менее чем за три часа до истечения полученного им мандата, примерно после четырех недель переговоров. Айзенкот заявил, что вынесет на утверждение Кнессета 38-е правительство, и что его рука протянута также «Ликуду» и ультраортодоксам. Приведение к присяге запланировано на среду, однако окончательного решения о дате нет. Председатель Кнессета Матан Кахана сообщит членам Кнессета и назначит дату представления правительства на пленуме в течение семи дней. Президент Герцог заявил, что важно иметь широкое и стабильное правительство. «Ликуд» подверг критике этот шаг, а Яир Лапид приветствовал его.",
+     "hard": "В воскресенье вечером, менее чем за три часа до истечения мандата, полученного от президента Ицхака Герцога, Гади Айзенкот, председатель партии «Яшар», сообщил, что ему удалось сформировать правительство. По его словам, он выносит на утверждение Кнессета 38-е правительство, основой которого являются четыре партии «Перемены и исправления», охарактеризованные им как база для чрезвычайного правительства. Объявление последовало примерно после четырех недель переговоров. Приведение к присяге запланировано на среду, но, согласно сообщению, окончательного решения нет, и дата может зависеть от переговоров с ультраортодоксами. Председатель Кнессета Матан Кахана сообщает 120 членам Кнессета и назначает дату пленума в течение семи дней. Согласно сообщению, возможно также правительство меньшинства, которому не нужны 61 голос: оно может возникнуть при воздержании «Общего списка» и внешней поддержке со стороны партии РААМ, если «Яадут ха-Тора» не присоединится на первом этапе. Айзенкот заявил, что его рука протянута «Ликуду» и ультраортодоксам, что он продолжает переговоры с ультраортодоксами и что он не пойдет на компромисс в вопросе укрепления Армии обороны Израиля. Президент Герцог заявил, что важно иметь широкое и стабильное правительство. «Ликуд» раскритиковал то, что правительство будет правительством меньшинства, а Яир Лапид выразил поддержку. ШАС призвала к правительству национального единства. Согласно сообщению, коалиционные соглашения передаются секретарю Кнессета в течение трех дней с момента подписания.",
+     "questions": [
+      "Помните ли вы создание правительства в прошлом? Как вы тогда себя чувствовали?",
+      "Как по-вашему, почему важно, чтобы в правительстве были представители разных групп? Обоснуйте.",
+      "Что бы вы хотели, чтобы новое правительство сделало для пожилых людей?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Сообщил ли Айзенкот президенту, что ему удалось сформировать правительство?",
+       "Приведение к присяге запланировано на среду или на пятницу?",
+       "Раскритиковал ли «Ликуд» этот шаг?"
+      ],
+      "medium": [
+       "Какому президенту сообщил Айзенкот?",
+       "В какой день запланировано приведение к присяге?",
+       "Кто председатель Кнессета, который назначает дату пленума?"
+      ],
+      "hard": [
+       "Сколько времени продолжались переговоры перед объявлением?",
+       "В течение скольких дней назначается дата пленума?",
+       "Какие партии могут сделать возможным правительство меньшинства, согласно сообщению?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Gadi Eisenkot anunció al presidente: He logrado formar un gobierno",
+     "easy": "Gadi Eisenkot se lo anunció al presidente Herzog el domingo.\nDijo que logró formar un gobierno.\nEl anuncio llegó antes de que se terminara su tiempo.\nLa toma de posesión está planeada para el miércoles.\nTodavía no hay una decisión final sobre la fecha.\nEl Likud criticó la medida, y Yair Lapid la saludó.",
+     "medium": "El domingo por la noche, Gadi Eisenkot, presidente del partido Yashar, le anunció al presidente del Estado, Isaac Herzog, que logró armar un gobierno. El anuncio llegó menos de tres horas antes de que terminara el mandato que recibió, después de unas cuatro semanas de negociaciones. Eisenkot dijo que traerá para la aprobación de la Knéset al gobierno número 38, y que su mano está extendida también al Likud y a los ultraortodoxos. La toma de posesión está planeada para el miércoles, pero no hay una decisión final sobre la fecha. El presidente de la Knéset, Matan Kahana, les avisará a los miembros de la Knéset y fijará una fecha para la presentación del gobierno en el pleno dentro de siete días. El presidente Herzog dijo que es importante que haya un gobierno amplio y estable. El Likud criticó la medida, y Yair Lapid la saludó.",
+     "hard": "El domingo por la noche, menos de tres horas antes de que terminara el mandato que recibió del presidente Isaac Herzog, Gadi Eisenkot, presidente de Yashar, anunció que logró armar un gobierno. Según dijo, trae para la aprobación de la Knéset al gobierno número 38, y su base son cuatro partidos de \"El Cambio y la Corrección\" a los que definió como la base para un gobierno de emergencia. La declaración llegó después de unas cuatro semanas de negociaciones. La toma de posesión está planeada para el miércoles, pero según el reporte no hay una decisión final, y la fecha podría verse afectada por las negociaciones con los ultraortodoxos. El presidente de la Knéset, Matan Kahana, les avisa a los 120 miembros de la Knéset y fija una fecha para el pleno dentro de siete días. Según el reporte, también es posible un gobierno de minoría que no necesita 61 votos: puede levantarse con la abstención de la Lista Árabe Unida y con el apoyo desde afuera de Ra'am, si Judaísmo Unificado de la Torá no se une en la primera etapa. Eisenkot dijo que su mano está extendida al Likud y a los ultraortodoxos, que continúa las negociaciones con los ultraortodoxos y que no se comprometerá en cuanto al fortalecimiento de las FDI. El presidente Herzog dijo que es importante que haya un gobierno amplio y estable. El Likud criticó que el gobierno vaya a ser un gobierno de minoría, y Yair Lapid expresó su apoyo. Shas llamó a un gobierno de unidad. Según el reporte, los acuerdos de coalición se entregan al secretario de la Knéset dentro de tres días de la firma.",
+     "questions": [
+      "¿Recuerdan ustedes la formación de un gobierno en el pasado? ¿Cómo se sintieron entonces?",
+      "En opinión de ustedes, ¿por qué es importante que en el gobierno haya representantes de diferentes grupos? Expliquen su respuesta.",
+      "¿Qué les gustaría que un nuevo gobierno hiciera por los ancianos?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Le anunció Eisenkot al presidente que logró formar un gobierno?",
+       "¿La toma de posesión está planeada para el miércoles o para el viernes?",
+       "¿Criticó el Likud la medida?"
+      ],
+      "medium": [
+       "¿Quién es el presidente al que le anunció Eisenkot?",
+       "¿En qué día está planeada la toma de posesión?",
+       "¿Quién es el presidente de la Knéset que fija una fecha para el pleno?"
+      ],
+      "hard": [
+       "¿Cuánto tiempo duraron las negociaciones antes de la declaración?",
+       "¿Dentro de cuántos días se fija una fecha para el pleno?",
+       "¿Qué partidos pueden permitir un gobierno de minoría, según el reporte?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-07-israel-2",
@@ -89,7 +197,115 @@
    ],
    "verified": true,
    "date": "2026-12-07",
-   "ts": 1796597487
+   "ts": 1796597487,
+   "tr": {
+    "en": {
+     "title": "After the declaration: What needs to happen until the government is sworn in",
+     "easy": "After the declaration there are a few more steps.\nThe Knesset Speaker notifies all members of the Knesset.\nHe sets a date for a meeting in the plenum.\nThe meeting will be within seven days.\nThe agreements are submitted to the Knesset Secretary.\nThe negotiations with the Haredim are still continuing.",
+     "medium": "After Gadi Eisenkot announced that he succeeded in putting together a government, there are a few more steps until the swearing-in. The Knesset Speaker, Matan Kahana, is notifying all 120 members of the Knesset about the declaration and setting a date for the plenum to present the government, within seven days. The swearing-in is planned for Wednesday, but the date is still not final. According to the article, coalition agreements are submitted to the Knesset Secretary within three days of signing, and no later than 24 hours before the establishment of the government. Negotiations with United Torah Judaism are continuing, and it has not yet replied affirmatively to the proposed outline.",
+     "hard": "After Gadi Eisenkot announced to the president that he succeeded in forming a government, there are a few more steps until it is sworn in. Knesset Speaker Matan Kahana announces the declaration to all 120 Knesset members and sets a date for the plenum to present the government within seven days. The swearing-in is planned for Wednesday, but there is no final decision, and the date may be affected by the negotiations with the Haredim. According to the article, coalition agreements are submitted to the Knesset secretary within three days of signing, and no later than 24 hours before the establishment of the government. United Torah Judaism has not yet replied positively to the proposed outline, and Lithuanian rabbis are delaying their response. Eisenkot said that the negotiations with the Haredim can continue even after the establishment of an emergency government, and that he will not compromise on strengthening the IDF. Likud announced that if such a minority government is established, it will not act to join a unity government. In the Yashar! faction too, there are Knesset members who are examining their position: Chili Tropper is considering whether to stay in the Knesset, and Alisaf Peretz said that all options are on the table. Yoram Cohen opposed the outline with the Haredim and called to declare quickly. Tal Ohana said to Eisenkot: \"I am with you Gadi in every decision.\" Gilad Kariv from The Democrats said: \"Compromise yes, surrender no\".",
+     "questions": [
+      "What do you think is important to check before deciding to join a new group? Explain.",
+      "Do you remember a government swearing-in ceremony? What do you remember from it?",
+      "How do you reach an agreement when a group of people is divided? Tell about a case you remember."
+     ],
+     "qlevels": {
+      "easy": [
+       "Does the Knesset Speaker notify the Knesset members?",
+       "Will the session in the plenum be within seven days or three days?",
+       "Are the negotiations with the Haredim still ongoing?"
+      ],
+      "medium": [
+       "Who sets the date of the session in the plenum?",
+       "Within how many days will the session take place?",
+       "To whom are the coalition agreements delivered?"
+      ],
+      "hard": [
+       "Within how many days from the signing are the coalition agreements delivered?",
+       "Until when before the establishment of the government must they be delivered?",
+       "What did Likud announce regarding a unity government if a minority government is established?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "После объявления: что должно произойти до того, как правительство будет приведено к присяге",
+     "easy": "После объявления есть еще несколько шагов.\nПредседатель Кнессета сообщает всем членам Кнессета.\nОн назначает дату заседания на пленуме.\nЗаседание состоится в течение семи дней.\nСоглашения передаются секретарю Кнессета.\nПереговоры с ультраортодоксами все еще продолжаются.",
+     "medium": "После того как Гади Айзенкот объявил, что ему удалось сформировать правительство, предстоит еще несколько шагов до приведения к присяге. Председатель Кнессета Матан Кахана сообщает всем 120 членам Кнессета об объявлении и назначает дату пленума для представления правительства в течение семи дней. Приведение к присяге запланировано на среду, но дата все еще не окончательная. Согласно статье, коалиционные соглашения передаются секретарю Кнессета в течение трех дней с момента подписания и не позднее чем за 24 часа до создания правительства. Переговоры с партией «Яадут ха-Тора» продолжаются, и она еще не ответила согласием на предложенный план.",
+     "hard": "После того как Гади Айзенкот сообщил президенту, что ему удалось сформировать правительство, осталось еще несколько шагов до того, как оно будет приведено к присяге. Председатель Кнессета Матан Кахана сообщает всем 120 депутатам Кнессета об объявлении и назначает дату пленарного заседания для представления правительства в течение семи дней. Приведение к присяге запланировано на среду, но окончательного решения нет, и дата может измениться из-за переговоров с ультраортодоксами. Согласно статье, коалиционные соглашения передаются секретарю Кнессета в течение трех дней с момента подписания и не позднее чем за 24 часа до создания правительства. «Яадут ха-Тура» пока не ответила согласием на предложенный план, а литовские раввины затягивают с ответом. Айзенкот заявил, что переговоры с ультраортодоксами могут продолжиться и после создания чрезвычайного правительства, и что он не пойдет на компромисс в вопросах укрепления Армии обороны Израиля. «Ликуд» сообщил, что если такое правительство меньшинства будет создано, он не станет добиваться присоединения к правительству национального единства. Также и во фракции «Яшар!» есть депутаты Кнессета, которые взвешивают свою позицию: Хили Тропер думает, оставаться ли в Кнессете, а Элисаф Перец заявил, что все варианты открыты. Йорам Коэн выступил против плана с ультраортодоксами и призвал объявить об этом быстрее. Таль Охана сказала Айзенкоту: «Я с тобой, Гади, в любом решении». Гилад Карив из партии «Демократы» сказал: «Компромисс — да, капитуляция — нет».",
+     "questions": [
+      "Как вы думаете, что важно проверить перед тем, как решить присоединиться к новой группе? Обоснуйте свой ответ.",
+      "Помните ли вы церемонию приведения правительства к присяге? Что вам из нее запомнилось?",
+      "Как достигается согласие, когда мнения группы людей разделяются? Расскажите о случае, который вам запомнился."
+     ],
+     "qlevels": {
+      "easy": [
+       "Сообщает ли председатель Кнессета депутатам Кнессета?",
+       "Заседание на пленуме состоится в течение семи дней или трех дней?",
+       "Продолжаются ли еще переговоры с ультраортодоксами?"
+      ],
+      "medium": [
+       "Кто назначает дату заседания на пленуме?",
+       "В течение скольких дней пройдет заседание?",
+       "Кому передаются коалиционные соглашения?"
+      ],
+      "hard": [
+       "В течение скольких дней с момента подписания передаются коалиционные соглашения?",
+       "До какого времени перед созданием правительства их обязательно нужно передать?",
+       "Что сообщил «Ликуд» по поводу правительства национального единства, если будет создано правительство меньшинства?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Después de la declaración: qué tiene que pasar hasta que el gobierno asuma",
+     "easy": "Después de la declaración hay algunos pasos más.\nEl presidente de la Knéset les avisa a todos los miembros de la Knéset.\nÉl fija una fecha para la sesión en el pleno.\nLa sesión será dentro de siete días.\nLos acuerdos se entregan al secretario de la Knéset.\nLas negociaciones con los ultraortodoxos todavía continúan.",
+     "medium": "Después de que Gadi Eisenkot anunció que logró armar un gobierno, hay algunos pasos más hasta la toma de posesión. El presidente de la Knéset, Matan Kahana, les avisa a los 120 miembros de la Knéset sobre la declaración y fija una fecha para el pleno para la presentación del gobierno, dentro de siete días. La toma de posesión está planeada para el miércoles, pero la fecha todavía no es definitiva. Según el artículo, los acuerdos de coalición se entregan al secretario de la Knéset dentro de tres días de la firma, y a más tardar 24 horas antes de la establecimiento del gobierno. Las negociaciones con Judaísmo Unificado de la Torá continúan, y ella todavía no respondió positivamente al esquema que se propuso.",
+     "hard": "Después de que Gadi Eisenkot le anunció al presidente que logró formar un gobierno, quedan algunos pasos más hasta que sea investido. El presidente de la Knéset, Matan Kahana, le anuncia a los 120 miembros de la Knéset sobre la declaración y fija una fecha para el pleno para la presentación del gobierno, dentro de siete días. La investidura está planeada para el miércoles, pero no hay una decisión definitiva, y la fecha puede verse afectada por las negociaciones con los járedim. Según el artículo, los acuerdos de coalición se entregan al secretario de la Knéset dentro de los tres días desde la firma, y a más tardar 24 horas antes del establecimiento del gobierno. Judaísmo de la Torá aún no ha respondido positivamente al esquema propuesto, y los rabinos lituanos se retrasan en su respuesta. Eisenkot dijo que las negociaciones con los járedim pueden continuar incluso después del establecimiento de un gobierno de emergencia, y que no se comprometerá en el fortalecimiento de las Fuerzas de Defensa de Israel. El Likud anunció que si se establece tal gobierno minoritaria, no actuará para unirse a un gobierno de unidad. También en la facción ¡Adelante! hay miembros de la Knéset que están evaluando su postura: Chili Tropper está sopesando si permanecer en la Knéset, y Elyasaf Perez dijo que todas las opciones están sobre la mesa. Yoram Cohen se opuso al esquema con los járedim y pidió declarar rápidamente. Tal Ohana le dijo a Gadi Eisenkot: \"Estoy contigo Gadi en cada decisión\". Gilad Kariv de Los Demócratas dijo: \"Compromiso sí, rendición no\".",
+     "questions": [
+      "¿Qué piensan ustedes que es importante verificar antes de decidir unirse a un grupo nuevo? Justifiquen.",
+      "¿Recuerdan una ceremonia de investidura de un gobierno? ¿Qué recuerdan de ella?",
+      "¿Cómo se llega a un acuerdo cuando un grupo de personas está dividido? Cuénten sobre un caso que recuerden."
+     ],
+     "qlevels": {
+      "easy": [
+       "¿El presidente de la Knéset le anuncia a los miembros de la Knéset?",
+       "¿La sesión en el pleno será dentro de siete días o de tres días?",
+       "¿Las negociaciones con los járedim continúan todavía?"
+      ],
+      "medium": [
+       "¿Quién fija la fecha de la sesión en el pleno?",
+       "¿Dentro de cuántos días se llevará a cabo la sesión?",
+       "¿A quién se le entregan los acuerdos de coalición?"
+      ],
+      "hard": [
+       "¿Dentro de cuántos días desde la firma se entregan los acuerdos de coalición?",
+       "¿Hasta cuándo antes del establecimiento del gobierno se deben entregar?",
+       "¿Qué anunció el Likud respecto a un gobierno de unidad si se establece un gobierno minoritario?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-07-world-1",
@@ -128,7 +344,115 @@
    ],
    "verified": true,
    "date": "2026-12-07",
-   "ts": 1796597487
+   "ts": 1796597487,
+   "tr": {
+    "en": {
+     "title": "Jonathan, the world's oldest tortoise, is celebrating 194",
+     "easy": "Jonathan is a giant tortoise.\nHe lives on the island of Saint Helena.\nHe is celebrating his 194th birthday.\nHe eats fruits and vegetables.\nHe likes to walk on the grass.\nHe is the world's oldest living reptile.",
+     "medium": "Jonathan is a giant Aldabra tortoise, and he is considered the world's oldest living reptile. He lives on the island of Saint Helena in the South Atlantic Ocean, in the courtyard of the Governor's residence. No one knows for sure when he was born, and in 2022 he received an official birth date: December 4, 1832. Therefore, he celebrated his 194th birthday this year. He arrived on the island from the Seychelles islands 144 years ago, as a gift to the governor. He eats large quantities of fruits and vegetables and enjoys long walks on the grass. His image appears on a five-pence coin and on a postage stamp.",
+     "hard": "Jonathan is a giant Aldabra tortoise, and he is considered the world's oldest living reptile. He lives on the island of Saint Helena, an isolated British territory in the South Atlantic Ocean, in the courtyard of the Governor's residence. No one knows for sure when he was born. In 2022, the island's former governor, Nigel Phillips, gave him an official birth date: December 4, 1832, according to which he celebrated his 194th birthday this year. He arrived on the island from the Seychelles islands 144 years ago, when he was an adult tortoise, as a gift to the governor. He eats large quantities of fruits and vegetables, and his image appears on a five-pence coin and on a postage stamp. He enjoys long walks on the grass, and the article calls him \"the super spokesperson for longevity\". Earlier this year, false rumors were spread about his death, and the authorities published a picture of him with an iPad showing the BBC website, as proof of life. Scientists sequenced his genome, and according to the article, the secret to his longevity is not only in certain genes but also in the almost complete absence of accumulated genetic wear and tear. The article notes that during his life, the Eiffel Tower was built in 1887, the Titanic sank in 1912, Neil Armstrong walked on the moon in 1969, and the first iPhone was launched in 2007.",
+     "questions": [
+      "What do you think is the secret to a long life? Explain.",
+      "Did you ever have a pet at home? Tell about it.",
+      "What big changes in the world have you seen in your life? Tell about one of them."
+     ],
+     "qlevels": {
+      "easy": [
+       "Is Jonathan a tortoise?",
+       "Does Jonathan live on an island or in a city?",
+       "Does Jonathan eat fruits and vegetables?"
+      ],
+      "medium": [
+       "On which island does Jonathan live?",
+       "What is his official birth date?",
+       "What appears on a five-pence coin?"
+      ],
+      "hard": [
+       "A few years ago, Jonathan arrived on the island, and from where?",
+       "What was the proof of life published by the authorities?",
+       "What did scientists find when they sequenced his genome?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Джонатан, самая старая черепаха в мире, отмечает 194",
+     "easy": "Джонатан — огромная черепаха.\nОн живет на острове Святой Елены.\nОн празднует 194-й день рождения.\nОн ест фрукты и овощи.\nОн любит гулять по траве.\nОн самое старое живущее пресмыкающееся в мире.",
+     "medium": "Джонатан — огромная черепаха альдабрского вида, и он считается самым старым живущим пресмыкающимся в мире. Он живет на острове Святой Елены в южной части Атлантического океана, во дворе резиденции губернатора. Никто точно не знает, когда он родился, и в 2022 году он получил официальную дату рождения: 4 декабря 1832 года. Поэтому в этом году он отпраздновал 194-й день рождения. Он прибыл на остров с Сейшельских островов 144 года назад в качестве подарка губернатору. Он ест в больших количествах фрукты и овощи и любит долгие прогулки по траве. Его изображение появляется на монете в пять пенсов и на почтовой марке.",
+     "hard": "Джонатан — огромная черепаха альдабрского вида, и он считается самым старым живущим пресмыкающимся в мире. Он живет на острове Святой Елены, изолированной британской территории в южной части Атлантического океана, во дворе резиденции губернатора. Никто точно не знает, когда он родился. В 2022 году бывший губернатор острова Найджел Филлипс пожаловал ему официальную дату рождения: 4 декабря 1832 года, и согласно ей он отпраздновал в этом году 194-й день рождения. Он прибыл на остров с Сейшельских островов 144 года назад, будучи взрослой черепахой, в качестве подарка губернатору. Он ест в больших количествах фрукты и овощи, и его изображение появляется на монете в пять пенсов и на почтовой марке. Он любит долгие прогулки по траве, и статья называет его «главным амбассадором долголетия». Ранее в этом году распространялись ложные слухи о его смерти, и власти опубликовали его фотографию с айпадом, на котором открыт сайт Би-би-си, в качестве доказательства того, что он жив. Ученые расшифровали его геном, и, согласно статье, секрет его долголетия заключается не только в определенных генах, но и в почти полном отсутствии накопившегося генетического износа. В статье отмечается, что за его жизнь были построены Эйфелева башня в 1887 году, затонул «Титаник» в 1912 году, Нил Армстронг ступил на Луну в 1969 году и был выпущен первый айфон в 2007 году.",
+     "questions": [
+      "Каков, по вашему мнению, секрет долгой жизни? Обоснуйте.",
+      "Был ли у вас когда-нибудь дома питомец? Расскажите о нем.",
+      "Какие большие изменения в мире вы видели за свою жизнь? Расскажите об одном из них."
+     ],
+     "qlevels": {
+      "easy": [
+       "Джонатан — черепаха?",
+       "Джонатан живет на острове или в городе?",
+       "Ест ли Джонатан фрукты и овощи?"
+      ],
+      "medium": [
+       "На каком острове живет Джонатан?",
+       "Какова его официальная дата рождения?",
+       "Что изображено на монете в пять пенсов?"
+      ],
+      "hard": [
+       "Несколько лет назад Джонатан прибыл на остров, и откуда?",
+       "Какое доказательство жизни опубликовали власти?",
+       "Что обнаружили ученые, когда расшифровали его геном?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Jonathan, la tortuga más vieja del mundo, celebra 194",
+     "easy": "Jonathan es una tortuga gigante.\nVive en la isla Santa Elena.\nCelebra su cumpleaños 194.\nCome frutas y verduras.\nLe gusta pasear por el césped.\nEs el reptil vivo más viejo del mundo.",
+     "medium": "Jonathan es una tortuga gigante de tipo Aldabra, y es considerada el reptil vivo más viejo del mundo. Vive en la isla Santa Elena en el sur del océano Atlántico, en el patio de la residencia del gobernador. Nadie sabe con certeza cuándo nació, y en el año 2022 recibió una fecha de nacimiento oficial: el 4 de diciembre de 1832. Por lo tanto, celebró este año su cumpleaños 194. Llegó a la isla desde las islas Seychelles hace 144 años, como un regalo para el gobernador. Come grandes cantidades de frutas y verduras y disfruta de largos paseos por el césped. Su figura aparece en una moneda de cinco peniques y en un sello postal.",
+     "hard": "Jonathan es una tortuga gigante de tipo Aldabra, y es considerada el reptil vivo más viejo del mundo. Vive en la isla Santa Elena, un territorio británico aislado en el sur del océano Atlántico, en el patio de la residencia del gobernador. Nadie sabe con certeza cuándo nació. En el año 2022, el exgobernador de la isla, Nigel Phillips, le otorgó una fecha de nacimiento oficial: el 4 de diciembre de 1832, y según ella celebró este año su cumpleaños 194. Llegó a la isla desde las islas Seychelles hace 144 años, cuando era una tortuga adulta, como un regalo para el gobernador. Come grandes cantidades de frutas y verduras, y su figura aparece en una moneda de cinco peniques y en un sello postal. Disfruta de largos paseos por el césped, y el artículo lo llama \"el superportavoz de la longevidad\". A principios de este año se difundieron falsos rumores sobre su muerte, y las autoridades publicaron una foto suya con un iPad que muestra el sitio de la BBC, como prueba de vida. Los científicos secuenciaron su genoma, y según el artículo el secreto de su longevidad no está solo en ciertos genes sino también en la ausencia casi total de desgaste genético acumulado. El artículo señala que en su vida se construyó la Torre Eiffel en 1887, se hundió el Titanic en 1912, Neil Armstrong caminó sobre la Luna en 1969 y se lanzó el primer iPhone en 2007.",
+     "questions": [
+      "¿Cuál creen ustedes que es el secreto para una vida larga? Justifiquen.",
+      "¿Tuvieron alguna vez un animal en casa? Cuenten sobre él.",
+      "¿Qué grandes cambios en el mundo han visto en su vida? Cuenten sobre uno de ellos."
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Es Jonathan una tortuga?",
+       "¿Jonathan vive en una isla o en una ciudad?",
+       "¿Come Jonathan frutas y verduras?"
+      ],
+      "medium": [
+       "¿En qué isla vive Jonathan?",
+       "¿Cuál es su fecha de nacimiento oficial?",
+       "¿Qué aparece en una moneda de cinco peniques?"
+      ],
+      "hard": [
+       "¿Hace cuántos años llegó Jonathan a la isla, y de dónde?",
+       "¿Cuál fue la prueba de vida que publicaron las autoridades?",
+       "¿Qué encontraron los científicos al secuenciar su genoma?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-07-weather-1",
@@ -167,7 +491,115 @@
    ],
    "verified": true,
    "date": "2026-12-07",
-   "ts": 1796597487
+   "ts": 1796597487,
+   "tr": {
+    "en": {
+     "title": "Winter continues: cold, occasional rain and snow on Mount Hermon",
+     "easy": "In the coming days it will be colder than usual.\nRain will fall occasionally.\nSnow will fall on Mount Hermon.\nLight snow might fall in the northern Golan Heights.\nWinter started with very heavy rain.",
+     "medium": "On Monday it is expected to be colder than usual. Occasional rains will fall from the north to the northern Negev, and there might also be isolated thunderstorms. Snow will fall on Mount Hermon, and the concern for flooding in streams remains. On Tuesday, local rain is expected, with light snow on Mount Hermon and perhaps also in the northern Golan Heights, along with another slight drop in temperatures. On Wednesday, rain will fall occasionally, and again light snow on Mount Hermon. According to the report, this is the rainiest start to the season in the Shephelah and the coastal plain in 35 years. Since Wednesday, 185 mm of rain have been measured in Nitzan.",
+     "hard": "According to the forecast published on Sunday morning, on Monday it will be colder than usual. Occasional rains will fall from the north to the northern Negev, and there might be isolated thunderstorms. Snow will fall on Mount Hermon, and the concern for flooding in streams remains. On Tuesday, local rain is expected from the north to the Negev, light snow on Mount Hermon and perhaps also in the northern Golan Heights, and another slight drop in temperatures. On Wednesday, rain will fall occasionally again, with light snow on Mount Hermon and perhaps in the morning also in the northern Golan Heights. The report defines the beginning of the season as the rainiest in 35 years in the Shephelah and the coastal plain: Ashdod has passed 50 percent of the annual average, and Tel Aviv 40 percent. Dr. Amir Givati, director of the Meteorological Service, said such amounts have not been recorded at the start of a season since 1991. Since Wednesday, 185 mm have been measured in Nitzan, 151 in Ashkelon, 108 in Tel Aviv and Herzliya, and about 93 mm in Jerusalem. The report mentions previous El Niño years, including 1986, 1991, 1994, 2015 and 2018. According to the report, on Sunday the expected temperatures were between 8 and 11 degrees in Jerusalem, between 13 and 17 in Tel Aviv, and between 13 and 20 in Eilat.",
+     "questions": [
+      "How do you like the winter? Tell us about a winter memory.",
+      "What do you like to eat or drink on a rainy day? Why?",
+      "What habit do you have for cold days at home?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Will it be colder than usual?",
+       "Is snow or heat expected on Mount Hermon?",
+       "Will it rain occasionally?"
+      ],
+      "medium": [
+       "What is expected on Monday?",
+       "Where will snow fall?",
+       "What is expected on Tuesday?"
+      ],
+      "hard": [
+       "How many mm of rain were measured in Nitzan?",
+       "Since which year have such amounts not been recorded at the start of a season?",
+       "What percentage of the annual average has Ashdod passed?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Зима продолжается: холодно, временами дождь и снег на Хермоне",
+     "easy": "В ближайшие дни будет холоднее, чем обычно.\nВременами будет идти дождь.\nНа Хермоне пойдет снег.\nНа севере Голанских высот возможно пройдет небольшой снег.\nЗима началась с очень обильных дождей.",
+     "medium": "В понедельник ожидается холоднее, чем обычно. Временами будут идти дожди от севера до севера Негева, возможны также отдельные грозы. На Хермоне пойдет снег, сохраняется опасность затоплений в ручьях. Во вторник ожидается местный дождь, небольшой снег на Хермоне и, возможно, также на севере Голанских высот, с еще одним небольшим понижением температуры. В среду временами будет идти дождь и снова небольшой снег на Хермоне. Согласно статье, это начало самого дождливого сезона в Шфеле и прибрежной равнине за последние 35 лет. С среды в Ницане было зафиксировано 185 мм осадков.",
+     "hard": "Согласно прогнозу, опубликованному в воскресенье утром, в понедельник будет холоднее, чем обычно. Временами будут идти дожди от севера до севера Негева, возможны отдельные грозы. На Хермоне пойдет снег, сохраняется опасность затоплений в ручьях. Во вторник ожидается местный дождь от севера до Негева, небольшой снег на Хермоне и, возможно, также на севере Голанских высот, а также дополнительное небольшое понижение температуры. В среду снова временами будет идти дождь, с небольшим снегом на Хермоне и, возможно, утром также на севере Голанских высот. В статье начало сезона определяется как самое дождливое за 35 лет в Шфеле и прибрежной равнине: в Ашдоде выпало 50 процентов от годовой нормы, а в Тель-Авиве — 40 процентов. Доктор Амир Гивати, директор Метеорологической службы, сказал, что такие количества не регистрировались в начале сезона с 1991 года. С среды было измерено в Ницане 185 мм, в Ашкелоне 151, в Тель-Авиве и Герцлии 108 и в Иерусалиме около 93 мм. В статье упоминаются предыдущие годы Эль-Ниньо, включая 1986, 1991, 1994, 2015 и 2018. Согласно статье, в воскресенье ожидаемая температура составляла от 8 до 11 градусов в Иерусалиме, от 13 до 17 в Тель-Авиве и от 13 до 20 в Эйлате.",
+     "questions": [
+      "Как вы любите зиму? Расскажите о зимнем воспоминании.",
+      "Что вы любите есть или пить в дождливый день? Почему?",
+      "Какая у вас есть привычка для холодных дней дома?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Будет ли холоднее, чем обычно?",
+       "На Хермоне ожидается снег или тепло?",
+       "Будет ли время от времени идти дождь?"
+      ],
+      "medium": [
+       "Что ожидается в понедельник?",
+       "Где выпадет снег?",
+       "Что ожидается во вторник?"
+      ],
+      "hard": [
+       "Сколько миллиметров дождя было измерено в Ницане?",
+       "С какого года такие количества не регистрировались в начале сезона?",
+       "Какой процент от годовой нормы осадков преодолел Ашдод?"
+      ]
+     }
+    },
+    "es": {
+     "title": "El invierno continúa: frío, lluvia de vez en cuando y nieve en el Monte Hermón",
+     "easy": "En los próximos días hará más frío de lo normal.\nLoverá de vez en cuando.\nEn el Monte Hermón caerá nieve.\nEn el norte del Golán tal vez caiga nieve ligera.\nEl invierno comenzó con muchísima lluvia.",
+     "medium": "El lunes se espera que haga más frío de lo normal. Habrá lluvias de vez en cuando desde el norte hasta el norte del Néguev, y es posible que también haya tormentas eléctricas aisladas. En el Monte Hermón caerá nieve, y sigue habiendo temor de inundaciones en los arroyos. El martes se espera lluvia local, y nieve ligera en el Monte Hermón y tal vez también en el norte del Golán, con otro ligero descenso en las temperaturas. El miércoles lloverá de vez en cuando, y nuevamente nieve ligera en el Monte Hermón. Según la noticia, este es el inicio de temporada más lluvioso en la Sefela y la llanura costera desde hace 35 años. Desde el miércoles se midieron en Nitzan 185 mm de lluvia.",
+     "hard": "Según el pronóstico publicado el domingo por la mañana, el lunes hará más frío de lo normal. Habrá lluvias de vez en cuando desde el norte hasta el norte del Néguev, y es posible que haya tormentas eléctricas aisladas. En el Monte Hermón caerá nieve, y sigue habiendo temor de inundaciones en los arroyos. El martes se espera lluvia local desde el norte hasta el Néguev, nieve ligera en el Monte Hermón y tal vez también en el norte del Golán, y otro ligero descenso en las temperaturas. El miércoles volverá a llover de vez en cuando, con nieve ligera en el Monte Hermón y tal vez por la mañana también en el norte del Golán. La noticia define el inicio de la temporada como el más lluvioso desde hace 35 años en la Sefela y la llanura costera: Ashdod superó el 50 por ciento del promedio anual, y Tel Aviv el 40 por ciento. El Dr. Amir Givati, director del Servicio Meteorológico, dijo que no se habían registrado cantidades así a principios de temporada desde 1991. Desde el miércoles se midieron en Nitzan 185 mm, en Ashkelon 151, en Tel Aviv y Herzliya 108 y en Jerusalén unos 93 mm. La noticia menciona años de El Niño anteriores, entre ellos 1986, 1991, 1994, 2015 y 2018. Según la noticia, el domingo las temperaturas previstas eran de entre 8 y 11 grados en Jerusalén, entre 13 y 17 en Tel Aviv y entre 13 y 20 en Eilat.",
+     "questions": [
+      "¿Cómo les gusta el invierno? Cuéntennos sobre un recuerdo invernal.",
+      "¿Qué les gusta comer o beber en un día lluvioso? ¿Por qué?",
+      "¿Qué costumbre tienen para los días fríos en casa?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Hará más frío de lo normal?",
+       "¿En el Monte Hermón se espera nieve o calor?",
+       "¿Lloverá de vez en cuando?"
+      ],
+      "medium": [
+       "¿Qué se espera para el lunes?",
+       "¿Dónde caerá nieve?",
+       "¿Qué se espera para el martes?"
+      ],
+      "hard": [
+       "¿Cuántos mm de lluvia se midieron en Nitzan?",
+       "¿Desde qué año no se registraban cantidades así a principios de temporada?",
+       "¿Qué porcentaje del promedio anual superó Ashdod?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-07-onthisday-1",
@@ -210,7 +642,114 @@
    ],
    "verified": true,
    "date": "2026-12-07",
-   "ts": 1796597487
+   "ts": 1796597487,
+   "tr": {
+    "en": {
+     "title": "December 7, 1972: The \"Blue Marble\" photo of Earth was taken",
+     "easy": "On December 7, 1972, the Apollo 17 spacecraft was launched.\nAn astronaut took a picture of Earth on the way to the moon.\nThe picture is called \"The Blue Marble\".\nIn the picture, the entire Earth can be seen illuminated.\nAfrica is seen largely in the picture.\nThe picture became a symbol of environmental protection.",
+     "medium": "On December 7, 1972, Apollo 17, the final lunar mission of the Apollo program, was launched. About five hours after the launch, one of the crew members took a picture of Earth from a distance of about 29,400 kilometers. The photograph was published on December 23, 1972. The picture is called \"The Blue Marble\", and it is the first photograph in which most of the Earth is seen fully illuminated by the sun. Among other things, Africa, Madagascar, the Arabian Peninsula and the Indian Ocean are visible in the picture. About 50 percent of the picture is covered by clouds. After it was published, the picture became one of the most famous in the world and a symbol of the environmental movement.",
+     "hard": "On 7 December 1972 Apollo 17 was launched, the final moon mission of the Apollo program. About five hours after the launch, one of the crew members took a picture of Earth, from a distance of about 29,400 kilometers, with a Hasselblad camera. The image, whose NASA identifier is AS17-148-22727, is called \"The Blue Marble\". It is considered the first photograph in which almost the entire Earth is seen lit by daylight. The photo faces south, so the South Pole is at the top, and Africa stands out in the center. Madagascar, the Arabian Desert and the Indian Ocean are also seen, and about 50 percent of the area is covered by clouds. NASA usually attributes pictures to the entire crew, and three crew members claimed to have taken it; examined evidence suggests the photographer is Harrison Schmitt. The picture was published on 23 December 1972, and became NASA's most requested image. It was published during a period of rise in environmental activity, and is considered a symbol of the environmental movement and of Earth's fragility. It was also the first photograph of the southern ice cap. The picture appeared on the cover of the \"Boston Globe\" in the Christmas edition, and in 2022 NASA published comparison images from the DSCOVR satellite, in which less ice is seen in Antarctica.",
+     "questions": [
+      "Do you remember the moon landing? Where were you then?",
+      "What do you think a person feels when seeing Earth from afar? Explain.",
+      "Which famous picture has stayed in your memory?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was Apollo 17 launched in 1972?",
+       "\"The Blue Marble\" is a picture of the moon or of Earth?",
+       "Is Africa visible in the picture?"
+      ],
+      "medium": [
+       "In what year was the picture taken?",
+       "From which mission was it taken?",
+       "Which continent stands out in the picture?"
+      ],
+      "hard": [
+       "What was the distance of the photographer from Earth?",
+       "How many percent of the picture are covered by clouds?",
+       "Who is considered a photographer according to the evidence examined?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "7 декабря 1972: была сделана фотография Земли «Голубой шар»",
+     "easy": "7 декабря 1972 года был запущен космический корабль Аполлон-17.\nАстронавт сфотографировал по дороге к Луне Землю.\nЭта фотография называется «Голубой шарик».\nНа фотографии видна вся освещенная Земля.\nАфрика выглядит на фотографии большой.\nФотография стала символом охраны окружающей среды.",
+     "medium": "7 декабря 1972 года стартовал «Аполлон-17» — последняя лунная миссия программы «Аполлон». Примерно через пять часов после запуска один из членов экипажа сфотографировал Землю на расстоянии около 29 400 километров. Фотография была опубликована 23 декабря 1972 года. Фотография называется «Голубой мрамор», и это первая фотография, на которой большая часть Земли видна полностью освещенной Солнцем. На картине изображены, среди прочего, Африка, Мадагаскар, Аравийская пустыня и Индийский океан. Около 50 процентов изображения покрыто облаками. После публикации фотография стала одной из самых известных в мире и символом экологического движения.",
+     "hard": "7 декабря 1972 года была запущена «Аполлон-17», последняя лунная миссия программы «Аполлон». Примерно через пять часов после запуска один из членов экипажа сфотографировал Землю с расстояния около 29,400 километров на камеру Hasselblad. Эта фотография, имеющая в NASA идентификатор AS17-148-22727, называется «Голубая точка» [прим: «Синий шарик»]. Она считается первым снимком, на котором видна почти вся освещенная дневным светом Земля. Снимком направлен на юг, так что Южный полюс находится наверху, а в центре выделяется Африка. Также видны Мадагаскар, Аравийский полуостров и Индийский океан, а около 50 процентов площади покрыто облаками. NASA обычно приписывает фотографии всему экипажу, и три члена экипажа утверждали, что сделали ее; проверенные свидетельства указывают на то, что фотографом является Харрисон Шмитт. Снимка была опубликована 23 декабря 1972 года и стала самой запрашиваемой фотографией NASA. Она была опубликована в период роста экологической активности и считается символом экологического движения и хрупкости Земли. Это была также первая фотография южной ледяной шапки. Снимка появилась на обложке газеты «Бостон глоуб» в рождественском выпуске, а в 2022 году NASA опубликовало сравнительные фотографии со спутника DSCOVR, на которых в Антарктиде меньше льда.",
+     "questions": [
+      "Помните ли вы высадку на Луну? Где вы тогда находились?",
+      "Как вы думаете, что чувствует человек, видящий Землю издалека? Обоснуйте свой ответ.",
+      "Какая знаменитая фотография осталась у вас в памяти?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Была ли «Аполлон-17» запущена в 1972 году?",
+       "«Голубая точка» — это фотография Луны или Земли?",
+       "Видна ли Африка на фотографии?"
+      ],
+      "medium": [
+       "В каком году была сделана фотография?",
+       "Из какой миссии она была сфотографирована?",
+       "Какая часть света [континент] выделяется на фотографии?"
+      ],
+      "hard": [
+       "Каково было расстояние от фотографа до Земли?",
+       "Сколько процентов снимка покрыто облаками?",
+       "Кто считается фотографом согласно проверенным свидетельствам?"
+      ]
+     }
+    },
+    "es": {
+     "title": "7 de diciembre de 1972: se fotografió la imagen de \"La canica azul\" de la Tierra",
+     "easy": "El 7 de diciembre de 1972 fue lanzada la nave espacial Apolo 17.\nUn astronauta fotografió camino a la Luna una imagen de la Tierra.\nLa imagen se llama \"La canica azul\".\nEn la imagen se ve toda la Tierra iluminada.\nÁfrica se ve grande en la imagen.\nLa imagen se convirtió en un símbolo de la protección del medio ambiente.",
+     "medium": "El 7 de diciembre de 1972 se lanzó el Apolo 17, la última misión lunar del programa Apolo. Unas cinco horas después del lanzamiento, uno de los tripulantes fotografió una imagen de la Tierra a una distancia de unos 29.400 kilómetros. La fotografía fue publicada el 23 de diciembre de 1972. La imagen se llama \"La canica azul\", y es la primera fotografía en la que se ve la mayor parte de la Tierra completamente iluminada por el Sol. En la imagen se ven, entre otros, África, Madagascar, la península arábiga y el océano Índico. Unos 50 por ciento de la imagen están cubiertos de nubes. Después de ser publicada, la imagen se convirtió en una de las más famosas del mundo y en un símbolo del movimiento ambientalista.",
+     "hard": "El 7 de diciembre de 1972 se lanzó el Apolo 17, la última misión lunar del programa Apolo. Unas cinco horas después del lanzamiento, uno de los miembros de la tripulación tomó una foto de la Tierra, desde una distancia de unos 29.400 kilómetros, con una cámara Hasselblad. La foto, cuyo identificador en la NASA es AS17-148-22727, se llama \"La canica azul\". Se considera la primera fotografía en la que se ve casi toda la Tierra iluminada por la luz del día. La toma apunta hacia el sur, de modo que el polo sur está arriba, y en el centro destaca África. También se ven Madagascar, la península arábiga y el océano Índico, y alrededor del 50 por ciento de la superficie está cubierto de nubes. La NASA suele atribuir las fotos a toda la tripulación, y tres miembros de la tripulación afirmaron haberla tomado; las pruebas examinadas sugieren que el fotógrafo es Harrison Schmitt. La foto fue publicada el 23 de diciembre de 1972 y se convirtió en la imagen más solicitada de la NASA. Fue publicada en una época de aumento de la actividad medioambiental y se considera un símbolo del movimiento ecologista y de la fragilidad de la Tierra. Fue también la primera fotografía de la capa de hielo del polo sur. La foto apareció en la portada del \"Boston Globe\" en la edición de Navidad, y en el año 2022 la NASA publicó imágenes comparativas del satélite DSCOVR en las que se ve menos hielo en la Antártida.",
+     "questions": [
+      "¿Recuerdan el aterrizaje en la Luna? ¿Dónde estaban entonces?",
+      "¿Qué creen que siente una persona que ve la Tierra desde la distancia? Expliquen su respuesta.",
+      "¿Qué foto famosa les ha quedado en la memoria?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿El Apolo 17 fue lanzado en 1972?",
+       "\"La canica azul\" es una foto de la Luna o de la Tierra?",
+       "¿Se ve África en la foto?"
+      ],
+      "medium": [
+       "¿En qué año fue tomada la foto?",
+       "¿De qué misión fue tomada?",
+       "¿Qué continente destaca en la foto?"
+      ],
+      "hard": [
+       "¿Cuál era la distancia del fotógrafo a la Tierra?",
+       "¿Qué porcentaje de la foto está cubierto de nubes?",
+       "¿Quién es considerado el fotógrafo según las pruebas examinadas?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-07-birthdays-1",
@@ -261,7 +800,115 @@
    "people": [
     "אלי וולאק",
     "ג'רארד קויפר"
-   ]
+   ],
+   "tr": {
+    "en": {
+     "title": "Born today, December 7: Eli Wallach and Gerard Kuiper",
+     "easy": "Two famous people were born on December 7.\nEli Wallach was an American actor.\nHe acted in the movie \"The Good, the Bad and the Ugly\".\nGerard Kuiper was an astronomer.\nHe discovered moons of planets.\nThe Kuiper Belt is named after him.",
+     "medium": "On December 7, two famous people were born. Eli Wallach was born in 1915 in Brooklyn, New York, in a home where Yiddish was spoken. He was a film, television and theater actor, and won a Tony Award in 1951. Among his films: \"The Magnificent Seven\" and \"The Good, the Bad and the Ugly\". Gerard Kuiper was born in 1905 in a village in the Netherlands, the son of a tailor. He was an astronomer, discovered two moons of planets, and identified a methane-rich atmosphere above the moon Titan. The Kuiper Belt, a region of small bodies beyond Neptune, is named after him.",
+     "hard": "Eli Wolak was born on December 7, 1915 in Brooklyn, New York, in a house where Yiddish was spoken. His father owned a candy store. He attended the University of Texas, received a master's degree in education in 1938, and served in World War II as a medical director in France and North Africa. Then he studied acting at the Actors Studio, and in 1967 he played Mr. Freeze in the \"Batman\" series. In 1951 he won a Tony Award for the play \"The Rose Flower\", and his debut film, \"Baby Doll\" from 1956, won a PETA Award. He played in \"The Magnificent Seven\", \"The Good, the Bad and the Ugly\" from 1966 and \"The Godfather 3\", and died in 2014. Gerard Kuiper was born on December 7, 1905 in the village of Tuitenhorn in the Netherlands, the son of a tailor. In 1933 he received a doctorate from Leiden University, and in 1937 he received American citizenship. He discovered the moons Miranda of Uranus and Nereid of Neptune, found carbon dioxide in the atmosphere of Mars, and in 1944 detected a methane atmosphere above Titan. In 1960 he founded the Lunar and Planetary Research Laboratory at the University of Arizona, and helped identify landing sites for the Apollo program. He is considered by many to be the father of modern planetary science. The Kuiper Belt is named after him, and he died in 1973.",
+     "questions": [
+      "Which old movie do you remember the most? Tell us about the memory associated with it.",
+      "Have you ever looked at the stars at night? What did you see?",
+      "What in your opinion is more important in an actor, talent or hard work? Explain."
+     ],
+     "qlevels": {
+      "easy": [
+       "Was Eli Wallach an actor?",
+       "Was Gerard Kuiper an astronomer or an actor?",
+       "Is the Kuiper Belt named after him?"
+      ],
+      "medium": [
+       "In what year was Eli Wallach born?",
+       "In what year was Gerard Kuiper born?",
+       "What did Kuiper discover above the moon Titan?"
+      ],
+      "hard": [
+       "What prize did Wolzak win in 1951?",
+       "In what year did Kuiper receive American citizenship?",
+       "Which two moons did Kuiper discover?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Родившиеся сегодня, 7 декабря: Илай Уоллак и Джерард Койпер",
+     "easy": "Два известных человека родились 7 декабря.\nИлай Уоллак был американским актером.\nОн играл в фильме «Хороший, плохой, злой».\nДжерард Койпер был астрономом.\nОн открыл спутники планет.\nПояс Койпера назван в его честь.",
+     "medium": "7 декабря родились два известных человека. Илай Уоллак родился в 1915 году в Бруклине в Нью-Йорке, в семье, где говорили на идише. Он был актером кино, телевидения и театра и получил премию «Тони» в 1951 году. Среди его фильмов: «Великолепная семерка» и «Хороший, плохой, злой». Джерард Койпер родился в 1905 году в деревне в Нидерландах, в семье портного. Он был астрономом, открыл два спутника планет и обнаружил атмосферу, богатую метаном, над луной Титан. Пояс Койпера, область малых тел за Нептуном, назван в его честь.",
+     "hard": "Илай Уоллак родился 7 декабря 1915 года в Бруклине в Нью-Йорке, в семье, где говорили на идише. Его отец был владельцем магазина сладостей. Он учился в Техасском университете, получил степень магистра в области образования в 1938 году и служил во Второй мировой войне медицинским администратором во Франции и Северной Африке. Затем он изучал актерское мастерство в Actors Studio, а в 1967 году сыграл Мистера Фриза в сериале «Бэтмен». В 1951 году он получил премию «Тони» за пьесу «Татуированная роза», а за свой дебютный фильм «Куколка» 1956 года получил премию BAFTA. Он играл в «Великолепной семерке», в «Хорошем, плохом, злом» 1966 года и в «Крестном отце 3», и умер в 2014 году. Джерард Койпер родился 7 декабря 1905 года в деревне Тюйтенхорн в Нидерландах, в семье портного. В 1933 году он получил докторскую степень в Лейденском университете, а в 1937 году получил американское гражданство. Он открыл спутники Урана Миранду и Нептуна Нереиду, обнаружил углекислый газ в атмосфере Марса и в 1944 году обнаружил атмосферу метана над Титаном. В 1960 году он основал Лабораторию лунных и планетарных исследований в Аризонском университете и помог определить места посадки для программы «Аполлон». Многими он считается отцом современной планетологии. Пояс Койпера назван в его честь, и он умер в 1973 году.",
+     "questions": [
+      "Какой старый фильм вы помните лучше всего? Расскажите о воспоминании, связанном с ним.",
+      "Смотрели ли вы когда-нибудь на звезды ночью? Что вы увидели?",
+      "Что, по вашему мнению, важнее для актера — талант или упорный труд? Обоснуйте свой ответ."
+     ],
+     "qlevels": {
+      "easy": [
+       "Был ли Илай Уоллак актером?",
+       "Был ли Джерард Койпер астрономом или актером?",
+       "Назван ли пояс Койпера в его честь?"
+      ],
+      "medium": [
+       "В каком году родился Илай Уоллак?",
+       "В каком году родился Джерард Койпер?",
+       "Что обнаружил Койпер над луной Титан?"
+      ],
+      "hard": [
+       "Какую премию получил Волак в 1951?",
+       "В каком году Койпер получил американское гражданство?",
+       "Какие две луны открыл Койпер?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Nacidos hoy, 7 de diciembre: Eli Wallach y Gerard Kuiper",
+     "easy": "Dos personas famosas nacieron el 7 de diciembre.\nEli Wallach fue un actor estadounidense.\nActuó en la película \"El bueno, el malo y el feo\".\nGerard Kuiper fue un astrónomo.\nDescubrió lunas de planetas.\nEl cinturón de Kuiper lleva su nombre.",
+     "medium": "El 7 de diciembre nacieron dos personas famosas. Eli Wallach nació en el año 1915 en Brooklyn, Nueva York, en un hogar donde se hablaba yidis. Fue actor de cine, televisión y teatro, y ganó un premio Tony en el año 1951. Entre sus películas: \"Los siete magníficos\" y \"El bueno, el malo y el feo\". Gerard Kuiper nació en el año 1905 en un pueblo de los Países Bajos, hijo de un sastre. Fue astrónomo, descubrió dos lunas de planetas e identificó una atmósfera rica en metano sobre la luna Titán. El cinturón de Kuiper, una zona de pequeños cuerpos más allá de Neptuno, lleva su nombre.",
+     "hard": "Eli Wallach nació el 7 de diciembre de 1915 en Brooklyn, Nueva York, en un hogar donde se hablaba yidis. Su padre era dueño de una tienda de dulces. Estudió en la Universidad de Texas, obtuvo una maestría en educación en 1938 y sirvió en la Segunda Guerra Mundial como administrador médico en Francia y el norte de África. Después estudió actuación en el Actors Studio, y en el año 1967 interpretó a Míster Frío en la serie \"Batman\". En 1951 ganó un premio Tony por la obra \"La rosa tatuada\", y en su película debut, \"Baby Doll\" del año 1956, ganó un premio BAFTA. Actuó en \"Los siete magníficos\", en \"El bueno, el malo y el feo\" del año 1966 y en \"El Padrino 3\", y falleció en el año 2014. Gerard Kuiper nació el 7 de diciembre de 1905 en el pueblo de Tuitjenhorn, en los Países Bajos, hijo de un sastre. En el año 1933 obtuvo un doctorado de la Universidad de Leiden, y en 1937 obtuvo la ciudadanía estadounidense. Descubrió las lunas Miranda de Urano y Nereida de Neptuno, encontró dióxido de carbono en la atmósfera de Marte y en el año 1944 identificó una atmósfera de metano sobre Titán. En 1960 fundó el Laboratorio Lunar y Planetario en la Universidad de Arizona y ayudó a identificar sitios de aterrizaje para el programa Apolo. Es considerado por muchos como el padre de la ciencia planetaria moderna. El cinturón de Kuiper lleva su nombre, y falleció en el año 1973.",
+     "questions": [
+      "¿Qué película vieja recuerdan más? Cuéntennos sobre el recuerdo relacionado con ella.",
+      "¿Alguna vez miraron las estrellas por la noche? ¿Qué vieron?",
+      "¿Qué creen que es más importante en un actor, el talento o el trabajo duro? Expliquen su respuesta."
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Eli Wallach era actor?",
+       "¿Gerard Kuiper era astrónomo o actor?",
+       "¿El cinturón de Kuiper lleva su nombre?"
+      ],
+      "medium": [
+       "¿En qué año nació Eli Wallach?",
+       "¿En qué año nació Gerard Kuiper?",
+       "¿Qué descubrió Kuiper sobre la luna Titán?"
+      ],
+      "hard": [
+       "¿Qué premio ganó Walack en 1951?",
+       "¿En qué año recibió Kuiper la ciudadanía estadounidense?",
+       "¿Qué dos lunas descubrió Kuiper?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-07-science-1",
@@ -300,7 +947,115 @@
    ],
    "verified": true,
    "date": "2026-12-07",
-   "ts": 1796597487
+   "ts": 1796597487,
+   "tr": {
+    "en": {
+     "title": "23 dormant black holes were discovered in the Milky Way, with the assistance of researchers from Tel Aviv",
+     "easy": "Researchers discovered 23 black holes.\nThey are located in the Milky Way, our galaxy.\nAmong the researchers were researchers from Tel Aviv.\nA dormant black hole does not emit light.\nIt is identified by the movement of a nearby star.\nThe data came from the Gaia telescope.",
+     "medium": "An international team of astronomers, with the participation of researchers from Tel Aviv University, has revealed 23 dormant black holes in the Milky Way galaxy. A dormant black hole does not consume gas around it, and therefore does not emit light and cannot be seen with a regular telescope. The researchers identified them by tiny fluctuations in the movement of neighboring stars, whose gravity affects them. The data came from the European Space Agency's Gaia telescope. According to the agency, the findings also include the heaviest dormant black hole ever recorded, approximately 37 times the mass of the Sun.",
+     "hard": "An international team of astronomers, with the participation of researchers from Tel Aviv University, has revealed 23 dormant black holes in the Milky Way galaxy. A dormant black hole does not consume gas around it, and therefore does not emit light and cannot be seen with a regular telescope. The researchers tracked cyclical and tiny fluctuations in the movement of neighboring stars, and from measuring the deviations deduced both the existence of each black hole and its mass. The data came from a new edition published by the European Space Agency from the Gaia telescope, which maps the Milky Way in 3D: about 1.5 trillion observations of 2.8 billion objects in the sky, collected over five and a half years. From the edition, thousands of new candidates for planets outside the solar system were also marked. According to the agency, the findings break two records: the black hole closest to Earth discovered to date, and the most massive stellar dormant black hole ever recorded, approximately 37 times the mass of the Sun. Tel Aviv researchers took a central part in scanning the database and isolating candidates for compact objects in the galaxy. The article quotes astrophysicist Pasquale Panuzzo from the Paris Observatory, who said about one of the stars that it moves \"in an orbit around nothing\".",
+     "questions": [
+      "What do you feel when you look at a sky full of stars?",
+      "Do you remember when you first heard about space? What do you remember?",
+      "In your opinion, why is it important to explore space? Explain."
+     ],
+     "qlevels": {
+      "easy": [
+       "Were 23 black holes discovered?",
+       "Does a dormant black hole emit light?",
+       "Did researchers from Tel Aviv participate in the discovery?"
+      ],
+      "medium": [
+       "How many black holes were discovered?",
+       "In which galaxy are they located?",
+       "What is the name of the telescope that collected the data?"
+      ],
+      "hard": [
+       "How many times the mass of the Sun was the most massive dormant black hole?",
+       "How many years was the data collected?",
+       "How did the researchers identify the black holes?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "23 спящих черных дыры были обнаружены в Млечном Пути при содействии исследователей из Тель-Авива",
+     "easy": "Исследователи обнаружили 23 черные дыры.\nОни находятся в Млечном Пути, нашей галактике.\nСреди исследователей были ученые из Тель-Авива.\nСпящая черная дыра не излучает свет.\nЕе определяют по движению соседней звезды.\nДанные поступили с телескопа Гайя.",
+     "medium": "Международная группа астрономов с участием исследователей из Тель-Авивского университета обнаружила 23 спящие черные дыры в галактике Млечный Путь. Спящая черная дыра не поглощает газ вокруг себя, поэтому не излучает свет и ее невозможно увидеть в обычный телескоп. Исследователи выявили их по крошечным колебаниям в движении соседних звезд, на которые влияет их гравитация. Данные поступили с телескопа Гайя Европейского космического агентства. По данным агентства, среди находок также самая тяжелая из зарегистрированных спящих черных дыр, примерно в 37 раз массивнее Солнца.",
+     "hard": "Международная группа астрономов с участием исследователей из Тель-Авивского университета обнаружила 23 спящие черные дыры в галактике Млечный Путь. Спящая черная дыра не поглощает газ вокруг себя, поэтому не излучает свет и ее невозможно увидеть в обычный телескоп. Исследователи следили за циклическими и крошечными колебаниями в движении соседних звезд, и по измерению отклонений вывели как существование каждой черной дыры, так и ее массу. Данные поступили из нового издания телескопа Гайя, опубликованного Европейским космическим агентством, которое картографирует Млечный Путь в 3D: около 1.5 триллиона наблюдений 2.8 миллиарда объектов в небе, собранных за пять с половиной лет. В этом издании также были отмечены тысячи новых кандидатов в экзопланеты за пределами Солнечной системы. По данным агентства, находки бьют два рекорда: ближайшая к Земле черная дыра из обнаруженных на сегодняшний день и самая массивная из зарегистрированных спящих звездных черных дыр, примерно в 37 раз массивнее Солнца. Исследователи из Тель-Авива приняли ключевое участие в сканировании базы данных и выделении кандидатов в компактные объекты в галактике. В статье цитируется астрофизик Паскуале Паноццо из Парижской обсерватории, который сказал об одной из звезд, что она движется «по орбите вокруг ничего».",
+     "questions": [
+      "Что вы чувствуете, когда смотрите на усеянное звездами небо?",
+      "Помните ли вы, когда впервые услышали о космосе? Что вам запомнилось?",
+      "Как по вашему мнению, почему важно исследовать космос? Обоснуйте."
+     ],
+     "qlevels": {
+      "easy": [
+       "Были ли обнаружены 23 черные дыры?",
+       "Излучает ли свет спящая черная дыра?",
+       "Участвовали ли исследователи из Тель-Авива в открытии?"
+      ],
+      "medium": [
+       "Сколько черных дыр было обнаружено?",
+       "В какой галактике они находятся?",
+       "Как называется телескоп, который собрал данные?"
+      ],
+      "hard": [
+       "Во сколько раз массивнее Солнца была самая массивная спящая черная дыра?",
+       "Сколько лет собирались данные?",
+       "Как исследователи опознали черные дыры?"
+      ]
+     }
+    },
+    "es": {
+     "title": "23 agujeros negros durmientes fueron descubiertos en la Vía Láctea, con la ayuda de investigadores de Tel Aviv",
+     "easy": "Investigadores descubrieron 23 agujeros negros.\nSe encuentran en la Vía Láctea, nuestra galaxia.\nEntre los investigadores había investigadores de Tel Aviv.\nUn agujero negro durmiente no emite luz.\nSe le identifica según el movimiento de una estrella cercana.\nLos datos llegaron desde el telescopio Gaia.",
+     "medium": "Un equipo internacional de astrónomos, con la participación de investigadores de la Universidad de Tel Aviv, reveló 23 agujeros negros durmientes en la galaxia de la Vía Láctea. Un agujero negro durmiente no consume gas a su alrededor, por lo que no emite luz y es imposible verlo con un telescopio común. Los investigadores los identificaron según diminutas oscilaciones en el movimiento de estrellas cercanas, cuya fuerza de gravedad les afecta. Los datos llegaron desde el telescopio Gaia de la Agencia Espacial Europea. Según la agencia, entre los hallazgos se encuentra también el agujero negro durmiente más pesado registrado, aproximadamente 37 veces la masa del Sol.",
+     "hard": "Un equipo internacional de astrónomos, con la participación de investigadores de la Universidad de Tel Aviv, reveló 23 agujeros negros durmientes en la galaxia de la Vía Láctea. Un agujero negro durmiente no consume gas a su alrededor, por lo que no emite luz y es imposible verlo con un telescopio común. Los investigadores siguieron oscilaciones periódicas y diminutas en el movimiento de estrellas cercanas, y a partir de la medición de las desviaciones dedujeron tanto la existencia de cada agujero negro como su masa. Los datos llegaron de una nueva edición publicada por la Agencia Espacial Europea del telescopio Gaia, que mapea la Vía Láctea en tres dimensiones: cerca de 1.5 billones de observaciones de 2.8 mil millones de objetos en el cielo, recopiladas durante cinco años y medio. De la edición también se señalaron miles de nuevos candidatos a planetas fuera del sistema solar. Según la agencia, los hallazgos rompen dos récords: el agujero negro más cercano a la Tierra descubierto hasta hoy, y el agujero negro estelar durmiente más masivo registrado, aproximadamente 37 veces la masa del Sol. Los investigadores de Tel Aviv tomaron una parte central en el escaneo de la base de datos y en el aislamiento de candidatos a objetos compactos en la galaxia. La nota cita al astrofísico Pasquale Panuzzo del Observatorio de París, quien dijo sobre una de las estrellas que se mueve «en una órbita alrededor de la nada».",
+     "questions": [
+      "¿Qué sienten ustedes cuando miran un cielo lleno de estrellas?",
+      "¿Recuerdan cuándo escucharon por primera vez sobre el espacio? ¿Qué recuerdan?",
+      "En opinión de ustedes, ¿por qué es importante investigar el espacio? Justifiquen."
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se descubrieron 23 agujeros negros?",
+       "¿Emite luz un agujero negro durmiente?",
+       "¿Participaron investigadores de Tel Aviv en el descubrimiento?"
+      ],
+      "medium": [
+       "¿Cuántos agujeros negros se descubrieron?",
+       "¿En qué galaxia se encuentran?",
+       "¿Cómo se llama el telescopio que recopiló los datos?"
+      ],
+      "hard": [
+       "¿Cuántas veces la masa del Sol fue el agujero negro durmiente más masivo?",
+       "¿Cuántos años se recopilaron los datos?",
+       "¿Cómo identificaron los investigadores los agujeros negros?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-07-sport-1",
@@ -339,7 +1094,115 @@
    ],
    "verified": true,
    "date": "2026-12-07",
-   "ts": 1796597487
+   "ts": 1796597487,
+   "tr": {
+    "en": {
+     "title": "Maccabi Tel Aviv: More than three goals per game, and without a league loss",
+     "easy": "Maccabi Tel Aviv scores many goals.\nIt scored 37 goals in 12 games.\nIt has not lost in the league yet.\nDor Peretz scored 11 goals this season.\nThis is Kenny Miller's team.",
+     "medium": "Maccabi Tel Aviv has scored 37 goals this season in 12 league rounds, an average of 3.08 goals per game. According to an examination published on ynet, this is the fifth place out of 392 teams in the 25 top leagues in Europe, ahead of Real Madrid, PSG and Bayern Munich. Maccabi is also one of eight teams on the continent that have not lost in the league, with nine wins and three draws. Dor Peretz scored 11 goals this season, and Astrit Selmani scored seven. Kenny Miller's team is the only one among the eight that scores more than three goals per game.",
+     "hard": "Maccabi Tel Aviv scored 37 goals this season in 12 league matchdays, an average of 3.08 goals per game. According to an investigation published on ynet, this is fifth place among 392 teams in the 25 top leagues in Europe, as of the morning of 3 December. Ahead of Maccabi are Barcelona, PSV Eindhoven, Rapid Wien, and RB Leipzig, and behind it are PSG, which scored ten goals less in the same number of matches, and Real Madrid, which scored 38 goals in three more matches. The investigation included the top 25 countries in the UEFA ranking at the end of the 2025/26 season. Maccabi is one of eight teams on the continent that have not lost in the league, with nine wins and three draws, and among them the only one scoring more than three goals per game. Dor Peretz scored 11 goals this season, and Ester Sokler scored seven. Maccabi scored 19 goals in away games and 18 at home, and four goals against Hapoel Be'er Sheva in Turner and three goals against Maccabi Haifa. Mohamed Ali Camara scored a brace in the six goals Maccabi scored against Hapoel Haifa, and in the recent derby four different players scored. The only negative statistic the article mentions is two consecutive games that ended 0:0, against Sakhnin and Beitar Jerusalem.",
+     "questions": [
+      "Which team did you love to cheer for in your youth? Tell about a memorable game.",
+      "Did you ever go to a football match at a stadium? How was it?",
+      "What is more important in a team, a star player or teamwork? Explain."
+     ],
+     "qlevels": {
+      "easy": [
+       "Did Maccabi Tel Aviv score many goals?",
+       "Did Maccabi lose in the league?",
+       "Did Dor Peretz score 11 goals or seven?"
+      ],
+      "medium": [
+       "How many goals did Maccabi score in 12 matches?",
+       "What place did Maccabi get in the European ranking?",
+       "Who scored 11 goals this season?"
+      ],
+      "hard": [
+       "How many teams were checked in the investigation?",
+       "How many teams in Europe did not lose in the league?",
+       "Against which two teams were the two 0:0 games?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Маккаби Тель-Авив: более трех голов за матч и без поражений в лиге",
+     "easy": "Маккаби Тель-Авив забивает много голов.\nКоманда забила 37 голов в 12 матчах.\nОна еще не проигрывала в лиге.\nДор Перец забил 11 голов в этом сезоне.\nЭто команда Кенни Миллера.",
+     "medium": "Маккаби Тель-Авив забил в этом сезоне 37 голов в 12 турах лиги, в среднем 3.08 гола за матч. Согласно проверке, опубликованной на ynet, это пятое место среди 392 команд в 25 ведущих лиги Европы, впереди Реал Мадрид, ПСЖ и Бавария Мюнхен. Маккаби также является одной из восьми команд на континенте, не потерпевших поражений в лиге, с девятью победами и тремя ничьими. Дор Перец забил 11 голов в этом сезоне, а Эстер Соклер забил семь. Команда Кенни Миллера — единственная из восьми, которая забивает больше трех голов за матч.",
+     "hard": "«Маккаби» (Тель-Авив) забила в этом сезоне 37 голов в 12 турах лиги, в среднем 3.08 гола за матч. Согласно проверке, опубликованной на ynet, это пятое место среди 392 команд в 25 ведущих лигах Европы по состоянию на утро 3 декабря. Перед «Маккаби» находятся «Барселона», ПСВ «Эйндховен», «Рапид» (Вена) и «РБ Лейпциг», а после нее — ПСЖ, забивший на десять голов меньше за такое же количество матчей, и «Реал» (Мадрид), забивший 38 голов на три матча больше. Проверка охватила первые 25 стран в рейтинге УЕФА по окончании сезона 2025/26. «Маккаби» — одна из восьми команд на континенте, не потерпевших поражений в лиге, с девятью победами и тремя ничьями, и среди них единственная, которая забивает больше трех голов за матч. Дор Перец забил 11 голов в этом сезоне, а Эстер Соклер забил семь. «Маккаби» забила 19 голов в гостевых матчах и 18 дома, а также четыре гола против «Хапоэля» (Беэр-Шева) на стадионе «Тернер» и три гола против «Маккаби» (Хайфа). Мохамед Али Камара забил дубль в матче, завершившемся со счетом 6:0, который «Маккаби» выиграла у «Хапоэля» (Хайфа), а в последнем дерби забили четыре разных игрока. Единственный негативный показатель, упоминаемый в статье, — это две подряд игры, закончившиеся со счетом 0:0, против «Сэхнина» и «Бейтара» (Иерусалим).",
+     "questions": [
+      "Какую команду вы любили поддерживать в молодости? Расскажите о запоминающейся игре.",
+      "Ходили ли вы когда-нибудь на футбольный матч на стадион? Как это было?",
+      "Что важнее в команде — звездный игрок или командная работа? Обоснуйте."
+     ],
+     "qlevels": {
+      "easy": [
+       "Забила ли «Маккаби» (Тель-Авив) много голов?",
+       "Проигрывала ли «Маккаби» в лиге?",
+       "Дор Перец забил 11 голов или семь?"
+      ],
+      "medium": [
+       "Сколько голов забила «Маккаби» в 12 матчах?",
+       "Какое место заняла «Маккаби» в европейском рейтинге?",
+       "Кто забил 11 голов в этом сезоне?"
+      ],
+      "hard": [
+       "Сколько команд было проверено в ходе проверки?",
+       "Сколько команд в Европе не проигрывали в лиге?",
+       "Против каких двух команд было два матча со счетом 0:0?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Maccabi Tel Aviv: más de tres goles por partido, y sin derrotas en la liga",
+     "easy": "Maccabi Tel Aviv marca muchos goles.\nMarcó 37 goles en 12 partidos.\nAún no ha perdido en la liga.\nDor Peretz marcó 11 goles esta temporada.\nEste es el equipo de Kenny Miller.",
+     "medium": "Maccabi Tel Aviv marcó esta temporada 37 goles en 12 jornadas de liga, un promedio de 3.08 goles por partido. Según una revisión publicada en ynet, este es el quinto lugar entre 392 equipos en las 25 ligas principales de Europa, antes que el Real Madrid, el PSG y el Bayern Múnich. Maccabi es también uno de los ocho equipos en el continente que no han perdido en la liga, con nueve victorias y tres empates. Dor Peretz marcó 11 goles esta temporada, y Eror Sokler marcó siete. El equipo de Kenny Miller es el único de los ocho que marca más de tres goles por partido.",
+     "hard": "Maccabi Tel Aviv ha marcado esta temporada 37 goles en 12 jornadas de liga, un promedio de 3.08 goles por partido. Según un análisis publicado en ynet, este es el quinto puesto entre 392 equipos en las 25 ligas principales de Europa, a fecha de la mañana del 3 de diciembre. Delante de Maccabi se encuentran Barcelona, PSV Eindhoven, Rapid Viena y RB Leipzig, y detrás de él PSG, que marcó diez goles menos en el mismo número de partidos, y Real Madrid, que marcó 38 goles en tres partidos más. El análisis incluyó a los primeros 25 países en el ranking de la UEFA al final de la temporada 2025/26. Maccabi es uno de los ocho equipos del continente que no han perdido en la liga, con nueve victorias y tres empates, y entre ellos es el único que marca más de tres goles por partido. Dor Peretz ha marcado 11 goles esta temporada, y Elad Madmon ha marcado siete. Maccabi marcó 19 goles en partidos fuera de casa y 18 en casa, y cuatro goles contra Hapoel Beer Sheva en Turner y tres goles contra Maccabi Haifa. Mohamed Ali Camara marcó un doblete en los seis goles que marcó Maccabi contra Hapoel Haifa, y en el último derbi marcaron cuatro jugadores diferentes. El único dato negativo que menciona el artículo son dos partidos consecutivos que terminaron 0:0, contra Sakhnin y Beitar Jerusalén.",
+     "questions": [
+      "¿A qué equipo les gustaba alentar en su juventud? Cuéntennos sobre un partido memorable.",
+      "¿Han ido alguna vez a un partido de fútbol en un estadio? ¿Cómo fue?",
+      "¿Qué es más importante en un equipo, un jugador estrella o el trabajo en equipo? Expliquen su respuesta."
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Marcó Maccabi Tel Aviv muchos goles?",
+       "¿Perdió Maccabi en la liga?",
+       "¿Dor Peretz marcó 11 goles o siete?"
+      ],
+      "medium": [
+       "¿Cuántos goles marcó Maccabi en 12 partidos?",
+       "¿Qué puesto obtuvo Maccabi en el ranking europeo?",
+       "¿Quién marcó 11 goles esta temporada?"
+      ],
+      "hard": [
+       "¿Cuántos equipos fueron analizados en la revisión?",
+       "¿Cuántos equipos en Europa no han perdido en la liga?",
+       "¿Contra qué dos equipos hubo dos partidos de 0:0?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-07-health-1",
@@ -378,7 +1241,115 @@
    ],
    "verified": true,
    "date": "2026-12-07",
-   "ts": 1796597487
+   "ts": 1796597487,
+   "tr": {
+    "en": {
+     "title": "Interesting information: How the brain of \"Super-Agers\" stays young",
+     "easy": "People aged 80 remember like 50-year-olds.\nThey are called \"Super-Agers\".\nResearchers checked brain tissue after death.\nThey found many young neurons in them.\nA neuron is a brain cell.\nProper nutrition and physical activity are important for the brain.",
+     "medium": "Interesting information according to an article from 8 March 2026: Researchers checked what is special about Super-Agers, people aged 80 and over with the memory of 50-year-olds. They checked tissue from the hippocampus area in the brain, taken after death from young people, healthy elderly people, Alzheimer's patients, and Super-Agers. Among Alzheimer's patients, a decrease in the number of young neurons was found, and among Super-Agers, an increase. According to the lead researcher, new neurons are created in them at about double the rate of other healthy elderly people. The lead researcher studied for a PhD at the Weizmann Institute. The research was published in the journal Nature.",
+     "hard": "Interesting information according to an article from 8 March 2026: Research led by Prof. Orly Lazarov, from the University of Illinois at Chicago, who received her PhD from the Weizmann Institute, checked what is special about Super-Agers, people aged 80 and over with the memory of 50-year-olds. The researchers checked tissue from the hippocampus area in the brain, taken after death from young people, healthy elderly people, Alzheimer's patients, and Super-Agers, and analyzed about 356 thousand cell nuclei using single-cell genetic sequencing method. Among Alzheimer's patients, a significant decrease in the number of young neurons was found, and among Super-Agers, an increase. According to Prof. Lazarov, new neurons are created in them at about double the rate of other healthy elderly people. The researchers also found changes in genes that appear even before function is impaired, and it is possible that in the future they will serve as an early marker for diagnosis. The article notes limitations: the research is based on samples from a single time point, the number of subjects is relatively small, and larger follow-up studies are required. The researchers recommended maintaining brain health, preventing chronic diseases, eating properly, and doing physical activity. The article adds, from its own opinion and not on behalf of the researchers, that the brain can be challenged by learning a new language, navigating to an unfamiliar place without an app, or playing strategy games.",
+     "questions": [
+      "What do you do to maintain your memory? Tell about a habit of yours.",
+      "Did you know an elderly person with excellent memory? Tell about them.",
+      "In your opinion, what is more important for brain health, nutrition, movement, or company? Explain."
+     ],
+     "qlevels": {
+      "easy": [
+       "Are there 80-year-old people with the memory of 50-year-olds?",
+       "Did the researchers check brain tissue?",
+       "Are diet and physical activity important for the brain?"
+      ],
+      "medium": [
+       "What are people aged 80 with the memory of 50-year-olds called?",
+       "Which part of the brain was examined?",
+       "In which journal was the study published?"
+      ],
+      "hard": [
+       "Where did Prof. Lazarov study for her doctorate?",
+       "About how much faster is the rate of neuron creation in SuperAgers?",
+       "What limitations does the article mention?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Интересная информация: как мозг «суперстариков» остается молодыми",
+     "easy": "Люди в возрасте 80 лет обладают памятью 50-летних.\nИх называют «суперстариками».\nИсследователи изучили мозговую ткань после смерти.\nОни обнаружили у них множество молодых нейронов.\nНейрон — это клетка мозга.\nПравильное питание и физическая активность важны для мозга.",
+     "medium": "Интересная информация по статье от 8 марта 2026 года: исследователи изучили, что особенного в «суперстариках» — людях в возрасте 80 лет и старше с памятью, как у 50-летних. Они исследовали ткань из области гиппокампа в мозге, взятую после смерти у молодых людей, здоровых пожилых людей, больных болезнью Альцгеймера и «суперстариков». У больных болезнью Альцгеймера было обнаружено уменьшение количества молодых нейронов, а у «суперстариков» — увеличение. По словам главного исследователя, у них новые нейроны образуются примерно вдвое быстрее, чем у других здоровых пожилых людей. Главный исследователь получила докторскую степень в Институте Вейцмана. Исследование было опубликовано в журнале Nature.",
+     "hard": "Интересная информация по статье от 8 марта 2026 года: исследование под руководством проф. Орли Лазаров из Иллинойсского университета в Чикаго, получившей докторскую степень в Институте Вейцмана, изучило, что особенного в «суперстариках» — людях в возрасте 80 лет и старше с памятью, как у 50-летних. Исследователи изучили ткань из области гиппокампа в мозге, взятую после смерти у молодых людей, здоровых пожилых людей, больных болезнью Альцгеймера и «суперстариков», и проанализировали около 356 тысяч клеточных ядер методом секвенирования ДНК отдельной клетки. У больных болезнью Альцгеймера было обнаружено значительное уменьшение количества молодых нейронов, а у «суперстариков» — увеличение. По словам проф. Лазаров, у них новые нейроны образуются примерно вдвое быстрее, чем у других здоровых пожилых людей. Исследователи также обнаружили изменения в генах, которые проявляются еще до того, как нарушается функция, и в будущем они могут послужить ранним маркером для диагностики. В статье отмечаются ограничения: исследование основано на образцах из одной точки во времени, количество испытуемых относительно невелико, и требуются более масштабные последующие исследования. Исследователи рекомендовали заботиться о здоровье мозга, предотвращать хронические заболевания, правильно питаться и заниматься физической активностью. Статья добавляет от себя, а не от имени исследователей, что мозг можно задействовать, изучая новый язык, ориентируясь в незнакомом месте без приложения или играя в стратегические игры.",
+     "questions": [
+      "Что вы делаете для того, чтобы сохранить память? Расскажите о своей привычке.",
+      "Знавали ли вы пожилого человека с отличной памятью? Расскажите о нем.",
+      "По вашему мнению, что важнее для здоровья мозга — питание, движение или общение? Обоснуйте."
+     ],
+     "qlevels": {
+      "easy": [
+       "Есть ли люди в возрасте 80 лет с памятью 50-летних?",
+       "Проверяли ли исследователи ткани мозга?",
+       "Важны ли питание и физическая активность для мозга?"
+      ],
+      "medium": [
+       "Как называют людей в возрасте 80 лет с памятью 50-летних?",
+       "Какая часть мозга проверялась?",
+       "В каком журнале было опубликовано исследование?"
+      ],
+      "hard": [
+       "Где профессор Лазарев училась в докторантуре?",
+       "Примерно во сколько раз быстрее темп образования нейронов у супер-эйджеров?",
+       "Какие ограничения отмечает статья?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Información interesante: cómo el cerebro de los «súper ancianos» se mantiene joven",
+     "easy": "Las personas de 80 años recuerdan como las de 50.\nLos llaman «súper ancianos».\nLos investigadores examinaron tejido cerebral después de la muerte.\nEncontraron en ellos muchas neuronas jóvenes.\nUna neurona es una célula cerebral.\nUna nutrición adecuada y la actividad física son importantes para el cerebro.",
+     "medium": "Información interesante según un artículo del 8 de marzo de 2026: los investigadores examinaron qué tiene de especial los súper ancianos, personas de 80 años o más con una memoria como la de los de 50. Examinaron tejido del área del hipocampo en el cerebro, tomado después de la muerte de jóvenes, ancianos sanos, enfermos de Alzheimer y de los súper ancianos. En los enfermos de Alzheimer se encontró una disminución en el número de neuronas jóvenes, y en los súper ancianos un aumento. Según la investigadora principal, en ellos se forman nuevas neuronas a un ritmo aproximadamente el doble que en otros ancianos sanos. La investigadora principal se doctoró en el Instituto Weizmann. La investigación fue publicada en la revista Nature.",
+     "hard": "Información interesante según un artículo del 8 de marzo de 2026: una investigación dirigida por la prof. Orly Lazarov, de la Universidad de Illinois en Chicago, que obtuvo su doctorado en el Instituto Weizmann, examinó qué tiene de especial los súper ancianos, personas de 80 años o más con una memoria como la de los de 50. Los investigadores examinaron tejido del área del hipocampo en el cerebro, tomado después de la muerte de jóvenes, ancianos sanos, enfermos de Alzheimer y de los súper ancianos, y analizaron unos 356 mil núcleos celulares mediante un método de secuenciación genética de célula única. En los enfermos de Alzheimer se encontró una disminución significativa en el número de neuronas jóvenes, y en los súper ancianos un aumento. Según la prof. Lazarov, en ellos se forman nuevas neuronas a un ritmo aproximadamente el doble que en otros ancianos sanos. Los investigadores también encontraron cambios en los genes que aparecen incluso antes de que la función se vea afectada, y es posible que en el futuro sirvan como un marcador temprano para el diagnóstico. El artículo señala limitaciones: la investigación se basa en muestras de un solo punto en el tiempo, el número de sujetos es relativamente pequeño, y se requieren investigaciones de seguimiento más grandes. Los investigadores recomendaron mantener la salud cerebral, prevenir enfermedades crónicas, comer adecuadamente y hacer actividad física. El artículo añade, por iniciativa propia y no en nombre de los investigadores, que es posible desafiar al cerebro aprendiendo un nuevo idioma, navegando a un lugar desconocido sin una aplicación o con juegos de estrategia.",
+     "questions": [
+      "¿Qué hacen ustedes para cuidar la memoria? Cuéntennos sobre un hábito que tengan.",
+      "¿Han conocido a una persona mayor con una memoria excelente? Cuéntennos sobre ella.",
+      "En su opinión, ¿qué es más importante para la salud del cerebro, la nutrición, el movimiento o la compañía? Expliquen su respuesta."
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Hay personas de 80 años con memoria de personas de 50?",
+       "¿Los investigadores examinaron tejido cerebral?",
+       "¿Son la nutrición y la actividad física importantes para el cerebro?"
+      ],
+      "medium": [
+       "¿Cómo se llama a las personas de 80 años con memoria de personas de 50?",
+       "¿Qué parte del cerebro fue examinada?",
+       "¿En qué revista científica se publicó la investigación?"
+      ],
+      "hard": [
+       "¿Dónde estudió la profesora Lazarov para su doctorado?",
+       "¿Por cuánto aproximadamente es más rápido el ritmo de creación de neuronas en los superagers?",
+       "¿Qué limitaciones señala el artículo?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-06-birthdays-1",
@@ -442,11 +1413,6 @@
      "easy": "Four famous people were born on December 6.\nIra Gershwin wrote song lyrics.\nDave Brubeck was a jazz pianist.\nNick Park created Wallace and Gromit.\nGiannis Antetokounmpo is a basketball player.",
      "medium": "On December 6, four famous people were born. Ira Gershwin was born in 1896 in New York, wrote song lyrics, and won a Pulitzer Prize. Dave Brubeck, a jazz pianist, was born in 1920 in Concord, California, and in his youth lived on a cattle ranch. In 2009, he received an award from the Kennedy Center. Nick Park, who created Wallace and Gromit, was born in 1958 in Preston, England, and won 4 Academy Awards. Giannis Antetokounmpo, a basketball player, was born in 1994 in Athens, and led the Milwaukee Bucks to the NBA championship in 2021.",
      "hard": "Ira Gershwin was born on December 6, 1896, on Manhattan's Lower East Side, to Jewish parents who immigrated from Russia. He wrote lyrics for the songs of his younger brother, composer George Gershwin, and at the beginning of his career wrote under a pen name so as not to rely on his brother's reputation. He won a Pulitzer Prize, and passed away in 1983. Dave Brubeck was born on December 6, 1920, in Concord, California. At age 12, his family moved to a cattle ranch, and he enrolled in school intending to study veterinary medicine, but switched to music because of jazz. He passed away in 2012. In 1954, he appeared on the cover of \"Time\" magazine, and his 1959 album \"Time Out\" was, according to his official website, the first jazz album to sell over 1 million copies. Nick Park was born on December 6, 1958, in Preston, England. At age 13, he animated a character using his mother's home movie camera, and in 1985 joined the \"Aardman\" studio. He won 4 Academy Awards. Giannis Antetokounmpo was born on December 6, 1994, in Athens, and was selected in the 2013 NBA draft by the Milwaukee Bucks. He won the NBA championship in 2021, and was chosen as the Finals Most Valuable Player.",
-     "questions": [
-      "Which old song do you love to sing the most? Tell about a memory connected to it.",
-      "In your opinion, what is more important in a song, the lyrics or the melody? Explain.",
-      "Have you ever met someone who decided to change their profession or direction in life? What happened?"
-     ],
      "qlevels": {
       "easy": [
        "Did Ira Gershwin write lyrics for songs?",
@@ -463,18 +1429,18 @@
        "What did Dave Brubeck plan to study before switching to music?",
        "In which year did Antetokounmpo win the NBA championship?"
       ]
-     }
+     },
+     "questions": [
+      "Which old song do you love to sing the most? Tell about the memory connected to it.",
+      "In your opinion, what is more important in a song, the lyrics or the melody? Explain.",
+      "Have you ever met someone who decided to change profession or direction in life? What happened?"
+     ]
     },
     "ru": {
      "title": "Родились сегодня, 6 декабря: Гершвин, Брубек, Ник Парк и Адетокунбо",
      "easy": "4 известных человека родились 6 декабря.\nАйра Гершвин писал стихи к песням.\nДейв Брубек был джазовым пианистом.\nНик Парк создал «Уоллеса и Громита».\nЯннис Адетокунбо — баскетболист.",
      "medium": "6 декабря родились 4 известных человека. Айра Гершвин родился в 1896 году в Нью-Йорке, писал стихи к песням и получил Пулитцеровскую премию. Дейв Брубек, джазовый пианист, родился в 1920 году в Конкорде в Калифорнии, а в юности жил на скотоводческой ферме. В 2009 году он получил награду Центра Кеннеди. Ник Парк, создатель «Уоллеса и Громита», родился в 1958 году в Престоне в Англии и получил 4 премии «Оскар». Яннис Адетокунбо, баскетболист, родился в 1994 году в Афинах и привел «Милуоки Бакс» к чемпионству в НБА в 2021 году.",
      "hard": "Айра Гершвин родился 6 декабря 1896 года в Нижнем Ист-Сайде в Манхэттене у еврейских родителей, эмигрировавших из России. Он писал стихи к песням своего младшего брата, композитора Джорджа Гершвина, а в начале творческого пути публиковался под псевдонимом, чтобы не опираться на известность брата. Он получил Пулитцеровскую премию и скончался в 1983 году. Дейв Брубек родился 6 декабря 1920 года в Конкорде в Калифорнии. В возрасте 12 лет его семья переехала на скотоводческую ферму, и он поступил учиться с намерением стать ветеринаром, но из-за джаза перешел на музыку. Он скончался в 2012 году. В 1954 году он появился на обложке журнала «Time», а альбом «Time Out» 1959 года стал, согласно его официальному сайту, первым джазовым альбомом, разошедшимся тиражом более 1 миллиона экземпляров. Ник Парк родился 6 декабря 1958 года в Престоне в Англии. В возрасте 13 лет он оживил персонажа с помощью домашней кинокамеры своей матери, а в 1985 году пришел на студию «Аардман». Он получил 4 премии «Оскар». Яннис Адетокунбо родился 6 декабря 1994 года в Афинах и был выбран на драфте НБА в 2013 году командой «Милуоки Бакс». Он выиграл чемпионат НБА в 2021 году и был признан лучшим игроком финала.",
-     "questions": [
-      "Какую старую песню вы больше всего любите петь? Расскажите о воспоминании, связанном с ней.",
-      "Как вы считаете, что важнее в песне — слова или мелодия? Объясните свое мнение.",
-      "Встречали ли вы когда-нибудь человека, который решил сменить профессию или направление в жизни? Что произошло?"
-     ],
      "qlevels": {
       "easy": [
        "Писал ли Айра Гершвин стихи к песням?",
@@ -491,18 +1457,18 @@
        "Что планировал изучать Дейв Брубек до того, как перешёл к музыке?",
        "В каком году Адетокунбо выиграл чемпионат НБА?"
       ]
-     }
+     },
+     "questions": [
+      "Какую старую песню вы больше всего любите петь? Расскажите о воспоминании, которое с ней связано.",
+      "По вашему мнению, что важнее в песне — слова или мелодия? Обоснуйте.",
+      "Встречали ли вы когда-нибудь человека, который решил сменить профессию или направление в жизни? Что произошло?"
+     ]
     },
     "es": {
      "title": "Nacidos hoy, 6 de diciembre: Gershwin, Brubeck, Nick Park y Antetokounmpo",
      "easy": "Cuatro personas famosas nacieron el 6 de diciembre.\nIra Gershwin escribió letras para canciones.\nDave Brubeck fue un pianista de jazz.\nNick Park creó a Wallace y Gromit.\nGiannis Antetokounmpo es un jugador de básquetbol.",
      "medium": "El 6 de diciembre nacieron cuatro personas famosas. Ira Gershwin nació en 1896 en Nueva York, escribió letras para canciones y ganó el premio Pulitzer. Dave Brubeck, pianista de jazz, nació en 1920 en Concord, California, y en su juventud vivió en una granja de ganado. En 2009 recibió un premio del Centro Kennedy. Nick Park, quien creó a Wallace y Gromit, nació en 1958 en Preston, Inglaterra, y ganó cuatro premios Óscar. Giannis Antetokounmpo, jugador de básquetbol, nació en 1994 en Atenas, y llevó a los Milwaukee Bucks al campeonato de la NBA en 2021.",
      "hard": "Ira Gershwin nació el 6 de diciembre de 1896 en el Lower East Side de Manhattan, de padres judíos que emigraron de Rusia. Escribió letras para las canciones de su hermano menor, el compositor George Gershwin, y al principio de su trayectoria escribió bajo un seudónimo para no apoyarse en la reputación de su hermano. Ganó el premio Pulitzer y falleció en 1983. Dave Brubeck nació el 6 de diciembre de 1920 en Concord, California. A los 12 años su familia se mudó a una granja de ganado, y se matriculó en los estudios con la intención de estudiar veterinaria, pero cambió a la música debido al jazz. Falleció en 2012. En 1954 apareció en la portada de la revista \"Time\", y el álbum \"Time Out\" de 1959 fue, según su sitio web oficial, el primer álbum de jazz en vender más de un millón de copias. Nick Park nació el 6 de diciembre de 1958 en Preston, Inglaterra. A los 13 años animó un personaje con la ayuda de la cámara de cine casera de su madre, y en 1985 se unió al estudio \"Aardman\". Ganó cuatro premios Óscar. Giannis Antetokounmpo nació el 6 de diciembre de 1994 en Atenas, y fue seleccionado en el draft de la NBA en 2013 por los Milwaukee Bucks. Ganó el campeonato de la NBA en 2021, y fue elegido el jugador más valioso de las finales.",
-     "questions": [
-      "¿Qué canción vieja les gusta más cantar? Cuéntennos sobre el recuerdo relacionado con ella.",
-      "En su opinión, ¿qué es más importante en una canción, la letra o la melodía? Expliquen su respuesta.",
-      "¿Alguna vez conocieron a una persona que decidió cambiar de profesión o de rumbo en la vida? ¿Qué pasó?"
-     ],
      "qlevels": {
       "easy": [
        "¿Escribió Ira Gershwin letras para canciones?",
@@ -519,7 +1485,12 @@
        "¿Qué planeaba estudiar Dave Brubeck antes de cambiar a la música?",
        "¿En qué año ganó Antetokounmpo el campeonato de la NBA?"
       ]
-     }
+     },
+     "questions": [
+      "¿Qué canción vieja les gusta más cantar? Cuéntennos sobre el recuerdo relacionado con ella.",
+      "En opinión de ustedes, ¿qué es más importante en una canción, la letra o la melodía? Expliquen su respuesta.",
+      "¿Alguna vez conocieron a una persona que decidió cambiar de profesión o rumbo en la vida? ¿Qué pasó?"
+     ]
     }
    },
    "audio": [
@@ -593,11 +1564,6 @@
      "easy": "In 1912, a bust of Nefertiti was found.\nIt was found in Egypt, in Amarna.\nA German team of archaeologists found it.\nThe statue is on display today in Berlin.\nIts height is 48 centimeters.",
      "medium": "On December 6, 1912, 114 years ago, a German archaeological team in Amarna, Egypt, discovered a bust of Queen Nefertiti. The team was led by Ludwig Borchardt. The statue was found in the workshop of the sculptor Thutmose, and it is made of limestone covered with painted layers of stucco. Its height is 48 centimeters and its weight is about 20 kilograms. Nefertiti was the great wife of Pharaoh Akhenaten, in the 14th century BCE. The left eye is missing the quartz of the iris. The statue was displayed to the public for the first time in 1924, and it is on display today in the Neues Museum in Berlin.",
      "hard": "On December 6, 1912, 114 years ago, a German archaeological team in Amarna, Egypt, discovered a bust of Queen Nefertiti. The team was led by Ludwig Borchardt, in excavations by the German Oriental Society, funded by James Simon. The sculpture was found in the workshop of the sculptor Thutmose, along with other unfinished sculptures of Nefertiti. It is made of a limestone core covered with painted stucco layers, stands 48 centimeters high, and weighs about 20 kilograms. Nefertiti was the Great Royal Wife of Pharaoh Akhenaten, in the 14th century BCE, and had 6 daughters. There are no inscriptions on the sculpture, and Nefertiti was identified by her crown. In 1923, its existence was first published in Borchardt's writings, and it was presented to the public for the first time in 1924 at the Egyptian Museum in Berlin. Today it is on display at the Neues Museum in Berlin, on Museum Island. The quartz of the iris is missing in the left eye, and the ears are damaged. In 2006, a detailed scan revealed a more wrinkled face inside the stucco layers. A chemical analysis from 1923 identified colors like blue, yellow, green, black, and white, matching paintings from that period. In 1992, a first CT scan was performed.",
-     "questions": [
-      "Have you ever visited a museum, in Israel or abroad? What did you see there?",
-      "In your opinion, why is it important to preserve ancient objects? Explain.",
-      "Which sculpture or painting do you remember best?"
-     ],
      "qlevels": {
       "easy": [
        "Was the sculpture found in Egypt?",
@@ -614,18 +1580,18 @@
        "What is missing from the sculpture's left eye?",
        "How was it identified that the sculpture is of Nefertiti?"
       ]
-     }
+     },
+     "questions": [
+      "Have you ever visited a museum, in Israel or abroad? What did you see there?",
+      "In your opinion, why is it important to preserve ancient objects? Explain.",
+      "Which statue or painting do you remember best?"
+     ]
     },
     "ru": {
      "title": "6 декабря 1912 года: был обнаружен бюст Нефертити",
      "easy": "В 1912 году был найден бюст Нефертити.\nЕго нашли в Египте, в Амарне.\nНемецкая группа археологов нашла его.\nСкульптура выставляется сегодня в Берлине.\nЕё высота — 48 сантиметров.",
      "medium": "6 декабря 1912 года, 114 лет назад, немецкая археологическая группа обнаружила в Амарне в Египте бюст царицы Нефертити. Группу возглавлял Людвиг Борхардт. Скульптура была найдена в мастерской скульптора Тутмоса, и она сделана из известняка, покрытого слоями расписного стукко. Её высота — 48 сантиметров, а вес — около 20 килограммов. Нефертити была главной супругой фараона Эхнатона в 14 веке до нашей эры. В левом глазу отсутствует кварцевая радужка. Скульптура была впервые представлена публике в 1924 году, и сегодня она выставлена в Новом музее в Берлине.",
      "hard": "6 декабря 1912 года, 114 лет назад, немецкая археологическая группа в Амарне в Египте обнаружила бюст царицы Нефертити. Группу возглавлял Людвиг Борхардт в ходе раскопок Германского восточного общества и при финансировании Джеймса Симона. Бюст был найден в мастерской скульптора Тутмоса вместе с другими незавершенными скульптурами Нефертити. Он состоит из ядра из известняка, покрытого слоями расписанной стукки, его высота составляет 48 сантиметров, а вес — около 20 килограммов. Нефертити была главной женой фараона Эхнатона в 14 веке до нашей эры, и у нее было шесть дочерей. На бюсте нет никаких надписей, и Нефертити была опознана по ее короне. В 1923 году о его существовании впервые было сообщено в трудах Борхардта, и он был впервые выставлен для публики в 1924 году в Египетском музее в Берлине. Сегодня он выставлен в Новом музее в Берлине, на Музейном острове. В левом глазу не хватает кварца радужной оболочки, а уши повреждены. В 2006 году детальное сканирование обнаружило под слоями стукки более морщинистое лицо. Химический анализ 1923 года выявил такие цвета, как синий, желтый, зеленый, черный и белый, и они соответствуют рисункам того периода. В 1992 году было проведено первое КТ-сканирование.",
-     "questions": [
-      "Бывали ли вы когда-нибудь в музее, в стране или за рубежом? Что вы там видели?",
-      "Как по вашему мнению, почему важно сохранять древние предметы? Обоснуйте.",
-      "Какую скульптуру или картину вы помните лучше всего?"
-     ],
      "qlevels": {
       "easy": [
        "Находится ли бюст в Египте?",
@@ -642,18 +1608,18 @@
        "Чего не хватает в левом глазу бюста?",
        "По чему опознали, что бюст принадлежит Нефертити?"
       ]
-     }
+     },
+     "questions": [
+      "Бывали ли вы когда-нибудь в музее, в стране или за рубежом? Что вы там видели?",
+      "По вашему мнению, почему важно сохранять древние предметы? Обоснуйте.",
+      "Какую скульптуру или картину вы помните лучше всего?"
+     ]
     },
     "es": {
      "title": "6 de diciembre de 1912: Fue descubierta la escultura del busto de Nefertiti",
      "easy": "En 1912 se encontró una escultura del busto de Nefertiti.\nFue encontrada en Egipto, en Amarna.\nUn equipo de arqueólogos alemanes la encontró.\nLa escultura se exhibe hoy en Berlín.\nSu altura es de 48 centímetros.",
      "medium": "El 6 de diciembre de 1912, hace 114 años, un equipo arqueológico alemán en Amarna, Egipto, descubrió una escultura del busto de la reina Nefertiti. El equipo fue liderado por Ludwig Borchardt. La escultura fue encontrada en el taller del escultor Tutmosis, y está hecha de piedra caliza cubierta con capas de estuco pintado. Su altura es de 48 centímetros y su peso es de unos 20 kilogramos. Nefertiti fue la gran esposa del faraón Akenatón, en el siglo 14 antes de la era común. En el ojo izquierdo falta el cuarzo del iris. La escultura fue exhibida al público por primera vez en 1924, y se exhibe hoy en el Museo Nuevo de Berlín.",
      "hard": "El 6 de diciembre de 1912, hace 114 años, un equipo arqueológico alemán descubrió en Amarna, en Egipto, un busto de la reina Nefertiti. El equipo estaba encabezado por Ludwig Borchardt, en las excavaciones de la Sociedad Oriental Alemana y con la financiación de James Simon. La estatua fue encontrada en el taller del escultor Tutmosis, junto con otras estatuas inacabadas de Nefertiti. Está hecha de un núcleo de piedra caliza cubierto con capas de estuco pintado, su altura es de 48 centímetros y su peso es de unos 20 kilogramos. Nefertiti fue la gran esposa del faraón Akenatón, en el siglo 14 antes de la era común, y tuvo seis hijas. En la estatua no hay inscripciones, y la identificación de Nefertiti se hizo según su corona. En el año 1923 se publicó por primera vez sobre su existencia en los escritos de Borchardt, y fue expuesta al público por primera vez en el año 1924 en el Museo Egipcio de Berlín. Hoy se expone en el Neues Museum de Berlín, en la Isla de los Museos. En el ojo izquierdo falta el cuarzo del iris y las orejas sufrieron daños. En el año 2006 una exploración detallada reveló dentro de las capas de estuco un rostro más arrugado. Un análisis químico del año 1923 identificó colores como azul, amarillo, verde, negro y blanco, y coinciden con pinturas de la época. En el año 1992 se realizó una primera exploración de TAC.",
-     "questions": [
-      "¿Han visitado alguna vez un museo, en el país o en el extranjero? ¿Qué vieron allí?",
-      "En su opinión, ¿por qué es importante conservar los objetos antiguos? Justifiquen su respuesta.",
-      "¿Qué escultura o cuadro recuerdan mejor?"
-     ],
      "qlevels": {
       "easy": [
        "¿Está la escultura en Egipto?",
@@ -670,7 +1636,12 @@
        "¿Qué le falta en el ojo izquierdo a la estatua?",
        "¿Según qué identificaron que la estatua era la de Nefertiti?"
       ]
-     }
+     },
+     "questions": [
+      "¿Alguna vez visitaron un museo, en el país o en el extranjero? ¿Qué vieron allí?",
+      "En opinión de ustedes, ¿por qué es importante conservar objetos antiguos? Expliquen su respuesta.",
+      "¿Qué escultura o pintura recuerdan mejor?"
+     ]
     }
    },
    "audio": [
@@ -745,11 +1716,6 @@
      "easy": "Pharaoh dreamed 2 dreams.\nJoseph solved them for Pharaoh.\nPharaoh appointed Joseph as ruler in Egypt.\nThe brothers came to Egypt to buy grain.\nJoseph did not reveal to them who he was.",
      "medium": "The Torah portion begins when Pharaoh dreams of 7 fat cows and 7 lean cows, and of 7 good ears of grain and 7 thin ones. Joseph, who was in prison, solves the dreams and recommends collecting a fifth of the crop during the good years to prepare for the famine. Pharaoh appoints him ruler over Egypt, and 2 sons, Manasseh and Ephraim, are born to Joseph. During the years of famine, his brothers come to Egypt to buy grain. He recognizes them and they do not recognize him. He demands that they bring Benjamin, and the portion ends when Joseph's goblet is found in Benjamin's sack. This year it is read on Shabbat, December 12, on Hanukkah.",
      "hard": "Parashat Miketz is usually read on Hanukkah, and this year on Shabbat, December 12. It begins at the end of 2 years since Joseph was imprisoned in Egypt. Pharaoh dreams of 7 fat cows and 7 lean cows, and of 7 good ears of grain and 7 thin ones, and the wise men of Egypt are unable to solve the dreams. Joseph solves them and recommends appointing a wise man to collect a fifth of the crop during the good years. Pharaoh appoints Joseph ruler over all the land of Egypt, gives him a signet ring and a gold chain, and changes his name to Zaphenath-paneah. Joseph married Asenath, and had sons, Manasseh and Ephraim. During the years of famine, his brothers come to Egypt to buy grain. Joseph recognizes them and they do not recognize him. He accuses them of spying, imprisons them for 3 days, and demands that they bring Benjamin. Simeon is imprisoned, and Jacob refuses to send Benjamin until Judah takes responsibility for him. At the feast, Benjamin receives a portion 5 times larger, and Joseph hides his goblet in Benjamin's sack. The brothers are caught and return to the city, and here the portion ends. One of the verses in the portion is \"And Joseph was the ruler over the land.\" Joseph recommended preparing in advance for the hard years.",
-     "questions": [
-      "Which story about Joseph and his brothers do you remember from your childhood?",
-      "In your opinion, why is it important to save during good years for hard years? Explain.",
-      "Has it ever happened to you that you met someone after many years? How was it?"
-     ],
      "qlevels": {
       "easy": [
        "Did Pharaoh have dreams?",
@@ -766,18 +1732,18 @@
        "What was the new name that Pharaoh gave Joseph?",
        "Where did Joseph hide his cup?"
       ]
-     }
+     },
+     "questions": [
+      "What story about Joseph and his brothers do you remember from your childhood?",
+      "In your opinion, why is it important to save during good years for difficult years? Explain.",
+      "Has it ever happened to you that you met someone after many years? How was it?"
+     ]
     },
     "ru": {
      "title": "Глава Микец: от снов фараона до чаши в мешке Вениамина",
      "easy": "Фараон приснил два сна.\nИосиф истолковал их фараону.\nФараон назначил Иосифа правителем в Египте.\nБратья пришли в Египет покупать зерно.\nИосиф не открыл им, кто он.",
      "medium": "Глава начинается с того, что фараону снятся семь тучных коров и семь тощих коров, а также семь хороших колосьев и семь тощих. Иосиф, который находился в темнице, истолковывает сны и рекомендует собирать пятую часть урожая в хорошие годы, чтобы подготовиться к голоду. Фараон назначает его правителем Египта, и у Иосифа рождаются два сына, Менаше и Эфраим. В годы голода его братья приходят в Египет покупать зерно. Он узнает их, а они его не узнают. Он требует, чтобы они привели Вениамина, и глава заканчивается тем, что чаша Иосифа обнаруживается в мешке Вениамина. В этом году ее читают в субботу, 12 декабря, в Хануку.",
      "hard": "Глава Микец обычно читается в Хануку, а в этом году — в субботу, 12 декабря. Она начинается по прошествии двух лет с тех пор, как Иосиф сидел в темнице в Египте. Фараону снятся семь тучных коров и семь тощих коров, а также семь хороших колосьев и семь тощих, и мудрецы Египта не могут истолковать сны. Иосиф истолковывает их и рекомендует назначить разумного человека, который будет собирать пятую часть урожая в хорошие годы. Фараон назначает Иосифа правителем всей земли Египетской, дает ему кольцо с печатью и золотую цепь и меняет его имя на Цафнат-Паанеах. Иосиф взял в жены Асенеф, и у него родились сыновья, Менаше и Эфраим. В годы голода его братья приходят в Египет покупать зерно. Иосиф узнает их, а они его не узнают. Он обвиняет их в шпионаже, заключает их под стражу на три дня и требует, чтобы они привели Вениамина. Шимон взят под стражу, а Яков отказывается отсылать Вениамина, пока Иегуда не берет за него поручительство. На трапезе Вениамин получает порцию в пять раз больше, а Иосиф прячет свою чашу в мешке Вениамина. Братья задержаны и возвращаются в город, и на этом глава заканчивается. Один из стихов в главе — «Иосиф же был правителем страны». Иосиф рекомендовал заранее подготовиться к трудным годам.",
-     "questions": [
-      "Какую историю об Иосифе и его братьях вы помните из своего детства?",
-      "Как по вашему мнению, почему важно делать сбережения в хорошие годы в преддверии тяжелых лет? Обоснуйте.",
-      "Случалось ли вам когда-нибудь встретиться с кем-то спустя много лет? Как все прошло?"
-     ],
      "qlevels": {
       "easy": [
        "Снились ли фараону сны?",
@@ -794,18 +1760,18 @@
        "Какое новое имя дал фараон Иосифу?",
        "Где Йосеф спрятал свой кубок?"
       ]
-     }
+     },
+     "questions": [
+      "Какую историю об Иосифе и его братьях вы помните из своего детства?",
+      "По вашему мнению, почему важно копить в хорошие годы на случай тяжелых лет? Обоснуйте.",
+      "Случалось ли вам когда-нибудь встретиться с кем-то спустя много лет? Как это было?"
+     ]
     },
     "es": {
      "title": "Porción Miketz: desde los sueños de Faraón hasta la copa en el costal de Benjamín",
      "easy": "Faraón soñó dos sueños.\nJosé se los interpretó a Faraón.\nFaraón nombró a José gobernante en Egipto.\nLos hermanos vinieron a Egipto a comprar grano.\nJosé no les reveló quién era.",
      "medium": "La porción semanal comienza cuando Faraón sueña sobre siete vacas gordas y siete vacas flacas, y sobre siete espigas buenas y siete flacas. José, que estaba en la cárcel, interpreta los sueños y recomienda juntar una quinta parte de la cosecha en los años buenos para prepararse para el hambre. Faraón lo nombra gobernante sobre Egipto, y a José le nacen dos hijos, Manasés y Efraín. En los años de hambre sus hermanos vienen a Egipto a comprar grano. Él los reconoce y ellos no lo reconocen a él. Él exige que traigan a Benjamín, y la porción semanal termina cuando la copa de José es hallada en el saco de Benjamín. Este año la leen el sábado, 12 de diciembre, en Janucá.",
      "hard": "La porción semanal de Miketz se lee por lo general en Janucá, y este año el sábado, 12 de diciembre. Comienza al cabo de dos años desde que José estuvo sentado en la cárcel en Egipto. Faraón sueña sobre siete vacas gordas y siete vacas flacas, y sobre siete espigas buenas y siete flacas, y los sabios de Egipto no logran interpretar los sueños. José se los interpreta y recomienda nombrar a un hombre prudente que junte una quinta parte de la cosecha en los años buenos. Faraón nombra a José gobernante sobre toda la tierra de Egipto, le da un anillo de sellar y un collar de oro, y cambia su nombre a Zafnat-panea. José tomó por esposa a Asenat, y tuvo hijos, Manasés y Efraín. En los años de hambre sus hermanos vienen a Egipto a comprar grano. José los reconoce y ellos no lo reconocen a él. Él los acusa de espionaje, los encarcela tres días, y exige que traigan a Benjamín. Simeón es apresado, y Jacob se niega a enviar a Benjamín hasta que Judá toma sobre sí una fianza. En el banquete Benjamín recibe una porción cinco veces más grande, y José esconde su copa en el saco de Benjamín. Los hermanos son atrapados y regresan a la ciudad, y aquí termina la porción semanal. Uno de los versículos en la porción semanal es «Y José era el gobernante sobre la tierra». José recomendó prepararse de antemano para los años difíciles.",
-     "questions": [
-      "¿Qué historia sobre José y sus hermanos recuerdan ustedes de su infancia?",
-      "A juicio de ustedes, ¿por qué es importante ahorrar en los años buenos de cara a los años difíciles? Expliquen su respuesta.",
-      "¿Les pasó a ustedes alguna vez que se encontraron con alguien después de muchos años? ¿Cómo fue?"
-     ],
      "qlevels": {
       "easy": [
        "¿Soñó Faraón sueños?",
@@ -822,7 +1788,12 @@
        "¿Cuál fue el nombre nuevo que Faraón le dio a José?",
        "¿Dónde escondió Yosef su copa?"
       ]
-     }
+     },
+     "questions": [
+      "¿Qué historia sobre José y sus hermanos recuerdan de su infancia?",
+      "En opinión de ustedes, ¿por qué es importante ahorrar en años buenos para prepararse para años difíciles? Expliquen su respuesta.",
+      "¿Les ha pasado alguna vez que se encontraron con alguien después de muchos años? ¿Cómo fue?"
+     ]
     }
    },
    "audio": [
@@ -892,11 +1863,6 @@
      "easy": "A new light rail line opened in Jerusalem.\nIts name is Line L4.\nIt connects HaTurim to Gilo.\nIt has 22 stations.\n12 of them are new stations.",
      "medium": "A new light rail line, Line L4, began operating in Jerusalem between HaTurim and the Gilo neighborhood. According to an article in Maariv from Friday, December 4, its length is about 10 kilometers and it includes 22 stations, 12 of which are new. The line connects southern Jerusalem to the Givat Ram campus, Kiryat HaMemshala, and the Central Station. It is the 3rd line in the city, alongside L1 and L3. Between Gonenim and HaTurim, Line L3 and Line L4 will run together, at higher frequency. At the Central Station and at HaTurim station, you can transfer to Line L1.",
      "hard": "A new light rail line, Line L4 between HaTurim and the Gilo neighborhood, began operating in Jerusalem. According to an article in Maariv from Friday, December 4, its length is about 10 kilometers and it includes 22 stations, 12 of which are new. The line connects southern Jerusalem to the Givat Ram campus, Kiryat HaMemshala, the high-tech park, and the Central Station. It is the 3rd line in the city, alongside L1 between Neve Yaakov and Hadassah Ein Kerem, and L3 between Damascus Gate and Malha. Between the Gonenim and HaTurim stations, Line L3 and Line L4 will run together on a shared track section, at higher frequency. At the Central Station and at HaTurim station, you can transfer to Line L1, and the connections are expected to strengthen the link to Israel Railways' Navon Station. According to the article, a line to Mount Scopus is planned to open in the coming months, and test runs on Line L5 to Givat Shaul will begin later in 2027. Upon completion of the network, there will be 8 lines in Jerusalem for about 600 thousand passengers a day. The article also notes that Israel Railways will increase frequency on the Tel Aviv-Jerusalem line from 2 trains per hour to 3. The line began operating on the day the article was published, December 4, according to the article.",
-     "questions": [
-      "Have you ever ridden the light rail in Jerusalem? How was it?",
-      "In your opinion, what is the advantage of a light rail compared to a bus? Explain.",
-      "Where would you like to travel by light rail, if you had the opportunity?"
-     ],
      "qlevels": {
       "easy": [
        "Did a new light rail line open in Jerusalem?",
@@ -913,18 +1879,18 @@
        "Between which stations do L3 and L4 travel together?",
        "How many lines will there be in Jerusalem upon completion of the network, and how many passengers a day?"
       ]
-     }
+     },
+     "questions": [
+      "Have you ever ridden the light rail in Jerusalem? How was it?",
+      "In your opinion, what is the advantage of a light rail compared to a bus? Explain.",
+      "Where would you like to get by light rail, if you had the opportunity?"
+     ]
     },
     "ru": {
      "title": "Открылась новая линия трамвая в Иерусалиме: L4 от ха-Турим до Гило",
      "easy": "В Иерусалиме открылась новая линия трамвая.\nОна называется линия L4.\nОна соединяет ха-Турим и Гило.\nНа ней 22 станции.\n12 из них — новые станции.",
      "medium": "В Иерусалиме начала действовать новая линия трамвая — линия L4, между ха-Турим и районом Гило. Согласно статье в «Маарив» от пятницы, 4 декабря, ее длина составляет около 10 километров, и она включает 22 станции, из которых 12 — новые. Линия соединяет юг Иерусалима с кампусом Гиват-Рам, правительственным городком и центральным автовокзалом. Это третья линия в городе, наряду с L1 и L3. Между станциями Гоненим и ха-Турим линии L3 и L4 будут ходить вместе, с более высокой частотой. На центральном автовокзале и на станции ха-Турим можно пересесть на линию L1.",
      "hard": "В Иерусалиме начала действовать новая линия трамвая — линия L4 между ха-Турим и районом Гило. Согласно статье в «Маарив» от пятницы, 4 декабря, ее длина составляет около 10 километров, и она включает 22 станции, из которых 12 — новые. Линия соединяет юг Иерусалима с кампусом Гиват-Рам, правительственным городком, парком высоких технологий и центральным автовокзалом. Это третья линия в городе, наряду с L1 между Неве-Яаков и «Хадаса Эйн-Керем» и L3 между Шхемскими воротами и Малхой. Между станциями Гоненим и ха-Турим линии L3 и L4 будут ходить вместе по общему участку путей, с более высокой частотой. На центральном автовокзале и на станции ха-Турим можно перейти на линию L1, и эти пересадки, как ожидается, укрепят связь со станцией Навон компании «Ракевет Исраэль». Согласно статье, линию на Хар ха-Цофим планируется открыть в ближайшие месяцы, а тестовые поездки по линии L5 до Гиват-Шауль начнутся позже в 2027 году. После завершения строительства сети в Иерусалиме будет 8 линий примерно для 600 тысяч пассажиров в день. В статье также отмечается, что «Ракевет Исраэль» увеличит частоту движения на линии Тель-Авив — Иерусалим с 2 поездов в час до 3. Линия начала работать в день публикации статьи, 4 декабря, согласно статье.",
-     "questions": [
-      "Вы когда-нибудь ездили на трамвае в Иерусалиме? Как вам впечатления?",
-      "Как вы считаете, в чем преимущество трамвая перед автобусом? Объясните.",
-      "Куда бы вам хотелось поехать на трамвае, если бы у вас была такая возможность?"
-     ],
      "qlevels": {
       "easy": [
        "Открылась ли новая линия трамвая в Иерусалиме?",
@@ -941,18 +1907,18 @@
        "Между какими станциями L3 и L4 курсируют вместе?",
        "Сколько линий будет в Иерусалиме после завершения сети и сколько пассажиров в день?"
       ]
-     }
+     },
+     "questions": [
+      "Ездили ли вы когда-нибудь на легком поезде в Иерусалиме? Как это было?",
+      "По вашему мнению, в чем преимущество легкого поезда по сравнению с автобусом? Обоснуйте.",
+      "Куда бы вы хотели добраться на легком поезде, если бы у вас была такая возможность?"
+     ]
     },
     "es": {
      "title": "Se inauguró una nueva línea del tren ligero en Jerusalén: L4 de HaTorim a Gilo",
      "easy": "En Jerusalén se inauguró una nueva línea del tren ligero.\nSu nombre es línea L4.\nConecta HaTorim con Gilo.\nTiene 22 estaciones.\n12 de ellas son estaciones nuevas.",
      "medium": "En Jerusalén comenzó a funcionar una nueva línea del tren ligero, la línea L4, entre HaTorim y el barrio de Gilo. Según un artículo en Maariv del viernes 4 de diciembre, su longitud es de unos 10 kilómetros e incluye 22 estaciones, de las cuales 12 son nuevas. La línea conecta el sur de Jerusalén con el campus de Givat Ram, la KIRYAT HAMEMSHALA y la Estación Central. Es la tercera línea en la ciudad, junto con L1 y L3. Entre Gonenim y HaTorim viajarán la línea L3 y la línea L4 juntas, con mayor frecuencia. En la Estación Central y en la estación HaTorim se puede hacer transbordo a la línea L1.",
      "hard": "En Jerusalén comenzó a funcionar una nueva línea del tren ligero, la línea L4 entre HaTorim y el barrio de Gilo. Según un artículo en Maariv del viernes 4 de diciembre, su longitud es de unos 10 kilómetros e incluye 22 estaciones, de las cuales 12 son nuevas. La línea conecta el sur de Jerusalén con el campus de Givat Ram, la KIRYAT HAMEMSHALA, el parque de alta tecnología y la Estación Central. Es la tercera línea en la ciudad, junto con L1 entre Neve Yaakov y Hadassah Ein Karem, y L3 entre Puerta de Damasco y Malha. Entre las estaciones Gonenim y HaTorim viajarán la línea L3 y la línea L4 juntas en un tramo de vía compartido, con mayor frecuencia. En la Estación Central y en la estación HaTorim se puede hacer transbordo a la línea L1, y se espera que las conexiones refuercen la conexión con la estación Navon de Ferrocarriles de Israel. Según el artículo, está previsto que una línea a Monte Scopus se abra en los próximos meses, y las pruebas de circulación en la línea L5 a Givat Shaul comenzarán a finales de 2027. Con la finalización de la red, habrá en Jerusalén ocho líneas para unos 600 mil pasajeros por día. El artículo también señala que Ferrocarriles de Israel aumentará la frecuencia en la línea Tel Aviv-Jerusalén de dos trenes por hora a tres. La línea comenzó a funcionar el día de la publicación del artículo, el 4 de diciembre, según el artículo.",
-     "questions": [
-      "¿Alguna vez viajaron en el tren ligero en Jerusalén? ¿Cómo estuvo?",
-      "A juicio de ustedes, ¿cuál es la ventaja de un tren ligero en comparación con un autobús? Justifiquen.",
-      "¿A dónde les gustaría llegar en tren ligero, si tuvieran la oportunidad?"
-     ],
      "qlevels": {
       "easy": [
        "¿Se inauguró una nueva línea del tren ligero en Jerusalén?",
@@ -969,7 +1935,12 @@
        "¿Entre qué estaciones viajan L3 y L4 juntas?",
        "¿Cuántas líneas habrá en Jerusalén con la finalización de la red, y cuántos pasajeros por día?"
       ]
-     }
+     },
+     "questions": [
+      "¿Han viajado alguna vez en el tren ligero en Jerusalén? ¿Cómo fue?",
+      "En opinión de ustedes, ¿cuál es la ventaja de un tren ligero en comparación con un autobús? Expliquen su respuesta.",
+      "¿A dónde les gustaría llegar en tren ligero, si tuvieran la oportunidad?"
+     ]
     }
    },
    "audio": [
@@ -1039,11 +2010,6 @@
      "easy": "The National Insurance Institute is moving up benefit payments.\nThis is in honor of Hanukkah and Christmas.\nPayment will be on December 23.\nInstead of on December 28.\nThis includes the senior citizen allowance and the nursing care allowance.",
      "medium": "The National Insurance Institute announced on December 1, 2026, that it will move up the payment date of long-term benefits for the month of December. The payment will be on December 23, instead of on December 28. The early payment is being made in honor of the Hanukkah holiday and Christmas, in order to help with preparations for the holiday and with expenses following Hanukkah. The announcement includes the senior citizen allowance, survivors, work injury victims, alimony, disability, mobility, and nursing care. The payment schedule can be seen on the National Insurance Institute website. Anyone who receives one of these allowances can plan their expenses according to the earlier date. The announcement includes only the allowances on the list.",
      "hard": "National Insurance announced on December 1, 2026, an earlier payment date for long-term allowances for the month of December. According to the announcement on the National Insurance website, the payment will be on December 23, 2026, instead of on December 28. The reason stated in the announcement is the Hanukkah holiday and Christmas, and the early payment is meant to assist in preparations for Christmas and with expenses following the Hanukkah holiday. The list of allowances in the announcement includes the senior citizen allowance, survivors, work injury victims, alimony, disability, mobility, nursing care, and Prisoners of Zion. The announcement includes only the allowances on the list, and contains no reference to other allowances. The schedule of payment dates for all allowances can be viewed on the National Insurance website. Anyone receiving one of these allowances can plan the month's expenses according to the early date. The announcement states the new payment date, and it does not explicitly say when the money will enter the bank account. The announcement was published on the news page of National Insurance. Amounts and additional conditions are not detailed in the announcement. Anyone who has questions about their personal payment date can contact National Insurance. The only reason stated for moving the date up is the holidays.",
-     "questions": [
-      "Do you remember how you received money each month, at the bank or at the post office? How was it?",
-      "In your opinion, why is it important to plan expenses in advance? Explain.",
-      "What do you like to prepare or buy before a holiday?"
-     ],
      "qlevels": {
       "easy": [
        "Will the payment be moved up?",
@@ -1060,18 +2026,18 @@
        "Which allowances appear in the list in the announcement?",
        "What was not stated in the announcement regarding the entry into the bank account?"
       ]
-     }
+     },
+     "questions": [
+      "Do you remember how you received money every month, at the bank or at the post office? How was it?",
+      "In your opinion, why is it important to plan expenses in advance? Explain.",
+      "What do you like to prepare or buy for a holiday?"
+     ]
     },
     "ru": {
      "title": "«Битуах леуми» переносит выплату пособий за декабрь на более ранний срок",
      "easy": "«Битуах леуми» выплачивает пособия раньше обычного.\nЭто приурочено к Хануке и Рождеству.\nВыплата будет 23 декабря.\nВместо 28 декабря.\nСюда входят пособие по старости и пособие по уходу.",
      "medium": "«Битуах леуми» сообщил 1 декабря 2026 года, что перенесет дату выплаты долгосрочных пособий за декабрь на более ранний срок. Выплата состоится 23 декабря вместо 28 декабря. Перенос сделан по случаю праздников Ханука и Рождество, чтобы помочь с подготовкой к празднику и расходами в связи с Ханукой. Сообщение касается пособий по старости, по потере кормильца, пострадавшим на производстве, алиментов, по инвалидности, по ограниченной подвижности и по уходу. График выплат можно посмотреть на сайте «Битуах леуми». Те, кто получает одно из этих пособий, могут планировать расходы с учетом более ранней даты. Сообщение касается только пособий из этого списка.",
      "hard": "«Битуах леуми» сообщил 1 декабря 2026 года о переносе на более ранний срок выплаты долгосрочных пособий за декабрь. Согласно сообщению на сайте «Битуах леуми», выплата состоится 23 декабря 2026 года вместо 28 декабря. Причиной, указанной в сообщении, являются праздники Ханука и Рождество, а досрочная выплата призвана помочь в подготовке к Рождеству и с расходами в связи с праздником Ханука. В списке пособий в сообщении значатся пособие по старости, по потере кормильца, пострадавшим на производстве, алименты, по инвалидности, по ограниченной подвижности, по уходу и узникам Сиона. Сообщение касается только пособий из списка и не затрагивает другие пособия. График выплат всех пособий можно посмотреть на сайте «Битуах леуми». Те, кто получает одно из этих пособий, могут спланировать расходы на месяц с учетом более раннего срока. В сообщении указана новая дата выплаты, но не сказано прямо, когда деньги поступят на банковский счет. Сообщение опубликовано на странице новостей «Битуах леуми». В сообщении не уточняются суммы и дополнительные условия. Те, у кого есть вопросы по поводу даты личной выплаты, могут обратиться в «Битуах леуми». Единственная причина переноса, указанная в сообщении, — это праздники.",
-     "questions": [
-      "Помните ли вы, как получали деньги каждый месяц — в банке или на почте? Как это было?",
-      "Как вы думаете, почему важно планировать расходы заранее? Объясните.",
-      "Что вы любите готовить или покупать к празднику?"
-     ],
      "qlevels": {
       "easy": [
        "Будет ли выплата перенесена на более ранний срок?",
@@ -1088,18 +2054,18 @@
        "Какие пособия указаны в списке в сообщении?",
        "О чем не сказано в сообщении касательно поступления на банковский счет?"
       ]
-     }
+     },
+     "questions": [
+      "Помните ли вы, как получали деньги каждый месяц, в банке или на почте? Как это было?",
+      "По вашему мнению, почему важно планировать расходы заранее? Обоснуйте.",
+      "Что вы любите готовить или покупать к празднику?"
+     ]
     },
     "es": {
      "title": "El Seguro Nacional adelanta el pago de las asignaciones para el mes de diciembre",
      "easy": "El Seguro Nacional adelanta el pago de las asignaciones.\nEs con motivo de Hanukkah y Navidad.\nEl pago será el 23 de diciembre.\nEn lugar del 28 de diciembre.\nEsto incluye la asignación de ciudadano veterano y la asignación de dependencia.",
      "medium": "El Seguro Nacional anunció el 1 de diciembre de 2026 que adelantará la fecha de pago de las asignaciones a largo plazo para el mes de diciembre. El pago será el 23 de diciembre, en lugar del 28 de diciembre. El adelanto se realiza con motivo de la festividad de Hanukkah y la Navidad, para ayudar en los preparativos para la festividad y en los gastos derivados de la festividad de Hanukkah. El anuncio incluye la asignación de ciudadano veterano, sobrevivientes, víctimas de accidentes de trabajo, manutención, discapacidad, movilidad y dependencia. El calendario de fechas de pago se puede ver en el sitio web del Seguro Nacional. Quien reciba una de estas asignaciones puede planificar los gastos según la fecha temprana. El anuncio incluye solo las asignaciones que están en la lista.",
      "hard": "El Instituto Nacional de Seguros (Bituach Leumi) anunció el 1 de diciembre de 2026 el adelanto de la fecha de pago de las pensiones de largo plazo para el mes de diciembre. Según el anuncio en el sitio web del Instituto Nacional de Seguros, el pago será el 23 de diciembre de 2026, en lugar del 28 de diciembre. El motivo indicado en el anuncio es la festividad de Hanukkah y la Navidad, y se supone que el pago adelantado ayudará en los preparativos para la Navidad y con los gastos a consecuencia de la festividad de Hanukkah. En la lista de pensiones que figura en el anuncio aparecen pensión de ciudadano veterano, de sobrevivientes, de víctimas de accidentes laborales, de alimentos, de discapacidad, de movilidad, de enfermería y de prisioneros de Sion. El anuncio incluye solo las pensiones de la lista y no hace referencia a otras pensiones. El calendario de fechas de pago de todas las pensiones se puede ver en el sitio web del Instituto Nacional de Seguros. Quien recibe una de estas pensiones puede planificar los gastos del mes según la fecha adelantada. El anuncio señala la nueva fecha de pago y no se dice explícitamente en él cuándo ingresará el dinero a la cuenta bancaria. El anuncio fue publicado en la página de noticias del Instituto Nacional de Seguros. En el anuncio no se detallan montos ni condiciones adicionales. Quien tenga preguntas sobre la fecha de su pago personal puede dirigirse al Instituto Nacional de Seguros. El único motivo indicado para el adelanto son las festividades.",
-     "questions": [
-      "¿Recuerdan cómo recibían el dinero cada mes, en el banco o en el correo? ¿Cómo era?",
-      "En opinión de ustedes, ¿por qué es importante planificar los gastos de antemano? Justifiquen.",
-      "¿Qué les gusta preparar o comprar para una festividad?"
-     ],
      "qlevels": {
       "easy": [
        "¿Se adelantará el pago?",
@@ -1116,7 +2082,12 @@
        "¿Qué pensiones aparecen en la lista del anuncio?",
        "¿Qué no se dice en el anuncio respecto al ingreso a la cuenta bancaria?"
       ]
-     }
+     },
+     "questions": [
+      "¿Recuerdan cómo recibían dinero cada mes, en el banco o en el correo? ¿Cómo era eso?",
+      "En opinión de ustedes, ¿por qué es importante planificar los gastos de antemano? Expliquen su respuesta.",
+      "¿Qué les gusta preparar o comprar para una festividad?"
+     ]
     }
    },
    "audio": [
@@ -1186,11 +2157,6 @@
      "easy": "Cranes migrate from Europe to Africa.\nThey pass through Israel.\nIn Agamon Hula, 19,600 cranes were counted.\nSome of them stay in Israel all winter.\nThe cranes migrate as a family.",
      "medium": "Every year, cranes migrate from Europe to Africa through Israel, and some of them stay here all winter. According to an article in Maariv from November 14, 19,600 cranes were counted at Agamon Hula. According to the article, cranes are especially strong birds, and unlike other large birds, they also migrate at night. In the autumn migration, they migrate as a family, parents and young that hatched this past spring. They maintain contact with each other mainly through calls, and recognize their family members' calls even within a large flock. The article was published on the Maariv website on November 14.",
      "hard": "Every year, cranes migrate from Europe to Africa through Israel, and some of them stay here all winter. According to an article in Maariv from November 14, 19,600 cranes were counted at Agamon Hula that week, and the sight attracted thousands of visitors. According to the article, the Israel Nature and Parks Authority reported heavy visitor traffic, and on one Saturday morning there were 3,300 visitors at the Agamon. Spokespeople for the Agamon, of KKL-JNF, stated that the Agamon is one of the most important habitats in Israel and in the world and a critical stopping point for migratory birds, which receive shelter there for rest, food, and gathering energy to continue migration. The article also notes that cranes are especially strong birds, and unlike other large birds, they also migrate at night. In the autumn migration, they migrate as a family, parents and young that hatched this past spring. They maintain the family unit mainly through vocal communication, and recognize their family members' calls even within a large flock. The article does not include recommendations for viewers. The cranes arrive on migration from Europe to Africa and stop at Agamon Hula to rest and gather strength. The cover photo of the article was taken at Agamon Hula on November 10. The data is from the week the article was published, so the number of cranes today may be different.",
-     "questions": [
-      "Have you ever seen a migrating flock of birds? Where, and what did you feel?",
-      "In your opinion, why is it important to protect resting places for birds? Explain.",
-      "Which bird do you like to see the most?"
-     ],
      "qlevels": {
       "easy": [
        "Do cranes migrate from Europe to Africa?",
@@ -1207,18 +2173,18 @@
        "What did the Agamon spokesperson say about the importance of the place?",
        "What is special about the migration of the cranes compared to other large birds?"
       ]
-     }
+     },
+     "questions": [
+      "Have you ever seen a migrating flock of birds? Where and what did you feel?",
+      "In your opinion, why is it important to preserve resting places for birds? Explain.",
+      "Which bird do you love to see the most?"
+     ]
     },
     "ru": {
      "title": "Журавли в Агмон ха-Хула: интересная информация о перелетных птицах",
      "easy": "Журавли мигрируют из Европы в Африку.\nОни пролетают через Израиль.\nВ Агмон ха-Хула насчитали 19,600 журавлей.\nЧасть из них остается в Израиле на всю зиму.\nЖуравли мигрируют семьями.",
      "medium": "Журавли каждый год мигрируют из Европы в Африку через Израиль, и часть из них остается здесь на всю зиму. Согласно статье в «Маарив» от 14 ноября, в Агмон ха-Хула насчитали 19,600 журавлей. Как отмечается в статье, журавли — особенно сильные птицы, и, в отличие от других крупных птиц, они летят и ночью. Во время осенней миграции они перемещаются семьями: родители и птенцы, вылупившиеся прошлой весной. Они поддерживают связь между собой в основном голосом и узнают голоса членов семьи даже внутри большой стаи. Статья была опубликована на сайте «Маарив» 14 ноября.",
      "hard": "Журавли каждый год мигрируют из Европы в Африку через Израиль, и часть из них остается здесь на всю зиму. Согласно статье в «Маарив» от 14 ноября, на той неделе в Агмон ха-Хула насчитали 19,600 журавлей, и это зрелище привлекло тысячи посетителей. Как сообщается в статье, в Управлении природы и парков отметили большой наплыв посетителей, и в одно субботнее утро в Агмоне было 3,300 посетителей. Пресс-служба Агмона от Еврейского национального фонда (ККЛ) сообщила, что Агмон является одним из важнейших мест обитания в Израиле и в мире и критической точкой остановки для перелетных птиц, где они находят убежище для отдыха, пищу и запас энергии для продолжения перелета. В статье также отмечается, что журавли — особенно сильные птицы, и, в отличие от других крупных птиц, они летят и ночью. Во время осенней миграции они перемещаются семьями: родители и птенцы, вылупившиеся прошлой весной. Они сохраняют семейную ячейку в основном благодаря голосовому общению и узнают голоса членов семьи даже внутри большой стаи. Статья не содержит рекомендаций для наблюдателей. Журавли прилетают во время миграции из Европы в Африку и останавливаются в Агмон ха-Хула, чтобы отдохнуть и набраться сил. Фотография на обложке статьи была сделана в Агмон ха-Хула 10 ноября. Данные относятся к той неделе, когда была опубликована статья, поэтому число журавлей сегодня может быть другим.",
-     "questions": [
-      "Видели ли вы когда-нибудь стаю перелетных птиц? Где это было и что вы чувствовали?",
-      "Как вы думаете, почему важно сохранять места отдыха для птиц? Объясните.",
-      "За какой птицей вам больше всего нравится наблюдать?"
-     ],
      "qlevels": {
       "easy": [
        "Мигрируют ли журавли из Европы в Африку?",
@@ -1235,18 +2201,18 @@
        "Что пресс-служба агмона сказала о важности этого места?",
        "Что особенного в миграции журавлей в отличие от других крупных птиц?"
       ]
-     }
+     },
+     "questions": [
+      "Видели ли вы когда-нибудь стаю мигрирующих птиц? Где и что вы почувствовали?",
+      "По вашему мнению, почему важно сохранять места отдыха для птиц? Обоснуйте.",
+      "Какую птицу вы больше всего любите видеть?"
+     ]
     },
     "es": {
      "title": "Grullas en el Agam Hula: información interesante sobre las aves migratorias",
      "easy": "Las grullas migran de Europa a África.\nPasando a través de Israel.\nEn el Agam Hula se contaron 19,600 grullas.\nAlgunas de ellas se quedan en Israel todo el invierno.\nLas grullas migran en familia.",
      "medium": "Las grullas migran cada año de Europa a África a través de Israel, y algunas de ellas se quedan aquí todo el invierno. Según un artículo en Maariv del 14 de noviembre, se contaron en el Agam Hula 19,600 grullas. Según el artículo, las grullas son aves especialmente fuertes y, a diferencia de otras aves grandes, migran también de noche. En la migración de otoño migran en familia, padres y jóvenes que nacieron en la primavera pasada. Mantienen el vínculo entre ellos principalmente mediante sonidos, y reconocen las voces de los familiares incluso dentro de una gran bandada. El artículo fue publicado en el sitio web de Maariv el 14 de noviembre.",
      "hard": "Las grullas migran cada año de Europa a África a través de Israel, y algunas de ellas se quedan aquí todo el invierno. Según un artículo en Maariv del 14 de noviembre, se contaron en el Agam Hula 19,600 grullas en esa semana, y el espectáculo atrajo a miles de visitantes. Según el artículo, en la Autoridad de Naturaleza y Parques informaron sobre una gran afluencia de visitantes, y en una mañana de sábado se encontraron en el lago 3,300 visitantes. La portavocía del lago, del Keren Kayemet LeIsrael (JNF), indicó que el lago es uno de los hábitats más importantes de Israel y del mundo y un punto de parada crítico para las aves migratorias, que reciben en él refugio para descansar, alimento y acumulación de energía para continuar la migración. El artículo señala además que las grullas son aves especialmente fuertes y, a diferencia de otras aves grandes, migran también de noche. En la migración de otoño migran en familia, padres y jóvenes que nacieron en la primavera pasada. Mantienen la unidad familiar principalmente mediante comunicación vocal, y reconocen las voces de los familiares incluso dentro de una gran bandada. El artículo no incluye recomendaciones para los observadores. Las grullas llegan en la migración de Europa a África y se detienen en el Agam Hula para descansar y acumular fuerzas. La imagen de portada del artículo fue tomada en el Agam Hula el 10 de noviembre. Los datos son de la semana en que se publicó el artículo, por lo que es posible que el número de grullas hoy sea diferente.",
-     "questions": [
-      "¿Alguna vez vieron una bandada de aves migratorias? ¿Dónde y qué sintieron?",
-      "En opinión de ustedes, ¿por qué es importante preservar los lugares de descanso para las aves? Justifiquen.",
-      "¿Qué ave les gusta más ver?"
-     ],
      "qlevels": {
       "easy": [
        "¿Migran las grullas de Europa a África?",
@@ -1263,7 +2229,12 @@
        "¿Qué dijo la portavocía de Agamón sobre la importancia del lugar?",
        "¿Qué tiene de especial la migración de las grullas en comparación con otras aves grandes?"
       ]
-     }
+     },
+     "questions": [
+      "¿Alguna vez vieron una bandada de pájaros migratorios? ¿Dónde y qué sintieron?",
+      "En opinión de ustedes, ¿por qué es importante proteger los lugares de descanso para las aves? Expliquen su respuesta.",
+      "¿Qué ave les gusta más ver?"
+     ]
     }
    },
    "audio": [
@@ -1351,7 +2322,7 @@
       ]
      },
      "questions": [
-      "Which Chava Alberstein song do you remember? Where did you hear it?",
+      "Which song by Chava Alberstein do you remember? Where did you hear it?",
       "In your opinion, what makes a song stay with us for many years? Explain.",
       "How would you like to celebrate an 80th birthday?"
      ]
@@ -1380,8 +2351,8 @@
      },
      "questions": [
       "Какую песню Хавы Альберштейн вы помните? Где вы ее слышали?",
-      "По вашему мнению, что заставляет песню оставаться с нами долгие годы? Обоснуйте.",
-      "Как бы вы хотели отпраздновать 80-й день рождения?"
+      "По вашему мнению, что заставляет песню оставаться с нами много лет? Обоснуйте.",
+      "Как бы вы хотели отметить 80-й день рождения?"
      ]
     },
     "es": {
@@ -1408,8 +2379,8 @@
      },
      "questions": [
       "¿Qué canción de Chava Alberstein recuerdan? ¿Dónde la escucharon?",
-      "En su opinión, ¿qué hace que una canción permanezca con nosotros durante muchos años? Expliquen su respuesta.",
-      "¿Cómo les gustaría celebrar un cumpleaños número 80?"
+      "En opinión de ustedes, ¿qué hace que una canción permanezca con nosotros durante muchos años? Expliquen su respuesta.",
+      "¿Cómo les gustaría celebrar un cumpleaños 80?"
      ]
     }
    },
@@ -1498,7 +2469,7 @@
       ]
      },
      "questions": [
-      "Do you remember the formation of a new government in the past? What was it like?",
+      "Do you remember the establishment of a new government in the past? How was it?",
       "In your opinion, why is it important to listen to several sides before deciding? Explain.",
       "What would you like every government to take care of first and foremost?"
      ]
@@ -1526,9 +2497,9 @@
       ]
      },
      "questions": [
-      "Помните ли вы создание нового правительства в прошлом? Каким оно было?",
-      "По вашему мнению, почему важно выслушать несколько сторон перед принятием решения? Обоснуйте.",
-      "О чем, по вашему мнению, каждое правительство должно заботиться в первую очередь?"
+      "Помните ли вы создание нового правительства в прошлом? Как это было?",
+      "По вашему мнению, почему важно выслушать несколько сторон, прежде чем принимать решение? Обоснуйте.",
+      "О чем вы хотели бы, чтобы любое правительство заботилось в первую очередь?"
      ]
     },
     "es": {
@@ -1555,8 +2526,8 @@
      },
      "questions": [
       "¿Recuerdan la formación de un nuevo gobierno en el pasado? ¿Cómo fue?",
-      "En su opinión, ¿por qué es importante escuchar a varias partes antes de tomar una decisión? Expliquen su respuesta.",
-      "¿Qué les gustaría que todo gobierno atendiera en primer y ante todo lugar?"
+      "En opinión de ustedes, ¿por qué es importante escuchar a varios lados antes de decidir? Expliquen su respuesta.",
+      "¿Qué les gustaría que todo gobierno se ocupe en primer y principal lugar?"
      ]
     }
    },
@@ -1646,8 +2617,8 @@
      },
      "questions": [
       "Have you ever heard a song by Billie Holiday or another jazz singer? How did you feel?",
-      "In your opinion, is there any point in righting a wrong even many years later? Explain.",
-      "What style of music do you like listening to the most?"
+      "In your opinion, is there a point in correcting an injustice even many years later? Explain.",
+      "What style of music do you like to listen to the most?"
      ]
     },
     "ru": {
@@ -1673,9 +2644,9 @@
       ]
      },
      "questions": [
-      "Слышали ли вы когда-нибудь песню Билли Холидей или другой джазовой певицы? Что вы чувствовали?",
-      "По вашему мнению, имеет ли смысл исправлять несправедливость даже спустя много лет? Обоснуйте.",
-      "Какой музыкальный стиль вы больше всего любите слушать?"
+      "Слышали ли вы когда-нибудь песню Билли Холидей или другой джазовой певицы? Что вы почувствовали?",
+      "По вашему мнению, есть ли смысл исправлять несправедливость даже спустя много лет? Обоснуйте.",
+      "Какой стиль музыки вы больше всего любите слушать?"
      ]
     },
     "es": {
@@ -1701,8 +2672,8 @@
       ]
      },
      "questions": [
-      "¿Alguna vez han escuchado una canción de Billie Holiday o de otra cantante de jazz? ¿Cómo se sintieron?",
-      "En su opinión, ¿tiene sentido corregir una injusticia incluso muchos años después? Expliquen su respuesta.",
+      "¿Alguna vez escucharon una canción de Billie Holiday o de otra cantante de jazz? ¿Cómo se sintieron?",
+      "En opinión de ustedes, ¿tiene sentido corregir una injusticia incluso muchos años después? Expliquen su respuesta.",
       "¿Qué estilo de música les gusta más escuchar?"
      ]
     }
@@ -1793,8 +2764,8 @@
      },
      "questions": [
       "How do you like rainy days? What do you do on them?",
-      "In your opinion, why is it important to check the forecast before leaving home? Explain.",
-      "What hot dish do you like most in the winter?"
+      "In your opinion, why is it important to check the forecast before leaving the house? Explain.",
+      "Which warm food do you like the most in the winter?"
      ]
     },
     "ru": {
@@ -1820,7 +2791,7 @@
       ]
      },
      "questions": [
-      "Как вы относитесь к дождливым дням? Что вы в них делаете?",
+      "Как вы любите дождливые дни? Что вы в них делаете?",
       "По вашему мнению, почему важно следить за прогнозом погоды перед выходом из дома? Обоснуйте.",
       "Какое горячее блюдо вы больше всего любите зимой?"
      ]
@@ -1849,7 +2820,7 @@
      },
      "questions": [
       "¿Cómo les gustan los días lluviosos? ¿Qué hacen en ellos?",
-      "En su opinión, ¿por qué es importante informarse sobre el pronóstico del tiempo antes de salir de casa? Expliquen su respuesta.",
+      "En opinión de ustedes, ¿por qué es importante informarse sobre el pronóstico del tiempo antes de salir de casa? Expliquen su respuesta.",
       "¿Qué plato caliente les gusta más en invierno?"
      ]
     }
@@ -1939,9 +2910,9 @@
       ]
      },
      "questions": [
-      "What Hanukkah custom do you remember from your childhood home?",
-      "In your opinion, why is it important to light the hanukkiah in a place where it can be seen? Explain.",
-      "What is the most delicious sufganiyah or latke you have ever eaten?"
+      "Which Hanukkah custom do you remember from your childhood home?",
+      "In your opinion, why is it important to light the Hanukkah menorah in a place where it can be seen? Explain.",
+      "What is the most delicious sufganiyah or levivot that you have eaten?"
      ]
     },
     "ru": {
@@ -1968,8 +2939,8 @@
      },
      "questions": [
       "Какой обычай Хануки вы помните из дома своего детства?",
-      "По вашему мнению, почему важно зажигать ханукаю на видном месте? Обоснуйте.",
-      "Какая пончик или латке были самыми вкусными из тех, что вы ели?"
+      "По вашему мнению, почему важно зажигать ханукию там, где ее видно? Обоснуйте.",
+      "Какой пончик или латкес вы ели самый вкусный?"
      ]
     },
     "es": {
@@ -1996,8 +2967,8 @@
      },
      "questions": [
       "¿Qué costumbre de Hanukkah recuerdan de la casa de su infancia?",
-      "En su opinión, ¿por qué es importante encender la januquiá en un lugar donde se vea? Expliquen su respuesta.",
-      "¿Cuál es el sufganiyá o el latke más sabroso que han comido?"
+      "En opinión de ustedes, ¿por qué es importante encender la januakía en un lugar donde se vea? Expliquen su respuesta.",
+      "¿Cuál es el sufganiyá o el levivá más delicioso que han comido?"
      ]
     }
    },
@@ -5637,9 +6608,9 @@
       ]
      },
      "questions": [
-      "Do you remember a time when a unity government was formed in Israel? What do you remember from it?",
+      "Do you remember a time when a unity government was established in the country? What do you remember from it?",
       "In your opinion, what is important for different parties to succeed in working together? Explain.",
-      "How do you keep up with the news, and what is important for you to know before elections?"
+      "How do you keep updated on the news, and what is important for you to know before elections?"
      ]
     },
     "ru": {
@@ -5665,9 +6636,9 @@
       ]
      },
      "questions": [
-      "Помните ли вы период, когда в стране было создано правительство национального единства? Что вам из него запомнилось?",
-      "По вашему мнению, что важно для того, чтобы разные партии смогли работать вместе? Обоснуйте.",
-      "Как вы узнаете новости и что вам важно знать перед выборами?"
+      "Вы помните период, когда в стране было создано правительство национального единства? Что вам из этого запомнилось?",
+      "По вашему мнению, что важно, чтобы разные партии смогли работать вместе? Обоснуйте.",
+      "Как вы узнаете новости и что для вас важно знать перед выборами?"
      ]
     },
     "es": {
@@ -5693,7 +6664,7 @@
       ]
      },
      "questions": [
-      "¿Recuerdan una época en la que se estableció un gobierno de unidad en el país? ¿Qué recuerdan de ella?",
+      "¿Recuerdan una época en la que se estableció un gobierno de unidad en el país? ¿Qué recuerdan de él?",
       "En su opinión, ¿qué es importante para que diferentes partidos logren trabajar juntos? Expliquen su respuesta.",
       "¿Cómo se mantienen informados sobre las noticias y qué es importante para ustedes saber antes de unas elecciones?"
      ]
@@ -6079,8 +7050,8 @@
      },
      "questions": [
       "Do you remember this story from the news or from books? What do you remember?",
-      "When did you feel that you had to stand your ground? Tell us.",
-      "What do you think about silent protest as a way to achieve change? Explain."
+      "When did you feel that you needed to stand your ground? Tell us.",
+      "What is your opinion on a quiet protest as a way to achieve change? Explain."
      ]
     },
     "ru": {
@@ -6106,8 +7077,8 @@
       ]
      },
      "questions": [
-      "Помните ли вы эту историю из новостей или из книг? Что вам запомнилось?",
-      "Когда вы чувствовали, что должны стоять на своем? Расскажите.",
+      "Вы помните эту историю из новостей или из книг? Что вам запомнилось?",
+      "Когда вы чувствовали, что вам нужно отстаивать свое мнение? Расскажите.",
       "Что вы думаете о тихом протесте как способе добиться изменений? Обоснуйте."
      ]
     },
@@ -6135,7 +7106,7 @@
      },
      "questions": [
       "¿Recuerdan esta historia de las noticias o de los libros? ¿Qué es lo que recuerdan?",
-      "¿Cuándo sintieron que necesitaban hacerse valer? Cuéntennos.",
+      "¿Cuándo sintieron que necesitaban hacerse respetar? Cuéntennos.",
       "¿Qué opinan de una protesta silenciosa como forma de lograr un cambio? Expliquen su respuesta."
      ]
     }
@@ -7141,7 +8112,7 @@
      },
      "questions": [
       "Что вы знаете о Швейцарии, и бывали ли вы в ней или слышали о ней?",
-      "Должна ли, по вашему мнению, нейтральная страна продавать оружие? Обоснуйте.",
+      "По вашему мнению, должна ли нейтральная страна продавать оружие? Обоснуйте.",
       "Какой швейцарский продукт вы знаете?"
      ]
     },
@@ -7168,7 +8139,7 @@
       ]
      },
      "questions": [
-      "¿Qué saben sobre Suiza, y si la han visitado o han oído hablar de ella?",
+      "¿Qué saben sobre Suiza y si la han visitado o han oído hablar de ella?",
       "En su opinión, ¿debe un país neutral vender armas? Expliquen su respuesta.",
       "¿Qué producto suizo conocen?"
      ]
