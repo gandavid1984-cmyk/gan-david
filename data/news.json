@@ -6,6 +6,915 @@
  },
  "items": [
   {
+   "id": "2026-12-06-birthdays-1",
+   "topic": "birthdays",
+   "title": "נולדו היום, 6 בדצמבר: גרשווין, ברובק, ניק פארק ואנטטוקומפו",
+   "easy": "ארבעה אנשים מפורסמים נולדו ב-6 בדצמבר.\nאירה גרשווין כתב מילים לשירים.\nדייב ברובק היה פסנתרן ג'אז.\nניק פארק יצר את וולאס וגרומיט.\nיאניס אנטטוקומפו הוא שחקן כדורסל.",
+   "medium": "ב-6 בדצמבר נולדו ארבעה אנשים מפורסמים. אירה גרשווין נולד בשנת 1896 בניו יורק, כתב מילים לשירים וזכה בפרס פוליצר. דייב ברובק, פסנתרן ג'אז, נולד בשנת 1920 בקונקורד שבקליפורניה, ובנעוריו גר בחוות בקר. בשנת 2009 קיבל פרס ממרכז קנדי. ניק פארק, מי שיצר את וולאס וגרומיט, נולד בשנת 1958 בפרסטון שבאנגליה, וזכה בארבעה פרסי אוסקר. יאניס אנטטוקומפו, שחקן כדורסל, נולד בשנת 1994 באתונה, והוביל את מילווקי באקס לאליפות ה-NBA בשנת 2021.",
+   "hard": "אירה גרשווין נולד ב-6 בדצמבר 1896 בלואר איסט סייד שבמנהטן, להורים יהודים שהיגרו מרוסיה. הוא כתב מילים לשירים של אחיו הצעיר, המלחין ג'ורג' גרשווין, ובתחילת דרכו כתב בשם עט כדי לא להישען על המוניטין של אחיו. הוא זכה בפרס פוליצר, ונפטר בשנת 1983. דייב ברובק נולד ב-6 בדצמבר 1920 בקונקורד שבקליפורניה. בגיל 12 עברה משפחתו לחוות בקר, והוא נרשם ללימודים בכוונה ללמוד וטרינריה, אך עבר למוזיקה בגלל הג'אז. הוא נפטר בשנת 2012. ב-1954 הופיע על שער המגזין \"טיים\", והאלבום \"Time Out\" משנת 1959 היה לפי אתרו הרשמי אלבום הג'אז הראשון שמכר מעל מיליון עותקים. ניק פארק נולד ב-6 בדצמבר 1958 בפרסטון שבאנגליה. בגיל 13 הנפיש דמות בעזרת מצלמת הסרטים הביתית של אמו, ובשנת 1985 הצטרף לאולפן \"ארדמן\". הוא זכה בארבעה פרסי אוסקר. יאניס אנטטוקומפו נולד ב-6 בדצמבר 1994 באתונה, ונבחר בדראפט של ה-NBA בשנת 2013 על ידי מילווקי באקס. הוא זכה באליפות ה-NBA בשנת 2021, ונבחר לשחקן המצטיין של הגמר.",
+   "questions": [
+    "איזה שיר ישן אתם הכי אוהבים לשיר? ספרו על הזיכרון שקשור אליו.",
+    "לדעתכם, מה חשוב יותר בשיר, המילים או המנגינה? נמקו.",
+    "האם פגשתם פעם אדם שהחליט לשנות מקצוע או כיוון בחיים? מה קרה?"
+   ],
+   "qlevels": {
+    "easy": [
+     "האם אירה גרשווין כתב מילים לשירים?",
+     "דייב ברובק היה פסנתרן או שחקן כדורסל?",
+     "האם יאניס אנטטוקומפו הוא שחקן כדורסל?"
+    ],
+    "medium": [
+     "באיזו שנה נולד דייב ברובק?",
+     "מי יצר את וולאס וגרומיט?",
+     "באיזו עיר נולד יאניס אנטטוקומפו?"
+    ],
+    "hard": [
+     "באיזה שם עט כתב אירה גרשווין בתחילת דרכו, ולמה?",
+     "מה תכנן ללמוד דייב ברובק לפני שעבר למוזיקה?",
+     "באיזו שנה זכה אנטטוקומפו באליפות ה-NBA?"
+    ]
+   },
+   "sources": [
+    {
+     "title": "בריטניקה (באנגלית): Ira Gershwin",
+     "url": "https://www.britannica.com/biography/Ira-Gershwin"
+    },
+    {
+     "title": "האתר הרשמי של דייב ברובק (באנגלית): Biography",
+     "url": "https://www.davebrubeck.com/biography/"
+    },
+    {
+     "title": "בריטניקה (באנגלית): Nick Park",
+     "url": "https://www.britannica.com/biography/Nick-Park"
+    },
+    {
+     "title": "בריטניקה (באנגלית): Giannis Antetokounmpo",
+     "url": "https://www.britannica.com/biography/Giannis-Antetokounmpo"
+    }
+   ],
+   "verified": true,
+   "date": "2026-12-06",
+   "ts": 1796531682,
+   "people": [
+    "אירה גרשווין",
+    "דייב ברובק",
+    "ניק פארק",
+    "יאניס אנטטוקומפו"
+   ],
+   "tr": {
+    "en": {
+     "title": "Born today, December 6: Gershwin, Brubeck, Nick Park, and Antetokounmpo",
+     "easy": "Four famous people were born on December 6.\nIra Gershwin wrote song lyrics.\nDave Brubeck was a jazz pianist.\nNick Park created Wallace and Gromit.\nGiannis Antetokounmpo is a basketball player.",
+     "medium": "On December 6, four famous people were born. Ira Gershwin was born in 1896 in New York, wrote song lyrics, and won a Pulitzer Prize. Dave Brubeck, a jazz pianist, was born in 1920 in Concord, California, and in his youth lived on a cattle ranch. In 2009, he received an award from the Kennedy Center. Nick Park, who created Wallace and Gromit, was born in 1958 in Preston, England, and won 4 Academy Awards. Giannis Antetokounmpo, a basketball player, was born in 1994 in Athens, and led the Milwaukee Bucks to the NBA championship in 2021.",
+     "hard": "Ira Gershwin was born on December 6, 1896, on Manhattan's Lower East Side, to Jewish parents who immigrated from Russia. He wrote lyrics for the songs of his younger brother, composer George Gershwin, and at the beginning of his career wrote under a pen name so as not to rely on his brother's reputation. He won a Pulitzer Prize, and passed away in 1983. Dave Brubeck was born on December 6, 1920, in Concord, California. At age 12, his family moved to a cattle ranch, and he enrolled in school intending to study veterinary medicine, but switched to music because of jazz. He passed away in 2012. In 1954, he appeared on the cover of \"Time\" magazine, and his 1959 album \"Time Out\" was, according to his official website, the first jazz album to sell over 1 million copies. Nick Park was born on December 6, 1958, in Preston, England. At age 13, he animated a character using his mother's home movie camera, and in 1985 joined the \"Aardman\" studio. He won 4 Academy Awards. Giannis Antetokounmpo was born on December 6, 1994, in Athens, and was selected in the 2013 NBA draft by the Milwaukee Bucks. He won the NBA championship in 2021, and was chosen as the Finals Most Valuable Player.",
+     "questions": [
+      "Which old song do you love to sing the most? Tell about a memory connected to it.",
+      "In your opinion, what is more important in a song, the lyrics or the melody? Explain.",
+      "Have you ever met someone who decided to change their profession or direction in life? What happened?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did Ira Gershwin write lyrics for songs?",
+       "Was Dave Brubeck a pianist or a basketball player?",
+       "Is Giannis Antetokounmpo a basketball player?"
+      ],
+      "medium": [
+       "In which year was Dave Brubeck born?",
+       "Who created Wallace and Gromit?",
+       "In which city was Giannis Antetokounmpo born?"
+      ],
+      "hard": [
+       "Under which pen name did Ira Gershwin write at the beginning of his career, and why?",
+       "What did Dave Brubeck plan to study before switching to music?",
+       "In which year did Antetokounmpo win the NBA championship?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Родились сегодня, 6 декабря: Гершвин, Брубек, Ник Парк и Адетокунбо",
+     "easy": "4 известных человека родились 6 декабря.\nАйра Гершвин писал стихи к песням.\nДейв Брубек был джазовым пианистом.\nНик Парк создал «Уоллеса и Громита».\nЯннис Адетокунбо — баскетболист.",
+     "medium": "6 декабря родились 4 известных человека. Айра Гершвин родился в 1896 году в Нью-Йорке, писал стихи к песням и получил Пулитцеровскую премию. Дейв Брубек, джазовый пианист, родился в 1920 году в Конкорде в Калифорнии, а в юности жил на скотоводческой ферме. В 2009 году он получил награду Центра Кеннеди. Ник Парк, создатель «Уоллеса и Громита», родился в 1958 году в Престоне в Англии и получил 4 премии «Оскар». Яннис Адетокунбо, баскетболист, родился в 1994 году в Афинах и привел «Милуоки Бакс» к чемпионству в НБА в 2021 году.",
+     "hard": "Айра Гершвин родился 6 декабря 1896 года в Нижнем Ист-Сайде в Манхэттене у еврейских родителей, эмигрировавших из России. Он писал стихи к песням своего младшего брата, композитора Джорджа Гершвина, а в начале творческого пути публиковался под псевдонимом, чтобы не опираться на известность брата. Он получил Пулитцеровскую премию и скончался в 1983 году. Дейв Брубек родился 6 декабря 1920 года в Конкорде в Калифорнии. В возрасте 12 лет его семья переехала на скотоводческую ферму, и он поступил учиться с намерением стать ветеринаром, но из-за джаза перешел на музыку. Он скончался в 2012 году. В 1954 году он появился на обложке журнала «Time», а альбом «Time Out» 1959 года стал, согласно его официальному сайту, первым джазовым альбомом, разошедшимся тиражом более 1 миллиона экземпляров. Ник Парк родился 6 декабря 1958 года в Престоне в Англии. В возрасте 13 лет он оживил персонажа с помощью домашней кинокамеры своей матери, а в 1985 году пришел на студию «Аардман». Он получил 4 премии «Оскар». Яннис Адетокунбо родился 6 декабря 1994 года в Афинах и был выбран на драфте НБА в 2013 году командой «Милуоки Бакс». Он выиграл чемпионат НБА в 2021 году и был признан лучшим игроком финала.",
+     "questions": [
+      "Какую старую песню вы больше всего любите петь? Расскажите о воспоминании, связанном с ней.",
+      "Как вы считаете, что важнее в песне — слова или мелодия? Объясните свое мнение.",
+      "Встречали ли вы когда-нибудь человека, который решил сменить профессию или направление в жизни? Что произошло?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Писал ли Айра Гершвин стихи к песням?",
+       "Дейв Брубек был пианистом или баскетболистом?",
+       "Является ли Яннис Адетокунбо баскетболистом?"
+      ],
+      "medium": [
+       "В каком году родился Дейв Брубек?",
+       "Кто создал «Уоллеса и Громита»?",
+       "В каком городе родился Яннис Адетокунбо?"
+      ],
+      "hard": [
+       "Под каким псевдонимом писал Айра Гершвин в начале своего пути и почему?",
+       "Что планировал изучать Дейв Брубек до того, как перешёл к музыке?",
+       "В каком году Адетокунбо выиграл чемпионат НБА?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Nacidos hoy, 6 de diciembre: Gershwin, Brubeck, Nick Park y Antetokounmpo",
+     "easy": "Cuatro personas famosas nacieron el 6 de diciembre.\nIra Gershwin escribió letras para canciones.\nDave Brubeck fue un pianista de jazz.\nNick Park creó a Wallace y Gromit.\nGiannis Antetokounmpo es un jugador de básquetbol.",
+     "medium": "El 6 de diciembre nacieron cuatro personas famosas. Ira Gershwin nació en 1896 en Nueva York, escribió letras para canciones y ganó el premio Pulitzer. Dave Brubeck, pianista de jazz, nació en 1920 en Concord, California, y en su juventud vivió en una granja de ganado. En 2009 recibió un premio del Centro Kennedy. Nick Park, quien creó a Wallace y Gromit, nació en 1958 en Preston, Inglaterra, y ganó cuatro premios Óscar. Giannis Antetokounmpo, jugador de básquetbol, nació en 1994 en Atenas, y llevó a los Milwaukee Bucks al campeonato de la NBA en 2021.",
+     "hard": "Ira Gershwin nació el 6 de diciembre de 1896 en el Lower East Side de Manhattan, de padres judíos que emigraron de Rusia. Escribió letras para las canciones de su hermano menor, el compositor George Gershwin, y al principio de su trayectoria escribió bajo un seudónimo para no apoyarse en la reputación de su hermano. Ganó el premio Pulitzer y falleció en 1983. Dave Brubeck nació el 6 de diciembre de 1920 en Concord, California. A los 12 años su familia se mudó a una granja de ganado, y se matriculó en los estudios con la intención de estudiar veterinaria, pero cambió a la música debido al jazz. Falleció en 2012. En 1954 apareció en la portada de la revista \"Time\", y el álbum \"Time Out\" de 1959 fue, según su sitio web oficial, el primer álbum de jazz en vender más de un millón de copias. Nick Park nació el 6 de diciembre de 1958 en Preston, Inglaterra. A los 13 años animó un personaje con la ayuda de la cámara de cine casera de su madre, y en 1985 se unió al estudio \"Aardman\". Ganó cuatro premios Óscar. Giannis Antetokounmpo nació el 6 de diciembre de 1994 en Atenas, y fue seleccionado en el draft de la NBA en 2013 por los Milwaukee Bucks. Ganó el campeonato de la NBA en 2021, y fue elegido el jugador más valioso de las finales.",
+     "questions": [
+      "¿Qué canción vieja les gusta más cantar? Cuéntennos sobre el recuerdo relacionado con ella.",
+      "En su opinión, ¿qué es más importante en una canción, la letra o la melodía? Expliquen su respuesta.",
+      "¿Alguna vez conocieron a una persona que decidió cambiar de profesión o de rumbo en la vida? ¿Qué pasó?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Escribió Ira Gershwin letras para canciones?",
+       "¿Fue Dave Brubeck pianista o jugador de básquetbol?",
+       "¿Es Giannis Antetokounmpo un jugador de básquetbol?"
+      ],
+      "medium": [
+       "¿En qué año nació Dave Brubeck?",
+       "¿Quién creó a Wallace y Gromit?",
+       "¿En qué ciudad nació Giannis Antetokounmpo?"
+      ],
+      "hard": [
+       "¿Bajo qué seudónimo escribió Ira Gershwin al principio de su trayectoria, y por qué?",
+       "¿Qué planeaba estudiar Dave Brubeck antes de cambiar a la música?",
+       "¿En qué año ganó Antetokounmpo el campeonato de la NBA?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-06-onthisday-1",
+   "topic": "onthisday",
+   "title": "6 בדצמבר 1912: התגלה פסל הראש של נפרטיטי",
+   "easy": "בשנת 1912 נמצא פסל ראש של נפרטיטי.\nהוא נמצא במצרים, בעמארנה.\nצוות ארכיאולוגים גרמני מצא אותו.\nהפסל מוצג היום בברלין.\nגובהו 48 סנטימטרים.",
+   "medium": "ב-6 בדצמבר 1912, לפני 114 שנה, גילה צוות ארכיאולוגי גרמני בעמארנה שבמצרים פסל ראש של המלכה נפרטיטי. את הצוות הוביל לודוויג בורכרדט. הפסל נמצא בסדנה של הפסל תותמס, והוא עשוי אבן גיר מכוסה בשכבות סטוקו מצוירות. גובהו 48 סנטימטרים ומשקלו כ-20 קילוגרם. נפרטיטי הייתה אשתו הגדולה של הפרעה אחנאטון, במאה ה-14 לפני הספירה. בעין השמאלית חסר הקוורץ של האיריס. הפסל הוצג לציבור לראשונה בשנת 1924, והוא מוצג היום במוזיאון החדש בברלין.",
+   "hard": "ב-6 בדצמבר 1912, לפני 114 שנה, גילה צוות ארכיאולוגי גרמני בעמארנה שבמצרים פסל ראש של המלכה נפרטיטי. את הצוות הוביל לודוויג בורכרדט, בחפירות של החברה המזרחית הגרמנית, ובמימון של ג'יימס סימון. הפסל נמצא בסדנה של הפסל תותמס, יחד עם פסלים לא גמורים נוספים של נפרטיטי. הוא עשוי גרעין של אבן גיר מכוסה שכבות סטוקו מצוירות, גובהו 48 סנטימטרים ומשקלו כ-20 קילוגרם. נפרטיטי הייתה אשתו הגדולה של הפרעה אחנאטון, במאה ה-14 לפני הספירה, והייתה לה שש בנות. על הפסל אין כתובות, וזיהוי נפרטיטי נעשה לפי הכתר שלה. בשנת 1923 פורסם לראשונה על קיומו בכתביו של בורכרדט, והוא הוצג לציבור לראשונה בשנת 1924 במוזיאון המצרי בברלין. היום הוא מוצג במוזיאון החדש בברלין, באי המוזיאונים. בעין השמאלית חסר הקוורץ של האיריס, והאוזניים ניזוקו. בשנת 2006 סריקה מפורטת חשפה בתוך שכבות הסטוקו פנים מקומטות יותר. ניתוח כימי משנת 1923 זיהה צבעים כמו כחול, צהוב, ירוק, שחור ולבן, והם תואמים לציורים מהתקופה. בשנת 1992 בוצעה סריקת CT ראשונה.",
+   "questions": [
+    "האם ביקרתם פעם במוזיאון, בארץ או בחו\"ל? מה ראיתם שם?",
+    "לדעתכם, למה חשוב לשמור על חפצים עתיקים? נמקו.",
+    "איזה פסל או ציור אתם זוכרים הכי טוב?"
+   ],
+   "qlevels": {
+    "easy": [
+     "האם הפסל נמצא במצרים?",
+     "האם הפסל מוצג היום בברלין או בירושלים?",
+     "האם צוות גרמני מצא אותו?"
+    ],
+    "medium": [
+     "מי הוביל את הצוות הגרמני?",
+     "ממה עשוי הפסל?",
+     "מה גובה הפסל?"
+    ],
+    "hard": [
+     "באיזו שנה הוצג הפסל לציבור לראשונה?",
+     "מה חסר בעין השמאלית של הפסל?",
+     "לפי מה זיהו שהפסל הוא של נפרטיטי?"
+    ]
+   },
+   "sources": [
+    {
+     "title": "ויקיפדיה (באנגלית): Bust of Nefertiti",
+     "url": "https://en.wikipedia.org/wiki/Bust_of_Nefertiti"
+    },
+    {
+     "title": "ויקיפדיה (באנגלית): December 6",
+     "url": "https://en.wikipedia.org/wiki/December_6"
+    }
+   ],
+   "verified": true,
+   "date": "2026-12-06",
+   "ts": 1796531297,
+   "tr": {
+    "en": {
+     "title": "December 6, 1912: The bust of Nefertiti was discovered",
+     "easy": "In 1912, a bust of Nefertiti was found.\nIt was found in Egypt, in Amarna.\nA German team of archaeologists found it.\nThe statue is on display today in Berlin.\nIts height is 48 centimeters.",
+     "medium": "On December 6, 1912, 114 years ago, a German archaeological team in Amarna, Egypt, discovered a bust of Queen Nefertiti. The team was led by Ludwig Borchardt. The statue was found in the workshop of the sculptor Thutmose, and it is made of limestone covered with painted layers of stucco. Its height is 48 centimeters and its weight is about 20 kilograms. Nefertiti was the great wife of Pharaoh Akhenaten, in the 14th century BCE. The left eye is missing the quartz of the iris. The statue was displayed to the public for the first time in 1924, and it is on display today in the Neues Museum in Berlin.",
+     "hard": "On December 6, 1912, 114 years ago, a German archaeological team in Amarna, Egypt, discovered a bust of Queen Nefertiti. The team was led by Ludwig Borchardt, in excavations by the German Oriental Society, funded by James Simon. The sculpture was found in the workshop of the sculptor Thutmose, along with other unfinished sculptures of Nefertiti. It is made of a limestone core covered with painted stucco layers, stands 48 centimeters high, and weighs about 20 kilograms. Nefertiti was the Great Royal Wife of Pharaoh Akhenaten, in the 14th century BCE, and had 6 daughters. There are no inscriptions on the sculpture, and Nefertiti was identified by her crown. In 1923, its existence was first published in Borchardt's writings, and it was presented to the public for the first time in 1924 at the Egyptian Museum in Berlin. Today it is on display at the Neues Museum in Berlin, on Museum Island. The quartz of the iris is missing in the left eye, and the ears are damaged. In 2006, a detailed scan revealed a more wrinkled face inside the stucco layers. A chemical analysis from 1923 identified colors like blue, yellow, green, black, and white, matching paintings from that period. In 1992, a first CT scan was performed.",
+     "questions": [
+      "Have you ever visited a museum, in Israel or abroad? What did you see there?",
+      "In your opinion, why is it important to preserve ancient objects? Explain.",
+      "Which sculpture or painting do you remember best?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was the sculpture found in Egypt?",
+       "Is the sculpture displayed today in Berlin or in Jerusalem?",
+       "Did a German team find it?"
+      ],
+      "medium": [
+       "Who led the German team?",
+       "What is the sculpture made of?",
+       "What is the height of the sculpture?"
+      ],
+      "hard": [
+       "In what year was the sculpture first displayed to the public?",
+       "What is missing from the sculpture's left eye?",
+       "How was it identified that the sculpture is of Nefertiti?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "6 декабря 1912 года: был обнаружен бюст Нефертити",
+     "easy": "В 1912 году был найден бюст Нефертити.\nЕго нашли в Египте, в Амарне.\nНемецкая группа археологов нашла его.\nСкульптура выставляется сегодня в Берлине.\nЕё высота — 48 сантиметров.",
+     "medium": "6 декабря 1912 года, 114 лет назад, немецкая археологическая группа обнаружила в Амарне в Египте бюст царицы Нефертити. Группу возглавлял Людвиг Борхардт. Скульптура была найдена в мастерской скульптора Тутмоса, и она сделана из известняка, покрытого слоями расписного стукко. Её высота — 48 сантиметров, а вес — около 20 килограммов. Нефертити была главной супругой фараона Эхнатона в 14 веке до нашей эры. В левом глазу отсутствует кварцевая радужка. Скульптура была впервые представлена публике в 1924 году, и сегодня она выставлена в Новом музее в Берлине.",
+     "hard": "6 декабря 1912 года, 114 лет назад, немецкая археологическая группа в Амарне в Египте обнаружила бюст царицы Нефертити. Группу возглавлял Людвиг Борхардт в ходе раскопок Германского восточного общества и при финансировании Джеймса Симона. Бюст был найден в мастерской скульптора Тутмоса вместе с другими незавершенными скульптурами Нефертити. Он состоит из ядра из известняка, покрытого слоями расписанной стукки, его высота составляет 48 сантиметров, а вес — около 20 килограммов. Нефертити была главной женой фараона Эхнатона в 14 веке до нашей эры, и у нее было шесть дочерей. На бюсте нет никаких надписей, и Нефертити была опознана по ее короне. В 1923 году о его существовании впервые было сообщено в трудах Борхардта, и он был впервые выставлен для публики в 1924 году в Египетском музее в Берлине. Сегодня он выставлен в Новом музее в Берлине, на Музейном острове. В левом глазу не хватает кварца радужной оболочки, а уши повреждены. В 2006 году детальное сканирование обнаружило под слоями стукки более морщинистое лицо. Химический анализ 1923 года выявил такие цвета, как синий, желтый, зеленый, черный и белый, и они соответствуют рисункам того периода. В 1992 году было проведено первое КТ-сканирование.",
+     "questions": [
+      "Бывали ли вы когда-нибудь в музее, в стране или за рубежом? Что вы там видели?",
+      "Как по вашему мнению, почему важно сохранять древние предметы? Обоснуйте.",
+      "Какую скульптуру или картину вы помните лучше всего?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Находится ли бюст в Египте?",
+       "Выставлен ли бюст сегодня в Берлине или в Иерусалиме?",
+       "Нашла ли его немецкая группа?"
+      ],
+      "medium": [
+       "Кто возглавлял немецкую группу?",
+       "Из чего сделан бюст?",
+       "Какова высота бюста?"
+      ],
+      "hard": [
+       "В каком году бюст был впервые выставлен для публики?",
+       "Чего не хватает в левом глазу бюста?",
+       "По чему опознали, что бюст принадлежит Нефертити?"
+      ]
+     }
+    },
+    "es": {
+     "title": "6 de diciembre de 1912: Fue descubierta la escultura del busto de Nefertiti",
+     "easy": "En 1912 se encontró una escultura del busto de Nefertiti.\nFue encontrada en Egipto, en Amarna.\nUn equipo de arqueólogos alemanes la encontró.\nLa escultura se exhibe hoy en Berlín.\nSu altura es de 48 centímetros.",
+     "medium": "El 6 de diciembre de 1912, hace 114 años, un equipo arqueológico alemán en Amarna, Egipto, descubrió una escultura del busto de la reina Nefertiti. El equipo fue liderado por Ludwig Borchardt. La escultura fue encontrada en el taller del escultor Tutmosis, y está hecha de piedra caliza cubierta con capas de estuco pintado. Su altura es de 48 centímetros y su peso es de unos 20 kilogramos. Nefertiti fue la gran esposa del faraón Akenatón, en el siglo 14 antes de la era común. En el ojo izquierdo falta el cuarzo del iris. La escultura fue exhibida al público por primera vez en 1924, y se exhibe hoy en el Museo Nuevo de Berlín.",
+     "hard": "El 6 de diciembre de 1912, hace 114 años, un equipo arqueológico alemán descubrió en Amarna, en Egipto, un busto de la reina Nefertiti. El equipo estaba encabezado por Ludwig Borchardt, en las excavaciones de la Sociedad Oriental Alemana y con la financiación de James Simon. La estatua fue encontrada en el taller del escultor Tutmosis, junto con otras estatuas inacabadas de Nefertiti. Está hecha de un núcleo de piedra caliza cubierto con capas de estuco pintado, su altura es de 48 centímetros y su peso es de unos 20 kilogramos. Nefertiti fue la gran esposa del faraón Akenatón, en el siglo 14 antes de la era común, y tuvo seis hijas. En la estatua no hay inscripciones, y la identificación de Nefertiti se hizo según su corona. En el año 1923 se publicó por primera vez sobre su existencia en los escritos de Borchardt, y fue expuesta al público por primera vez en el año 1924 en el Museo Egipcio de Berlín. Hoy se expone en el Neues Museum de Berlín, en la Isla de los Museos. En el ojo izquierdo falta el cuarzo del iris y las orejas sufrieron daños. En el año 2006 una exploración detallada reveló dentro de las capas de estuco un rostro más arrugado. Un análisis químico del año 1923 identificó colores como azul, amarillo, verde, negro y blanco, y coinciden con pinturas de la época. En el año 1992 se realizó una primera exploración de TAC.",
+     "questions": [
+      "¿Han visitado alguna vez un museo, en el país o en el extranjero? ¿Qué vieron allí?",
+      "En su opinión, ¿por qué es importante conservar los objetos antiguos? Justifiquen su respuesta.",
+      "¿Qué escultura o cuadro recuerdan mejor?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Está la escultura en Egipto?",
+       "¿Se exhibe hoy la escultura en Berlín o en Jerusalén?",
+       "¿Lo encontró un equipo alemán?"
+      ],
+      "medium": [
+       "¿Quién encabezó el equipo alemán?",
+       "¿De qué está hecha la estatua?",
+       "¿Cuál es la altura de la estatua?"
+      ],
+      "hard": [
+       "¿En qué año se exhibió la estatua al público por primera vez?",
+       "¿Qué le falta en el ojo izquierdo a la estatua?",
+       "¿Según qué identificaron que la estatua era la de Nefertiti?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-06-parasha-1",
+   "topic": "parasha",
+   "title": "פרשת מקץ: מחלומות פרעה ועד הגביע בשק של בנימין",
+   "easy": "פרעה חלם שני חלומות.\nיוסף פתר אותם לפרעה.\nפרעה מינה את יוסף לשליט במצרים.\nהאחים באו למצרים לקנות תבואה.\nיוסף לא גילה להם מי הוא.",
+   "medium": "הפרשה מתחילה כשפרעה חולם על שבע פרות שמנות ושבע פרות רזות, ועל שבע שיבולים טובות ושבע רזות. יוסף, שהיה בכלא, פותר את החלומות וממליץ לאסוף חמישית מהיבול בשנים הטובות כדי להיערך לרעב. פרעה ממנה אותו לשליט על מצרים, ונולדים ליוסף שני בנים, מנשה ואפרים. בשנות הרעב באים אחיו למצרים לקנות תבואה. הוא מכיר אותם והם לא מכירים אותו. הוא דורש שיביאו את בנימין, והפרשה מסתיימת כשהגביע של יוסף נמצא בשק של בנימין. השנה קוראים אותה בשבת, 12 בדצמבר, בחנוכה.",
+   "hard": "פרשת מקץ נקראת בדרך כלל בחנוכה, ובשנה הזאת בשבת, 12 בדצמבר. היא מתחילה בתום שנתיים מאז ישב יוסף בכלא במצרים. פרעה חולם על שבע פרות שמנות ושבע פרות רזות, ועל שבע שיבולים טובות ושבע רזות, וחכמי מצרים אינם מצליחים לפתור את החלומות. יוסף פותר אותם וממליץ למנות איש נבון שיאסוף חמישית מהיבול בשנים הטובות. פרעה ממנה את יוסף לשליט על כל ארץ מצרים, נותן לו טבעת חותם ושרשרת זהב, ומשנה את שמו לצפנת פענח. יוסף נשא לאישה את אסנת, והיו לו בנים, מנשה ואפרים. בשנות הרעב באים אחיו למצרים לקנות תבואה. יוסף מכיר אותם והם אינם מכירים אותו. הוא מאשים אותם בריגול, כולא אותם שלושה ימים, ודורש שיביאו את בנימין. שמעון נאסר, ויעקב מסרב לשלוח את בנימין עד שיהודה לוקח עליו ערבות. בסעודה מקבל בנימין מנה גדולה פי חמישה, ויוסף מחביא את הגביע שלו בשק של בנימין. האחים נתפסים וחוזרים לעיר, וכאן מסתיימת הפרשה. אחד הפסוקים בפרשה הוא \"וְיוֹסֵף הוּא הַשַּׁלִּיט עַל הָאָרֶץ\". יוסף המליץ להיערך מראש לשנים הקשות.",
+   "questions": [
+    "איזה סיפור על יוסף ואחיו אתם זוכרים מילדותכם?",
+    "לדעתכם, למה חשוב לחסוך בשנים טובות לקראת שנים קשות? נמקו.",
+    "האם קרה לכם פעם שנפגשתם עם מישהו אחרי שנים רבות? איך היה?"
+   ],
+   "qlevels": {
+    "easy": [
+     "האם פרעה חלם חלומות?",
+     "האם יוסף פתר את החלומות?",
+     "האם האחים באו למצרים לקנות תבואה?"
+    ],
+    "medium": [
+     "על אילו בעלי חיים חלם פרעה?",
+     "איזה תפקיד קיבל יוסף מפרעה?",
+     "מי היו שני בניו של יוסף?"
+    ],
+    "hard": [
+     "איזה חלק מהיבול הציע יוסף לאסוף בשנים הטובות?",
+     "מה היה השם החדש שפרעה נתן ליוסף?",
+     "איפה יוסף החביא את הגביע שלו?"
+    ]
+   },
+   "sources": [
+    {
+     "title": "ויקיפדיה (באנגלית): Miketz",
+     "url": "https://en.wikipedia.org/wiki/Miketz"
+    },
+    {
+     "title": "מעריב: חנוכה 2026: זמני הדלקת נרות, נר ראשון ביום שישי ומה מברכים, 4.12.2026",
+     "url": "https://www.maariv.co.il/jewishism/holidays/article-1261926"
+    }
+   ],
+   "verified": true,
+   "date": "2026-12-06",
+   "ts": 1796531297,
+   "shabbat": "2026-12-12",
+   "tr": {
+    "en": {
+     "title": "Parashat Miketz: From Pharaoh's dreams to the goblet in Benjamin's sack",
+     "easy": "Pharaoh dreamed 2 dreams.\nJoseph solved them for Pharaoh.\nPharaoh appointed Joseph as ruler in Egypt.\nThe brothers came to Egypt to buy grain.\nJoseph did not reveal to them who he was.",
+     "medium": "The Torah portion begins when Pharaoh dreams of 7 fat cows and 7 lean cows, and of 7 good ears of grain and 7 thin ones. Joseph, who was in prison, solves the dreams and recommends collecting a fifth of the crop during the good years to prepare for the famine. Pharaoh appoints him ruler over Egypt, and 2 sons, Manasseh and Ephraim, are born to Joseph. During the years of famine, his brothers come to Egypt to buy grain. He recognizes them and they do not recognize him. He demands that they bring Benjamin, and the portion ends when Joseph's goblet is found in Benjamin's sack. This year it is read on Shabbat, December 12, on Hanukkah.",
+     "hard": "Parashat Miketz is usually read on Hanukkah, and this year on Shabbat, December 12. It begins at the end of 2 years since Joseph was imprisoned in Egypt. Pharaoh dreams of 7 fat cows and 7 lean cows, and of 7 good ears of grain and 7 thin ones, and the wise men of Egypt are unable to solve the dreams. Joseph solves them and recommends appointing a wise man to collect a fifth of the crop during the good years. Pharaoh appoints Joseph ruler over all the land of Egypt, gives him a signet ring and a gold chain, and changes his name to Zaphenath-paneah. Joseph married Asenath, and had sons, Manasseh and Ephraim. During the years of famine, his brothers come to Egypt to buy grain. Joseph recognizes them and they do not recognize him. He accuses them of spying, imprisons them for 3 days, and demands that they bring Benjamin. Simeon is imprisoned, and Jacob refuses to send Benjamin until Judah takes responsibility for him. At the feast, Benjamin receives a portion 5 times larger, and Joseph hides his goblet in Benjamin's sack. The brothers are caught and return to the city, and here the portion ends. One of the verses in the portion is \"And Joseph was the ruler over the land.\" Joseph recommended preparing in advance for the hard years.",
+     "questions": [
+      "Which story about Joseph and his brothers do you remember from your childhood?",
+      "In your opinion, why is it important to save during good years for hard years? Explain.",
+      "Has it ever happened to you that you met someone after many years? How was it?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did Pharaoh have dreams?",
+       "Did Joseph solve the dreams?",
+       "Did the brothers come to Egypt to buy grain?"
+      ],
+      "medium": [
+       "Which animals did Pharaoh dream about?",
+       "What role did Joseph receive from Pharaoh?",
+       "Who were Joseph's 2 sons?"
+      ],
+      "hard": [
+       "What part of the crop did Joseph suggest collecting during the good years?",
+       "What was the new name that Pharaoh gave Joseph?",
+       "Where did Joseph hide his cup?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Глава Микец: от снов фараона до чаши в мешке Вениамина",
+     "easy": "Фараон приснил два сна.\nИосиф истолковал их фараону.\nФараон назначил Иосифа правителем в Египте.\nБратья пришли в Египет покупать зерно.\nИосиф не открыл им, кто он.",
+     "medium": "Глава начинается с того, что фараону снятся семь тучных коров и семь тощих коров, а также семь хороших колосьев и семь тощих. Иосиф, который находился в темнице, истолковывает сны и рекомендует собирать пятую часть урожая в хорошие годы, чтобы подготовиться к голоду. Фараон назначает его правителем Египта, и у Иосифа рождаются два сына, Менаше и Эфраим. В годы голода его братья приходят в Египет покупать зерно. Он узнает их, а они его не узнают. Он требует, чтобы они привели Вениамина, и глава заканчивается тем, что чаша Иосифа обнаруживается в мешке Вениамина. В этом году ее читают в субботу, 12 декабря, в Хануку.",
+     "hard": "Глава Микец обычно читается в Хануку, а в этом году — в субботу, 12 декабря. Она начинается по прошествии двух лет с тех пор, как Иосиф сидел в темнице в Египте. Фараону снятся семь тучных коров и семь тощих коров, а также семь хороших колосьев и семь тощих, и мудрецы Египта не могут истолковать сны. Иосиф истолковывает их и рекомендует назначить разумного человека, который будет собирать пятую часть урожая в хорошие годы. Фараон назначает Иосифа правителем всей земли Египетской, дает ему кольцо с печатью и золотую цепь и меняет его имя на Цафнат-Паанеах. Иосиф взял в жены Асенеф, и у него родились сыновья, Менаше и Эфраим. В годы голода его братья приходят в Египет покупать зерно. Иосиф узнает их, а они его не узнают. Он обвиняет их в шпионаже, заключает их под стражу на три дня и требует, чтобы они привели Вениамина. Шимон взят под стражу, а Яков отказывается отсылать Вениамина, пока Иегуда не берет за него поручительство. На трапезе Вениамин получает порцию в пять раз больше, а Иосиф прячет свою чашу в мешке Вениамина. Братья задержаны и возвращаются в город, и на этом глава заканчивается. Один из стихов в главе — «Иосиф же был правителем страны». Иосиф рекомендовал заранее подготовиться к трудным годам.",
+     "questions": [
+      "Какую историю об Иосифе и его братьях вы помните из своего детства?",
+      "Как по вашему мнению, почему важно делать сбережения в хорошие годы в преддверии тяжелых лет? Обоснуйте.",
+      "Случалось ли вам когда-нибудь встретиться с кем-то спустя много лет? Как все прошло?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Снились ли фараону сны?",
+       "Истолковал ли Иосиф сны?",
+       "Пришли ли братья в Египет покупать зерно?"
+      ],
+      "medium": [
+       "О каких животных приснился сон фараону?",
+       "Какую должность получил Иосиф от фараона?",
+       "Кем были два сына Иосифа?"
+      ],
+      "hard": [
+       "Какую часть урожая предложил Иосиф собирать в хорошие годы?",
+       "Какое новое имя дал фараон Иосифу?",
+       "Где Йосеф спрятал свой кубок?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Porción Miketz: desde los sueños de Faraón hasta la copa en el costal de Benjamín",
+     "easy": "Faraón soñó dos sueños.\nJosé se los interpretó a Faraón.\nFaraón nombró a José gobernante en Egipto.\nLos hermanos vinieron a Egipto a comprar grano.\nJosé no les reveló quién era.",
+     "medium": "La porción semanal comienza cuando Faraón sueña sobre siete vacas gordas y siete vacas flacas, y sobre siete espigas buenas y siete flacas. José, que estaba en la cárcel, interpreta los sueños y recomienda juntar una quinta parte de la cosecha en los años buenos para prepararse para el hambre. Faraón lo nombra gobernante sobre Egipto, y a José le nacen dos hijos, Manasés y Efraín. En los años de hambre sus hermanos vienen a Egipto a comprar grano. Él los reconoce y ellos no lo reconocen a él. Él exige que traigan a Benjamín, y la porción semanal termina cuando la copa de José es hallada en el saco de Benjamín. Este año la leen el sábado, 12 de diciembre, en Janucá.",
+     "hard": "La porción semanal de Miketz se lee por lo general en Janucá, y este año el sábado, 12 de diciembre. Comienza al cabo de dos años desde que José estuvo sentado en la cárcel en Egipto. Faraón sueña sobre siete vacas gordas y siete vacas flacas, y sobre siete espigas buenas y siete flacas, y los sabios de Egipto no logran interpretar los sueños. José se los interpreta y recomienda nombrar a un hombre prudente que junte una quinta parte de la cosecha en los años buenos. Faraón nombra a José gobernante sobre toda la tierra de Egipto, le da un anillo de sellar y un collar de oro, y cambia su nombre a Zafnat-panea. José tomó por esposa a Asenat, y tuvo hijos, Manasés y Efraín. En los años de hambre sus hermanos vienen a Egipto a comprar grano. José los reconoce y ellos no lo reconocen a él. Él los acusa de espionaje, los encarcela tres días, y exige que traigan a Benjamín. Simeón es apresado, y Jacob se niega a enviar a Benjamín hasta que Judá toma sobre sí una fianza. En el banquete Benjamín recibe una porción cinco veces más grande, y José esconde su copa en el saco de Benjamín. Los hermanos son atrapados y regresan a la ciudad, y aquí termina la porción semanal. Uno de los versículos en la porción semanal es «Y José era el gobernante sobre la tierra». José recomendó prepararse de antemano para los años difíciles.",
+     "questions": [
+      "¿Qué historia sobre José y sus hermanos recuerdan ustedes de su infancia?",
+      "A juicio de ustedes, ¿por qué es importante ahorrar en los años buenos de cara a los años difíciles? Expliquen su respuesta.",
+      "¿Les pasó a ustedes alguna vez que se encontraron con alguien después de muchos años? ¿Cómo fue?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Soñó Faraón sueños?",
+       "¿Interpretó José los sueños?",
+       "¿Vinieron los hermanos a Egipto a comprar grano?"
+      ],
+      "medium": [
+       "¿Sobre qué animales soñó Faraón?",
+       "¿Qué cargo recibió José de Faraón?",
+       "¿Quiénes eran los dos hijos de José?"
+      ],
+      "hard": [
+       "¿Qué parte de la cosecha sugirió José juntar en los años buenos?",
+       "¿Cuál fue el nombre nuevo que Faraón le dio a José?",
+       "¿Dónde escondió Yosef su copa?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-06-transport-1",
+   "topic": "transport",
+   "title": "נפתח קו חדש של הרכבת הקלה בירושלים: L4 מהטורים לגילה",
+   "easy": "בירושלים נפתח קו חדש של הרכבת הקלה.\nשמו קו L4.\nהוא מחבר את הטורים לגילה.\nיש בו 22 תחנות.\n12 מהן תחנות חדשות.",
+   "medium": "בירושלים החל לפעול קו חדש של הרכבת הקלה, קו L4, בין הטורים לשכונת גילה. לפי כתבה במעריב מיום שישי, 4 בדצמבר, אורכו כ-10 קילומטרים והוא כולל 22 תחנות, מהן 12 חדשות. הקו מחבר את דרום ירושלים לקמפוס גבעת רם, לקריית הממשלה ולתחנה המרכזית. הוא הקו השלישי בעיר, לצד L1 ו-L3. בין גוננים להטורים ייסעו קו L3 וקו L4 יחד, בתדירות גבוהה יותר. בתחנה המרכזית ובתחנת הטורים אפשר לעבור לקו L1.",
+   "hard": "בירושלים החל לפעול קו חדש של הרכבת הקלה, קו L4 שבין הטורים לשכונת גילה. לפי כתבה במעריב מיום שישי, 4 בדצמבר, אורכו כ-10 קילומטרים והוא כולל 22 תחנות, מהן 12 חדשות. הקו מחבר את דרום ירושלים לקמפוס גבעת רם, לקריית הממשלה, לפארק ההייטק ולתחנה המרכזית. הוא הקו השלישי בעיר, לצד L1 שבין נווה יעקב להדסה עין כרם, ו-L3 שבין שער שכם למלחה. בין תחנות גוננים להטורים ייסעו קו L3 וקו L4 יחד על מקטע מסילה משותף, בתדירות גבוהה יותר. בתחנה המרכזית ובתחנת הטורים אפשר לעבור לקו L1, והחיבורים צפויים לחזק את הקשר לתחנת נבון של רכבת ישראל. לפי הכתבה, קו להר הצופים מתוכנן להיפתח בחודשים הקרובים, ונסיעות מבחן בקו L5 לגבעת שאול יתחילו בהמשך 2027. עם השלמת הרשת יהיו בירושלים שמונה קווים לכ-600 אלף נוסעים ביום. הכתבה מציינת גם שרכבת ישראל תגביר את התדירות בקו תל אביב ירושלים משתי רכבות בשעה לשלוש. הקו התחיל לפעול ביום פרסום הכתבה, 4 בדצמבר, לפי הכתבה.",
+   "questions": [
+    "האם נסעתם פעם ברכבת הקלה בירושלים? איך היה?",
+    "לדעתכם, מה היתרון של רכבת קלה לעומת אוטובוס? נמקו.",
+    "לאן הייתם רוצים להגיע ברכבת קלה, אילו הייתה לכם אפשרות?"
+   ],
+   "qlevels": {
+    "easy": [
+     "האם נפתח קו חדש של הרכבת הקלה בירושלים?",
+     "הקו החדש נקרא L4 או L9?",
+     "האם בקו יש 22 תחנות?"
+    ],
+    "medium": [
+     "איזה קו חדש נפתח בירושלים?",
+     "כמה קילומטרים אורך הקו?",
+     "לאיזה קו אפשר לעבור בתחנה המרכזית?"
+    ],
+    "hard": [
+     "כמה תחנות חדשות יש בקו L4?",
+     "בין אילו תחנות נוסעים L3 ו-L4 יחד?",
+     "כמה קווים יהיו בירושלים עם השלמת הרשת, וכמה נוסעים ביום?"
+    ]
+   },
+   "sources": [
+    {
+     "title": "מעריב: החל מהיום: שינוי משמעותי ברכבת הקלה בירושלים - כל התחנות, 4.12.2026",
+     "url": "https://www.maariv.co.il/news/israel/article-1394948"
+    }
+   ],
+   "verified": true,
+   "date": "2026-12-06",
+   "ts": 1796530188,
+   "tr": {
+    "en": {
+     "title": "A new light rail line opened in Jerusalem: L4 from HaTurim to Gilo",
+     "easy": "A new light rail line opened in Jerusalem.\nIts name is Line L4.\nIt connects HaTurim to Gilo.\nIt has 22 stations.\n12 of them are new stations.",
+     "medium": "A new light rail line, Line L4, began operating in Jerusalem between HaTurim and the Gilo neighborhood. According to an article in Maariv from Friday, December 4, its length is about 10 kilometers and it includes 22 stations, 12 of which are new. The line connects southern Jerusalem to the Givat Ram campus, Kiryat HaMemshala, and the Central Station. It is the 3rd line in the city, alongside L1 and L3. Between Gonenim and HaTurim, Line L3 and Line L4 will run together, at higher frequency. At the Central Station and at HaTurim station, you can transfer to Line L1.",
+     "hard": "A new light rail line, Line L4 between HaTurim and the Gilo neighborhood, began operating in Jerusalem. According to an article in Maariv from Friday, December 4, its length is about 10 kilometers and it includes 22 stations, 12 of which are new. The line connects southern Jerusalem to the Givat Ram campus, Kiryat HaMemshala, the high-tech park, and the Central Station. It is the 3rd line in the city, alongside L1 between Neve Yaakov and Hadassah Ein Kerem, and L3 between Damascus Gate and Malha. Between the Gonenim and HaTurim stations, Line L3 and Line L4 will run together on a shared track section, at higher frequency. At the Central Station and at HaTurim station, you can transfer to Line L1, and the connections are expected to strengthen the link to Israel Railways' Navon Station. According to the article, a line to Mount Scopus is planned to open in the coming months, and test runs on Line L5 to Givat Shaul will begin later in 2027. Upon completion of the network, there will be 8 lines in Jerusalem for about 600 thousand passengers a day. The article also notes that Israel Railways will increase frequency on the Tel Aviv-Jerusalem line from 2 trains per hour to 3. The line began operating on the day the article was published, December 4, according to the article.",
+     "questions": [
+      "Have you ever ridden the light rail in Jerusalem? How was it?",
+      "In your opinion, what is the advantage of a light rail compared to a bus? Explain.",
+      "Where would you like to travel by light rail, if you had the opportunity?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did a new light rail line open in Jerusalem?",
+       "Is the new line called L4 or L9?",
+       "Does the line have 22 stations?"
+      ],
+      "medium": [
+       "Which new line opened in Jerusalem?",
+       "How many kilometers long is the line?",
+       "Which line can you transfer to at the Central Station?"
+      ],
+      "hard": [
+       "How many new stations are on Line L4?",
+       "Between which stations do L3 and L4 travel together?",
+       "How many lines will there be in Jerusalem upon completion of the network, and how many passengers a day?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Открылась новая линия трамвая в Иерусалиме: L4 от ха-Турим до Гило",
+     "easy": "В Иерусалиме открылась новая линия трамвая.\nОна называется линия L4.\nОна соединяет ха-Турим и Гило.\nНа ней 22 станции.\n12 из них — новые станции.",
+     "medium": "В Иерусалиме начала действовать новая линия трамвая — линия L4, между ха-Турим и районом Гило. Согласно статье в «Маарив» от пятницы, 4 декабря, ее длина составляет около 10 километров, и она включает 22 станции, из которых 12 — новые. Линия соединяет юг Иерусалима с кампусом Гиват-Рам, правительственным городком и центральным автовокзалом. Это третья линия в городе, наряду с L1 и L3. Между станциями Гоненим и ха-Турим линии L3 и L4 будут ходить вместе, с более высокой частотой. На центральном автовокзале и на станции ха-Турим можно пересесть на линию L1.",
+     "hard": "В Иерусалиме начала действовать новая линия трамвая — линия L4 между ха-Турим и районом Гило. Согласно статье в «Маарив» от пятницы, 4 декабря, ее длина составляет около 10 километров, и она включает 22 станции, из которых 12 — новые. Линия соединяет юг Иерусалима с кампусом Гиват-Рам, правительственным городком, парком высоких технологий и центральным автовокзалом. Это третья линия в городе, наряду с L1 между Неве-Яаков и «Хадаса Эйн-Керем» и L3 между Шхемскими воротами и Малхой. Между станциями Гоненим и ха-Турим линии L3 и L4 будут ходить вместе по общему участку путей, с более высокой частотой. На центральном автовокзале и на станции ха-Турим можно перейти на линию L1, и эти пересадки, как ожидается, укрепят связь со станцией Навон компании «Ракевет Исраэль». Согласно статье, линию на Хар ха-Цофим планируется открыть в ближайшие месяцы, а тестовые поездки по линии L5 до Гиват-Шауль начнутся позже в 2027 году. После завершения строительства сети в Иерусалиме будет 8 линий примерно для 600 тысяч пассажиров в день. В статье также отмечается, что «Ракевет Исраэль» увеличит частоту движения на линии Тель-Авив — Иерусалим с 2 поездов в час до 3. Линия начала работать в день публикации статьи, 4 декабря, согласно статье.",
+     "questions": [
+      "Вы когда-нибудь ездили на трамвае в Иерусалиме? Как вам впечатления?",
+      "Как вы считаете, в чем преимущество трамвая перед автобусом? Объясните.",
+      "Куда бы вам хотелось поехать на трамвае, если бы у вас была такая возможность?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Открылась ли новая линия трамвая в Иерусалиме?",
+       "Новая линия называется L4 или L9?",
+       "На линии 22 станции?"
+      ],
+      "medium": [
+       "Какая новая линия открылась в Иерусалиме?",
+       "Сколько километров составляет длина линии?",
+       "На какую линию можно пересесть на центральном автовокзале?"
+      ],
+      "hard": [
+       "Сколько новых станций на линии L4?",
+       "Между какими станциями L3 и L4 курсируют вместе?",
+       "Сколько линий будет в Иерусалиме после завершения сети и сколько пассажиров в день?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Se inauguró una nueva línea del tren ligero en Jerusalén: L4 de HaTorim a Gilo",
+     "easy": "En Jerusalén se inauguró una nueva línea del tren ligero.\nSu nombre es línea L4.\nConecta HaTorim con Gilo.\nTiene 22 estaciones.\n12 de ellas son estaciones nuevas.",
+     "medium": "En Jerusalén comenzó a funcionar una nueva línea del tren ligero, la línea L4, entre HaTorim y el barrio de Gilo. Según un artículo en Maariv del viernes 4 de diciembre, su longitud es de unos 10 kilómetros e incluye 22 estaciones, de las cuales 12 son nuevas. La línea conecta el sur de Jerusalén con el campus de Givat Ram, la KIRYAT HAMEMSHALA y la Estación Central. Es la tercera línea en la ciudad, junto con L1 y L3. Entre Gonenim y HaTorim viajarán la línea L3 y la línea L4 juntas, con mayor frecuencia. En la Estación Central y en la estación HaTorim se puede hacer transbordo a la línea L1.",
+     "hard": "En Jerusalén comenzó a funcionar una nueva línea del tren ligero, la línea L4 entre HaTorim y el barrio de Gilo. Según un artículo en Maariv del viernes 4 de diciembre, su longitud es de unos 10 kilómetros e incluye 22 estaciones, de las cuales 12 son nuevas. La línea conecta el sur de Jerusalén con el campus de Givat Ram, la KIRYAT HAMEMSHALA, el parque de alta tecnología y la Estación Central. Es la tercera línea en la ciudad, junto con L1 entre Neve Yaakov y Hadassah Ein Karem, y L3 entre Puerta de Damasco y Malha. Entre las estaciones Gonenim y HaTorim viajarán la línea L3 y la línea L4 juntas en un tramo de vía compartido, con mayor frecuencia. En la Estación Central y en la estación HaTorim se puede hacer transbordo a la línea L1, y se espera que las conexiones refuercen la conexión con la estación Navon de Ferrocarriles de Israel. Según el artículo, está previsto que una línea a Monte Scopus se abra en los próximos meses, y las pruebas de circulación en la línea L5 a Givat Shaul comenzarán a finales de 2027. Con la finalización de la red, habrá en Jerusalén ocho líneas para unos 600 mil pasajeros por día. El artículo también señala que Ferrocarriles de Israel aumentará la frecuencia en la línea Tel Aviv-Jerusalén de dos trenes por hora a tres. La línea comenzó a funcionar el día de la publicación del artículo, el 4 de diciembre, según el artículo.",
+     "questions": [
+      "¿Alguna vez viajaron en el tren ligero en Jerusalén? ¿Cómo estuvo?",
+      "A juicio de ustedes, ¿cuál es la ventaja de un tren ligero en comparación con un autobús? Justifiquen.",
+      "¿A dónde les gustaría llegar en tren ligero, si tuvieran la oportunidad?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se inauguró una nueva línea del tren ligero en Jerusalén?",
+       "¿La nueva línea se llama L4 o L9?",
+       "¿Hay 22 estaciones en la línea?"
+      ],
+      "medium": [
+       "¿Qué nueva línea se inauguró en Jerusalén?",
+       "¿Cuántos kilómetros de longitud tiene la línea?",
+       "¿A qué línea se puede hacer transbordo en la Estación Central?"
+      ],
+      "hard": [
+       "¿Cuántas estaciones nuevas hay en la línea L4?",
+       "¿Entre qué estaciones viajan L3 y L4 juntas?",
+       "¿Cuántas líneas habrá en Jerusalén con la finalización de la red, y cuántos pasajeros por día?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-06-economy-1",
+   "topic": "economy",
+   "title": "הביטוח הלאומי מקדים את תשלום הקצבאות לחודש דצמבר",
+   "easy": "הביטוח הלאומי מקדים את תשלום הקצבאות.\nזה לרגל חנוכה וחג המולד.\nהתשלום יהיה ב-23 בדצמבר.\nבמקום ב-28 בדצמבר.\nזה כולל קצבת אזרח ותיק וקצבת סיעוד.",
+   "medium": "הביטוח הלאומי הודיע ב-1 בדצמבר 2026 שיקדים את מועד התשלום של קצבאות ארוכות מועד לחודש דצמבר. התשלום יהיה ב-23 בדצמבר, במקום ב-28 בדצמבר. ההקדמה נעשית לרגל חג החנוכה וחג המולד, כדי לסייע בהערכות לחג ובהוצאות שבעקבות חג החנוכה. ההודעה כוללת קצבת אזרח ותיק, שאירים, נפגעי עבודה, מזונות, נכות, ניידות וסיעוד. את לוח מועדי התשלום אפשר לראות באתר הביטוח הלאומי. מי שמקבל אחת מהקצבאות האלה יכול לתכנן את ההוצאות לפי המועד המוקדם. ההודעה כוללת רק את הקצבאות שברשימה.",
+   "hard": "הביטוח הלאומי הודיע ב-1 בדצמבר 2026 על הקדמת מועד התשלום של קצבאות ארוכות מועד לחודש דצמבר. לפי ההודעה באתר הביטוח הלאומי, התשלום יהיה ב-23 בדצמבר 2026, במקום ב-28 בדצמבר. הסיבה שמצוינת בהודעה היא חג החנוכה וחג המולד, והתשלום המוקדם אמור לסייע בהערכות לחג המולד ובהוצאות שבעקבות חג החנוכה. ברשימת הקצבאות שבהודעה מופיעות קצבת אזרח ותיק, שאירים, נפגעי עבודה, מזונות, נכות, ניידות, סיעוד ואסירי ציון. ההודעה כוללת רק את הקצבאות שברשימה, ואין בה התייחסות לקצבאות אחרות. את לוח מועדי התשלום של כל הקצבאות אפשר לראות באתר הביטוח הלאומי. מי שמקבל אחת מהקצבאות האלה יכול לתכנן את ההוצאות של החודש לפי המועד המוקדם. ההודעה מציינת את המועד החדש של התשלום, ולא נאמר בה במפורש מתי הכסף ייכנס לחשבון הבנק. ההודעה פורסמה בעמוד החדשות של הביטוח הלאומי. בהודעה לא מפורטים סכומים ולא תנאים נוספים. מי שיש לו שאלות על מועד התשלום האישי שלו יכול לפנות לביטוח הלאומי. הסיבה היחידה שמצוינת להקדמה היא החגים.",
+   "questions": [
+    "האם אתם זוכרים איך קיבלתם כסף מדי חודש, בבנק או בדואר? איך זה היה?",
+    "לדעתכם, למה חשוב לתכנן הוצאות מראש? נמקו.",
+    "מה אתם אוהבים להכין או לקנות לקראת חג?"
+   ],
+   "qlevels": {
+    "easy": [
+     "האם התשלום יוקדם?",
+     "התשלום יהיה ב-23 או ב-28 בדצמבר?",
+     "האם זה כולל קצבת אזרח ותיק?"
+    ],
+    "medium": [
+     "מי הודיע על ההקדמה?",
+     "מה התאריך החדש של התשלום?",
+     "לרגל אילו חגים ההקדמה?"
+    ],
+    "hard": [
+     "באיזה תאריך הפרסום של ההודעה?",
+     "אילו קצבאות מופיעות ברשימה בהודעה?",
+     "מה לא נאמר בהודעה לגבי הכניסה לחשבון הבנק?"
+    ]
+   },
+   "sources": [
+    {
+     "title": "הביטוח הלאומי: הקדמת מועד תשלום קצבאות לחודש דצמבר, 1.12.2026",
+     "url": "https://www.btl.gov.il/About/news/Pages/December-pencion-early.aspx"
+    }
+   ],
+   "verified": true,
+   "date": "2026-12-06",
+   "ts": 1796530188,
+   "tr": {
+    "en": {
+     "title": "The National Insurance Institute is moving up benefit payments for the month of December",
+     "easy": "The National Insurance Institute is moving up benefit payments.\nThis is in honor of Hanukkah and Christmas.\nPayment will be on December 23.\nInstead of on December 28.\nThis includes the senior citizen allowance and the nursing care allowance.",
+     "medium": "The National Insurance Institute announced on December 1, 2026, that it will move up the payment date of long-term benefits for the month of December. The payment will be on December 23, instead of on December 28. The early payment is being made in honor of the Hanukkah holiday and Christmas, in order to help with preparations for the holiday and with expenses following Hanukkah. The announcement includes the senior citizen allowance, survivors, work injury victims, alimony, disability, mobility, and nursing care. The payment schedule can be seen on the National Insurance Institute website. Anyone who receives one of these allowances can plan their expenses according to the earlier date. The announcement includes only the allowances on the list.",
+     "hard": "National Insurance announced on December 1, 2026, an earlier payment date for long-term allowances for the month of December. According to the announcement on the National Insurance website, the payment will be on December 23, 2026, instead of on December 28. The reason stated in the announcement is the Hanukkah holiday and Christmas, and the early payment is meant to assist in preparations for Christmas and with expenses following the Hanukkah holiday. The list of allowances in the announcement includes the senior citizen allowance, survivors, work injury victims, alimony, disability, mobility, nursing care, and Prisoners of Zion. The announcement includes only the allowances on the list, and contains no reference to other allowances. The schedule of payment dates for all allowances can be viewed on the National Insurance website. Anyone receiving one of these allowances can plan the month's expenses according to the early date. The announcement states the new payment date, and it does not explicitly say when the money will enter the bank account. The announcement was published on the news page of National Insurance. Amounts and additional conditions are not detailed in the announcement. Anyone who has questions about their personal payment date can contact National Insurance. The only reason stated for moving the date up is the holidays.",
+     "questions": [
+      "Do you remember how you received money each month, at the bank or at the post office? How was it?",
+      "In your opinion, why is it important to plan expenses in advance? Explain.",
+      "What do you like to prepare or buy before a holiday?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Will the payment be moved up?",
+       "Will the payment be on December 23 or December 28?",
+       "Does this include senior citizen allowance?"
+      ],
+      "medium": [
+       "Who announced the early payment?",
+       "What is the new date of the payment?",
+       "In honor of which holidays is the payment moved up?"
+      ],
+      "hard": [
+       "On what date was the announcement published?",
+       "Which allowances appear in the list in the announcement?",
+       "What was not stated in the announcement regarding the entry into the bank account?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "«Битуах леуми» переносит выплату пособий за декабрь на более ранний срок",
+     "easy": "«Битуах леуми» выплачивает пособия раньше обычного.\nЭто приурочено к Хануке и Рождеству.\nВыплата будет 23 декабря.\nВместо 28 декабря.\nСюда входят пособие по старости и пособие по уходу.",
+     "medium": "«Битуах леуми» сообщил 1 декабря 2026 года, что перенесет дату выплаты долгосрочных пособий за декабрь на более ранний срок. Выплата состоится 23 декабря вместо 28 декабря. Перенос сделан по случаю праздников Ханука и Рождество, чтобы помочь с подготовкой к празднику и расходами в связи с Ханукой. Сообщение касается пособий по старости, по потере кормильца, пострадавшим на производстве, алиментов, по инвалидности, по ограниченной подвижности и по уходу. График выплат можно посмотреть на сайте «Битуах леуми». Те, кто получает одно из этих пособий, могут планировать расходы с учетом более ранней даты. Сообщение касается только пособий из этого списка.",
+     "hard": "«Битуах леуми» сообщил 1 декабря 2026 года о переносе на более ранний срок выплаты долгосрочных пособий за декабрь. Согласно сообщению на сайте «Битуах леуми», выплата состоится 23 декабря 2026 года вместо 28 декабря. Причиной, указанной в сообщении, являются праздники Ханука и Рождество, а досрочная выплата призвана помочь в подготовке к Рождеству и с расходами в связи с праздником Ханука. В списке пособий в сообщении значатся пособие по старости, по потере кормильца, пострадавшим на производстве, алименты, по инвалидности, по ограниченной подвижности, по уходу и узникам Сиона. Сообщение касается только пособий из списка и не затрагивает другие пособия. График выплат всех пособий можно посмотреть на сайте «Битуах леуми». Те, кто получает одно из этих пособий, могут спланировать расходы на месяц с учетом более раннего срока. В сообщении указана новая дата выплаты, но не сказано прямо, когда деньги поступят на банковский счет. Сообщение опубликовано на странице новостей «Битуах леуми». В сообщении не уточняются суммы и дополнительные условия. Те, у кого есть вопросы по поводу даты личной выплаты, могут обратиться в «Битуах леуми». Единственная причина переноса, указанная в сообщении, — это праздники.",
+     "questions": [
+      "Помните ли вы, как получали деньги каждый месяц — в банке или на почте? Как это было?",
+      "Как вы думаете, почему важно планировать расходы заранее? Объясните.",
+      "Что вы любите готовить или покупать к празднику?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Будет ли выплата перенесена на более ранний срок?",
+       "Выплата будет 23 или 28 декабря?",
+       "Включает ли это пособие по старости?"
+      ],
+      "medium": [
+       "Кто сообщил о переносе выплаты?",
+       "Какова новая дата выплаты?",
+       "В связи с какими праздниками сделан перенос?"
+      ],
+      "hard": [
+       "Какого числа было опубликовано сообщение?",
+       "Какие пособия указаны в списке в сообщении?",
+       "О чем не сказано в сообщении касательно поступления на банковский счет?"
+      ]
+     }
+    },
+    "es": {
+     "title": "El Seguro Nacional adelanta el pago de las asignaciones para el mes de diciembre",
+     "easy": "El Seguro Nacional adelanta el pago de las asignaciones.\nEs con motivo de Hanukkah y Navidad.\nEl pago será el 23 de diciembre.\nEn lugar del 28 de diciembre.\nEsto incluye la asignación de ciudadano veterano y la asignación de dependencia.",
+     "medium": "El Seguro Nacional anunció el 1 de diciembre de 2026 que adelantará la fecha de pago de las asignaciones a largo plazo para el mes de diciembre. El pago será el 23 de diciembre, en lugar del 28 de diciembre. El adelanto se realiza con motivo de la festividad de Hanukkah y la Navidad, para ayudar en los preparativos para la festividad y en los gastos derivados de la festividad de Hanukkah. El anuncio incluye la asignación de ciudadano veterano, sobrevivientes, víctimas de accidentes de trabajo, manutención, discapacidad, movilidad y dependencia. El calendario de fechas de pago se puede ver en el sitio web del Seguro Nacional. Quien reciba una de estas asignaciones puede planificar los gastos según la fecha temprana. El anuncio incluye solo las asignaciones que están en la lista.",
+     "hard": "El Instituto Nacional de Seguros (Bituach Leumi) anunció el 1 de diciembre de 2026 el adelanto de la fecha de pago de las pensiones de largo plazo para el mes de diciembre. Según el anuncio en el sitio web del Instituto Nacional de Seguros, el pago será el 23 de diciembre de 2026, en lugar del 28 de diciembre. El motivo indicado en el anuncio es la festividad de Hanukkah y la Navidad, y se supone que el pago adelantado ayudará en los preparativos para la Navidad y con los gastos a consecuencia de la festividad de Hanukkah. En la lista de pensiones que figura en el anuncio aparecen pensión de ciudadano veterano, de sobrevivientes, de víctimas de accidentes laborales, de alimentos, de discapacidad, de movilidad, de enfermería y de prisioneros de Sion. El anuncio incluye solo las pensiones de la lista y no hace referencia a otras pensiones. El calendario de fechas de pago de todas las pensiones se puede ver en el sitio web del Instituto Nacional de Seguros. Quien recibe una de estas pensiones puede planificar los gastos del mes según la fecha adelantada. El anuncio señala la nueva fecha de pago y no se dice explícitamente en él cuándo ingresará el dinero a la cuenta bancaria. El anuncio fue publicado en la página de noticias del Instituto Nacional de Seguros. En el anuncio no se detallan montos ni condiciones adicionales. Quien tenga preguntas sobre la fecha de su pago personal puede dirigirse al Instituto Nacional de Seguros. El único motivo indicado para el adelanto son las festividades.",
+     "questions": [
+      "¿Recuerdan cómo recibían el dinero cada mes, en el banco o en el correo? ¿Cómo era?",
+      "En opinión de ustedes, ¿por qué es importante planificar los gastos de antemano? Justifiquen.",
+      "¿Qué les gusta preparar o comprar para una festividad?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se adelantará el pago?",
+       "¿El pago será el 23 o el 28 de diciembre?",
+       "¿Incluye esto la pensión de ciudadano veterano?"
+      ],
+      "medium": [
+       "¿Quién anunció el adelanto?",
+       "¿Cuál es la nueva fecha del pago?",
+       "¿Con motivo de qué festividades es el adelanto?"
+      ],
+      "hard": [
+       "¿En qué fecha es la publicación del anuncio?",
+       "¿Qué pensiones aparecen en la lista del anuncio?",
+       "¿Qué no se dice en el anuncio respecto al ingreso a la cuenta bancaria?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-06-nature-1",
+   "topic": "nature",
+   "title": "עגורים באגמון החולה: מידע מעניין על ציפורי הנדידה",
+   "easy": "עגורים נודדים מאירופה לאפריקה.\nהם עוברים דרך ישראל.\nבאגמון החולה נספרו 19,600 עגורים.\nחלקם נשארים בישראל כל החורף.\nהעגורים נודדים כמשפחה.",
+   "medium": "עגורים נודדים בכל שנה מאירופה לאפריקה דרך ישראל, וחלקם נשארים כאן כל החורף. לפי כתבה במעריב מ-14 בנובמבר, נספרו באגמון החולה 19,600 עגורים. לפי הכתבה, עגורים הם עופות חזקים במיוחד, ובניגוד לעופות גדולים אחרים הם נודדים גם בלילה. בנדידת הסתיו הם נודדים כמשפחה, הורים וצעירים שבקעו באביב האחרון. הם שומרים על הקשר ביניהם בעיקר בקולות, ומזהים את קולות בני המשפחה גם בתוך להקה גדולה. הכתבה פורסמה באתר מעריב ב-14 בנובמבר.",
+   "hard": "עגורים נודדים בכל שנה מאירופה לאפריקה דרך ישראל, וחלקם נשארים כאן כל החורף. לפי כתבה במעריב מ-14 בנובמבר, נספרו באגמון החולה 19,600 עגורים באותו שבוע, והמחזה משך אלפי מבקרים. לפי הכתבה, ברשות הטבע והגנים דיווחו על עומס מבקרים, ובבוקר שבת אחד נמצאו באגמון 3,300 מבקרים. דוברות האגמון, של קק\"ל, מסרה שהאגמון הוא מבתי הגידול החשובים בישראל ובעולם ונקודת עצירה קריטית לציפורים נודדות, שמקבלות בו מקלט למנוחה, מזון ואגירת אנרגיה להמשך הנדידה. עוד מציינת הכתבה שעגורים הם עופות חזקים במיוחד, ובניגוד לעופות גדולים אחרים הם נודדים גם בלילה. בנדידת הסתיו הם נודדים כמשפחה, הורים וצעירים שבקעו באביב האחרון. הם שומרים על התא המשפחתי בעיקר בתקשורת קולית, ומזהים את קולות בני המשפחה גם בתוך להקה גדולה. הכתבה אינה כוללת המלצות לצופים. העגורים מגיעים בנדידה מאירופה לאפריקה ועוצרים באגמון החולה כדי לנוח ולאגור כוחות. תמונת השער של הכתבה צולמה באגמון החולה ב-10 בנובמבר. הנתונים הם של השבוע שבו פורסמה הכתבה, ולכן ייתכן שמספר העגורים היום שונה.",
+   "questions": [
+    "האם ראיתם פעם להקת ציפורים נודדת? איפה ומה הרגשתם?",
+    "לדעתכם, למה חשוב לשמור על מקומות מנוחה לציפורים? נמקו.",
+    "איזו ציפור אתם הכי אוהבים לראות?"
+   ],
+   "qlevels": {
+    "easy": [
+     "האם עגורים נודדים מאירופה לאפריקה?",
+     "האם חלקם נשארים בישראל כל החורף?",
+     "האם העגורים נודדים כמשפחה?"
+    ],
+    "medium": [
+     "כמה עגורים נספרו באגמון החולה?",
+     "מתי הם נודדים, מלבד היום?",
+     "איך הם שומרים על הקשר בתוך המשפחה?"
+    ],
+    "hard": [
+     "כמה מבקרים היו באגמון בבוקר שבת אחד?",
+     "מה אמרה דוברות האגמון על חשיבות המקום?",
+     "מה מיוחד בנדידה של העגורים בניגוד לעופות גדולים אחרים?"
+    ]
+   },
+   "sources": [
+    {
+     "title": "מעריב: כמעט 20 אלף עגורים נחתו בצפון: המחזה שמושך אלפי ישראלים, 14.11.2026",
+     "url": "https://www.maariv.co.il/news/israel/article-1388213"
+    }
+   ],
+   "verified": true,
+   "date": "2026-12-06",
+   "ts": 1796530188,
+   "tr": {
+    "en": {
+     "title": "Cranes at Agamon Hula: Interesting Information About Migratory Birds",
+     "easy": "Cranes migrate from Europe to Africa.\nThey pass through Israel.\nIn Agamon Hula, 19,600 cranes were counted.\nSome of them stay in Israel all winter.\nThe cranes migrate as a family.",
+     "medium": "Every year, cranes migrate from Europe to Africa through Israel, and some of them stay here all winter. According to an article in Maariv from November 14, 19,600 cranes were counted at Agamon Hula. According to the article, cranes are especially strong birds, and unlike other large birds, they also migrate at night. In the autumn migration, they migrate as a family, parents and young that hatched this past spring. They maintain contact with each other mainly through calls, and recognize their family members' calls even within a large flock. The article was published on the Maariv website on November 14.",
+     "hard": "Every year, cranes migrate from Europe to Africa through Israel, and some of them stay here all winter. According to an article in Maariv from November 14, 19,600 cranes were counted at Agamon Hula that week, and the sight attracted thousands of visitors. According to the article, the Israel Nature and Parks Authority reported heavy visitor traffic, and on one Saturday morning there were 3,300 visitors at the Agamon. Spokespeople for the Agamon, of KKL-JNF, stated that the Agamon is one of the most important habitats in Israel and in the world and a critical stopping point for migratory birds, which receive shelter there for rest, food, and gathering energy to continue migration. The article also notes that cranes are especially strong birds, and unlike other large birds, they also migrate at night. In the autumn migration, they migrate as a family, parents and young that hatched this past spring. They maintain the family unit mainly through vocal communication, and recognize their family members' calls even within a large flock. The article does not include recommendations for viewers. The cranes arrive on migration from Europe to Africa and stop at Agamon Hula to rest and gather strength. The cover photo of the article was taken at Agamon Hula on November 10. The data is from the week the article was published, so the number of cranes today may be different.",
+     "questions": [
+      "Have you ever seen a migrating flock of birds? Where, and what did you feel?",
+      "In your opinion, why is it important to protect resting places for birds? Explain.",
+      "Which bird do you like to see the most?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Do cranes migrate from Europe to Africa?",
+       "Do some of them stay in Israel all winter?",
+       "Do the cranes migrate as a family?"
+      ],
+      "medium": [
+       "How many cranes were counted at Agamon Hula?",
+       "When do they migrate, besides during the day?",
+       "How do they maintain contact within the family?"
+      ],
+      "hard": [
+       "How many visitors were at the Agamon on one Saturday morning?",
+       "What did the Agamon spokesperson say about the importance of the place?",
+       "What is special about the migration of the cranes compared to other large birds?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Журавли в Агмон ха-Хула: интересная информация о перелетных птицах",
+     "easy": "Журавли мигрируют из Европы в Африку.\nОни пролетают через Израиль.\nВ Агмон ха-Хула насчитали 19,600 журавлей.\nЧасть из них остается в Израиле на всю зиму.\nЖуравли мигрируют семьями.",
+     "medium": "Журавли каждый год мигрируют из Европы в Африку через Израиль, и часть из них остается здесь на всю зиму. Согласно статье в «Маарив» от 14 ноября, в Агмон ха-Хула насчитали 19,600 журавлей. Как отмечается в статье, журавли — особенно сильные птицы, и, в отличие от других крупных птиц, они летят и ночью. Во время осенней миграции они перемещаются семьями: родители и птенцы, вылупившиеся прошлой весной. Они поддерживают связь между собой в основном голосом и узнают голоса членов семьи даже внутри большой стаи. Статья была опубликована на сайте «Маарив» 14 ноября.",
+     "hard": "Журавли каждый год мигрируют из Европы в Африку через Израиль, и часть из них остается здесь на всю зиму. Согласно статье в «Маарив» от 14 ноября, на той неделе в Агмон ха-Хула насчитали 19,600 журавлей, и это зрелище привлекло тысячи посетителей. Как сообщается в статье, в Управлении природы и парков отметили большой наплыв посетителей, и в одно субботнее утро в Агмоне было 3,300 посетителей. Пресс-служба Агмона от Еврейского национального фонда (ККЛ) сообщила, что Агмон является одним из важнейших мест обитания в Израиле и в мире и критической точкой остановки для перелетных птиц, где они находят убежище для отдыха, пищу и запас энергии для продолжения перелета. В статье также отмечается, что журавли — особенно сильные птицы, и, в отличие от других крупных птиц, они летят и ночью. Во время осенней миграции они перемещаются семьями: родители и птенцы, вылупившиеся прошлой весной. Они сохраняют семейную ячейку в основном благодаря голосовому общению и узнают голоса членов семьи даже внутри большой стаи. Статья не содержит рекомендаций для наблюдателей. Журавли прилетают во время миграции из Европы в Африку и останавливаются в Агмон ха-Хула, чтобы отдохнуть и набраться сил. Фотография на обложке статьи была сделана в Агмон ха-Хула 10 ноября. Данные относятся к той неделе, когда была опубликована статья, поэтому число журавлей сегодня может быть другим.",
+     "questions": [
+      "Видели ли вы когда-нибудь стаю перелетных птиц? Где это было и что вы чувствовали?",
+      "Как вы думаете, почему важно сохранять места отдыха для птиц? Объясните.",
+      "За какой птицей вам больше всего нравится наблюдать?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Мигрируют ли журавли из Европы в Африку?",
+       "Остается ли часть из них в Израиле на всю зиму?",
+       "Мигрируют ли журавли семьями?"
+      ],
+      "medium": [
+       "Сколько журавлей насчитали в Агмон ха-Хула?",
+       "В какое время суток они летят, помимо дневного?",
+       "Как они поддерживают связь внутри семьи?"
+      ],
+      "hard": [
+       "Сколько посетителей было в Агмоне в одно субботнее утро?",
+       "Что пресс-служба агмона сказала о важности этого места?",
+       "Что особенного в миграции журавлей в отличие от других крупных птиц?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Grullas en el Agam Hula: información interesante sobre las aves migratorias",
+     "easy": "Las grullas migran de Europa a África.\nPasando a través de Israel.\nEn el Agam Hula se contaron 19,600 grullas.\nAlgunas de ellas se quedan en Israel todo el invierno.\nLas grullas migran en familia.",
+     "medium": "Las grullas migran cada año de Europa a África a través de Israel, y algunas de ellas se quedan aquí todo el invierno. Según un artículo en Maariv del 14 de noviembre, se contaron en el Agam Hula 19,600 grullas. Según el artículo, las grullas son aves especialmente fuertes y, a diferencia de otras aves grandes, migran también de noche. En la migración de otoño migran en familia, padres y jóvenes que nacieron en la primavera pasada. Mantienen el vínculo entre ellos principalmente mediante sonidos, y reconocen las voces de los familiares incluso dentro de una gran bandada. El artículo fue publicado en el sitio web de Maariv el 14 de noviembre.",
+     "hard": "Las grullas migran cada año de Europa a África a través de Israel, y algunas de ellas se quedan aquí todo el invierno. Según un artículo en Maariv del 14 de noviembre, se contaron en el Agam Hula 19,600 grullas en esa semana, y el espectáculo atrajo a miles de visitantes. Según el artículo, en la Autoridad de Naturaleza y Parques informaron sobre una gran afluencia de visitantes, y en una mañana de sábado se encontraron en el lago 3,300 visitantes. La portavocía del lago, del Keren Kayemet LeIsrael (JNF), indicó que el lago es uno de los hábitats más importantes de Israel y del mundo y un punto de parada crítico para las aves migratorias, que reciben en él refugio para descansar, alimento y acumulación de energía para continuar la migración. El artículo señala además que las grullas son aves especialmente fuertes y, a diferencia de otras aves grandes, migran también de noche. En la migración de otoño migran en familia, padres y jóvenes que nacieron en la primavera pasada. Mantienen la unidad familiar principalmente mediante comunicación vocal, y reconocen las voces de los familiares incluso dentro de una gran bandada. El artículo no incluye recomendaciones para los observadores. Las grullas llegan en la migración de Europa a África y se detienen en el Agam Hula para descansar y acumular fuerzas. La imagen de portada del artículo fue tomada en el Agam Hula el 10 de noviembre. Los datos son de la semana en que se publicó el artículo, por lo que es posible que el número de grullas hoy sea diferente.",
+     "questions": [
+      "¿Alguna vez vieron una bandada de aves migratorias? ¿Dónde y qué sintieron?",
+      "En opinión de ustedes, ¿por qué es importante preservar los lugares de descanso para las aves? Justifiquen.",
+      "¿Qué ave les gusta más ver?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Migran las grullas de Europa a África?",
+       "¿Algunas de ellas se quedan en Israel todo el invierno?",
+       "¿Las grullas migran en familia?"
+      ],
+      "medium": [
+       "¿Cuántas grullas se contaron en el Agam Hula?",
+       "¿Cuándo migran, además de durante el día?",
+       "¿Cómo mantienen el vínculo dentro de la familia?"
+      ],
+      "hard": [
+       "¿Cuántos visitantes hubo en el lago en una mañana de sábado?",
+       "¿Qué dijo la portavocía de Agamón sobre la importancia del lugar?",
+       "¿Qué tiene de especial la migración de las grullas en comparación con otras aves grandes?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
+  },
+  {
    "id": "2026-12-06-israel-2",
    "topic": "israel",
    "title": "חוה אלברשטיין חוגגת 80: מסע בין תחנות חייה",
@@ -49,11 +958,6 @@
      "easy": "Chava Alberstein is celebrating 80.\nHer birthday is tomorrow, on Monday.\nShe immigrated from Poland at age four.\nShe has released about 70 albums.\nA new mini-album for children is coming out for her.",
      "medium": "Chava Alberstein, one of Israel's greatest female singers, is celebrating her 80th birthday tomorrow, on Monday. According to an article in the N12 magazine, she is not planning any special celebrations. She immigrated from Poland with her parents at age four, and the family arrived at a ma'abara in Haifa. Her mother worked as a seamstress and her father was a music teacher. At age 17 she participated in a young talent competition in Haifa, and Dan Ben Amotz invited her to an interview program. According to the article, she has released about 70 albums, more than any other artist in Israel. These days a new mini-album of hers is coming out, \"For Children of All Ages\".",
      "hard": "Chava Alberstein, one of Israel's greatest female singers, is celebrating her 80th birthday tomorrow, on Monday, December 7. According to an article by Yonit Riger in the N12 magazine, published on the night between Friday and Saturday, she is not planning any special celebrations and does not tend toward nostalgia. Alberstein immigrated from Poland with her parents, Holocaust survivors, at age four, and the family arrived at a ma'abara in Haifa. Her mother worked as a seamstress and her father was a music teacher. At age 17 she participated in a young talent competition in Haifa, and Dan Ben Amotz invited her to an interview program, and from there they began broadcasting her on the radio. According to the article, she has released about 70 albums, more than any other artist in Israel. The album \"Like a Wild Plant\" came out in 1975, and Rachel Shapira wrote some of its songs. \"Shir Siyum\" was written by Naomi Shemer at her request. In 2014 her duet with Shlomi Shaban, \"Exercise in Awakening\", came out. According to the article, when she was recorded for one of the songs, the recording technician did not recognize her and almost chased her out of the studio. Shlomi Shaban called her a \"cultural entrepreneur\". She has two children and five grandchildren. She took a break from performances about a year ago and intends to return. These days a new mini-album is coming out, \"For Children of All Ages\".",
-     "questions": [
-      "Which song by Chava Alberstein do you remember? Where did you hear it?",
-      "In your opinion, what makes a song stay with us for many years? Explain.",
-      "How would you like to celebrate an 80th birthday?"
-     ],
      "qlevels": {
       "easy": [
        "Is Chava Alberstein celebrating 80?",
@@ -70,18 +974,18 @@
        "Who wrote \"Shir Siyum\" at her request?",
        "What name does the new mini-album have?"
       ]
-     }
+     },
+     "questions": [
+      "Which Chava Alberstein song do you remember? Where did you hear it?",
+      "In your opinion, what makes a song stay with us for many years? Explain.",
+      "How would you like to celebrate an 80th birthday?"
+     ]
     },
     "ru": {
      "title": "Хава Альберштейн отмечает 80-летие: путешествие по этапам её жизни",
      "easy": "Хава Альберштейн отмечает 80-летие.\nЕё день рождения завтра, в понедельник.\nОна репатриировалась из Польши в возрасте 4 лет.\nОна выпустила около 70 альбомов.\nУ неё выходит новый мини-альбом для детей.",
      "medium": "Хава Альберштейн, одна из величайших певиц Израиля, празднует завтра, в понедельник, 80-й день рождения. Согласно статье в журнале N12, она не планирует особых торжеств. Она репатриировалась из Польши с родителями в возрасте 4 лет, и семья попала в маабару в Хайфе. Её мама работала швеёй, а отец был учителем музыки. В возрасте 17 лет она приняла участие в конкурсе юных талантов в Хайфе, и Дан Бен-Амоц пригласил её в программу интервью. Согласно статье, она выпустила около 70 альбомов — больше, чем любой другой артист в Израиле. В эти дни выходит её новый мини-альбом «Для детей любого возраста».",
      "hard": "Хава Альберштейн, одна из величайших певиц Израиля, празднует завтра, в понедельник, 7 декабря, 80-й день рождения. Согласно статье Йонатана Ригера в журнале N12, опубликованной в ночь с пятницы на субботу, она не планирует особых торжеств и не склонна к ностальгии. Альберштейн репатриировалась из Польши с родителями, пережившими Холокост, в возрасте 4 лет, и семья попала в маабару в Хайфе. Её мама работала швеёй, а отец был учителем музыки. В возрасте 17 лет она участвовала в конкурсе юных талантов в Хайфе, и Дан Бен-Амоц пригласил её в программу интервью, после чего её песни начали передавать по радио. Согласно статье, она выпустила около 70 альбомов — больше, чем любой другой артист в Израиле. Альбом «Как полевой цветок» вышел в 1975 году, и Рахель Шапира написала часть его песен. «Заключительную песню» написала Наоми Шемер по её просьбе. В 2014 году вышел её дуэт со Шломи Шабаном «Упражнение на пробуждение». Согласно статье, во время записи одной из песен звукооператор не узнал её и чуть не выгнал из студии. Шломи Шабан назвал её «культурным предпринимателем». У неё 2 детей и 5 внуков. Она взяла перерыв в выступлениях около 1 года назад и намерена вернуться. В эти дни выходит её новый мини-альбом «Для детей любого возраста».",
-     "questions": [
-      "Какую песню Хавы Альберштейн вы помните? Где вы её слышали?",
-      "Как вы думаете, благодаря чему песня остаётся с нами долгие годы? Объясните своё мнение.",
-      "Как бы вам хотелось отметить 80-й день рождения?"
-     ],
      "qlevels": {
       "easy": [
        "Хава Альберштейн отмечает 80 лет?",
@@ -98,18 +1002,18 @@
        "Кто написал «Заключительную песню» по её просьбе?",
        "Как называется новый мини-альбом?"
       ]
-     }
+     },
+     "questions": [
+      "Какую песню Хавы Альберштейн вы помните? Где вы ее слышали?",
+      "По вашему мнению, что заставляет песню оставаться с нами долгие годы? Обоснуйте.",
+      "Как бы вы хотели отпраздновать 80-й день рождения?"
+     ]
     },
     "es": {
      "title": "Javá Alberstein celebra 80: un viaje entre las estaciones de su vida",
      "easy": "Javá Alberstein celebra 80.\nSu cumpleaños es mañana, el lunes.\nElla emigró de Polonia a la edad de cuatro años.\nHa lanzado unos 70 álbumes.\nSale un nuevo miniálbum suyo para niños.",
      "medium": "Javá Alberstein, una de las más grandes cantantes de Israel, celebra mañana, el lunes, su cumpleaños 80. Según un artículo en la revista de N12, no planea celebraciones especiales. Ella emigró de Polonia con sus padres a la edad de cuatro años, y la familia llegó a un campamento de tránsito (maabará) en Haifa. Su madre trabajaba como costurera y su padre era profesor de música. A la edad de 17 años participó en un concurso de jóvenes talentos en Haifa, y Dan Ben Amotz la invitó a un programa de entrevistas. Según el artículo, ha lanzado unos 70 álbumes, más que cualquier otro artista en Israel. Estos días se estrena un nuevo miniálbum suyo, \"Para niños de cualquier edad\".",
      "hard": "Javá Alberstein, una de las más grandes cantantes de Israel, celebra mañana, el lunes, 7 de diciembre, su cumpleaños 80. Según un artículo de Yonatan Riger en la revista de N12, publicado en la noche entre el viernes y el sábado, no planea celebraciones especiales y no es dada a la nostalgia. Alberstein emigró de Polonia con sus padres, sobrevivientes del Holocausto, a la edad de cuatro años, y la familia llegó a un campamento de tránsito (maabará) en Haifa. Su madre trabajaba como costurera y su padre era profesor de música. A la edad de 17 años participó en un concurso de jóvenes talentos en Haifa, y Dan Ben Amotz la invitó a un programa de entrevistas, y a partir de ahí comenzaron a transmitirla en la radio. Según el artículo, ha lanzado unos 70 álbumes, más que cualquier otro artista en Israel. El álbum \"Como planta silvestre\" salió en 1975, y Rajel Shapira escribió parte de sus canciones. \"Canción de despedida\" fue escrita por Naomi Shemer a petición suya. En el año 2014 salió un dueto suyo con Shlomi Shaban, \"Ejercicio de despertar\". Según el artículo, cuando fue grabada para una de las canciones, el técnico de grabación no la reconoció y casi la expulsa del estudio. Shlomi Shaban la llamó \"emprendedora cultural\". Tiene dos hijos y cinco nietos. Se tomó un descanso de las actuaciones hace aproximadamente un año y tiene la intención de regresar. Estos días sale un nuevo miniálbum, \"Para niños de cualquier edad\".",
-     "questions": [
-      "¿Qué canción de Javá Alberstein recuerdan? ¿Dónde la escucharon?",
-      "A su juicio, ¿qué hace que una canción permanezca con nosotros durante muchos años? Expliquen su respuesta.",
-      "¿Cómo les gustaría celebrar un cumpleaños 80?"
-     ],
      "qlevels": {
       "easy": [
        "¿Javá Alberstein celebra 80?",
@@ -126,7 +1030,12 @@
        "¿Quién escribió \"Canción de despedida\" a petición suya?",
        "¿Qué nombre tiene el nuevo miniálbum?"
       ]
-     }
+     },
+     "questions": [
+      "¿Qué canción de Chava Alberstein recuerdan? ¿Dónde la escucharon?",
+      "En su opinión, ¿qué hace que una canción permanezca con nosotros durante muchos años? Expliquen su respuesta.",
+      "¿Cómo les gustaría celebrar un cumpleaños número 80?"
+     ]
     }
    },
    "audio": [
@@ -214,9 +1123,9 @@
       ]
      },
      "questions": [
-      "Do you remember the establishment of a new government in the past? How was it?",
+      "Do you remember the formation of a new government in the past? What was it like?",
       "In your opinion, why is it important to listen to several sides before deciding? Explain.",
-      "What would you want every government to take care of first and foremost?"
+      "What would you like every government to take care of first and foremost?"
      ]
     },
     "ru": {
@@ -242,9 +1151,9 @@
       ]
      },
      "questions": [
-      "Помните ли вы формирование нового правительства в прошлом? Как это было?",
-      "Как по-вашему, почему важно выслушать несколько сторон, прежде чем принимать решение? Объясните своё мнение.",
-      "О чём бы вы хотели, чтобы каждое правительство заботилось в первую очередь?"
+      "Помните ли вы создание нового правительства в прошлом? Каким оно было?",
+      "По вашему мнению, почему важно выслушать несколько сторон перед принятием решения? Обоснуйте.",
+      "О чем, по вашему мнению, каждое правительство должно заботиться в первую очередь?"
      ]
     },
     "es": {
@@ -270,9 +1179,9 @@
       ]
      },
      "questions": [
-      "¿Recuerdan la creación de un nuevo gobierno en el pasado? ¿Cómo fue?",
-      "A su juicio, ¿por qué es importante escuchar a varios lados antes de tomar una decisión? Expliquen su respuesta.",
-      "¿Qué les gustaría que todo gobierno se ocupe ante todo?"
+      "¿Recuerdan la formación de un nuevo gobierno en el pasado? ¿Cómo fue?",
+      "En su opinión, ¿por qué es importante escuchar a varias partes antes de tomar una decisión? Expliquen su respuesta.",
+      "¿Qué les gustaría que todo gobierno atendiera en primer y ante todo lugar?"
      ]
     }
    },
@@ -362,8 +1271,8 @@
      },
      "questions": [
       "Have you ever heard a song by Billie Holiday or another jazz singer? How did you feel?",
-      "In your opinion, is there a point in righting a wrong even many years later? Explain.",
-      "Which music style do you most love to listen to?"
+      "In your opinion, is there any point in righting a wrong even many years later? Explain.",
+      "What style of music do you like listening to the most?"
      ]
     },
     "ru": {
@@ -390,8 +1299,8 @@
      },
      "questions": [
       "Слышали ли вы когда-нибудь песню Билли Холидей или другой джазовой певицы? Что вы чувствовали?",
-      "По вашему мнению, есть ли смысл исправлять несправедливость даже спустя много лет? Объясните своё мнение.",
-      "Музыку какого стиля вы больше всего любите слушать?"
+      "По вашему мнению, имеет ли смысл исправлять несправедливость даже спустя много лет? Обоснуйте.",
+      "Какой музыкальный стиль вы больше всего любите слушать?"
      ]
     },
     "es": {
@@ -417,8 +1326,8 @@
       ]
      },
      "questions": [
-      "¿Han escuchado alguna vez una canción de Billie Holiday o de otra cantante de jazz? ¿Cómo se sintieron?",
-      "A su juicio, ¿tiene sentido rectificar una injusticia incluso muchos años después? Expliquen su respuesta.",
+      "¿Alguna vez han escuchado una canción de Billie Holiday o de otra cantante de jazz? ¿Cómo se sintieron?",
+      "En su opinión, ¿tiene sentido corregir una injusticia incluso muchos años después? Expliquen su respuesta.",
       "¿Qué estilo de música les gusta más escuchar?"
      ]
     }
@@ -509,8 +1418,8 @@
      },
      "questions": [
       "How do you like rainy days? What do you do on them?",
-      "In your opinion, why is it important to check the forecast before leaving the house? Explain.",
-      "Which warm food do you most love in the winter?"
+      "In your opinion, why is it important to check the forecast before leaving home? Explain.",
+      "What hot dish do you like most in the winter?"
      ]
     },
     "ru": {
@@ -536,8 +1445,8 @@
       ]
      },
      "questions": [
-      "Нравятся ли вам дождливые дни? Что вы делаете в такие дни?",
-      "Как вы думаете, почему важно узнавать прогноз погоды перед выходом из дома? Объясните своё мнение.",
+      "Как вы относитесь к дождливым дням? Что вы в них делаете?",
+      "По вашему мнению, почему важно следить за прогнозом погоды перед выходом из дома? Обоснуйте.",
       "Какое горячее блюдо вы больше всего любите зимой?"
      ]
     },
@@ -565,7 +1474,7 @@
      },
      "questions": [
       "¿Cómo les gustan los días lluviosos? ¿Qué hacen en ellos?",
-      "A su juicio, ¿por qué es importante ponerse al día con el pronóstico del tiempo antes de salir de casa? Expliquen su respuesta.",
+      "En su opinión, ¿por qué es importante informarse sobre el pronóstico del tiempo antes de salir de casa? Expliquen su respuesta.",
       "¿Qué plato caliente les gusta más en invierno?"
      ]
     }
@@ -592,63 +1501,6 @@
      "hard"
     ]
    }
-  },
-  {
-   "id": "2026-12-06-birthdays-1",
-   "topic": "birthdays",
-   "title": "נולדו היום, 6 בדצמבר: גרשווין, ברובק, ניק פארק ואנטטוקומפו",
-   "easy": "ארבעה אנשים מפורסמים נולדו ב-6 בדצמבר.\nאירה גרשווין כתב מילים לשירים.\nדייב ברובק היה פסנתרן ג'אז.\nניק פארק יצר את וולאס וגרומיט.\nיאניס אנטטוקומפו הוא שחקן כדורסל.",
-   "medium": "ב-6 בדצמבר נולדו ארבעה אנשים מפורסמים. אירה גרשווין נולד בשנת 1896 בניו יורק, כתב מילים לשירים וזכה בפרס פוליצר. דייב ברובק, פסנתרן ג'אז, נולד בשנת 1920 בקונקורד שבקליפורניה, ובנעוריו גר בחוות בקר. בשנת 2009 קיבל פרס ממרכז קנדי. ניק פארק, מי שיצר את וולאס וגרומיט, נולד בשנת 1958 בפרסטון שבאנגליה, וזכה בארבעה פרסי אוסקר. יאניס אנטטוקומפו, שחקן כדורסל, נולד בשנת 1994 באתונה, והוביל את מילווקי באקס לאליפות ה-NBA בשנת 2021.",
-   "hard": "אירה גרשווין נולד ב-6 בדצמבר 1896 בלואר איסט סייד שבמנהטן, להורים יהודים שהיגרו מרוסיה. הוא כתב מילים לשירים של אחיו הצעיר, המלחין ג'ורג' גרשווין, ובתחילת דרכו כתב בשם עט כדי לא להישען על המוניטין של אחיו. הוא זכה בפרס פוליצר, ונפטר בשנת 1983. דייב ברובק נולד ב-6 בדצמבר 1920 בקונקורד שבקליפורניה. בגיל 12 עברה משפחתו לחוות בקר, והוא נרשם ללימודים בכוונה ללמוד וטרינריה, אך עבר למוזיקה בגלל הג'אז. הוא נפטר בשנת 2012. ב-1954 הופיע על שער המגזין \"טיים\", והאלבום \"Time Out\" משנת 1959 היה לפי אתרו הרשמי אלבום הג'אז הראשון שמכר מעל מיליון עותקים. ניק פארק נולד ב-6 בדצמבר 1958 בפרסטון שבאנגליה. בגיל 13 הנפיש דמות בעזרת מצלמת הסרטים הביתית של אמו, ובשנת 1985 הצטרף לאולפן \"ארדמן\". הוא זכה בארבעה פרסי אוסקר. יאניס אנטטוקומפו נולד ב-6 בדצמבר 1994 באתונה, ונבחר בדראפט של ה-NBA בשנת 2013 על ידי מילווקי באקס. הוא זכה באליפות ה-NBA בשנת 2021, ונבחר לשחקן המצטיין של הגמר.",
-   "questions": [
-    "איזה שיר ישן אתם הכי אוהבים לשיר? ספרו על הזיכרון שקשור אליו.",
-    "לדעתכם, מה חשוב יותר בשיר, המילים או המנגינה? נמקו.",
-    "האם פגשתם פעם אדם שהחליט לשנות מקצוע או כיוון בחיים? מה קרה?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם אירה גרשווין כתב מילים לשירים?",
-     "דייב ברובק היה פסנתרן או שחקן כדורסל?",
-     "האם יאניס אנטטוקומפו הוא שחקן כדורסל?"
-    ],
-    "medium": [
-     "באיזו שנה נולד דייב ברובק?",
-     "מי יצר את וולאס וגרומיט?",
-     "באיזו עיר נולד יאניס אנטטוקומפו?"
-    ],
-    "hard": [
-     "באיזה שם עט כתב אירה גרשווין בתחילת דרכו, ולמה?",
-     "מה תכנן ללמוד דייב ברובק לפני שעבר למוזיקה?",
-     "באיזו שנה זכה אנטטוקומפו באליפות ה-NBA?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "בריטניקה (באנגלית): Ira Gershwin",
-     "url": "https://www.britannica.com/biography/Ira-Gershwin"
-    },
-    {
-     "title": "האתר הרשמי של דייב ברובק (באנגלית): Biography",
-     "url": "https://www.davebrubeck.com/biography/"
-    },
-    {
-     "title": "בריטניקה (באנגלית): Nick Park",
-     "url": "https://www.britannica.com/biography/Nick-Park"
-    },
-    {
-     "title": "בריטניקה (באנגלית): Giannis Antetokounmpo",
-     "url": "https://www.britannica.com/biography/Giannis-Antetokounmpo"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-06",
-   "ts": 1796531682,
-   "people": [
-    "אירה גרשווין",
-    "דייב ברובק",
-    "ניק פארק",
-    "יאניס אנטטוקומפו"
-   ]
   },
   {
    "id": "2026-12-06-holidays-1",
@@ -712,9 +1564,9 @@
       ]
      },
      "questions": [
-      "Which Hanukkah custom do you remember from your childhood home?",
+      "What Hanukkah custom do you remember from your childhood home?",
       "In your opinion, why is it important to light the hanukkiah in a place where it can be seen? Explain.",
-      "What is the most delicious sufganiyah or latke you have eaten?"
+      "What is the most delicious sufganiyah or latke you have ever eaten?"
      ]
     },
     "ru": {
@@ -741,8 +1593,8 @@
      },
      "questions": [
       "Какой обычай Хануки вы помните из дома своего детства?",
-      "Как по-вашему, почему важно зажигать ханукию на видном месте? Объясните своё мнение.",
-      "Какая суфгания или латкес были самыми вкусными из тех, что вы ели?"
+      "По вашему мнению, почему важно зажигать ханукаю на видном месте? Обоснуйте.",
+      "Какая пончик или латке были самыми вкусными из тех, что вы ели?"
      ]
     },
     "es": {
@@ -769,8 +1621,8 @@
      },
      "questions": [
       "¿Qué costumbre de Hanukkah recuerdan de la casa de su infancia?",
-      "A su juicio, ¿por qué es importante encender la menorá en un lugar donde se la vea? Expliquen su respuesta.",
-      "¿Cuál es la sufganiyá o la levivá más deliciosa que comieron?"
+      "En su opinión, ¿por qué es importante encender la januquiá en un lugar donde se vea? Expliquen su respuesta.",
+      "¿Cuál es el sufganiyá o el latke más sabroso que han comido?"
      ]
     }
    },
@@ -796,210 +1648,6 @@
      "hard"
     ]
    }
-  },
-  {
-   "id": "2026-12-06-transport-1",
-   "topic": "transport",
-   "title": "נפתח קו חדש של הרכבת הקלה בירושלים: L4 מהטורים לגילה",
-   "easy": "בירושלים נפתח קו חדש של הרכבת הקלה.\nשמו קו L4.\nהוא מחבר את הטורים לגילה.\nיש בו 22 תחנות.\n12 מהן תחנות חדשות.",
-   "medium": "בירושלים החל לפעול קו חדש של הרכבת הקלה, קו L4, בין הטורים לשכונת גילה. לפי כתבה במעריב מיום שישי, 4 בדצמבר, אורכו כ-10 קילומטרים והוא כולל 22 תחנות, מהן 12 חדשות. הקו מחבר את דרום ירושלים לקמפוס גבעת רם, לקריית הממשלה ולתחנה המרכזית. הוא הקו השלישי בעיר, לצד L1 ו-L3. בין גוננים להטורים ייסעו קו L3 וקו L4 יחד, בתדירות גבוהה יותר. בתחנה המרכזית ובתחנת הטורים אפשר לעבור לקו L1.",
-   "hard": "בירושלים החל לפעול קו חדש של הרכבת הקלה, קו L4 שבין הטורים לשכונת גילה. לפי כתבה במעריב מיום שישי, 4 בדצמבר, אורכו כ-10 קילומטרים והוא כולל 22 תחנות, מהן 12 חדשות. הקו מחבר את דרום ירושלים לקמפוס גבעת רם, לקריית הממשלה, לפארק ההייטק ולתחנה המרכזית. הוא הקו השלישי בעיר, לצד L1 שבין נווה יעקב להדסה עין כרם, ו-L3 שבין שער שכם למלחה. בין תחנות גוננים להטורים ייסעו קו L3 וקו L4 יחד על מקטע מסילה משותף, בתדירות גבוהה יותר. בתחנה המרכזית ובתחנת הטורים אפשר לעבור לקו L1, והחיבורים צפויים לחזק את הקשר לתחנת נבון של רכבת ישראל. לפי הכתבה, קו להר הצופים מתוכנן להיפתח בחודשים הקרובים, ונסיעות מבחן בקו L5 לגבעת שאול יתחילו בהמשך 2027. עם השלמת הרשת יהיו בירושלים שמונה קווים לכ-600 אלף נוסעים ביום. הכתבה מציינת גם שרכבת ישראל תגביר את התדירות בקו תל אביב ירושלים משתי רכבות בשעה לשלוש. הקו התחיל לפעול ביום פרסום הכתבה, 4 בדצמבר, לפי הכתבה.",
-   "questions": [
-    "האם נסעתם פעם ברכבת הקלה בירושלים? איך היה?",
-    "לדעתכם, מה היתרון של רכבת קלה לעומת אוטובוס? נמקו.",
-    "לאן הייתם רוצים להגיע ברכבת קלה, אילו הייתה לכם אפשרות?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם נפתח קו חדש של הרכבת הקלה בירושלים?",
-     "הקו החדש נקרא L4 או L9?",
-     "האם בקו יש 22 תחנות?"
-    ],
-    "medium": [
-     "איזה קו חדש נפתח בירושלים?",
-     "כמה קילומטרים אורך הקו?",
-     "לאיזה קו אפשר לעבור בתחנה המרכזית?"
-    ],
-    "hard": [
-     "כמה תחנות חדשות יש בקו L4?",
-     "בין אילו תחנות נוסעים L3 ו-L4 יחד?",
-     "כמה קווים יהיו בירושלים עם השלמת הרשת, וכמה נוסעים ביום?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "מעריב: החל מהיום: שינוי משמעותי ברכבת הקלה בירושלים - כל התחנות, 4.12.2026",
-     "url": "https://www.maariv.co.il/news/israel/article-1394948"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-06",
-   "ts": 1796530188
-  },
-  {
-   "id": "2026-12-06-economy-1",
-   "topic": "economy",
-   "title": "הביטוח הלאומי מקדים את תשלום הקצבאות לחודש דצמבר",
-   "easy": "הביטוח הלאומי מקדים את תשלום הקצבאות.\nזה לרגל חנוכה וחג המולד.\nהתשלום יהיה ב-23 בדצמבר.\nבמקום ב-28 בדצמבר.\nזה כולל קצבת אזרח ותיק וקצבת סיעוד.",
-   "medium": "הביטוח הלאומי הודיע ב-1 בדצמבר 2026 שיקדים את מועד התשלום של קצבאות ארוכות מועד לחודש דצמבר. התשלום יהיה ב-23 בדצמבר, במקום ב-28 בדצמבר. ההקדמה נעשית לרגל חג החנוכה וחג המולד, כדי לסייע בהערכות לחג ובהוצאות שבעקבות חג החנוכה. ההודעה כוללת קצבת אזרח ותיק, שאירים, נפגעי עבודה, מזונות, נכות, ניידות וסיעוד. את לוח מועדי התשלום אפשר לראות באתר הביטוח הלאומי. מי שמקבל אחת מהקצבאות האלה יכול לתכנן את ההוצאות לפי המועד המוקדם. ההודעה כוללת רק את הקצבאות שברשימה.",
-   "hard": "הביטוח הלאומי הודיע ב-1 בדצמבר 2026 על הקדמת מועד התשלום של קצבאות ארוכות מועד לחודש דצמבר. לפי ההודעה באתר הביטוח הלאומי, התשלום יהיה ב-23 בדצמבר 2026, במקום ב-28 בדצמבר. הסיבה שמצוינת בהודעה היא חג החנוכה וחג המולד, והתשלום המוקדם אמור לסייע בהערכות לחג המולד ובהוצאות שבעקבות חג החנוכה. ברשימת הקצבאות שבהודעה מופיעות קצבת אזרח ותיק, שאירים, נפגעי עבודה, מזונות, נכות, ניידות, סיעוד ואסירי ציון. ההודעה כוללת רק את הקצבאות שברשימה, ואין בה התייחסות לקצבאות אחרות. את לוח מועדי התשלום של כל הקצבאות אפשר לראות באתר הביטוח הלאומי. מי שמקבל אחת מהקצבאות האלה יכול לתכנן את ההוצאות של החודש לפי המועד המוקדם. ההודעה מציינת את המועד החדש של התשלום, ולא נאמר בה במפורש מתי הכסף ייכנס לחשבון הבנק. ההודעה פורסמה בעמוד החדשות של הביטוח הלאומי. בהודעה לא מפורטים סכומים ולא תנאים נוספים. מי שיש לו שאלות על מועד התשלום האישי שלו יכול לפנות לביטוח הלאומי. הסיבה היחידה שמצוינת להקדמה היא החגים.",
-   "questions": [
-    "האם אתם זוכרים איך קיבלתם כסף מדי חודש, בבנק או בדואר? איך זה היה?",
-    "לדעתכם, למה חשוב לתכנן הוצאות מראש? נמקו.",
-    "מה אתם אוהבים להכין או לקנות לקראת חג?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם התשלום יוקדם?",
-     "התשלום יהיה ב-23 או ב-28 בדצמבר?",
-     "האם זה כולל קצבת אזרח ותיק?"
-    ],
-    "medium": [
-     "מי הודיע על ההקדמה?",
-     "מה התאריך החדש של התשלום?",
-     "לרגל אילו חגים ההקדמה?"
-    ],
-    "hard": [
-     "באיזה תאריך הפרסום של ההודעה?",
-     "אילו קצבאות מופיעות ברשימה בהודעה?",
-     "מה לא נאמר בהודעה לגבי הכניסה לחשבון הבנק?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "הביטוח הלאומי: הקדמת מועד תשלום קצבאות לחודש דצמבר, 1.12.2026",
-     "url": "https://www.btl.gov.il/About/news/Pages/December-pencion-early.aspx"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-06",
-   "ts": 1796530188
-  },
-  {
-   "id": "2026-12-06-nature-1",
-   "topic": "nature",
-   "title": "עגורים באגמון החולה: מידע מעניין על ציפורי הנדידה",
-   "easy": "עגורים נודדים מאירופה לאפריקה.\nהם עוברים דרך ישראל.\nבאגמון החולה נספרו 19,600 עגורים.\nחלקם נשארים בישראל כל החורף.\nהעגורים נודדים כמשפחה.",
-   "medium": "עגורים נודדים בכל שנה מאירופה לאפריקה דרך ישראל, וחלקם נשארים כאן כל החורף. לפי כתבה במעריב מ-14 בנובמבר, נספרו באגמון החולה 19,600 עגורים. לפי הכתבה, עגורים הם עופות חזקים במיוחד, ובניגוד לעופות גדולים אחרים הם נודדים גם בלילה. בנדידת הסתיו הם נודדים כמשפחה, הורים וצעירים שבקעו באביב האחרון. הם שומרים על הקשר ביניהם בעיקר בקולות, ומזהים את קולות בני המשפחה גם בתוך להקה גדולה. הכתבה פורסמה באתר מעריב ב-14 בנובמבר.",
-   "hard": "עגורים נודדים בכל שנה מאירופה לאפריקה דרך ישראל, וחלקם נשארים כאן כל החורף. לפי כתבה במעריב מ-14 בנובמבר, נספרו באגמון החולה 19,600 עגורים באותו שבוע, והמחזה משך אלפי מבקרים. לפי הכתבה, ברשות הטבע והגנים דיווחו על עומס מבקרים, ובבוקר שבת אחד נמצאו באגמון 3,300 מבקרים. דוברות האגמון, של קק\"ל, מסרה שהאגמון הוא מבתי הגידול החשובים בישראל ובעולם ונקודת עצירה קריטית לציפורים נודדות, שמקבלות בו מקלט למנוחה, מזון ואגירת אנרגיה להמשך הנדידה. עוד מציינת הכתבה שעגורים הם עופות חזקים במיוחד, ובניגוד לעופות גדולים אחרים הם נודדים גם בלילה. בנדידת הסתיו הם נודדים כמשפחה, הורים וצעירים שבקעו באביב האחרון. הם שומרים על התא המשפחתי בעיקר בתקשורת קולית, ומזהים את קולות בני המשפחה גם בתוך להקה גדולה. הכתבה אינה כוללת המלצות לצופים. העגורים מגיעים בנדידה מאירופה לאפריקה ועוצרים באגמון החולה כדי לנוח ולאגור כוחות. תמונת השער של הכתבה צולמה באגמון החולה ב-10 בנובמבר. הנתונים הם של השבוע שבו פורסמה הכתבה, ולכן ייתכן שמספר העגורים היום שונה.",
-   "questions": [
-    "האם ראיתם פעם להקת ציפורים נודדת? איפה ומה הרגשתם?",
-    "לדעתכם, למה חשוב לשמור על מקומות מנוחה לציפורים? נמקו.",
-    "איזו ציפור אתם הכי אוהבים לראות?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם עגורים נודדים מאירופה לאפריקה?",
-     "האם חלקם נשארים בישראל כל החורף?",
-     "האם העגורים נודדים כמשפחה?"
-    ],
-    "medium": [
-     "כמה עגורים נספרו באגמון החולה?",
-     "מתי הם נודדים, מלבד היום?",
-     "איך הם שומרים על הקשר בתוך המשפחה?"
-    ],
-    "hard": [
-     "כמה מבקרים היו באגמון בבוקר שבת אחד?",
-     "מה אמרה דוברות האגמון על חשיבות המקום?",
-     "מה מיוחד בנדידה של העגורים בניגוד לעופות גדולים אחרים?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "מעריב: כמעט 20 אלף עגורים נחתו בצפון: המחזה שמושך אלפי ישראלים, 14.11.2026",
-     "url": "https://www.maariv.co.il/news/israel/article-1388213"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-06",
-   "ts": 1796530188
-  },
-  {
-   "id": "2026-12-06-onthisday-1",
-   "topic": "onthisday",
-   "title": "6 בדצמבר 1912: התגלה פסל הראש של נפרטיטי",
-   "easy": "בשנת 1912 נמצא פסל ראש של נפרטיטי.\nהוא נמצא במצרים, בעמארנה.\nצוות ארכיאולוגים גרמני מצא אותו.\nהפסל מוצג היום בברלין.\nגובהו 48 סנטימטרים.",
-   "medium": "ב-6 בדצמבר 1912, לפני 114 שנה, גילה צוות ארכיאולוגי גרמני בעמארנה שבמצרים פסל ראש של המלכה נפרטיטי. את הצוות הוביל לודוויג בורכרדט. הפסל נמצא בסדנה של הפסל תותמס, והוא עשוי אבן גיר מכוסה בשכבות סטוקו מצוירות. גובהו 48 סנטימטרים ומשקלו כ-20 קילוגרם. נפרטיטי הייתה אשתו הגדולה של הפרעה אחנאטון, במאה ה-14 לפני הספירה. בעין השמאלית חסר הקוורץ של האיריס. הפסל הוצג לציבור לראשונה בשנת 1924, והוא מוצג היום במוזיאון החדש בברלין.",
-   "hard": "ב-6 בדצמבר 1912, לפני 114 שנה, גילה צוות ארכיאולוגי גרמני בעמארנה שבמצרים פסל ראש של המלכה נפרטיטי. את הצוות הוביל לודוויג בורכרדט, בחפירות של החברה המזרחית הגרמנית, ובמימון של ג'יימס סימון. הפסל נמצא בסדנה של הפסל תותמס, יחד עם פסלים לא גמורים נוספים של נפרטיטי. הוא עשוי גרעין של אבן גיר מכוסה שכבות סטוקו מצוירות, גובהו 48 סנטימטרים ומשקלו כ-20 קילוגרם. נפרטיטי הייתה אשתו הגדולה של הפרעה אחנאטון, במאה ה-14 לפני הספירה, והייתה לה שש בנות. על הפסל אין כתובות, וזיהוי נפרטיטי נעשה לפי הכתר שלה. בשנת 1923 פורסם לראשונה על קיומו בכתביו של בורכרדט, והוא הוצג לציבור לראשונה בשנת 1924 במוזיאון המצרי בברלין. היום הוא מוצג במוזיאון החדש בברלין, באי המוזיאונים. בעין השמאלית חסר הקוורץ של האיריס, והאוזניים ניזוקו. בשנת 2006 סריקה מפורטת חשפה בתוך שכבות הסטוקו פנים מקומטות יותר. ניתוח כימי משנת 1923 זיהה צבעים כמו כחול, צהוב, ירוק, שחור ולבן, והם תואמים לציורים מהתקופה. בשנת 1992 בוצעה סריקת CT ראשונה.",
-   "questions": [
-    "האם ביקרתם פעם במוזיאון, בארץ או בחו\"ל? מה ראיתם שם?",
-    "לדעתכם, למה חשוב לשמור על חפצים עתיקים? נמקו.",
-    "איזה פסל או ציור אתם זוכרים הכי טוב?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם הפסל נמצא במצרים?",
-     "האם הפסל מוצג היום בברלין או בירושלים?",
-     "האם צוות גרמני מצא אותו?"
-    ],
-    "medium": [
-     "מי הוביל את הצוות הגרמני?",
-     "ממה עשוי הפסל?",
-     "מה גובה הפסל?"
-    ],
-    "hard": [
-     "באיזו שנה הוצג הפסל לציבור לראשונה?",
-     "מה חסר בעין השמאלית של הפסל?",
-     "לפי מה זיהו שהפסל הוא של נפרטיטי?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ויקיפדיה (באנגלית): Bust of Nefertiti",
-     "url": "https://en.wikipedia.org/wiki/Bust_of_Nefertiti"
-    },
-    {
-     "title": "ויקיפדיה (באנגלית): December 6",
-     "url": "https://en.wikipedia.org/wiki/December_6"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-06",
-   "ts": 1796531297
-  },
-  {
-   "id": "2026-12-06-parasha-1",
-   "topic": "parasha",
-   "title": "פרשת מקץ: מחלומות פרעה ועד הגביע בשק של בנימין",
-   "easy": "פרעה חלם שני חלומות.\nיוסף פתר אותם לפרעה.\nפרעה מינה את יוסף לשליט במצרים.\nהאחים באו למצרים לקנות תבואה.\nיוסף לא גילה להם מי הוא.",
-   "medium": "הפרשה מתחילה כשפרעה חולם על שבע פרות שמנות ושבע פרות רזות, ועל שבע שיבולים טובות ושבע רזות. יוסף, שהיה בכלא, פותר את החלומות וממליץ לאסוף חמישית מהיבול בשנים הטובות כדי להיערך לרעב. פרעה ממנה אותו לשליט על מצרים, ונולדים ליוסף שני בנים, מנשה ואפרים. בשנות הרעב באים אחיו למצרים לקנות תבואה. הוא מכיר אותם והם לא מכירים אותו. הוא דורש שיביאו את בנימין, והפרשה מסתיימת כשהגביע של יוסף נמצא בשק של בנימין. השנה קוראים אותה בשבת, 12 בדצמבר, בחנוכה.",
-   "hard": "פרשת מקץ נקראת בדרך כלל בחנוכה, ובשנה הזאת בשבת, 12 בדצמבר. היא מתחילה בתום שנתיים מאז ישב יוסף בכלא במצרים. פרעה חולם על שבע פרות שמנות ושבע פרות רזות, ועל שבע שיבולים טובות ושבע רזות, וחכמי מצרים אינם מצליחים לפתור את החלומות. יוסף פותר אותם וממליץ למנות איש נבון שיאסוף חמישית מהיבול בשנים הטובות. פרעה ממנה את יוסף לשליט על כל ארץ מצרים, נותן לו טבעת חותם ושרשרת זהב, ומשנה את שמו לצפנת פענח. יוסף נשא לאישה את אסנת, והיו לו בנים, מנשה ואפרים. בשנות הרעב באים אחיו למצרים לקנות תבואה. יוסף מכיר אותם והם אינם מכירים אותו. הוא מאשים אותם בריגול, כולא אותם שלושה ימים, ודורש שיביאו את בנימין. שמעון נאסר, ויעקב מסרב לשלוח את בנימין עד שיהודה לוקח עליו ערבות. בסעודה מקבל בנימין מנה גדולה פי חמישה, ויוסף מחביא את הגביע שלו בשק של בנימין. האחים נתפסים וחוזרים לעיר, וכאן מסתיימת הפרשה. אחד הפסוקים בפרשה הוא \"וְיוֹסֵף הוּא הַשַּׁלִּיט עַל הָאָרֶץ\". יוסף המליץ להיערך מראש לשנים הקשות.",
-   "questions": [
-    "איזה סיפור על יוסף ואחיו אתם זוכרים מילדותכם?",
-    "לדעתכם, למה חשוב לחסוך בשנים טובות לקראת שנים קשות? נמקו.",
-    "האם קרה לכם פעם שנפגשתם עם מישהו אחרי שנים רבות? איך היה?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם פרעה חלם חלומות?",
-     "האם יוסף פתר את החלומות?",
-     "האם האחים באו למצרים לקנות תבואה?"
-    ],
-    "medium": [
-     "על אילו בעלי חיים חלם פרעה?",
-     "איזה תפקיד קיבל יוסף מפרעה?",
-     "מי היו שני בניו של יוסף?"
-    ],
-    "hard": [
-     "איזה חלק מהיבול הציע יוסף לאסוף בשנים הטובות?",
-     "מה היה השם החדש שפרעה נתן ליוסף?",
-     "איפה יוסף החביא את הגביע שלו?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ויקיפדיה (באנגלית): Miketz",
-     "url": "https://en.wikipedia.org/wiki/Miketz"
-    },
-    {
-     "title": "מעריב: חנוכה 2026: זמני הדלקת נרות, נר ראשון ביום שישי ומה מברכים, 4.12.2026",
-     "url": "https://www.maariv.co.il/jewishism/holidays/article-1261926"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-06",
-   "ts": 1796531297,
-   "shabbat": "2026-12-12"
   },
   {
    "id": "2026-12-04-israel-1",
@@ -4614,9 +5262,9 @@
       ]
      },
      "questions": [
-      "Do you remember a period when a unity government was established in the country? What do you remember from it?",
+      "Do you remember a time when a unity government was formed in Israel? What do you remember from it?",
       "In your opinion, what is important for different parties to succeed in working together? Explain.",
-      "How do you update yourself on the news, and what is important for you to know before elections?"
+      "How do you keep up with the news, and what is important for you to know before elections?"
      ]
     },
     "ru": {
@@ -4642,9 +5290,9 @@
       ]
      },
      "questions": [
-      "Помните ли вы время, когда в стране было создано правительство национального единства? Что вам запомнилось из того периода?",
-      "Как по-вашему, что нужно для того, чтобы разные партии могли успешно работать вместе? Объясните своё мнение.",
-      "Как вы узнаёте новости, и что вам важно знать перед выборами?"
+      "Помните ли вы период, когда в стране было создано правительство национального единства? Что вам из него запомнилось?",
+      "По вашему мнению, что важно для того, чтобы разные партии смогли работать вместе? Обоснуйте.",
+      "Как вы узнаете новости и что вам важно знать перед выборами?"
      ]
     },
     "es": {
@@ -4670,9 +5318,9 @@
       ]
      },
      "questions": [
-      "¿Recuerdan una época en la que se estableció en el país un gobierno de unidad? ¿Qué recuerdan de ella?",
-      "A su juicio, ¿qué es importante para que diferentes partidos logren trabajar juntos? Expliquen su respuesta.",
-      "¿Cómo se mantienen al día con las noticias, y qué es importante para ustedes saber antes de las elecciones?"
+      "¿Recuerdan una época en la que se estableció un gobierno de unidad en el país? ¿Qué recuerdan de ella?",
+      "En su opinión, ¿qué es importante para que diferentes partidos logren trabajar juntos? Expliquen su respuesta.",
+      "¿Cómo se mantienen informados sobre las noticias y qué es importante para ustedes saber antes de unas elecciones?"
      ]
     }
    },
@@ -5056,8 +5704,8 @@
      },
      "questions": [
       "Do you remember this story from the news or from books? What do you remember?",
-      "When did you feel that you needed to stand your ground? Tell.",
-      "What is your opinion on silent protest as a way to achieve change? Explain."
+      "When did you feel that you had to stand your ground? Tell us.",
+      "What do you think about silent protest as a way to achieve change? Explain."
      ]
     },
     "ru": {
@@ -5084,8 +5732,8 @@
      },
      "questions": [
       "Помните ли вы эту историю из новостей или из книг? Что вам запомнилось?",
-      "Когда вы чувствовали, что вам нужно настоять на своём? Расскажите.",
-      "Что вы думаете о тихом протесте как о способе добиться перемен? Объясните своё мнение."
+      "Когда вы чувствовали, что должны стоять на своем? Расскажите.",
+      "Что вы думаете о тихом протесте как способе добиться изменений? Обоснуйте."
      ]
     },
     "es": {
@@ -5112,8 +5760,8 @@
      },
      "questions": [
       "¿Recuerdan esta historia de las noticias o de los libros? ¿Qué es lo que recuerdan?",
-      "¿Cuándo sintieron que debían defender su postura? Cuéntennos.",
-      "¿Qué opinan de una protesta pacífica como forma de lograr un cambio? Expliquen su respuesta."
+      "¿Cuándo sintieron que necesitaban hacerse valer? Cuéntennos.",
+      "¿Qué opinan de una protesta silenciosa como forma de lograr un cambio? Expliquen su respuesta."
      ]
     }
    },
@@ -6090,7 +6738,7 @@
      },
      "questions": [
       "What do you know about Switzerland, and have you visited it or heard about it?",
-      "Do you think a neutral country should sell weapons? Explain.",
+      "In your opinion, should a neutral country sell weapons? Explain.",
       "Which Swiss product do you know?"
      ]
     },
@@ -6117,9 +6765,9 @@
       ]
      },
      "questions": [
-      "Что вы знаете о Швейцарии, бывали ли вы там или слышали о ней?",
-      "Как по вашему мнению, должна ли нейтральная страна продавать оружие? Обоснуйте.",
-      "Какую швейцарскую продукцию вы знаете?"
+      "Что вы знаете о Швейцарии, и бывали ли вы в ней или слышали о ней?",
+      "Должна ли, по вашему мнению, нейтральная страна продавать оружие? Обоснуйте.",
+      "Какой швейцарский продукт вы знаете?"
      ]
     },
     "es": {
@@ -6145,9 +6793,9 @@
       ]
      },
      "questions": [
-      "¿Qué saben sobre Suiza, y si la visitaron o escucharon hablar de ella?",
-      "¿Creen ustedes que un país neutral debe vender armas? Expliquen su respuesta.",
-      "¿Qué producto suizo conocen ustedes?"
+      "¿Qué saben sobre Suiza, y si la han visitado o han oído hablar de ella?",
+      "En su opinión, ¿debe un país neutral vender armas? Expliquen su respuesta.",
+      "¿Qué producto suizo conocen?"
      ]
     }
    },
