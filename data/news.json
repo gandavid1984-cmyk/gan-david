@@ -1,5 +1,5 @@
 {
- "lastUpdate": "6.12.2026, 04:40",
+ "lastUpdate": "6.12.2026, 05:10",
  "parasha": {
   "name": "מקץ",
   "shabbat": "2026-12-12"
@@ -594,6 +594,63 @@
    }
   },
   {
+   "id": "2026-12-06-birthdays-1",
+   "topic": "birthdays",
+   "title": "נולדו היום, 6 בדצמבר: גרשווין, ברובק, ניק פארק ואנטטוקומפו",
+   "easy": "ארבעה אנשים מפורסמים נולדו ב-6 בדצמבר.\nאירה גרשווין כתב מילים לשירים.\nדייב ברובק היה פסנתרן ג'אז.\nניק פארק יצר את וולאס וגרומיט.\nיאניס אנטטוקומפו הוא שחקן כדורסל.",
+   "medium": "ב-6 בדצמבר נולדו ארבעה אנשים מפורסמים. אירה גרשווין נולד בשנת 1896 בניו יורק, כתב מילים לשירים וזכה בפרס פוליצר. דייב ברובק, פסנתרן ג'אז, נולד בשנת 1920 בקונקורד שבקליפורניה, ובנעוריו גר בחוות בקר. בשנת 2009 קיבל פרס ממרכז קנדי. ניק פארק, מי שיצר את וולאס וגרומיט, נולד בשנת 1958 בפרסטון שבאנגליה, וזכה בארבעה פרסי אוסקר. יאניס אנטטוקומפו, שחקן כדורסל, נולד בשנת 1994 באתונה, והוביל את מילווקי באקס לאליפות ה-NBA בשנת 2021.",
+   "hard": "אירה גרשווין נולד ב-6 בדצמבר 1896 בלואר איסט סייד שבמנהטן, להורים יהודים שהיגרו מרוסיה. הוא כתב מילים לשירים של אחיו הצעיר, המלחין ג'ורג' גרשווין, ובתחילת דרכו כתב בשם עט כדי לא להישען על המוניטין של אחיו. הוא זכה בפרס פוליצר, ונפטר בשנת 1983. דייב ברובק נולד ב-6 בדצמבר 1920 בקונקורד שבקליפורניה. בגיל 12 עברה משפחתו לחוות בקר, והוא נרשם ללימודים בכוונה ללמוד וטרינריה, אך עבר למוזיקה בגלל הג'אז. הוא נפטר בשנת 2012. ב-1954 הופיע על שער המגזין \"טיים\", והאלבום \"Time Out\" משנת 1959 היה לפי אתרו הרשמי אלבום הג'אז הראשון שמכר מעל מיליון עותקים. ניק פארק נולד ב-6 בדצמבר 1958 בפרסטון שבאנגליה. בגיל 13 הנפיש דמות בעזרת מצלמת הסרטים הביתית של אמו, ובשנת 1985 הצטרף לאולפן \"ארדמן\". הוא זכה בארבעה פרסי אוסקר. יאניס אנטטוקומפו נולד ב-6 בדצמבר 1994 באתונה, ונבחר בדראפט של ה-NBA בשנת 2013 על ידי מילווקי באקס. הוא זכה באליפות ה-NBA בשנת 2021, ונבחר לשחקן המצטיין של הגמר.",
+   "questions": [
+    "איזה שיר ישן אתם הכי אוהבים לשיר? ספרו על הזיכרון שקשור אליו.",
+    "לדעתכם, מה חשוב יותר בשיר, המילים או המנגינה? נמקו.",
+    "האם פגשתם פעם אדם שהחליט לשנות מקצוע או כיוון בחיים? מה קרה?"
+   ],
+   "qlevels": {
+    "easy": [
+     "האם אירה גרשווין כתב מילים לשירים?",
+     "דייב ברובק היה פסנתרן או שחקן כדורסל?",
+     "האם יאניס אנטטוקומפו הוא שחקן כדורסל?"
+    ],
+    "medium": [
+     "באיזו שנה נולד דייב ברובק?",
+     "מי יצר את וולאס וגרומיט?",
+     "באיזו עיר נולד יאניס אנטטוקומפו?"
+    ],
+    "hard": [
+     "באיזה שם עט כתב אירה גרשווין בתחילת דרכו, ולמה?",
+     "מה תכנן ללמוד דייב ברובק לפני שעבר למוזיקה?",
+     "באיזו שנה זכה אנטטוקומפו באליפות ה-NBA?"
+    ]
+   },
+   "sources": [
+    {
+     "title": "בריטניקה (באנגלית): Ira Gershwin",
+     "url": "https://www.britannica.com/biography/Ira-Gershwin"
+    },
+    {
+     "title": "האתר הרשמי של דייב ברובק (באנגלית): Biography",
+     "url": "https://www.davebrubeck.com/biography/"
+    },
+    {
+     "title": "בריטניקה (באנגלית): Nick Park",
+     "url": "https://www.britannica.com/biography/Nick-Park"
+    },
+    {
+     "title": "בריטניקה (באנגלית): Giannis Antetokounmpo",
+     "url": "https://www.britannica.com/biography/Giannis-Antetokounmpo"
+    }
+   ],
+   "verified": true,
+   "date": "2026-12-06",
+   "ts": 1796531682,
+   "people": [
+    "אירה גרשווין",
+    "דייב ברובק",
+    "ניק פארק",
+    "יאניס אנטטוקומפו"
+   ]
+  },
+  {
    "id": "2026-12-06-holidays-1",
    "topic": "holidays",
    "title": "חנוכה: הסיפור, ההדלקה והמנהגים בימי החג",
@@ -714,156 +771,6 @@
       "¿Qué costumbre de Hanukkah recuerdan de la casa de su infancia?",
       "A su juicio, ¿por qué es importante encender la menorá en un lugar donde se la vea? Expliquen su respuesta.",
       "¿Cuál es la sufganiyá o la levivá más deliciosa que comieron?"
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-06-birthdays-1",
-   "topic": "birthdays",
-   "title": "נולדו היום: אירה גרשווין, כותב המילים של שירי אחיו",
-   "easy": "אירה גרשווין נולד בניו יורק.\nהוא נולד ב-6 בדצמבר 1896.\nהוא כתב מילים לשירים.\nאחיו ג'ורג' כתב את המנגינות.\nהוא נפטר בשנת 1983.",
-   "medium": "אירה גרשווין נולד ב-6 בדצמבר 1896 בלואר איסט סייד שבמנהטן, בניו יורק, להורים יהודים שהיגרו מרוסיה. הוא התפרסם ככותב מילים לשירים ולמחזות זמר. אחיו הצעיר, ג'ורג', ביקש ממנו לכתוב מילים למנגינות שלו. השניים עבדו יחד על יותר מ-20 מחזות זמר וסרטים. השירים שלהם כוללים את \"The Man I Love\", את \"I Got Rhythm\" ואת \"Embraceable You\". בתחילת דרכו כתב בשם עט, כדי לא להישען על שמו של אחיו. אירה גרשווין נפטר בשנת 1983.",
-   "hard": "אירה גרשווין נולד ב-6 בדצמבר 1896 בלואר איסט סייד שבמנהטן, בניו יורק, להורים יהודים שהיגרו מרוסיה. הוא התפרסם ככותב מילים לשירים ולמחזות זמר. אחיו הצעיר, המלחין ג'ורג' גרשווין, ביקש ממנו לכתוב מילים למנגינות שלו, והשניים עבדו יחד על יותר מ-20 מחזות זמר בברודוויי וסרטים, עד מותו של ג'ורג' בשנת 1937. השיר הראשון שכתבו יחד הוא \"The Real American Folk Song\" משנת 1918. בין השירים המפורסמים שאירה כתב להם מילים: \"The Man I Love\", \"I Got Rhythm\", \"Embraceable You\", \"A Foggy Day\" ו-\"Fascinating Rhythm\". בתחילת דרכו כתב בשם העט ארתור פרנסיס, כדי לא להישען על המוניטין של אחיו. הוא כתב מילים גם למלחינים אחרים, ובהם קורט ווייל והרולד ארלן. בשנת 1959 פרסם ספר שבו אסף את מילות שיריו והוסיף עליהם הערות. בין ההוקרות שקיבל מופיע פרס פוליצר. הוא נפטר בשנת 1983. הוא נולד להורים מהגרים, והפך לאחד מכותבי המילים הידועים של מחזות הזמר בברודוויי. ג'ורג' גרשווין, אחיו, נפטר בשנת 1937, ואירה המשיך לכתוב עוד שנים רבות.",
-   "questions": [
-    "איזה שיר ישן אתם הכי אוהבים לשיר? ספרו על הזיכרון שקשור אליו.",
-    "לדעתכם, מה חשוב יותר בשיר, המילים או המנגינה? נמקו.",
-    "האם עבדתם פעם יחד עם אח, אחות או חבר? איך היה?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם אירה גרשווין נולד בניו יורק?",
-     "האם הוא כתב מילים או מנגינות?",
-     "האם אחיו ג'ורג' כתב את המנגינות?"
-    ],
-    "medium": [
-     "מתי נולד אירה גרשווין?",
-     "איך קראו לאחיו?",
-     "באיזו שנה נפטר?"
-    ],
-    "hard": [
-     "כמה מחזות זמר וסרטים כתבו האחים יחד, ועד איזו שנה?",
-     "מה היה השיר הראשון שכתבו יחד, ובאיזו שנה?",
-     "באיזה שם עט השתמש אירה בתחילת דרכו, ולמה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "בריטניקה (באנגלית): Ira Gershwin",
-     "url": "https://www.britannica.com/biography/Ira-Gershwin"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-06",
-   "ts": 1796510774,
-   "people": [
-    "אירה גרשווין"
-   ],
-   "tr": {
-    "en": {
-     "title": "Born today: Ira Gershwin, lyricist of his brother's songs",
-     "easy": "Ira Gershwin was born in New York.\nHe was born on December 6, 1896.\nHe wrote lyrics for songs.\nHis brother George wrote the melodies.\nHe passed away in 1983.",
-     "medium": "Ira Gershwin was born on December 6, 1896, in Manhattan's Lower East Side, New York, to Jewish parents who immigrated from Russia. He became famous as a lyricist for songs and musicals. His younger brother, George, asked him to write lyrics for his melodies. The two worked together on more than 20 musicals and films. Their songs include \"The Man I Love\", \"I Got Rhythm\", and \"Embraceable You\". Early in his career, he wrote under a pen name so as not to rely on his brother's name. Ira Gershwin passed away in 1983.",
-     "hard": "Ira Gershwin was born on December 6, 1896, in the Lower East Side of Manhattan, New York, to Jewish parents who immigrated from Russia. He became famous as a lyricist for songs and musicals. His younger brother, composer George Gershwin, asked him to write lyrics for his melodies, and the two worked together on more than 20 Broadway musicals and films, until George's death in 1937. The first song they wrote together was \"The Real American Folk Song\" from 1918. Among the famous songs Ira wrote lyrics for: \"The Man I Love\", \"I Got Rhythm\", \"Embraceable You\", \"A Foggy Day\", and \"Fascinating Rhythm\". Early in his career, he wrote under the pen name Arthur Francis, so as not to lean on his brother's reputation. He also wrote lyrics for other composers, including Kurt Weill and Harold Arlen. In 1959, he published a book in which he collected the lyrics to his songs and added notes to them. Among the honors he received was the Pulitzer Prize. He passed away in 1983. He was born to immigrant parents, and became one of the best-known lyricists of Broadway musicals.",
-     "qlevels": {
-      "easy": [
-       "Was Ira Gershwin born in New York?",
-       "Did he write lyrics or melodies?",
-       "Did his brother George write the melodies?"
-      ],
-      "medium": [
-       "When was Ira Gershwin born?",
-       "What was his brother's name?",
-       "In what year did he pass away?"
-      ],
-      "hard": [
-       "How many musicals and films did the brothers write together, and until what year?",
-       "What was the first song they wrote together, and in what year?",
-       "What pen name did Ira use early in his career, and why?"
-      ]
-     },
-     "questions": [
-      "Which old song do you most love to sing? Tell about the memory connected to it.",
-      "In your opinion, what is more important in a song, the words or the melody? Explain.",
-      "Did you ever work together with a brother, sister, or friend? How was it?"
-     ]
-    },
-    "ru": {
-     "title": "Родились в этот день: Айра Гершвин, автор слов к песням своего брата",
-     "easy": "Айра Гершвин родился в Нью-Йорке.\nОн родился 6 декабря 1896 года.\nОн писал слова к песням.\nЕго брат Джордж сочинял мелодии.\nОн скончался в 1983 году.",
-     "medium": "Айра Гершвин родился 6 декабря 1896 года в Нижнем Ист-Сайде на Манхэттене, в Нью-Йорке, у еврейских родителей, эмигрировавших из России. Он прославился как автор слов к песням и мюзиклам. Его младший брат Джордж попросил его написать слова к своей музыке. Вдвоем они работали более чем над 20 мюзиклами и фильмами. Среди их песен — «The Man I Love», «I Got Rhythm» и «Embraceable You». В начале своего пути он писал под псевдонимом, чтобы не опираться на известное имя брата. Айра Гершвин скончался в 1983 году.",
-     "hard": "Айра Гершвин родился 6 декабря 1896 года в Нижнем Ист-Сайде на Манхэттене, в Нью-Йорке, у еврейских родителей, эмигрировавших из России. Он прославился как автор текстов к песням и мюзиклам. Его младший брат, композитор Джордж Гершвин, попросил его писать стихи к своим мелодиям, и они вдвоем работали над более чем 20 бродвейскими мюзиклами и фильмами, вплоть до смерти Джорджа в 1937 году. Первой совместной песней стала «The Real American Folk Song» 1918 года. Среди знаменитых песен, для которых Айра написал стихи: «The Man I Love», «I Got Rhythm», «Embraceable You», «A Foggy Day» и «Fascinating Rhythm». В начале творческого пути он писал под псевдонимом Артур Фрэнсис, чтобы не опираться на известность брата. Он писал тексты и для других композиторов, включая Курта Вайля и Гарольда Арлена. В 1959 году он опубликовал книгу, в которой собрал тексты своих песен и сопроводил их комментариями. Среди полученных им наград — Пулитцеровская премия. Он умер в 1983 году. Он родился в семье иммигрантов и стал одним из самых известных авторов текстов бродвейских мюзиклов.",
-     "qlevels": {
-      "easy": [
-       "Родился ли Айра Гершвин в Нью-Йорке?",
-       "Он писал слова или музыку?",
-       "Писал ли его брат Джордж музыку?"
-      ],
-      "medium": [
-       "Когда родился Айра Гершвин?",
-       "Как звали его брата?",
-       "В каком году он умер?"
-      ],
-      "hard": [
-       "Сколько мюзиклов и фильмов братья написали вместе, и до какого года?",
-       "Какой была первая песня, которую они написали вместе, и в каком году?",
-       "Какой псевдоним использовал Айра в начале своего пути и почему?"
-      ]
-     },
-     "questions": [
-      "Какую старую песню вы больше всего любите петь? Расскажите о связанном с ней воспоминании.",
-      "Как вы считаете, что важнее в песне — слова или мелодия? Объясните своё мнение.",
-      "Работали ли вы когда-нибудь вместе с братом, сестрой или другом? Как это было?"
-     ]
-    },
-    "es": {
-     "title": "Nacieron hoy: Ira Gershwin, el autor de las letras de las canciones de su hermano",
-     "easy": "Ira Gershwin nació en Nueva York.\nNació el 6 de diciembre de 1896.\nEscribió letras para canciones.\nSu hermano George escribió las melodías.\nFalleció en el año 1983.",
-     "medium": "Ira Gershwin nació el 6 de diciembre de 1896 en el Lower East Side de Manhattan, en Nueva York, de padres judíos que emigraron de Rusia. Se hizo famoso como autor de letras de canciones y comedias musicales. Su hermano menor, George, le pidió que escribiera letras para sus melodías. Los dos trabajaron juntos en más de 20 comedias musicales y películas. Sus canciones incluyen \"The Man I Love\", \"I Got Rhythm\" y \"Embraceable You\". Al principio de su carrera escribió con un seudónimo, para no apoyarse en el nombre de su hermano. Ira Gershwin falleció en el año 1983.",
-     "hard": "Ira Gershwin nació el 6 de diciembre de 1896 en el Lower East Side de Manhattan, en Nueva York, de padres judíos que emigraron de Rusia. Se hizo famoso como letrista de canciones y musicales. Su hermano menor, el compositor George Gershwin, le pidió que escribiera letras para sus melodías, y ambos trabajaron juntos en más de 20 musicales de Broadway y películas, hasta la muerte de George en 1937. La primera canción que escribieron juntos es \"The Real American Folk Song\" de 1918. Entre las canciones famosas para las que Ira escribió las letras están: \"The Man I Love\", \"I Got Rhythm\", \"Embraceable You\", \"A Foggy Day\" y \"Fascinating Rhythm\". Al principio de su carrera escribió bajo el seudónimo de Arthur Francis, para no apoyarse en la reputación de su hermano. También escribió letras para otros compositores, incluidos Kurt Weill y Harold Arlen. En 1959 publicó un libro en el que reunió las letras de sus canciones y añadió notas sobre ellas. Entre los reconocimientos que recibió figura el Premio Pulitzer. Murió en 1983. Nació de padres inmigrantes y se convirtió en uno de los letristas más conocidos de los musicales de Broadway.",
-     "qlevels": {
-      "easy": [
-       "¿Nació Ira Gershwin en Nueva York?",
-       "¿Escribió letras o melodías?",
-       "¿Escribió su hermano George las melodías?"
-      ],
-      "medium": [
-       "¿Cuándo nació Ira Gershwin?",
-       "¿Cómo se llamaba su hermano?",
-       "¿En qué año falleció?"
-      ],
-      "hard": [
-       "¿Cuántos musicales y películas escribieron los hermanos juntos, y hasta qué año?",
-       "¿Cuál fue la primera canción que escribieron juntos, y en qué año?",
-       "¿Qué seudónimo usó Ira al principio de su camino, y por qué?"
-      ]
-     },
-     "questions": [
-      "¿Qué canción vieja les gusta más cantar? Cuenten sobre el recuerdo relacionado con ella.",
-      "A su juicio, ¿qué es más importante en una canción, la letra o la melodía? Expliquen su respuesta.",
-      "¿Han trabajado alguna vez junto con un hermano, una hermana o un amigo? ¿Cómo fue?"
      ]
     }
    },
