@@ -1,8 +1,120 @@
 {
- "for_date": "2026-12-06",
- "generated_utc": "2026-12-06 05:17",
+ "for_date": "2026-12-07",
+ "generated_utc": "2026-12-07 02:25",
  "note": "מועמדים מ-Gemini — לא מקור ולא מאומתים. חובה לאמת כל מועמד מול מקור מאושר לפני כתיבה.",
- "requests": 1,
- "status": "quota",
- "error": "HTTP 429 — מכסת Gemini נגמרה/הוגבלה (gemini-3.8-flash): {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
+ "requests": 2,
+ "status": "ok",
+ "model": "gemini-3.5-flash-lite",
+ "tokens": {
+  "prompt": 335,
+  "output": 1391,
+  "total": 1726
+ },
+ "birthdays": [
+  {
+   "name_he": "אורי זוהר",
+   "name_en": "Uri Zohar",
+   "year": 1935,
+   "field": "במאי קולנוע, שחקן וקומיקאי ישראלי"
+  },
+  {
+   "name_he": "שושנה דמארי",
+   "name_en": "Shoshana Damari",
+   "year": 1923,
+   "field": "זמרת ושחקנית ישראלית, כלת פרס ישראל"
+  },
+  {
+   "name_he": "יצחק שמير",
+   "name_en": "Yitzhak Shamir",
+   "year": 1915,
+   "field": "ראש הממשלה השביעי של מדינת ישראל"
+  },
+  {
+   "name_he": "ניקול פודגורני",
+   "name_en": "Nikolai Podgorny",
+   "year": 1903,
+   "field": "פוליטיקאי סובייטי"
+  },
+  {
+   "name_he": "אלי ויזל",
+   "name_en": "Elie Wiesel",
+   "year": 1928,
+   "field": "סופר, פילוסוף ופעיל זכויות אדם ניצול שואה, זוא פרס נובל"
+  },
+  {
+   "name_he": "רייצ'ל קארסון",
+   "name_en": "Rachel Carson",
+   "year": 1907,
+   "field": "זואולוגית וביולוגית ימית אמריקאית, חלוצת תנועת איכות הסביבה"
+  }
+ ],
+ "onthisday": [
+  {
+   "year": 1936,
+   "event_he": "תזמורת הארץ ישראל (התזמורת הפילהרמונית הישראלית) קיימה את קונצרט הבכורה שלה בתל אביב בניצוחו של אטורה פראנקו.",
+   "search_en": "Israel Philharmonic Orchestra first concert December 7 1936"
+  },
+  {
+   "year": 1972,
+   "event_he": "חללית אפולו 17 שוגרה אל הירח, במשימה המאוישת האחרונה בסדרת תוכנית אפולו.",
+   "search_en": "Apollo 17 launch December 7 1972"
+  },
+  {
+   "year": 1988,
+   "event_he": "נחנך מוזיאון הילדים הראשון בישראל בחולון, שהביא בשורה חינוכית חדשה.",
+   "search_en": "Holon Childrens Museum opening"
+  },
+  {
+   "year": 1900,
+   "event_he": "הכימאי הצרפתי פול ויאר הצליח לבודד לראשונה את היסוד רדיום במצב נקי.",
+   "search_en": "Marie and Pierre Curie radium discovery December"
+  },
+  {
+   "year": 1941,
+   "event_he": "נחנך בית העם בירושלים, שהפך לאחד ממוקדי התרבות המרכזיים בעיר.",
+   "search_en": "Beit HaAm Jerusalem history"
+  }
+ ],
+ "topics": {
+  "health": [
+   {
+    "idea_he": "טיפים לשמירה על חום הגוף ומניעת יובש אצל מבוגרים בחורף.",
+    "search_he": "טיפים לבריאות מבוגרים חורף"
+   },
+   {
+    "idea_he": "חשיבות הפעילות הגופנית המתונה בקרב בני גיל הזהב לשמירה על שיווי המשקל.",
+    "search_he": "התעמלות גיל הזהב חשיבות"
+   }
+  ],
+  "science": [
+   {
+    "idea_he": "מחקר ישראלי חדש חושף את סודות נדידת הציפורים מעל שמי ישראל.",
+    "search_he": "מחקר נדידת ציפורים ישראל"
+   },
+   {
+    "idea_he": "תגלית ארכיאולוגית מרגשת המלמדת על אורחות חיי היומיום בארץ ישראל הקדומה.",
+    "search_he": "תגלית ארכיאולוגית חדשה בישראל"
+   }
+  ],
+  "tech": [
+   {
+    "idea_he": "יוזמה חדשה בישראל המנגישה טאבלטים ויישומי תקשורת למען קשישים בודדים.",
+    "search_he": "טכנולוגיה לגיל הזהב ישראל"
+   },
+   {
+    "idea_he": "פיתוח ישראלי חדש לסיוע ללקויי ראייה באמצעות בינה מלאכותית.",
+    "search_he": "פיתוח ישראלי לקויי ראייה"
+   }
+  ],
+  "sport": [
+   {
+    "idea_he": "סיפורו של ספורטאי וותיק שממשיך להתחרות ולהוות השראה לצעירים.",
+    "search_he": "ספורט וותיקים השראה ישראל"
+   },
+   {
+    "idea_he": "התעמלות בכיסאות: מגמת הספורט העממי שמתפשטת בבתי דיור מוגן.",
+    "search_he": "התעמלות דיור מוגן ספורט"
+   }
+  ]
+ }
 }
