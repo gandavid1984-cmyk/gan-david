@@ -15,7 +15,7 @@ jobs:
   build:
     if: "!contains(github.event.head_commit.message, '[skip ci]')"
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,7 +29,7 @@ jobs:
       - name: Translate (en/ru/es, easy/medium/hard)
         id: translate
         continue-on-error: true
-        run: python3 tools/translate.py --days 7 --langs en,ru,es --levels easy,medium,hard
+        run: python3 tools/translate.py --days 7 --langs en,ru,es --levels easy,medium,hard --budget-min 90
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PYTHONUNBUFFERED: "1"
