@@ -42,7 +42,114 @@
    ],
    "verified": true,
    "date": "2026-12-15",
-   "ts": 1797288651
+   "ts": 1797288651,
+   "tr": {
+    "en": {
+     "title": "The government approved the establishment of a state commission of inquiry",
+     "easy": "The government approved a state commission of inquiry. The commission will examine what happened on October 7. The commission will have 5 members. The President of the Supreme Court will choose them. Some welcomed the decision, and some opposed it.",
+     "medium": "On Monday, December 14, the government unanimously approved the establishment of a state commission of inquiry into the events of October 7 and the war that followed. According to the decision, the commission will have 5 members, and they will be chosen by the President of the Supreme Court, Yitzhak Amit. Prime Minister Gadi Eisenkot said this was the first decision of the new government, as he promised in his campaign. Communities in the Gaza envelope welcomed the decision, and Foreign Minister Yair Lapid said it comes late, but it is happening now. On the other hand, Bezalel Smotrich wrote that the commission is political, and the Gvura Forum and the Din VeTzedek Forum, which represent bereaved families, oppose the way the members are appointed.",
+     "hard": "On Monday, December 14, 2026, the government unanimously approved the establishment of a state commission of inquiry to investigate the events of October 7 and the war that followed, 1,164 days after that day. According to the article, this is the first substantial decision of the new government. The commission will have 5 members, and it will examine the conduct of the political and security leadership from the end of Operation Protective Edge in August 2014 until the return of the body of the last hostage in January 2026. The commission will also be authorized to formulate personal recommendations, and 25 million shekels will be allocated to it. The members will be appointed by the President of the Supreme Court, Yitzhak Amit, and the government recommended that he also consult with the Deputy President, the President of the State, and the Speaker of the Knesset. Prime Minister Gadi Eisenkot said that he promised in his campaign to establish the commission as the first decision, and Foreign Minister Yair Lapid said that the decision comes late, but is happening now. Communities in the Gaza envelope and many families welcomed it. On the other hand, Bezalel Smotrich wrote that this is a political commission and that he will overturn it through legislation, and the Gvura Forum and the Din VeTzedek Forum, which represent about 600 bereaved families, requested that the investigation also include Supreme Court decisions, and claimed that a commission whose members are appointed by the President of the Supreme Court will not enjoy broad public trust. Those who welcomed the decision saw it as part of the healing process, and those who opposed it were concerned about the appointment process.",
+     "questions": [
+      "What do you think is important for such a commission to examine, and why?",
+      "Was there an event in your life that you wanted to fully understand how it happened?",
+      "How do you think the members of such a commission should be chosen so that most of the public will trust it?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did the government approve a commission of inquiry?",
+       "Will the commission have 5 members or 10?",
+       "Will the President of the Supreme Court choose the members?"
+      ],
+      "medium": [
+       "On what date did the government approve the commission?",
+       "Who will appoint the members of the commission?",
+       "How many members will there be on the commission?"
+      ],
+      "hard": [
+       "How much money was allocated to the commission?",
+       "From which operation and until which month will the commission examine the conduct of the political and security leadership?",
+       "Who requested that the investigation also include decisions of the Supreme Court?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Правительство утвердило создание государственной следственной комиссии",
+     "easy": "Правительство утвердило государственную следственную комиссию. Комиссия проверит то, что произошло 7 октября. В комиссии будет 5 членов. Председатель Верховного суда выберет их. Некоторые приветствовали это решение, а некоторые выступили против.",
+     "medium": "В понедельник, 14 декабря, правительство единогласно утвердило создание государственной следственной комиссии по событиям 7 октября и последовавшей за ними войне. Согласно решению, в комиссии будет 5 членов, и они будут выбраны председателем Верховного суда Ицхаком Амитом. Премьер-министр Гади Айзенкот сказал, что это первое решение нового правительства, как он и обещал в ходе предвыборной кампании. Общины приграничной зоны приветствовали это решение, а министр иностранных дел Яир Лапид сказал, что оно запоздало, но принимается сейчас. С другой стороны, Бецалель Смотрич написал, что комиссия политическая, а форум «Гвура» и форум «Дин ве-цедек», представляющие семьи погибших, выступают против способа назначения членов комиссии.",
+     "hard": "В понедельник, 14 декабря 2026 года, правительство единогласно утвердило создание государственной следственной комиссии для расследования событий 7 октября и последовавшей за ними войне, через 1,164 дня после того дня. Согласно статье, это первое существенное решение нового правительства. В комиссии будет 5 членов, и она проверит действия политического руководства и руководства служб безопасности с момента окончания операции «Нерушимая скала» в августе 2014 года и до возвращения тела последнего похищенного в январе 2026 года. Комиссия также будет уполномочена сформировать персональные рекомендации, и на нее будет выделено 25 миллионов шекелей. Членов комиссии назначит председатель Верховного суда Ицхак Амит, и правительство рекомендовало ему проконсультироваться также с заместителем председателя, президентом страны и председателем Кнессета. Премьер-министр Гади Айзенкот сказал, что обещал в ходе предвыборной кампании создать комиссию в качестве первого решения, а министр иностранных дел Яир Лапид сказал, что решение запоздало, но принимается сейчас. Общины приграничной зоны и многие семьи приветствовали его. С другой стороны, Бецалель Смотрич написал, что речь идет о политической комиссии и что он отменит ее законодательным путем, а форум «Гвура» и форум «Дин ве-цедек», представляющие около 600 семей погибших, попросили, чтобы расследование включило также решения Верховного суда, и утверждали, что комиссия, члены которой будут назначены председателем Верховного суда, не получит широкого общественного доверия. Те, кто приветствовал решение, увидели в нем часть процесса исцеления, а те, кто возражал, опасались способа назначения.",
+     "questions": [
+      "Что, по вашему мнению, важно проверить такой комиссии и почему?",
+      "Было ли в вашей жизни событие, которое вы хотели до конца понять, как оно произошло?",
+      "Как, по вашему мнению, стоит выбирать членов такой комиссии, чтобы большинство общества доверяло ей?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Утвердило ли правительство следственную комиссию?",
+       "В комиссии будет 5 членов или 10?",
+       "Выберет ли председатель Верховного суда членов комиссии?"
+      ],
+      "medium": [
+       "Какого числа правительство утвердило комиссию?",
+       "Кто назначит членов комиссии?",
+       "Сколько членов будет в комиссии?"
+      ],
+      "hard": [
+       "Сколько денег было выделено комиссии?",
+       "С какой операции и до какого месяца комиссия проверит действия политического руководства и руководства служб безопасности?",
+       "Кто попросил, чтобы расследование включило также решения Верховного суда?"
+      ]
+     }
+    },
+    "es": {
+     "title": "El gobierno aprobó la creación de una comisión estatal de investigación",
+     "easy": "El gobierno aprobó una comisión estatal de investigación. La comisión investigará lo que ocurrió el 7 de octubre. En la comisión habrá 5 miembros. El presidente de la Corte Suprema los elegirá. Algunos celebraron la decisión y otros se opusieron.",
+     "medium": "El lunes, 14 de diciembre, el gobierno aprobó por unanimidad la creación de una comisión estatal de investigación sobre los sucesos del 7 de octubre y la guerra que vino después. Según la decisión, en la comisión habrá 5 miembros, y serán elegidos por el presidente de la Corte Suprema, Yitzhak Amit. El primer ministro Gadi Eisenkot dijo que esta es la primera decisión del nuevo gobierno, tal como prometió en la campaña. Comunidades del entorno de Gaza celebraron la decisión, y el ministro de Relaciones Exteriores Yair Lapid dijo que llega tarde, pero que está ocurriendo ahora. Por el contrario, Bezalel Smotrich escribió que la comisión es política, y el Foro del Heroísmo y el Foro de Ley y Justicia, que representan a familias en duelo, se oponen a la forma de designación de los miembros.",
+     "hard": "El lunes, 14 de diciembre de 2026, el gobierno aprobó por unanimidad la creación de una comisión estatal de investigación para investigar los sucesos del 7 de octubre y la guerra que vino después, 1,164 días después de aquel día. Según el artículo, esta es la primera decisión sustancial del nuevo gobierno. En la comisión habrá 5 miembros, y examinará la conducta del estamento político y de seguridad desde el final de la Operación Margen Protector en agosto de 2014 hasta la restitución del cuerpo del último secuestrado en enero de 2026. La comisión también estará facultada para formular recomendaciones personales, y se le asignarán 25 millones de séqueles. A los miembros los nombrará el presidente de la Corte Suprema, Yitzhak Amit, y el gobierno le recomendó consultar también con el vicepresidente de la corte, el presidente del Estado y el presidente de la Knéset. El primer ministro Gadi Eisenkot dijo que prometió en la campaña establecer la comisión como primera decisión, y el ministro de Relaciones Exteriores Yair Lapid dijo que la decisión llega tarde, pero está ocurriendo ahora. Comunidades del entorno de Gaza y muchas familias la celebraron. Por el contrario, Bezalel Smotrich escribió que se trata de una comisión política y que la anulará mediante legislación, y el Foro del Heroísmo y el Foro de Ley y Justicia, que representan a unas 600 familias en duelo, pidieron que la investigación incluya también decisiones de la Corte Suprema, y afirmaron que una comisión cuyos miembros sean nombrados por el presidente de la Corte Suprema no contará con una amplia confianza pública. Quienes celebraron la decisión la consideraron parte del proceso de recuperación, y quienes se opusieron temían por la forma de designación.",
+     "questions": [
+      "¿Qué consideran ustedes que es importante que una comisión así investigue, y por qué?",
+      "¿Hubo algún acontecimiento en sus vidas que ustedes quisieron entender a fondo cómo ocurrió?",
+      "¿Cómo creen ustedes que convendría elegir a los miembros de una comisión así, para que la mayoría del público confíe en ella?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Aprobó el gobierno una comisión de investigación?",
+       "¿Habrá en la comisión 5 miembros o 10?",
+       "¿El presidente de la Corte Suprema elegirá a los miembros?"
+      ],
+      "medium": [
+       "¿En qué fecha aprobó el gobierno la comisión?",
+       "¿Quién nombrará a los miembros de la comisión?",
+       "¿Cuántos miembros habrá en la comisión?"
+      ],
+      "hard": [
+       "¿Cuánto dinero se asignó a la comisión?",
+       "¿Desde qué operación y hasta qué mes investigará la comisión la conducta del estamento político y de seguridad?",
+       "¿Quién pidió que la investigación incluya también decisiones de la Corte Suprema?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-15-israel-2",
@@ -85,7 +192,115 @@
    ],
    "verified": true,
    "date": "2026-12-15",
-   "ts": 1797288651
+   "ts": 1797288651,
+   "tr": {
+    "en": {
+     "title": "The French foreign minister will visit Israel on Wednesday",
+     "easy": "The French foreign minister will come to Israel. His name is Jean-Noël Barrot. He will arrive on Wednesday. Foreign Minister Lapid will host him. They will deliver a joint statement.",
+     "medium": "The Foreign Minister of France, Jean-Noël Barrot, will visit Israel on Wednesday. Foreign Minister Yair Lapid will host him, and both will deliver a joint statement. The visit follows the visit of European Union Foreign Minister Kaja Kallas, which was scheduled for Tuesday. According to another article from December 11, Lapid, who took office shortly before, is working to renew relations with the European Union, and decided to return Israel's ambassador to the Netherlands, Zvi Vapni, to The Hague. Kallas's visit, according to the same article, was in the final stages of being arranged.",
+     "hard": "The Foreign Minister of France, Jean-Noël Barrot, will visit Israel on Wednesday, December 16. Foreign Minister Yair Lapid will host him, and both will deliver a joint statement. The article from December 14 does not specify the purpose of the visit, and notes only that it follows the visit of the European Union Foreign Minister, Kaja Kallas, which was scheduled for Tuesday. According to an article from December 11, Lapid took office less than 1 day earlier, and informed Israel's Ambassador to the Netherlands, Zvi Vapni, that he is returning immediately to The Hague. According to the article, Vapni had stayed in Israel for about 1 month before that. The article stated that a visit by Kallas would lift the boycott imposed on her by the previous foreign minister, Gideon Sa'ar, in June. Kallas said after a talk with Lapid that Israel is a vibrant democracy and a longtime partner of the European Union. A senior official in the Ministry of Foreign Affairs predicted that more foreign ministers and prime ministers would arrive in Israel in the near future, mainly from Europe. It was also reported that Lapid spoke with the Foreign Minister of Hungary, Anita Orbán, and it was agreed that they would continue to work together and meet soon. The Prime Minister of the Netherlands congratulated Eisenkot on the swearing-in of the government and said that the Netherlands looks forward to cooperation.",
+     "questions": [
+      "Have you ever traveled to France or known someone from there?",
+      "What do you think is important to happen when leaders from different countries meet?",
+      "What do you think is the best way to create good relations between countries, and why?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Will the French Foreign Minister visit Israel?",
+       "Is the visit on Wednesday or on Monday?",
+       "Will Foreign Minister Lapid host him?"
+      ],
+      "medium": [
+       "Who is the Foreign Minister of France who is visiting Israel?",
+       "On which day will the visit take place?",
+       "Who will host him?"
+      ],
+      "hard": [
+       "Who visited Israel before the French Foreign Minister?",
+       "To which city was it decided to return Israel's ambassador to the Netherlands?",
+       "What will the 2 foreign ministers deliver at the end of the meeting?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Министр иностранных дел Франции посетит Израиль в среду",
+     "easy": "Министр иностранных дел Франции приедет в Израиль. Его зовут Жан-Ноэль Барро. Он прибудет в среду. Министр иностранных дел Лапид примет его. Они сделают совместное заявление.",
+     "medium": "Министр иностранных дел Франции Жан-Ноэль Барро посетит Израиль в среду. Министр иностранных дел Яир Лапид примет его, и оба сделают совместное заявление. Визит следует за визитом министра иностранных дел Европейского союза Каи Каллас, назначенным на вторник. Согласно другой статье от 11 декабря, Лапид, который вступил в должность незадолго до этого, работает над возобновлением отношений с Европейским союзом и решил вернуть посла Израиля в Нидерландах Цви Вапни в Гаагу. Визит Каллас, согласно той же статье, находился на стадии согласования.",
+     "hard": "Министр иностранных дел Франции Жан-Ноэль Барро посетит Израиль в среду, 16 декабря. Министр иностранных дел Яир Лапид примет его, и они оба выступят с совместным заявлением. В статье от 14 декабря не уточняется цель визита, а лишь отмечается, что он следует за визитом министра иностранных дел Европейского союза Каи Каллас, назначенным на вторник. Согласно статье от 11 декабря, Лапид вступил в должность менее чем за день до этого и сообщил послу Израиля в Нидерландах Цви Вапни, что тот немедленно возвращается в Гаагу. Согласно статье, Вапни до этого находился в Израиле около месяца. В статье говорится, что визит Каллас отменит бойкот, объявленный ей прежним министром иностранных дел Гидеоном Сааром в июне. Каллас сказала после беседы с Лапидом, что Израиль — это живая демократия и давний партнер Европейского союза. Высокопоставленный источник в Министерстве иностранных дел предположил, что в ближайшее время в Израиль прибудут и другие министры иностранных дел и премьер-министры, в основном из Европы. Также сообщалось, что Лапид поговорил с министром иностранных дел Венгрии Анитой Орбан, и было решено, что они продолжат совместную работу и вскоре встретятся. Премьер-министр Нидерландов поздравил Айзенкота с приведением правительства к присяге и сказал, что Нидерланды рассчитывают на сотрудничество.",
+     "questions": [
+      "Бывали ли вы когда-нибудь во Франции или знали кого-то оттуда?",
+      "Как вы думаете, что важно, когда встречаются лидеры разных стран?",
+      "Какой, по вашему мнению, лучший способ наладить хорошие отношения между странами и почему?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Посетит ли министр иностранных дел Франции Израиль?",
+       "Визит состоится в среду или в понедельник?",
+       "Примет ли его министр иностранных дел Лапид?"
+      ],
+      "medium": [
+       "Кто министр иностранных дел Франции, который посещает Израиль?",
+       "В какой день состоится визит?",
+       "Кто его примет?"
+      ],
+      "hard": [
+       "Кто посетила Израиль перед министром иностранных дел Франции?",
+       "В какой город было решено вернуть посла Израиля в Нидерландах?",
+       "С каким заявлением выступят оба министра иностранных дел в конце встречи?"
+      ]
+     }
+    },
+    "es": {
+     "title": "El ministro de Relaciones Exteriores francés visitará Israel el miércoles",
+     "easy": "El ministro de Relaciones Exteriores francés vendrá a Israel. Su nombre es Jean-Noël Barrot. Llegará el miércoles. El ministro de Relaciones Exteriores Lapid lo recibirá. Ellos emitirán una declaración conjunta.",
+     "medium": "El ministro de Relaciones Exteriores de Francia, Jean-Noël Barrot, visitará Israel el miércoles. El ministro de Relaciones Exteriores Yair Lapid lo recibirá, y ambos emitirán una declaración conjunta. La visita se produce tras la visita de la jefa de la diplomacia de la Unión Europea, Kaja Kallas, programada para el martes. Según otro artículo del 11 de diciembre, Lapid, quien asumió el cargo poco antes, trabaja para renovar las relaciones con la Unión Europea, y decidió que el embajador de Israel en los Países Bajos, Zvi Vapni, regrese a La Haya. La visita de Kallas, según ese mismo artículo, estaba en etapas de confirmación.",
+     "hard": "El ministro de Asuntos Exteriores de Francia, Jean-Noël Barrot, visitará Israel el miércoles 16 de diciembre. El ministro de Asuntos Exteriores Yair Lapid lo recibirá y ambos darán una declaración conjunta. El artículo del 14 de diciembre no detalla el objetivo de la visita y solo señala que tiene lugar tras la visita de la jefa de la diplomacia de la Unión Europea, Kaja Kallas, programada para el martes. Según un artículo del 11 de diciembre, Lapid asumió el cargo menos de 1 día antes e informó al embajador de Israel en los Países Bajos, Zvi Vapni, que regresaba de inmediato a La Haya. Según el artículo, Vapni estuvo en Israel cerca de 1 mes antes de eso. En el artículo se escribió que la visita de Kallas cancelará el boicot que le impuso el anterior ministro de Asuntos Exteriores, Gideon Sa'ar, en junio. Kallas dijo tras una conversación con Lapid que Israel es una democracia vibrante y una socia veterana de la Unión Europea. Un alto funcionario del Ministerio de Asuntos Exteriores previó que en el próximo período llegarán a Israel más ministros de Asuntos Exteriores y primeros ministros, principalmente de Europa. También se informó que Lapid conversó con la ministra de Asuntos Exteriores de Hungría, Anita Orbán, y se acordó que continuarán trabajando juntos y se reunirán pronto. El primer ministro de los Países Bajos felicitó a Eizenkot por la investidura del gobierno y dijo que los Países Bajos esperan cooperar.",
+     "questions": [
+      "¿Han viajado alguna vez a Francia o han conocido a alguien de allí?",
+      "En su opinión, ¿qué creen ustedes que es importante que pase cuando líderes de distintos países se reúnen?",
+      "¿Cuál creen ustedes que es la mejor manera de crear buenas relaciones entre países, y por qué?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿El ministro de Asuntos Exteriores francés visitará Israel?",
+       "¿La visita es el miércoles o el lunes?",
+       "¿El ministro de Asuntos Exteriores Lapid lo recibirá?"
+      ],
+      "medium": [
+       "¿Quién es el ministro de Asuntos Exteriores de Francia que visita Israel?",
+       "¿Qué día se realizará la visita?",
+       "¿Quién lo recibirá?"
+      ],
+      "hard": [
+       "¿Quién visitó Israel antes que el ministro de Asuntos Exteriores francés?",
+       "¿A qué ciudad se decidió regresar al embajador de Israel en los Países Bajos?",
+       "¿Qué darán los 2 ministros de Asuntos Exteriores al final de la reunión?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-15-world-1",
@@ -124,7 +339,115 @@
    ],
    "verified": true,
    "date": "2026-12-15",
-   "ts": 1797288651
+   "ts": 1797288651,
+   "tr": {
+    "en": {
+     "title": "A flying house with 609 balloons rose into the sky in California",
+     "easy": "A house flew in the sky in California. It carried 609 helium balloons. The idea came from the movie \"Up\". The house was in the air for 8 hours. It landed safely, but the record was not broken.",
+     "medium": "On Friday, December 11, a house carried by 609 helium balloons rose into the sky in Southern California, inspired by the animated movie \"Up\". According to the article, behind the project were online adventurer Michelle Khare and balloon pilot Jonathan Trappe. The team called itself Challenge Accepted. They planned to fly for 24 hours to Arizona and break a Guinness record, but the flight was cut short after 8 hours, for an unexplained reason. The house flew 132 kilometers, reached an altitude of 3,726 meters, and landed safely. The Guinness record was not broken.",
+     "hard": "On Friday, December 11, a house carried by 609 large helium balloons rose into the sky in Southern California, inspired by the Pixar animated movie \"Up\". It took off from an airport in Riverside County, near the city of Temecula. According to the article, behind the project were online adventurer Michelle Khare and balloon pilot Jonathan Trappe, and the team called itself Challenge Accepted. Preparations lasted 18 months, and the team received special approval from the Federal Aviation Administration, according to the CBS network quoted in the article. The goal was to fly for 24 hours to Arizona and reach an altitude of about 5.5 kilometers, in order to break a Guinness record for the longest flight with a cluster of helium balloons. Trappe himself broke such a record in 2010, on a flight of 13 hours and 36 minutes. This time the flight was cut short after 8 hours, for a reason that has not yet been explained. The house flew 132 kilometers, reached an altitude of 3,726 meters, and landed safely in Riverside County. The takeoff was around 8 in the morning California time, and the flight code was N878UP. The Guinness record was not broken. The article was published on Friday night, December 13, and notes that the team did not succeed in achieving its stated goal.",
+     "questions": [
+      "Have you seen the movie \"Up\", and what do you remember from it?",
+      "If you could fly in a flying house, where would you want to get to?",
+      "What do you think is needed to plan such a special project, and why?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did the house land safely?",
+       "Did the house carry 609 balloons or 90 balloons?",
+       "Did the idea come from a movie?"
+      ],
+      "medium": [
+       "How many balloons did the house carry?",
+       "How many hours was the house in the air?",
+       "In which region of the United States did the house rise?"
+      ],
+      "hard": [
+       "What was the target altitude of the flight and what was the altitude actually achieved?",
+       "How many months of preparation lasted before the flight?",
+       "When did Jonathan Trappe break a Guinness record, and in how much time did he fly?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Летающий дом с 609 воздушными шарами поднялся в небо в Калифорнии",
+     "easy": "Дом летел в небе в Калифорнии. Его несли 609 шаров с гелием. Идея пришла из фильма «Вверх». Дом находился в воздухе 8 часов. Он благополучно приземлился, но рекорд не был побит.",
+     "medium": "В пятницу, 11 декабря, в Южной Калифорнии поднялся в небо дом, несомый 609 гелиевыми шарами, вдохновленный анимационным фильмом «Вверх». Согласно статье, за проектом стояли интернет-авантюристка Мишель Карре и пилот воздушных шаров Джонатан Трапп. Команда назвала себя Challenge Accepted. Они планировали лететь 24 часа до Аризоны и побить рекорд Гиннесса, но полет прервался через 8 часов по необъясненной причине. Дом пролетел 132 километра, достиг высоты 3,726 метра и благополучно приземлился. Рекорд Гиннесса побит не был.",
+     "hard": "В пятницу, 11 декабря, в Южной Калифорнии поднялся в небо дом, несомый 609 большими гелиевыми шарами, вдохновленный анимационным фильмом «Вверх» студии Pixar. Он взлетел с аэродрома в округе Риверсайд, рядом с городом Темекула. Согласно статье, за проектом стояли интернет-авантюристка Мишель Карре и пилот воздушных шаров Джонатан Трапп, а команда назвала себя Challenge Accepted. Подготовка длилась 18 месяцев, и команда получила специальное разрешение от Федерального управления гражданской авиации, согласно телеканалу CBS, который цитирует статья. Цель состояла в том, чтобы лететь 24 часа до Аризоны и достичь высоты около 5.5 километра, чтобы побить рекорд Гиннесса за самый продолжительный полет на связке гелиевых шаров. Сам Трапп побил такой рекорд в 2010 году, совершив полет продолжительностью 13 часов и 36 минут. На этот раз полет прервался через 8 часов по пока не объясненной причине. Дом пролетел 132 километра, достиг высоты 3,726 метра и благополучно приземлился в округе Риверсайд. Взлет состоялся около 8 часов утра по калифорнийскому времени, а код полета был N878UP. Рекорд Гиннесса побит не был. Статья была опубликована в ночь субботы, 13 декабря, и в ней отмечается, что команде не удалось реализовать свою заявленную цель.",
+     "questions": [
+      "Смотрели ли вы фильм «Вверх» и что вам из него запомнилось?",
+      "Если бы вы могли полететь в летающем доме, куда бы вам хотелось отправиться?",
+      "Что, по вашему мнению, нужно для подготовки такого необычного проекта и почему?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Благополучно ли приземлился дом?",
+       "Дом нес 609 шаров или 90 шаров?",
+       "Была ли эта идея взята из фильма?"
+      ],
+      "medium": [
+       "Сколько шаров нес дом?",
+       "Сколько часов дом находился в воздухе?",
+       "В каком регионе Соединенных Штатов поднялся дом?"
+      ],
+      "hard": [
+       "Какой была целевая высота полета и какая высота была фактически достигнута?",
+       "Сколько месяцев длилась подготовка перед полетом?",
+       "Когда Джонатан Трапп побил рекорд Гиннесса, и за какое время он долетел?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Una casa voladora con 609 globos se elevó al cielo en California",
+     "easy": "Una casa voló por el cielo en California. Llevaba 609 globos de helio. La idea vino de la película «Up». La casa estuvo en el aire 8 horas. Aterrizó a salvo, pero el récord no se rompió.",
+     "medium": "El viernes 11 de diciembre, se elevó al cielo en el sur de California una casa transportada por 609 globos de helio, inspirada en la película de animación «Up». Según el artículo, detrás del proyecto estuvieron la aventurera de internet Michelle Khare y el piloto de globos Jonathan Trappe. El equipo se llamó a sí mismo Challenge Accepted. Planearon volar 24 horas hasta Arizona y romper un récord Guinness, pero el vuelo se interrumpió después de 8 horas, por una razón que no se explicó. La casa voló 132 kilómetros, alcanzó una altura de 3.726 metros y aterrizó a salvo. El récord Guinness no se rompió.",
+     "hard": "El viernes 11 de diciembre, se elevó al cielo en el sur de California una casa transportada por 609 grandes globos de helio, inspirada en la película de animación «Up» de Pixar. Despegó de un aeropuerto en el condado de Riverside, cerca de la ciudad de Temecula. Según el artículo, detrás del proyecto estuvieron la aventurera de internet Michelle Khare y el piloto de globos Jonathan Trappe, y el equipo se llamó a sí mismo Challenge Accepted. Los preparativos duraron 18 meses, y el equipo recibió una autorización especial de la Administración Federal de Aviación, según la cadena CBS que cita el artículo. El objetivo era volar 24 horas hasta Arizona y alcanzar una altura de unos 5,5 kilómetros, para romper el récord Guinness del vuelo más largo con un racimo de globos de helio. Trappe mismo rompió dicho récord en 2010, en un vuelo de 13 horas y 36 minutos. Esta vez el vuelo se interrumpió después de 8 horas, por una razón que aún no se ha explicado. La casa voló 132 kilómetros, alcanzó una altura de 3.726 metros y aterrizó a salvo en el condado de Riverside. El despegue fue alrededor de las 8 de la mañana según la hora de California, y el código de vuelo fue N878UP. El récord Guinness no se rompió. El artículo se publicó en la noche del sábado, 13 de diciembre, y señala que el equipo no logró cumplir con su objetivo declarado.",
+     "questions": [
+      "¿Vieron la película «Up», y qué recuerdan de ella?",
+      "Si pudieran volar en una casa voladora, ¿adónde les gustaría llegar?",
+      "¿Qué creen ustedes que se necesita para planificar un proyecto tan especial como este, y por qué?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Aterrizó la casa a salvo?",
+       "¿Llevaba la casa 609 globos o 90 globos?",
+       "¿La idea vino de una película?"
+      ],
+      "medium": [
+       "¿Cuántos globos llevaba la casa?",
+       "¿Cuántas horas estuvo la casa en el aire?",
+       "¿En qué zona de Estados Unidos se elevó la casa?"
+      ],
+      "hard": [
+       "¿Cuál fue la altura objetivo del vuelo y cuál la altura alcanzada realmente?",
+       "¿Cuántos meses de preparación duraron antes del vuelo?",
+       "¿Cuándo rompió Jonathan Trappe un récord Guinness, y en cuánto tiempo voló?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-15-weather-1",
@@ -167,7 +490,115 @@
    ],
    "verified": true,
    "date": "2026-12-15",
-   "ts": 1797288651
+   "ts": 1797288651,
+   "tr": {
+    "en": {
+     "title": "Weather: A break in the rain today, and later this week the rain returns",
+     "easy": "Today there is a break in the rain. In the morning light rain is possible in the north. The night and the morning are very cold. On Wednesday the rain returns. On Thursday it will be cold and rainy.",
+     "medium": "According to a forecast published on December 14, on Tuesday there will be a temporary break in the rain in most areas, although in the morning local rain is possible in the north. Temperatures will rise slightly, but will remain below average for the season, and the night and morning will be especially cold. On Wednesday the cold will intensify and the rain will return to the north and the coast, and from the afternoon it will spread to the south and most of the country. On Thursday intermittent rains are expected, as well as snow on Mount Hermon. On Wednesday light snow is possible on Mount Hermon. On Friday there will be clearing, and on Saturday a stable day without rain.",
+     "hard": "According to a forecast published on December 14 in Israel Hayom, on Tuesday there will be a temporary break in the rain in most areas, although in the morning local rain is possible in the north and the northern coast. Temperatures will rise slightly in the mountains and inland, but will remain below average, and the night and morning will be especially cold. On Wednesday the cold will intensify and the rain will gradually return to the north and the coast, with isolated thunderstorms. From the afternoon it will spread to the south and most of the country and strengthen in the evening, and light snow is possible on Mount Hermon. On Thursday, the peak of the system, snow will fall on Mount Hermon, and according to 1 model even heavy snow, and a further drop in temperatures and intermittent rains from the north to the northern Negev are expected. The models are divided: some point to weakening, and some to a very rainy day. On Friday there will be a slight rise in temperatures and clearing, and on Saturday a stable day without rain. According to N12, on Wednesday there is a concern of flash floods in the streams of the Negev and the Arava. The central region has so far accumulated 2 to 3 times the average for the period, and the north between the average and 50 percent above it. According to N12, on Wednesday the rain may actually start in the south, and in certain places it might not rain at all, while in others there will be heavy rains.",
+     "questions": [
+      "What do you like to do on a rainy day?",
+      "What warm food do you think is suitable for a cold day, and why?",
+      "How do you prepare for a rainy week to feel comfortable?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is there a break in the rain today?",
+       "Does the rain return on Wednesday or on Sunday?",
+       "Are the night and the morning cold?"
+      ],
+      "medium": [
+       "On which day will there be a break in the rain?",
+       "On which day does the rain return to the south and most of the country?",
+       "What is expected on Saturday?"
+      ],
+      "hard": [
+       "In which streams is there a concern of flash floods on Wednesday?",
+       "How much of the average has the central region accumulated so far?",
+       "What are the models divided about regarding Thursday?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Погода: передышка от дождя сегодня, а позже на этой неделе дождь вернется",
+     "easy": "Сегодня передышка от дождя. Утром возможен легкий дождь на севере. Ночь и утро очень холодные. В среду дождь вернется. В четверг будет холодно и дождливо.",
+     "medium": "Согласно прогнозу, опубликованному 14 декабря, во вторник ожидается временное затишье в дождях в большинстве районов, хотя утром возможен местный дождь на севере. Температура немного повысится, но останется ниже сезонной нормы, а ночь и утро будут особенно холодными. В среду холод усилится, и дождь вернется на север и на побережье, а во второй половине дня распространится на юг и на большую часть страны. В четверг временами ожидаются дожди, а также снег на Хермоне. В среду возможен легкий снег на Хермоне. В пятницу прояснится, а в субботу будет устойчивый день без дождя.",
+     "hard": "Согласно прогнозу, опубликованному 14 декабря в «Исраэль хайом», во вторник ожидается временное затишье в дождях в большинстве районов, хотя утром возможен местный дождь на севере и на северном побережье. Температура немного повысится в горах и во внутренних районах страны, но останется ниже нормы, а ночь и утро будут особенно холодными. В среду холод усилится, и дождь постепенно вернется на север и на побережье, с единичными грозами. Во второй половине дня он распространится на юг и на большую часть страны и усилится к вечеру, а на Хермоне возможен легкий снег. В четверг, на пике погодной системы, на Хермоне пойдет снег, а по 1 модели даже сильный снегопад, и ожидаются дальнейшее понижение температуры и временами дожди от севера до северного Негева. Модели расходятся во мнениях: одни указывают на ослабление непогоды, а другие — на очень дождливый день. В пятницу ожидаются небольшое повышение температуры и прояснение, а в субботу — устойчивый день без дождя. По данным N12, в среду есть опасность затоплений в ручьях Негева и Аравы. В центральном регионе к настоящему моменту накопилось в 2–3 раза больше осадков, чем в среднем для этого периода, а на севере — от нормы до 50 процентов выше нее. По данным N12, в среду дождь может начаться именно на юге, при этом в некоторых местах осадков может не быть вовсе, а в других пройдут сильные дожди.",
+     "questions": [
+      "Что вы любите делать в дождливый день?",
+      "Какое горячее блюдо, по вашему мнению, подходит для холодного дня и почему?",
+      "Как вы готовитесь к дождливой неделе, чтобы чувствовать себя комфортно?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Есть ли сегодня передышка от дождя?",
+       "Дождь вернется в среду или в воскресенье?",
+       "Холодные ли ночь и утро?"
+      ],
+      "medium": [
+       "В какой день будет передышка от дождя?",
+       "В какой день дождь возвращается на юг и на большую часть страны?",
+       "Что ожидается в субботу?"
+      ],
+      "hard": [
+       "В каких ручьях есть опасность затоплений в среду?",
+       "Сколько от нормы накопил центральный регион к настоящему моменту?",
+       "В чем расходятся модели относительно четверга?"
+      ]
+     }
+    },
+    "es": {
+     "title": "El tiempo: pausa en la lluvia hoy, y más adelante en la semana la lluvia regresa",
+     "easy": "Hoy hay una pausa en la lluvia. Por la mañana es posible que caiga lluvia ligera en el norte. La noche y la mañana son muy frías. El miércoles la lluvia regresa. El jueves estará frío y lluvioso.",
+     "medium": "Según el pronóstico publicado el 14 de diciembre, el martes habrá una pausa temporal en la lluvia en la mayoría de las zonas, aunque por la mañana es posible lluvia local en el norte. Las temperaturas subirán un poco, pero se mantendrán por debajo del promedio de la temporada, y la noche y la mañana serán especialmente frías. El miércoles el frío se intensificará y la lluvia regresará al norte y a la costa, y a partir de la tarde se extenderá al sur y a la mayor parte del país. El jueves se esperan lluvias intermitentes, y también nieve en el Hermón. El miércoles es posible nieve ligera en el Hermón. El viernes se despejará, y el sábado será un día estable sin lluvia.",
+     "hard": "Según el pronóstico publicado el 14 de diciembre en Israel Hayom, el martes habrá una pausa temporal en la lluvia en la mayoría de las zonas, aunque por la mañana es posible lluvia local en el norte y en la costa norte. Las temperaturas subirán un poco en las montañas y en el interior del país, pero se mantendrán por debajo del promedio, y la noche y la mañana serán especialmente frías. El miércoles el frío se intensificará y la lluvia regresará gradualmente al norte y a la costa, con tormentas eléctricas aisladas. A partir de la tarde se extenderá al sur y a la mayor parte del país y se intensificará por la noche, y en el Hermón es posible nieve ligera. El jueves, pico del temporal, nevará en el Hermón, y según 1 modelo incluso nieve fuerte, y se esperan un descenso adicional de las temperaturas y lluvias intermitentes desde el norte hasta el norte del Néguev. Los modelos están divididos: algunos apuntan a un debilitamiento, y otros a un día muy lluvioso. El viernes habrá un leve aumento de las temperaturas y se despejará, y el sábado será un día estable sin lluvia. Según N12, el miércoles hay temor de inundaciones en los arroyos del Néguev y de la Aravá. La zona del centro ha acumulado hasta ahora de 2 a 3 veces el promedio para el período, y el norte entre el promedio y un 50 % por encima de él. Según N12, el miércoles la lluvia podría comenzar precisamente en el sur, y en ciertos lugares tal vez no llueva en absoluto, mientras que en otros habrá lluvias fuertes.",
+     "questions": [
+      "¿Qué les gusta hacer a ustedes en un día lluvioso?",
+      "¿Qué comida caliente es adecuada en su opinión para un día frío, y por qué?",
+      "¿Cómo se preparan ustedes para una semana lluviosa para sentirse cómodos?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Hay hoy una pausa en la lluvia?",
+       "¿La lluvia regresa el miércoles o el domingo?",
+       "¿La noche y la mañana son frías?"
+      ],
+      "medium": [
+       "¿Qué día habrá una pausa en la lluvia?",
+       "¿Qué día regresa la lluvia al sur y a la mayor parte del país?",
+       "¿Qué se espera el sábado?"
+      ],
+      "hard": [
+       "¿En qué arroyos hay temor de inundaciones el miércoles?",
+       "¿Cuánto del promedio ha acumulado la zona del centro hasta ahora?",
+       "¿En qué están divididos los modelos respecto al jueves?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-15-onthisday-1",
@@ -206,7 +637,115 @@
    ],
    "verified": true,
    "date": "2026-12-15",
-   "ts": 1797288651
+   "ts": 1797288651,
+   "tr": {
+    "en": {
+     "title": "Today in History: December 15",
+     "easy": "In 1893, the symphony \"From the New World\" was played for the first time. It happened at Carnegie Hall in New York. In 1903, a patent was registered for an ice cream cone machine. In 1939, the film \"Gone with the Wind\" premiered. It was screened in the city of Atlanta.",
+     "medium": "On December 15 in 1893, 133 years ago, Dvořák's Ninth Symphony, \"From the New World\", premiered at Carnegie Hall in New York. In 1903, Italo Marchiony, an Italian-American street vendor, received a patent for a machine for manufacturing ice cream cones. In 1939, the film \"Gone with the Wind\" premiered in Atlanta. And in 1970, the Soviet spacecraft Venera 7 landed on Venus, in the first soft landing on another planet. Also in 1871, the first telegraph message from Arizona was sent, by a 16-year-old girl, Ella Stewart.",
+     "hard": "On December 15, a few pleasant things happened in history. In 1871, 155 years ago, a 16-year-old girl, Ella Stewart, sent the first telegraph message from the Arizona Territory. In 1893, 133 years ago, Dvořák's Ninth Symphony, \"From the New World\", premiered at Carnegie Hall in New York. In 1903, 123 years ago, Italo Marchiony, an Italian-American street vendor, received a patent for a machine for manufacturing ice cream cones. In 1939, 87 years ago, the movie \"Gone with the Wind\" premiered in Atlanta, Georgia. And in 1970, 56 years ago, the Soviet spacecraft Venera 7 landed on Venus, in the first soft landing on another planet. In 1945, General Douglas MacArthur ordered the abolition of Shinto as the state religion in Japan. In 1906, the Great Northern, Piccadilly and Brompton Railway underground line opened in London, and in 1791, the United States Bill of Rights came into effect. Thus music, ice cream, cinema, communications and space exploration meet on one date. Each of the events is read directly from the date's entry. The source for these details is the date's entry on Wikipedia, and is marked in English.",
+     "questions": [
+      "Which old movie or song do you especially remember?",
+      "Do you remember the taste of an ice cream cone from childhood?",
+      "Which invention do you think changed daily life, and why?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was the symphony first played in New York?",
+       "Was the patent for a machine for ice cream cones?",
+       "Did \"Gone with the Wind\" premiere in 1939?"
+      ],
+      "medium": [
+       "In which hall in New York was Dvořák's symphony first played?",
+       "Who received a patent for a machine for ice cream cones?",
+       "In which city did \"Gone with the Wind\" premiere?"
+      ],
+      "hard": [
+       "How many years ago did Ella Stewart send the first telegraph message from Arizona, and how old was she?",
+       "What was special about the landing of Venera 7 on Venus?",
+       "What was Italo Marchiony's profession?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Этот день в истории: 15 декабря",
+     "easy": "В 1893 году впервые была исполнена симфония «Из Нового Света». Это произошло в зале Карнеги-холл в Нью-Йорке. В 1903 году был зарегистрирован патент на автомат для вафельных рожков для мороженого. В 1939 году состоялась премьера фильма «Унесенные ветром». Его показали в городе Атланта.",
+     "medium": "15 декабря 1893 года, 133 года назад, в Карнеги-холле в Нью-Йорке состоялась премьера 9-й симфонии Дворжака «Из Нового Света». В 1903 году Итало Маркьони, итало-американский уличный торговец, получил патент на аппарат для производства рожков для мороженого. В 1939 году в Атланте прошел премьерный показ фильма «Унесенные ветром». А в 1970 году советский космический аппарат «Венера-7» совершил посадку на Венеру — это была первая мягкая посадка на другую планету. Также в 1871 году из Аризоны было отправлено первое телеграфное сообщение, его послала 16-летняя девушка Элла Стюарт.",
+     "hard": "15 декабря в истории произошло несколько приятных событий. В 1871 году, 155 лет назад, 16-летняя девушка Элла Стюарт отправила первое телеграфное сообщение из территории Аризона. В 1893 году, 133 года назад, в Карнеги-холле в Нью-Йорке состоялась премьера Девятой симфонии Дворжака «Из Нового Света». В 1903 году, 123 года назад, Итало Маркьони, итало-американский уличный торговец, получил патент на машину для производства рожков для мороженого. В 1939 году, 87 лет назад, в Атланте, штат Джорджия, состоялась премьера фильма «Унесённые ветром». А в 1970 году, 56 лет назад, советский космический аппарат «Венера-7» совершил посадку на Венеру — это была первая мягкая посадка на другую планету. В 1945 году генерал Дуглас Макартур распорядился отменить синтоизм в качестве государственной религии в Японии. В 1906 году в Лондоне открылась линия метро компании Great Northern, Piccadilly and Brompton Railway, а в 1791 году вступил в силу Билль о правах США. Так музыка, мороженое, кино, связь и исследование космоса соединяются в одной дате. Каждое из этих событий взято прямо из статьи о дате. Источник этих сведений — статья об этой дате в Википедии, помеченная на английском языке.",
+     "questions": [
+      "Какой старый фильм или песню вы помните особенно хорошо?",
+      "Помните ли вы вкус мороженого в рожке из детства?",
+      "Какое изобретение, по вашему мнению, изменило повседневную жизнь и почему?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Была ли симфония впервые исполнена в Нью-Йорке?",
+       "Был ли патент выдан на машину для рожков для мороженого?",
+       "Состоялась ли премьера фильма «Унесённые ветром» в 1939 году?"
+      ],
+      "medium": [
+       "В каком зале в Нью-Йорке симфония Дворжака была исполнена впервые?",
+       "Кто получил патент на машину для рожков для мороженого?",
+       "В каком городе состоялась премьера фильма «Унесённые ветром»?"
+      ],
+      "hard": [
+       "Сколько лет назад Элла Стюарт отправила первое телеграфное сообщение из Аризоны и сколько лет ей было?",
+       "Что было особенного в посадке «Венеры-7» на Венеру?",
+       "Какая профессия была у Итало Маркьони?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Hoy en la historia: 15 de diciembre",
+     "easy": "En el año 1893 se interpretó por primera vez la sinfonía «Del Nuevo Mundo». Ocurrió en la sala Carnegie Hall en Nueva York. En el año 1903 se registró una patente para una máquina de conos de helado. En el año 1939 se estrenó la película «Lo que el viento se llevó». Se proyectó en la ciudad de Atlanta.",
+     "medium": "El 15 de diciembre del año 1893, hace 133 años, se estrenó en Carnegie Hall en Nueva York la novena sinfonía de Dvořák, «Del Nuevo Mundo». En el año 1903 Italo Marchioni, un vendedor ambulante italoamericano, recibió una patente para una máquina para fabricar conos de helado. En el año 1939 se estrenó en Atlanta la película «Lo que el viento se llevó». Y en el año 1970 la nave espacial soviética Venera 7 aterrizó en Venus, en el primer aterrizaje suave en otro planeta. También en el año 1871 se envió el primer mensaje telegráfico desde Arizona, por parte de una joven de 16 años, Ella Stewart.",
+     "hard": "El 15 de diciembre ocurrieron varias cosas agradables en la historia. En el año 1871, hace 155 años, una joven de 16 años, Ella Stewart, envió el primer mensaje telegráfico desde el Territorio de Arizona. En el año 1893, hace 133 años, se estrenó en el Carnegie Hall de Nueva York la Novena Sinfonía de Dvořák, «Del Nuevo Mundo». En el año 1903, hace 123 años, Italo Marchiony, un vendedor callejero italoestadounidense, recibió una patente por una máquina para fabricar conos de helado. En el año 1939, hace 87 años, se estrenó en Atlanta, Georgia, la película «Lo que el viento se llevó». Y en el año 1970, hace 56 años, la nave espacial soviética Venera 7 aterrizó en Venus, en el primer aterrizaje suave sobre otro planeta. En el año 1945, el general Douglas MacArthur ordenó abolir el sintoísmo como religión de Estado en Japón. En el año 1906 se inauguró en Londres la línea de metro de la compañía Great Northern, Piccadilly and Brompton Railway, y en el año 1791 entró en vigor la Carta de Derechos de los Estados Unidos. Así, la música, el helado, el cine, las comunicaciones y la exploración espacial se unen en una misma fecha. Cada uno de estos eventos se lee directamente en la entrada de la fecha. La fuente de estos detalles es la entrada de la fecha en Wikipedia, y está indicada en inglés.",
+     "questions": [
+      "¿Qué película o canción antigua recuerdan ustedes de manera especial?",
+      "¿Recuerdan ustedes el sabor de un helado en cono de su infancia?",
+      "¿Qué invento creen ustedes que cambió la vida cotidiana, y por qué?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se tocó la sinfonía por primera vez en Nueva York?",
+       "¿Fue la patente para una máquina de conos de helado?",
+       "¿Se estrenó «Lo que el viento se llevó» en 1939?"
+      ],
+      "medium": [
+       "¿En qué sala de Nueva York se tocó por primera vez la sinfonía de Dvořák?",
+       "¿Quién recibió una patente por una máquina para conos de helado?",
+       "¿En qué ciudad se estrenó «Lo que el viento se llevó»?"
+      ],
+      "hard": [
+       "¿Hace cuántos años envió Ella Stewart el primer mensaje telegráfico desde Arizona, y cuántos años tenía?",
+       "¿Qué tuvo de especial el aterrizaje de la Venera 7 en Venus?",
+       "¿Cuál era la profesión de Italo Marchiony?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-15-birthdays-1",
@@ -252,7 +791,115 @@
    "people": [
     "לודוויק זמנהוף"
    ],
-   "ts": 1797288651
+   "ts": 1797288651,
+   "tr": {
+    "en": {
+     "title": "Born today: Ludwik Zamenhof, creator of Esperanto",
+     "easy": "Ludwik Zamenhof was born on December 15, 1859. He was born in the city that is today called Białystok. He was an ophthalmologist. He invented the language Esperanto. The language was meant to help people understand one another.",
+     "medium": "Ludwik Zamenhof was born on December 15, 1859, in the city of Belostok in the Russian Empire, which is today called Białystok in Poland. He grew up in a Jewish family, in an environment where several languages were spoken. His father taught French and German, and he studied at a cheder until age 13. Later, he worked as an ophthalmologist. In 1887, he published a textbook in a new language that he invented, and signed it under the pen name \"Dr. Esperanto\", meaning \"one who hopes\". Later, the language was named Esperanto, after the pen name. He hoped that it would help people from different languages understand one another. He married Klara in 1887, and passed away in 1917.",
+     "hard": "Ludwik Zamenhof was born on December 15, 1859, in the city of Belostok in the Russian Empire, which is today called Białystok in Poland. His father, Mark, taught French and German, and his mother was Rozalia, née Sofer. He studied at a cheder until age 13 and then at a high school in Warsaw, and grew up in a multilingual environment. Among other things, he studied Hebrew, Latin and Greek. He specialized in ophthalmology starting in 1885 and worked as an ophthalmologist in Płock and Vienna. For 2 years, he tried to raise money to publish his textbook for the new language, and in the end received help from the father of his future wife. In 1887, the book appeared in Russian, as a complete textbook for the language, under the pen name \"Dr. Esperanto\", meaning \"one who hopes\". At first, the language was called \"International Language\", but learners began to call it Esperanto, after the pen name, and so it remained. His idea was a neutral and fair language that would reduce misunderstandings and prejudices between different groups and help people live in peace. He married Klara in 1887, in the same year that the book was published, and passed away in 1917. According to the entry, the key words of his idea are a world without war, peace and coexistence of different cultures.",
+     "questions": [
+      "Which languages do you know or remember from the home you grew up in?",
+      "Do you think there is an advantage to one language that everyone understands, and why?",
+      "How do you remember the home you grew up in, and which languages were spoken in it?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was Zamenhof an ophthalmologist?",
+       "Did Zamenhof invent a language?",
+       "Was he born in the month of December?"
+      ],
+      "medium": [
+       "In which city was Zamenhof born?",
+       "What was his profession?",
+       "In what year did he publish the book about the new language?"
+      ],
+      "hard": [
+       "Under what pen name did Zamenhof publish the book?",
+       "What was the first name of the language?",
+       "Who helped him finance the publication of the book?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Родились в этот день: Людвик Заменгоф, создатель эсперанто",
+     "easy": "Людвик Заменгоф родился 15 декабря 1859 года. Он родился в городе, который сегодня называется Белосток. Он был врачом-окулистом. Он изобрёл язык эсперанто. Этот язык был призван помочь людям понимать друг друга.",
+     "medium": "Людвик Заменгоф родился 15 декабря 1859 года в городе Белосток в Российской империи, который сегодня называется Белосток и находится в Польше. Он вырос в еврейской семье, в окружении, где говорили на нескольких языках. Его отец преподавал французский и немецкий языки, а сам он до 13 лет учился в хедере. В дальнейшем он работал врачом-окулистом. В 1887 году он опубликовал учебник нового языка, который сам изобрёл, и подписал его псевдонимом «Д-р Эсперанто», то есть «Надеющийся». Позже язык назвали эсперанто по этому псевдониму. Он надеялся, что этот язык поможет людям, говорящим на разных языках, понимать друг друга. Он женился на Кларе в 1887 году и умер в 1917 году.",
+     "hard": "Людвик Заменгоф родился 15 декабря 1859 года в городе Белосток в Российской империи, который сегодня называется Белосток и находится в Польше. Его отец Марк преподавал французский и немецкий языки, а мать звали Розалия, в девичестве Софер. До 13 лет он учился в хедере, а затем в гимназии в Варшаве, и рос в многоязычной среде. Помимо прочего, он изучал иврит, латынь и греческий язык. С 1885 года он специализировался в офтальмологии и работал врачом-окулистом в Плоцке и в Вене. В течение 2 лет он пытался собрать деньги на издание своего учебника нового языка и в итоге получил помощь от отца своей будущей жены. В 1887 году книга вышла на русском языке как полный учебник языка под псевдонимом «Д-р Эсперанто», то есть «Надеющийся». Сначала язык назывался «Международный язык», но изучающие стали называть его эсперанто по псевдониму автора, и это название закрепилось. Его идея заключалась в создании нейтрального и справедливого языка, который уменьшит недопонимание и предрассудки между разными группами и поможет жить в мире. Он женился на Кларе в 1887 году, в тот же год, когда была опубликована книга, и умер в 1917 году. Согласно статье, ключевые слова его идеи — мир без войны, мир и сосуществование разных культур.",
+     "questions": [
+      "Какие языки вы знаете или помните из дома, в котором выросли?",
+      "Есть ли, по вашему мнению, преимущество в одном языке, который понимают все, и почему?",
+      "Каким вы помните дом, в котором выросли, и на каких языках в нём говорили?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Был ли Заменгоф врачом-окулистом?",
+       "Изобрёл ли Заменгоф язык?",
+       "Родился ли он в декабре?"
+      ],
+      "medium": [
+       "В каком городе родился Заменгоф?",
+       "Какая у него была профессия?",
+       "В каком году он опубликовал книгу о новом языке?"
+      ],
+      "hard": [
+       "Под каким псевдонимом Заменгоф опубликовал книгу?",
+       "Каким было первое название языка?",
+       "Кто помог ему оплатить издание книги?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Nacidos hoy: Ludwik Zamenhof, creador del esperanto",
+     "easy": "Ludwik Zamenhof nació el 15 de diciembre de 1859. Nació en una ciudad que hoy se llama Białystok. Fue oftalmólogo. Inventó el idioma esperanto. El idioma fue creado para ayudar a las personas a entenderse entre sí.",
+     "medium": "Ludwik Zamenhof nació el 15 de diciembre de 1859 en la ciudad de Belostok, en el Imperio ruso, que hoy se llama Białystok, en Polonia. Creció en una familia judía, en un entorno donde se hablaban varios idiomas. Su padre enseñaba francés y alemán, y él estudió en una escuela judía tradicional hasta la edad de 13 años. Más adelante trabajó como oftalmólogo. En 1887 publicó un libro de texto sobre el nuevo idioma que inventó, y lo firmó bajo el seudónimo «Dr. Esperanto», es decir, «el que tiene esperanza». Más adelante llamaron al idioma esperanto, en honor al seudónimo. Esperaba que ayudara a personas de diferentes idiomas a entenderse entre sí. Se casó con Klara en 1887 y falleció en 1917.",
+     "hard": "Ludwik Zamenhof nació el 15 de diciembre de 1859 en la ciudad de Belostok, en el Imperio ruso, que hoy se llama Białystok, en Polonia. Su padre, Mark, enseñaba francés y alemán, y su madre fue Rozalia, de soltera Sofer. Estudió en una escuela judía tradicional hasta la edad de 13 años y luego en una escuela secundaria en Varsovia, y creció en un entorno multilingüe. Entre otras materias, estudió hebreo, latín y griego. Se especializó en oftalmología a partir de 1885 y trabajó como oftalmólogo en Płock y en Viena. Durante 2 años intentó conseguir dinero para publicar su libro de texto de un nuevo idioma, y finalmente recibió ayuda del padre de su futura esposa. En 1887 la obra se publicó en ruso como un manual completo de la lengua, bajo el seudónimo «Dr. Esperanto», es decir, «el que tiene esperanza». Al principio el idioma se llamaba «lengua internacional», pero los estudiantes comenzaron a llamarlo esperanto por el seudónimo, y así se quedó. Su idea era crear un idioma neutral y equitativo que disminuyera los malentendidos y prejuicios entre distintos grupos y ayudara a vivir en paz. Se casó con Klara en 1887, el mismo año en que se publicó el libro, y falleció en 1917. Según el artículo, las palabras clave de su propuesta son un mundo sin guerras, paz y convivencia entre diferentes culturas.",
+     "questions": [
+      "¿Qué idiomas conocen o recuerdan ustedes del hogar en el que crecieron?",
+      "¿Creen ustedes que tiene ventajas que haya un solo idioma que todos entiendan, y por qué?",
+      "¿Cómo recuerdan ustedes el hogar en el que crecieron y qué idiomas se hablaban allí?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Fue Zamenhof oftalmólogo?",
+       "¿Inventó Zamenhof un idioma?",
+       "¿Nació él en el mes de diciembre?"
+      ],
+      "medium": [
+       "¿En qué ciudad nació Zamenhof?",
+       "¿Cuál era su profesión?",
+       "¿En qué año publicó el libro sobre el nuevo idioma?"
+      ],
+      "hard": [
+       "¿Bajo qué seudónimo publicó Zamenhof el libro?",
+       "¿Cuál fue el primer nombre del idioma?",
+       "¿Quién le ayudó a financiar la publicación del libro?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-14-israel-1",
@@ -1003,6 +1650,7 @@
     ],
     "ru": [
      "easy",
+     "medium",
      "hard"
     ],
     "es": [
@@ -1519,9 +2167,9 @@
       ]
      },
      "questions": [
-      "Have you ever encountered 2 people who started working together after a period of estrangement? What was it like?",
-      "In your opinion, why is it important for 2 senior officials to talk to each other? Explain.",
-      "What do you think helps people start a good first conversation?"
+      "Have you ever come across two people who started working together after a period of distance? How was it?",
+      "In your opinion, why is it important for two senior officials to speak with each other? Explain.",
+      "In your opinion, what helps people start a good first conversation?"
      ]
     },
     "ru": {
@@ -1548,8 +2196,8 @@
      },
      "questions": [
       "Встречали ли вы когда-нибудь двух людей, которые начали работать вместе после периода отчуждения? Как это было?",
-      "По вашему мнению, почему важно, чтобы два высокопоставленных должностных лица говорили друг с другом? Обоснуйте.",
-      "Что, по вашему мнению, помогает людям хорошо начать первый разговор?"
+      "Как вы думаете, почему важно, чтобы два руководителя вели диалог друг с другом? Объясните свой ответ.",
+      "Что, по вашему мнению, помогает людям успешно начать первый разговор?"
      ]
     },
     "es": {
@@ -1575,9 +2223,9 @@
       ]
      },
      "questions": [
-      "¿Se han encontrado alguna vez con dos personas que comenzaron a trabajar juntas después de un período de distanciamiento? ¿Cómo fue?",
+      "¿Alguna vez conocieron a dos personas que comenzaron a trabajar juntas después de un período de distanciamiento? ¿Cómo fue?",
       "En su opinión, ¿por qué es importante que dos altos funcionarios hablen entre sí? Expliquen su respuesta.",
-      "¿Qué creen ustedes que ayuda a las personas a iniciar una buena primera conversación?"
+      "En su opinión, ¿qué ayuda a las personas a iniciar una buena primera conversación?"
      ]
     }
    },
@@ -6320,7 +6968,7 @@
      },
      "questions": [
       "Do you remember a time when forming a government took time? How did you feel?",
-      "In your opinion, why is it a good idea to give all sides time to consider their steps? Explain.",
+      "In your opinion, why is it worthwhile to give all parties time to consider their moves? Explain.",
       "What would you like to ask a new prime minister?"
      ]
     },
@@ -6347,9 +6995,9 @@
       ]
      },
      "questions": [
-      "Помните ли вы время, когда создание правительства занимало много времени? Что вы чувствовали?",
-      "По вашему мнению, почему стоит дать всем сторонам время обдумать свои шаги? Обоснуйте.",
-      "Что бы вы хотели спросить у нового премьер-министра?"
+      "Помните ли вы времена, когда формирование правительства занимало много времени? Что вы тогда чувствовали?",
+      "Как вы думаете, почему стоит дать всем сторонам время обдумать свои шаги? Объясните свой ответ.",
+      "О чём бы вы хотели спросить нового премьер-министра?"
      ]
     },
     "es": {
@@ -6375,9 +7023,9 @@
       ]
      },
      "questions": [
-      "¿Recuerdan ustedes una época en la que formar un gobierno tomó tiempo? ¿Cómo se sintieron?",
-      "En su opinión, ¿por qué conviene dar a todas las partes tiempo para considerar sus pasos? Expliquen su respuesta.",
-      "¿Qué les gustaría a ustedes preguntarle a un nuevo primer ministro?"
+      "¿Recuerdan alguna época en la que formar un gobierno tomó tiempo? ¿Cómo se sintieron?",
+      "En su opinión, ¿por qué conviene dar tiempo a todas las partes para sopesar sus pasos? Expliquen su respuesta.",
+      "¿Qué les gustaría preguntarle a un nuevo primer ministro?"
      ]
     }
    },
@@ -6466,8 +7114,8 @@
       ]
      },
      "questions": [
-      "How do you think the handover between an old government and a new one should be conducted?",
-      "What is important to you that a Knesset member do when they disagree with their party? Explain.",
+      "In your opinion, how should the transition between an old government and a new one be conducted?",
+      "What is important to you that a Knesset member do when he disagrees with his party? Explain.",
       "What question would you ask a Knesset member?"
      ]
     },
@@ -6495,7 +7143,7 @@
      },
      "questions": [
       "Как, по вашему мнению, должна проходить передача дел от старого правительства новому?",
-      "Что для вас важно, чтобы сделал депутат Кнессета, когда он не согласен со своей партией? Обоснуйте.",
+      "Что, по-вашему, важно сделать депутату Кнессета, когда он не согласен со своей партией? Объясните свой ответ.",
       "Какой вопрос вы бы задали депутату Кнессета?"
      ]
     },
@@ -6522,9 +7170,9 @@
       ]
      },
      "questions": [
-      "¿Cómo debería desarrollarse, en su opinión, la transición entre un gobierno viejo y uno nuevo?",
-      "¿Qué es importante para ustedes que haga un miembro de la Knéset cuando discrepa con su partido? Expliquen su respuesta.",
-      "¿Qué pregunta le harían ustedes a un miembro de la Knéset?"
+      "¿Cómo creen que debería llevarse a cabo el cambio entre un gobierno anterior y uno nuevo?",
+      "¿Qué es importante para ustedes que haga un miembro de la Knéset cuando no está de acuerdo con su partido? Expliquen su respuesta.",
+      "¿Qué pregunta le harían a un miembro de la Knéset?"
      ]
     }
    },
@@ -6613,9 +7261,9 @@
       ]
      },
      "questions": [
-      "Would you like to vote with a marble instead of a paper slip? Why?",
-      "Which way of voting do you remember from the first elections you took part in?",
-      "What do you think is important to have in a good voting system? Explain."
+      "Would you like to vote with a marble instead of a slip? Why?",
+      "What voting method do you remember from the first elections you took part in?",
+      "In your opinion, what is important to have in a good voting system? Explain."
      ]
     },
     "ru": {
@@ -6642,8 +7290,8 @@
      },
      "questions": [
       "Хотели бы вы голосовать шариком вместо бюллетеня? Почему?",
-      "Какой способ голосования вы помните с первых выборов, в которых участвовали?",
-      "Что, по вашему мнению, должно быть в хорошей системе голосования? Обоснуйте."
+      "Какой способ голосования вам запомнился с первых выборов, в которых вы участвовали?",
+      "Что, по вашему мнению, должно быть в хорошей системе голосования? Объясните свой ответ."
      ]
     },
     "es": {
@@ -6669,9 +7317,9 @@
       ]
      },
      "questions": [
-      "¿Les gustaría a ustedes votar con una canica en lugar de con una papeleta? ¿Por qué?",
-      "¿Qué forma de votación recuerdan ustedes de las primeras elecciones en las que participaron?",
-      "¿Qué creen ustedes que es importante que haya en un buen método de votación? Expliquen su respuesta."
+      "¿Les gustaría votar con una canica en lugar de con una papeleta? ¿Por qué?",
+      "¿Qué método de votación recuerdan de las primeras elecciones en las que participaron?",
+      "En su opinión, ¿qué es importante que tenga un buen sistema de votación? Expliquen su respuesta."
      ]
     }
    },
@@ -6760,7 +7408,7 @@
       ]
      },
      "questions": [
-      "How do you dress on cold and rainy days? What helps you keep warm?",
+      "How do you dress on cold and rainy days? What helps you warm up?",
       "What memory do you have of snow or heavy rain from the past?",
       "What do you like to do at home when it rains? Explain."
      ]
@@ -6789,8 +7437,8 @@
      },
      "questions": [
       "Как вы одеваетесь в холодные и дождливые дни? Что помогает вам согреться?",
-      "Какое воспоминание о снеге или сильном дожде из прошлого у вас сохранилось?",
-      "Что вы любите делать дома, когда идет дождь? Объясните."
+      "Какое воспоминание из прошлого сохранилось у вас о снеге или сильном дожде?",
+      "Что вы любите делать дома, когда идёт дождь? Объясните свой ответ."
      ]
     },
     "es": {
@@ -6816,8 +7464,8 @@
       ]
      },
      "questions": [
-      "¿Cómo se visten ustedes en los días fríos y lluviosos? ¿Qué les ayuda a calentarse?",
-      "¿Qué recuerdo tienen ustedes de una nevada o de una lluvia fuerte del pasado?",
+      "¿Cómo se visten en los días fríos y lluviosos? ¿Qué les ayuda a entrar en calor?",
+      "¿Qué recuerdo del pasado tienen de una nevada o de una lluvia fuerte?",
       "¿Qué les gusta hacer en casa cuando llueve? Expliquen su respuesta."
      ]
     }
@@ -6911,8 +7559,8 @@
       ]
      },
      "questions": [
-      "Which flags do you remember from your childhood? What did they symbolize for you?",
-      "Why do you think common symbols are chosen for different countries? Explain.",
+      "Which flags do you remember from your childhood days? What did they symbolize for you?",
+      "In your opinion, why are common symbols chosen for different countries? Explain.",
       "Which colors or shapes do you like in a flag? Why?"
      ]
     },
@@ -6939,9 +7587,9 @@
       ]
      },
      "questions": [
-      "Какие флаги вы помните со времен своего детства? Что они для вас символизировали?",
-      "Как вы думаете, почему для разных стран выбирают общие символы? Объясните.",
-      "Какие цвета или формы вы любите на флаге? Почему?"
+      "Какие флаги вы помните из своего детства? Что они значили для вас?",
+      "Как вы думаете, почему для разных стран выбирают общие символы? Объясните свой ответ.",
+      "Какие цвета или формы вам нравятся на флаге? Почему?"
      ]
     },
     "es": {
@@ -6967,8 +7615,8 @@
       ]
      },
      "questions": [
-      "¿Qué banderas recuerdan de su infancia? ¿Qué simbolizaban para ustedes?",
-      "¿Por qué creen que se eligen símbolos compartidos para diferentes países? Expliquen su respuesta.",
+      "¿Qué banderas recuerdan de los días de su infancia? ¿Qué simbolizaban para ustedes?",
+      "En su opinión, ¿por qué se eligen símbolos comunes para diferentes países? Expliquen su respuesta.",
       "¿Qué colores o formas les gustan en una bandera? ¿Por qué?"
      ]
     }
@@ -7118,1353 +7766,6 @@
        "¿A qué hora está abierto el museo en los días de apertura?"
       ]
      }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-07-israel-1",
-   "topic": "israel",
-   "title": "איזנקוט הודיע לנשיא: עלה בידי להקים ממשלה",
-   "easy": "גדי איזנקוט הודיע לנשיא הרצוג ביום ראשון.\nהוא אמר שהצליח להקים ממשלה.\nההודעה הגיעה לפני שהזמן שלו נגמר.\nההשבעה מתוכננת ליום רביעי.\nעדיין אין החלטה סופית על המועד.\nהליכוד ביקר את המהלך, ולפיד בירך עליו.",
-   "medium": "ביום ראשון בערב הודיע גדי איזנקוט, יו\"ר מפלגת ישר!, לנשיא המדינה יצחק הרצוג שהצליח להרכיב ממשלה. ההודעה הגיעה פחות משלוש שעות לפני שהמנדט שקיבל הסתיים, אחרי כארבעה שבועות של משא ומתן. איזנקוט אמר שיביא לאישור הכנסת את הממשלה ה-38, ושידו מושטת גם לליכוד ולחרדים. ההשבעה מתוכננת ליום רביעי, אך אין החלטה סופית על המועד. יו\"ר הכנסת, מתן כהנא, יודיע לחברי הכנסת ויקבע מועד להצגת הממשלה במליאה בתוך שבעה ימים. הנשיא הרצוג אמר שחשוב שתהיה ממשלה רחבה ויציבה. הליכוד מתח ביקורת על המהלך, ויאיר לפיד בירך עליו.",
-   "hard": "ביום ראשון בערב, פחות משלוש שעות לפני שהמנדט שקיבל מהנשיא יצחק הרצוג הסתיים, הודיע גדי איזנקוט, יו\"ר ישר!, שהצליח להרכיב ממשלה. לדבריו, הוא מביא לאישור הכנסת את הממשלה ה-38, ובסיסה ארבע מפלגות \"השינוי והתיקון\" שאותן הגדיר בסיס לממשלת חירום. ההכרזה באה אחרי כארבעה שבועות של משא ומתן. ההשבעה מתוכננת ליום רביעי, אך לפי הדיווח אין החלטה סופית, והמועד עשוי להיות מושפע מהמשא ומתן עם החרדים. יו\"ר הכנסת, מתן כהנא, מודיע ל-120 חברי הכנסת וקובע מועד למליאה בתוך שבעה ימים. לפי הדיווח, אפשרית גם ממשלת מיעוט שאינה צריכה 61 קולות: היא יכולה לקום בהימנעות של הרשימה המשותפת ובתמיכה מבחוץ של רע\"מ, אם יהדות התורה לא תצטרף בשלב הראשון. איזנקוט אמר שידו מושטת לליכוד ולחרדים, שהוא ממשיך במשא ומתן עם החרדים ושלא יתפשר על חיזוק צה\"ל. הנשיא הרצוג אמר שחשוב שתהיה ממשלה רחבה ויציבה. הליכוד מתח ביקורת על כך שהממשלה תהיה ממשלת מיעוט, ויאיר לפיד הביע תמיכה. ש\"ס קראה לממשלת אחדות. לפי הדיווח, הסכמים קואליציוניים נמסרים למזכיר הכנסת בתוך שלושה ימים מהחתימה.",
-   "questions": [
-    "האם אתם זוכרים הקמה של ממשלה בעבר? איך הרגשתם אז?",
-    "לדעתכם, למה חשוב שבממשלה יהיו נציגים של קבוצות שונות? נמקו.",
-    "מה הייתם רוצים שממשלה חדשה תעשה למען קשישים?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם איזנקוט הודיע לנשיא שהצליח להקים ממשלה?",
-     "ההשבעה מתוכננת ליום רביעי או ליום שישי?",
-     "האם הליכוד ביקר את המהלך?"
-    ],
-    "medium": [
-     "מי הנשיא שאליו הודיע איזנקוט?",
-     "באיזה יום מתוכננת ההשבעה?",
-     "מי יו\"ר הכנסת שקובע מועד למליאה?"
-    ],
-    "hard": [
-     "כמה זמן נמשך המשא ומתן לפני ההכרזה?",
-     "תוך כמה ימים נקבע מועד למליאה?",
-     "אילו מפלגות יכולות לאפשר ממשלת מיעוט, לפי הדיווח?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet: עלה בידו: איזנקוט הודיע לנשיא שהצליח להרכיב ממשלה, 6.12.2026",
-     "url": "https://www.ynet.co.il/news/article/hkoz26iyqe"
-    },
-    {
-     "title": "ynet: פרץ מזהיר מ\"אסון\", יורם כהן: \"חייבים למהר\", 6.12.2026",
-     "url": "https://ynet.co.il/news/article/skdabq7eql"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-07",
-   "ts": 1796597487,
-   "tr": {
-    "en": {
-     "title": "Gadi Eisenkot announced to the President: I have succeeded in forming a government",
-     "easy": "Gadi Eisenkot announced to President Herzog on Sunday.\nHe said that he succeeded in forming a government.\nThe announcement came before his time ran out.\nThe swearing-in is planned for Wednesday.\nThere is still no final decision on the date.\nLikud criticized the move, and Yair Lapid welcomed it.",
-     "medium": "On Sunday evening, Gadi Eisenkot, chairman of the Yashar party, announced to the President of the State, Isaac Herzog, that he succeeded in putting together a government. The announcement came less than three hours before the mandate he received expired, after about four weeks of negotiations. Eisenkot said he will bring the 38th government for the approval of the Knesset, and that his hand is also extended to Likud and the Haredim. The swearing-in is planned for Wednesday, but there is no final decision on the date. The Knesset Speaker, Matan Kahana, will notify the members of the Knesset and set a date for presenting the government in the plenum within seven days. President Herzog said that it is important to have a broad and stable government. Likud criticized the move, and Yair Lapid welcomed it.",
-     "hard": "On Sunday evening, less than three hours before the mandate he received from President Isaac Herzog expired, Gadi Eisenkot, chairman of Yashar!, announced that he succeeded in putting together a government. According to him, he is bringing the 38th government for the approval of the Knesset, and its base is four \"Change and Correction\" parties which he defined as the basis for an emergency government. The declaration came after about four weeks of negotiations. The swearing-in is planned for Wednesday, but according to the report there is no final decision, and the date might be affected by the negotiations with the Haredim. The Knesset Speaker, Matan Kahana, is notifying the 120 members of the Knesset and setting a date for the plenum within seven days. According to the report, a minority government that does not need 61 votes is also possible: it can be established with the abstention of the Joint List and outside support from Ra'am, if United Torah Judaism does not join in the first stage. Eisenkot said his hand is extended to Likud and the Haredim, that he is continuing negotiations with the Haredim, and that he will not compromise on strengthening the IDF. President Herzog said that it is important to have a broad and stable government. Likud criticized the fact that the government will be a minority government, and Yair Lapid expressed support. Shas called for a unity government. According to the report, coalition agreements are submitted to the Knesset Secretary within three days of signing.",
-     "qlevels": {
-      "easy": [
-       "Did Eisenkot announce to the president that he succeeded in forming a government?",
-       "Is the swearing-in planned for Wednesday or for Friday?",
-       "Did Likud criticize the move?"
-      ],
-      "medium": [
-       "Who is the president to whom Eisenkot announced?",
-       "On which day is the swearing-in planned?",
-       "Who is the Knesset Speaker who sets a date for the plenum?"
-      ],
-      "hard": [
-       "How long did the negotiations last before the declaration?",
-       "Within how many days is a date for the plenum set?",
-       "Which parties can enable a minority government, according to the report?"
-      ]
-     },
-     "questions": [
-      "Do you remember the formation of a government in the past? How did you feel back then?",
-      "In your opinion, why is it important for the government to have representatives from different groups? Explain.",
-      "What would you like a new government to do for the elderly?"
-     ]
-    },
-    "ru": {
-     "title": "Гади Айзенкот сообщил президенту: мне удалось сформировать правительство",
-     "easy": "Гади Айзенкот сообщил президенту Герцогу в воскресенье.\nОн сказал, что сумел сформировать правительство.\nСообщение поступило до того, как истекло его время.\nПриведение к присяге запланировано на среду.\nОкончательного решения о дате пока нет.\n«Ликуд» раскритиковал этот шаг, а Лапид приветствовал его.",
-     "medium": "В воскресенье вечером Гади Айзенкот, председатель партии «Яшар», сообщил президенту страны Ицхаку Герцогу, что ему удалось сформировать правительство. Сообщение поступило менее чем за три часа до истечения полученного им мандата, примерно после четырех недель переговоров. Айзенкот заявил, что вынесет на утверждение Кнессета 38-е правительство, и что его рука протянута также «Ликуду» и ультраортодоксам. Приведение к присяге запланировано на среду, однако окончательного решения о дате нет. Председатель Кнессета Матан Кахана сообщит членам Кнессета и назначит дату представления правительства на пленуме в течение семи дней. Президент Герцог заявил, что важно иметь широкое и стабильное правительство. «Ликуд» подверг критике этот шаг, а Яир Лапид приветствовал его.",
-     "hard": "В воскресенье вечером, менее чем за три часа до истечения мандата, полученного от президента Ицхака Герцога, Гади Айзенкот, председатель партии «Яшар», сообщил, что ему удалось сформировать правительство. По его словам, он выносит на утверждение Кнессета 38-е правительство, основой которого являются четыре партии «Перемены и исправления», охарактеризованные им как база для чрезвычайного правительства. Объявление последовало примерно после четырех недель переговоров. Приведение к присяге запланировано на среду, но, согласно сообщению, окончательного решения нет, и дата может зависеть от переговоров с ультраортодоксами. Председатель Кнессета Матан Кахана сообщает 120 членам Кнессета и назначает дату пленума в течение семи дней. Согласно сообщению, возможно также правительство меньшинства, которому не нужны 61 голос: оно может возникнуть при воздержании «Общего списка» и внешней поддержке со стороны партии РААМ, если «Яадут ха-Тора» не присоединится на первом этапе. Айзенкот заявил, что его рука протянута «Ликуду» и ультраортодоксам, что он продолжает переговоры с ультраортодоксами и что он не пойдет на компромисс в вопросе укрепления Армии обороны Израиля. Президент Герцог заявил, что важно иметь широкое и стабильное правительство. «Ликуд» раскритиковал то, что правительство будет правительством меньшинства, а Яир Лапид выразил поддержку. ШАС призвала к правительству национального единства. Согласно сообщению, коалиционные соглашения передаются секретарю Кнессета в течение трех дней с момента подписания.",
-     "qlevels": {
-      "easy": [
-       "Сообщил ли Айзенкот президенту, что ему удалось сформировать правительство?",
-       "Приведение к присяге запланировано на среду или на пятницу?",
-       "Раскритиковал ли «Ликуд» этот шаг?"
-      ],
-      "medium": [
-       "Какому президенту сообщил Айзенкот?",
-       "В какой день запланировано приведение к присяге?",
-       "Кто председатель Кнессета, который назначает дату пленума?"
-      ],
-      "hard": [
-       "Сколько времени продолжались переговоры перед объявлением?",
-       "В течение скольких дней назначается дата пленума?",
-       "Какие партии могут сделать возможным правительство меньшинства, согласно сообщению?"
-      ]
-     },
-     "questions": [
-      "Помните ли вы формирование правительства в прошлом? Что вы тогда чувствовали?",
-      "Как вы считаете, почему важно, чтобы в правительстве были представители разных групп? Объясните.",
-      "Что бы вы хотели, чтобы новое правительство сделало для пожилых людей?"
-     ]
-    },
-    "es": {
-     "title": "Gadi Eisenkot anunció al presidente: He logrado formar un gobierno",
-     "easy": "Gadi Eisenkot se lo anunció al presidente Herzog el domingo.\nDijo que logró formar un gobierno.\nEl anuncio llegó antes de que se terminara su tiempo.\nLa toma de posesión está planeada para el miércoles.\nTodavía no hay una decisión final sobre la fecha.\nEl Likud criticó la medida, y Yair Lapid la saludó.",
-     "medium": "El domingo por la noche, Gadi Eisenkot, presidente del partido Yashar, le anunció al presidente del Estado, Isaac Herzog, que logró armar un gobierno. El anuncio llegó menos de tres horas antes de que terminara el mandato que recibió, después de unas cuatro semanas de negociaciones. Eisenkot dijo que traerá para la aprobación de la Knéset al gobierno número 38, y que su mano está extendida también al Likud y a los ultraortodoxos. La toma de posesión está planeada para el miércoles, pero no hay una decisión final sobre la fecha. El presidente de la Knéset, Matan Kahana, les avisará a los miembros de la Knéset y fijará una fecha para la presentación del gobierno en el pleno dentro de siete días. El presidente Herzog dijo que es importante que haya un gobierno amplio y estable. El Likud criticó la medida, y Yair Lapid la saludó.",
-     "hard": "El domingo por la noche, menos de tres horas antes de que terminara el mandato que recibió del presidente Isaac Herzog, Gadi Eisenkot, presidente de Yashar, anunció que logró armar un gobierno. Según dijo, trae para la aprobación de la Knéset al gobierno número 38, y su base son cuatro partidos de \"El Cambio y la Corrección\" a los que definió como la base para un gobierno de emergencia. La declaración llegó después de unas cuatro semanas de negociaciones. La toma de posesión está planeada para el miércoles, pero según el reporte no hay una decisión final, y la fecha podría verse afectada por las negociaciones con los ultraortodoxos. El presidente de la Knéset, Matan Kahana, les avisa a los 120 miembros de la Knéset y fija una fecha para el pleno dentro de siete días. Según el reporte, también es posible un gobierno de minoría que no necesita 61 votos: puede levantarse con la abstención de la Lista Árabe Unida y con el apoyo desde afuera de Ra'am, si Judaísmo Unificado de la Torá no se une en la primera etapa. Eisenkot dijo que su mano está extendida al Likud y a los ultraortodoxos, que continúa las negociaciones con los ultraortodoxos y que no se comprometerá en cuanto al fortalecimiento de las FDI. El presidente Herzog dijo que es importante que haya un gobierno amplio y estable. El Likud criticó que el gobierno vaya a ser un gobierno de minoría, y Yair Lapid expresó su apoyo. Shas llamó a un gobierno de unidad. Según el reporte, los acuerdos de coalición se entregan al secretario de la Knéset dentro de tres días de la firma.",
-     "qlevels": {
-      "easy": [
-       "¿Le anunció Eisenkot al presidente que logró formar un gobierno?",
-       "¿La toma de posesión está planeada para el miércoles o para el viernes?",
-       "¿Criticó el Likud la medida?"
-      ],
-      "medium": [
-       "¿Quién es el presidente al que le anunció Eisenkot?",
-       "¿En qué día está planeada la toma de posesión?",
-       "¿Quién es el presidente de la Knéset que fija una fecha para el pleno?"
-      ],
-      "hard": [
-       "¿Cuánto tiempo duraron las negociaciones antes de la declaración?",
-       "¿Dentro de cuántos días se fija una fecha para el pleno?",
-       "¿Qué partidos pueden permitir un gobierno de minoría, según el reporte?"
-      ]
-     },
-     "questions": [
-      "¿Recuerdan la formación de algún gobierno en el pasado? ¿Cómo se sintieron entonces?",
-      "En su opinión, ¿por qué es importante que en el gobierno haya representantes de distintos grupos? Expliquen su respuesta.",
-      "¿Qué les gustaría que un nuevo gobierno hiciera por las personas mayores?"
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-07-israel-2",
-   "topic": "israel",
-   "title": "אחרי ההכרזה: מה צריך לקרות עד שהממשלה מושבעת",
-   "easy": "אחרי ההכרזה יש עוד כמה צעדים.\nיו\"ר הכנסת מודיע לכל חברי הכנסת.\nהוא קובע מועד לישיבה במליאה.\nהישיבה תהיה בתוך שבעה ימים.\nההסכמים נמסרים למזכיר הכנסת.\nהמשא ומתן עם החרדים עדיין נמשך.",
-   "medium": "לאחר שגדי איזנקוט הודיע שהצליח להרכיב ממשלה, יש עוד כמה צעדים עד ההשבעה. יו\"ר הכנסת, מתן כהנא, מודיע לכל 120 חברי הכנסת על ההכרזה וקובע מועד למליאה להצגת הממשלה, בתוך שבעה ימים. ההשבעה מתוכננת ליום רביעי, אך המועד עדיין אינו סופי. לפי הכתבה, הסכמים קואליציוניים נמסרים למזכיר הכנסת בתוך שלושה ימים מהחתימה, ולא יאוחר מ-24 שעות לפני הקמת הממשלה. המשא ומתן עם יהדות התורה נמשך, והיא עדיין לא השיבה בחיוב למתווה שהוצע.",
-   "hard": "אחרי שגדי איזנקוט הודיע לנשיא שהצליח להרכיב ממשלה, נשארו עוד כמה צעדים עד שהיא תושבע. יו\"ר הכנסת, מתן כהנא, מודיע לכל 120 חברי הכנסת על ההכרזה וקובע מועד למליאה להצגת הממשלה, בתוך שבעה ימים. ההשבעה מתוכננת ליום רביעי, אך אין החלטה סופית, והמועד עשוי להיות מושפע מהמשא ומתן עם החרדים. לפי הכתבה, הסכמים קואליציוניים נמסרים למזכיר הכנסת בתוך שלושה ימים מהחתימה, ולא יאוחר מ-24 שעות לפני הקמת הממשלה. יהדות התורה טרם השיבה בחיוב למתווה שהוצע, ורבנים ליטאים מתעכבים בתשובתם. איזנקוט אמר שהמשא ומתן עם החרדים יכול להימשך גם אחרי הקמת ממשלת חירום, ושלא יתפשר על חיזוק צה\"ל. הליכוד הודיע שאם תקום ממשלת מיעוט כזו, הוא לא יפעל להצטרפות לממשלת אחדות. גם בסיעת ישר! יש חברי כנסת שבוחנים את עמדתם: חילי טרופר שוקל אם להישאר בכנסת, ואליסף פרץ אמר שכל האפשרויות על השולחן. יורם כהן התנגד למתווה עם החרדים וקרא להכריז מהר. טל אוחנה אמרה לאיזנקוט: \"אני איתך גדי בכל החלטה\". גלעד קריב מהדמוקרטים אמר: \"פשרה כן, כניעה לא\".",
-   "questions": [
-    "מה אתם חושבים שחשוב לבדוק לפני שמחליטים להצטרף לקבוצה חדשה? נמקו.",
-    "האם אתם זוכרים טקס השבעה של ממשלה? מה זכור לכם ממנו?",
-    "איך מגיעים להסכמה כשקבוצת אנשים חלוקה? ספרו על מקרה שזכור לכם."
-   ],
-   "qlevels": {
-    "easy": [
-     "האם יו\"ר הכנסת מודיע לחברי הכנסת?",
-     "הישיבה במליאה תהיה בתוך שבעה ימים או שלושה ימים?",
-     "האם המשא ומתן עם החרדים עדיין נמשך?"
-    ],
-    "medium": [
-     "מי קובע את מועד הישיבה במליאה?",
-     "בתוך כמה ימים תתקיים הישיבה?",
-     "למי מוסרים את ההסכמים הקואליציוניים?"
-    ],
-    "hard": [
-     "תוך כמה ימים מהחתימה נמסרים ההסכמים הקואליציוניים?",
-     "עד מתי לפני הקמת הממשלה חייבים למסור אותם?",
-     "מה הודיע הליכוד לגבי ממשלת אחדות אם תקום ממשלת מיעוט?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet: עלה בידו: איזנקוט הודיע לנשיא שהצליח להרכיב ממשלה, 6.12.2026",
-     "url": "https://www.ynet.co.il/news/article/hkoz26iyqe"
-    },
-    {
-     "title": "ynet: פרץ מזהיר מ\"אסון\", יורם כהן: \"חייבים למהר\", 6.12.2026",
-     "url": "https://ynet.co.il/news/article/skdabq7eql"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-07",
-   "ts": 1796597487,
-   "tr": {
-    "en": {
-     "title": "After the declaration: What needs to happen until the government is sworn in",
-     "easy": "After the declaration there are a few more steps.\nThe Knesset Speaker notifies all members of the Knesset.\nHe sets a date for a meeting in the plenum.\nThe meeting will be within seven days.\nThe agreements are submitted to the Knesset Secretary.\nThe negotiations with the Haredim are still continuing.",
-     "medium": "After Gadi Eisenkot announced that he succeeded in putting together a government, there are a few more steps until the swearing-in. The Knesset Speaker, Matan Kahana, is notifying all 120 members of the Knesset about the declaration and setting a date for the plenum to present the government, within seven days. The swearing-in is planned for Wednesday, but the date is still not final. According to the article, coalition agreements are submitted to the Knesset Secretary within three days of signing, and no later than 24 hours before the establishment of the government. Negotiations with United Torah Judaism are continuing, and it has not yet replied affirmatively to the proposed outline.",
-     "hard": "After Gadi Eisenkot announced to the president that he succeeded in forming a government, there are a few more steps until it is sworn in. Knesset Speaker Matan Kahana announces the declaration to all 120 Knesset members and sets a date for the plenum to present the government within seven days. The swearing-in is planned for Wednesday, but there is no final decision, and the date may be affected by the negotiations with the Haredim. According to the article, coalition agreements are submitted to the Knesset secretary within three days of signing, and no later than 24 hours before the establishment of the government. United Torah Judaism has not yet replied positively to the proposed outline, and Lithuanian rabbis are delaying their response. Eisenkot said that the negotiations with the Haredim can continue even after the establishment of an emergency government, and that he will not compromise on strengthening the IDF. Likud announced that if such a minority government is established, it will not act to join a unity government. In the Yashar! faction too, there are Knesset members who are examining their position: Chili Tropper is considering whether to stay in the Knesset, and Alisaf Peretz said that all options are on the table. Yoram Cohen opposed the outline with the Haredim and called to declare quickly. Tal Ohana said to Eisenkot: \"I am with you Gadi in every decision.\" Gilad Kariv from The Democrats said: \"Compromise yes, surrender no\".",
-     "qlevels": {
-      "easy": [
-       "Does the Knesset Speaker notify the Knesset members?",
-       "Will the session in the plenum be within seven days or three days?",
-       "Are the negotiations with the Haredim still ongoing?"
-      ],
-      "medium": [
-       "Who sets the date of the session in the plenum?",
-       "Within how many days will the session take place?",
-       "To whom are the coalition agreements delivered?"
-      ],
-      "hard": [
-       "Within how many days from the signing are the coalition agreements delivered?",
-       "Until when before the establishment of the government must they be delivered?",
-       "What did Likud announce regarding a unity government if a minority government is established?"
-      ]
-     },
-     "questions": [
-      "What do you think is important to check before deciding to join a new group? Explain.",
-      "Do you remember a government swearing-in ceremony? What do you remember from it?",
-      "How do you reach an agreement when a group of people is divided? Tell about an incident you remember."
-     ]
-    },
-    "ru": {
-     "title": "После объявления: что должно произойти до того, как правительство будет приведено к присяге",
-     "easy": "После объявления есть еще несколько шагов.\nПредседатель Кнессета сообщает всем членам Кнессета.\nОн назначает дату заседания на пленуме.\nЗаседание состоится в течение семи дней.\nСоглашения передаются секретарю Кнессета.\nПереговоры с ультраортодоксами все еще продолжаются.",
-     "medium": "После того как Гади Айзенкот объявил, что ему удалось сформировать правительство, предстоит еще несколько шагов до приведения к присяге. Председатель Кнессета Матан Кахана сообщает всем 120 членам Кнессета об объявлении и назначает дату пленума для представления правительства в течение семи дней. Приведение к присяге запланировано на среду, но дата все еще не окончательная. Согласно статье, коалиционные соглашения передаются секретарю Кнессета в течение трех дней с момента подписания и не позднее чем за 24 часа до создания правительства. Переговоры с партией «Яадут ха-Тора» продолжаются, и она еще не ответила согласием на предложенный план.",
-     "hard": "После того как Гади Айзенкот сообщил президенту, что ему удалось сформировать правительство, осталось еще несколько шагов до того, как оно будет приведено к присяге. Председатель Кнессета Матан Кахана сообщает всем 120 депутатам Кнессета об объявлении и назначает дату пленарного заседания для представления правительства в течение семи дней. Приведение к присяге запланировано на среду, но окончательного решения нет, и дата может измениться из-за переговоров с ультраортодоксами. Согласно статье, коалиционные соглашения передаются секретарю Кнессета в течение трех дней с момента подписания и не позднее чем за 24 часа до создания правительства. «Яадут ха-Тура» пока не ответила согласием на предложенный план, а литовские раввины затягивают с ответом. Айзенкот заявил, что переговоры с ультраортодоксами могут продолжиться и после создания чрезвычайного правительства, и что он не пойдет на компромисс в вопросах укрепления Армии обороны Израиля. «Ликуд» сообщил, что если такое правительство меньшинства будет создано, он не станет добиваться присоединения к правительству национального единства. Также и во фракции «Яшар!» есть депутаты Кнессета, которые взвешивают свою позицию: Хили Тропер думает, оставаться ли в Кнессете, а Элисаф Перец заявил, что все варианты открыты. Йорам Коэн выступил против плана с ультраортодоксами и призвал объявить об этом быстрее. Таль Охана сказала Айзенкоту: «Я с тобой, Гади, в любом решении». Гилад Карив из партии «Демократы» сказал: «Компромисс — да, капитуляция — нет».",
-     "qlevels": {
-      "easy": [
-       "Сообщает ли председатель Кнессета депутатам Кнессета?",
-       "Заседание на пленуме состоится в течение семи дней или трех дней?",
-       "Продолжаются ли еще переговоры с ультраортодоксами?"
-      ],
-      "medium": [
-       "Кто назначает дату заседания на пленуме?",
-       "В течение скольких дней пройдет заседание?",
-       "Кому передаются коалиционные соглашения?"
-      ],
-      "hard": [
-       "В течение скольких дней с момента подписания передаются коалиционные соглашения?",
-       "До какого времени перед созданием правительства их обязательно нужно передать?",
-       "Что сообщил «Ликуд» по поводу правительства национального единства, если будет создано правительство меньшинства?"
-      ]
-     },
-     "questions": [
-      "Как вы думаете, что важно проверить перед тем, как решить присоединиться к новой группе? Объясните.",
-      "Помните ли вы церемонию приведения правительства к присяге? Что вам из нее запомнилось?",
-      "Как достигается согласие, когда группа людей разделена во мнениях? Расскажите о случае, который вам запомнился."
-     ]
-    },
-    "es": {
-     "title": "Después de la declaración: qué tiene que pasar hasta que el gobierno asuma",
-     "easy": "Después de la declaración hay algunos pasos más.\nEl presidente de la Knéset les avisa a todos los miembros de la Knéset.\nÉl fija una fecha para la sesión en el pleno.\nLa sesión será dentro de siete días.\nLos acuerdos se entregan al secretario de la Knéset.\nLas negociaciones con los ultraortodoxos todavía continúan.",
-     "medium": "Después de que Gadi Eisenkot anunció que logró armar un gobierno, hay algunos pasos más hasta la toma de posesión. El presidente de la Knéset, Matan Kahana, les avisa a los 120 miembros de la Knéset sobre la declaración y fija una fecha para el pleno para la presentación del gobierno, dentro de siete días. La toma de posesión está planeada para el miércoles, pero la fecha todavía no es definitiva. Según el artículo, los acuerdos de coalición se entregan al secretario de la Knéset dentro de tres días de la firma, y a más tardar 24 horas antes de la establecimiento del gobierno. Las negociaciones con Judaísmo Unificado de la Torá continúan, y ella todavía no respondió positivamente al esquema que se propuso.",
-     "hard": "Después de que Gadi Eisenkot le anunció al presidente que logró formar un gobierno, quedan algunos pasos más hasta que sea investido. El presidente de la Knéset, Matan Kahana, le anuncia a los 120 miembros de la Knéset sobre la declaración y fija una fecha para el pleno para la presentación del gobierno, dentro de siete días. La investidura está planeada para el miércoles, pero no hay una decisión definitiva, y la fecha puede verse afectada por las negociaciones con los járedim. Según el artículo, los acuerdos de coalición se entregan al secretario de la Knéset dentro de los tres días desde la firma, y a más tardar 24 horas antes del establecimiento del gobierno. Judaísmo de la Torá aún no ha respondido positivamente al esquema propuesto, y los rabinos lituanos se retrasan en su respuesta. Eisenkot dijo que las negociaciones con los járedim pueden continuar incluso después del establecimiento de un gobierno de emergencia, y que no se comprometerá en el fortalecimiento de las Fuerzas de Defensa de Israel. El Likud anunció que si se establece tal gobierno minoritaria, no actuará para unirse a un gobierno de unidad. También en la facción ¡Adelante! hay miembros de la Knéset que están evaluando su postura: Chili Tropper está sopesando si permanecer en la Knéset, y Elyasaf Perez dijo que todas las opciones están sobre la mesa. Yoram Cohen se opuso al esquema con los járedim y pidió declarar rápidamente. Tal Ohana le dijo a Gadi Eisenkot: \"Estoy contigo Gadi en cada decisión\". Gilad Kariv de Los Demócratas dijo: \"Compromiso sí, rendición no\".",
-     "qlevels": {
-      "easy": [
-       "¿El presidente de la Knéset le anuncia a los miembros de la Knéset?",
-       "¿La sesión en el pleno será dentro de siete días o de tres días?",
-       "¿Las negociaciones con los járedim continúan todavía?"
-      ],
-      "medium": [
-       "¿Quién fija la fecha de la sesión en el pleno?",
-       "¿Dentro de cuántos días se llevará a cabo la sesión?",
-       "¿A quién se le entregan los acuerdos de coalición?"
-      ],
-      "hard": [
-       "¿Dentro de cuántos días desde la firma se entregan los acuerdos de coalición?",
-       "¿Hasta cuándo antes del establecimiento del gobierno se deben entregar?",
-       "¿Qué anunció el Likud respecto a un gobierno de unidad si se establece un gobierno minoritario?"
-      ]
-     },
-     "questions": [
-      "¿Qué creen que es importante verificar antes de decidir unirse a un grupo nuevo? Expliquen su respuesta.",
-      "¿Recuerdan alguna ceremonia de juramento de un gobierno? ¿Qué recuerdan de ella?",
-      "¿Cómo se llega a un acuerdo cuando un grupo de personas está dividido? Cuéntennos sobre un caso que recuerden."
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-07-world-1",
-   "topic": "world",
-   "title": "ג'ונתן, הצב הזקן בעולם, חוגג 194",
-   "easy": "ג'ונתן הוא צב ענק.\nהוא חי באי סנט הלנה.\nהוא חוגג יום הולדת 194.\nהוא אוכל פירות וירקות.\nהוא אוהב לטייל על הדשא.\nהוא הזוחל החי הזקן בעולם.",
-   "medium": "ג'ונתן הוא צב ענק מסוג אלדברה, והוא נחשב לזוחל החי הזקן בעולם. הוא חי באי סנט הלנה שבדרום האוקיינוס האטלנטי, בחצר מעון המושל. איש אינו יודע בוודאות מתי נולד, ובשנת 2022 קיבל תאריך לידה רשמי: 4 בדצמבר 1832. לכן חגג השנה יום הולדת 194. הוא הגיע לאי מאיי סיישל לפני 144 שנה, כמתנה למושל. הוא אוכל כמויות גדולות של פירות וירקות ונהנה מטיולים ארוכים על הדשא. דמותו מופיעה על מטבע של חמישה פני ועל בול דואר.",
-   "hard": "ג'ונתן הוא צב ענק מסוג אלדברה, והוא נחשב לזוחל החי הזקן בעולם. הוא חי באי סנט הלנה, טריטוריה בריטית מבודדת בדרום האוקיינוס האטלנטי, בחצר מעון המושל. איש אינו יודע בוודאות מתי נולד. בשנת 2022 העניק לו מושל האי לשעבר, נייג'ל פיליפס, תאריך לידה רשמי: 4 בדצמבר 1832, ולפיו חגג השנה יום הולדת 194. הוא הגיע לאי מאיי סיישל לפני 144 שנה, כשהיה צב בוגר, כמתנה למושל. הוא אוכל כמויות גדולות של פירות וירקות, ודמותו מופיעה על מטבע של חמישה פני ועל בול דואר. הוא נהנה מטיולים ארוכים על הדשא, והכתבה מכנה אותו \"פרזנטור העל של אריכות ימים\". מוקדם יותר השנה הופצו שמועות כוזבות על מותו, והרשויות פרסמו תמונה שלו עם אייפד שמציג את אתר ה-BBC, כהוכחת חיים. מדענים ריצפו את הגנום שלו, ולפי הכתבה סוד אריכות ימיו אינו רק בגנים מסוימים אלא גם בהיעדר כמעט מוחלט של בלאי גנטי מצטבר. הכתבה מציינת שבחייו נבנה מגדל אייפל ב-1887, טבעה הטיטניק ב-1912, ניל ארמסטרונג צעד על הירח ב-1969 והושק האייפון הראשון ב-2007.",
-   "questions": [
-    "מה לדעתכם הסוד לחיים ארוכים? נמקו.",
-    "האם היה לכם פעם בעל חיים בבית? ספרו עליו.",
-    "אילו שינויים גדולים בעולם ראיתם בחייכם? ספרו על אחד מהם."
-   ],
-   "qlevels": {
-    "easy": [
-     "האם ג'ונתן הוא צב?",
-     "ג'ונתן חי באי או בעיר?",
-     "האם ג'ונתן אוכל פירות וירקות?"
-    ],
-    "medium": [
-     "באיזה אי חי ג'ונתן?",
-     "מהו תאריך הלידה הרשמי שלו?",
-     "מה מופיע על מטבע של חמישה פני?"
-    ],
-    "hard": [
-     "לפני כמה שנים הגיע ג'ונתן לאי, ומאיפה?",
-     "מה הייתה הוכחת החיים שפרסמו הרשויות?",
-     "מה מצאו המדענים כשריצפו את הגנום שלו?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ישראל היום: ראה את הטיטאניק ואת האייפון הראשון: ג'ונתן חוגג 194, 5.12.2026",
-     "url": "https://www.israelhayom.co.il/tech/animals/article/21999338"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-07",
-   "ts": 1796597487,
-   "tr": {
-    "en": {
-     "title": "Jonathan, the world's oldest tortoise, is celebrating 194",
-     "easy": "Jonathan is a giant tortoise.\nHe lives on the island of Saint Helena.\nHe is celebrating his 194th birthday.\nHe eats fruits and vegetables.\nHe likes to walk on the grass.\nHe is the world's oldest living reptile.",
-     "medium": "Jonathan is a giant Aldabra tortoise, and he is considered the world's oldest living reptile. He lives on the island of Saint Helena in the South Atlantic Ocean, in the courtyard of the Governor's residence. No one knows for sure when he was born, and in 2022 he received an official birth date: December 4, 1832. Therefore, he celebrated his 194th birthday this year. He arrived on the island from the Seychelles islands 144 years ago, as a gift to the governor. He eats large quantities of fruits and vegetables and enjoys long walks on the grass. His image appears on a five-pence coin and on a postage stamp.",
-     "hard": "Jonathan is a giant Aldabra tortoise, and he is considered the world's oldest living reptile. He lives on the island of Saint Helena, an isolated British territory in the South Atlantic Ocean, in the courtyard of the Governor's residence. No one knows for sure when he was born. In 2022, the island's former governor, Nigel Phillips, gave him an official birth date: December 4, 1832, according to which he celebrated his 194th birthday this year. He arrived on the island from the Seychelles islands 144 years ago, when he was an adult tortoise, as a gift to the governor. He eats large quantities of fruits and vegetables, and his image appears on a five-pence coin and on a postage stamp. He enjoys long walks on the grass, and the article calls him \"the super spokesperson for longevity\". Earlier this year, false rumors were spread about his death, and the authorities published a picture of him with an iPad showing the BBC website, as proof of life. Scientists sequenced his genome, and according to the article, the secret to his longevity is not only in certain genes but also in the almost complete absence of accumulated genetic wear and tear. The article notes that during his life, the Eiffel Tower was built in 1887, the Titanic sank in 1912, Neil Armstrong walked on the moon in 1969, and the first iPhone was launched in 2007.",
-     "qlevels": {
-      "easy": [
-       "Is Jonathan a tortoise?",
-       "Does Jonathan live on an island or in a city?",
-       "Does Jonathan eat fruits and vegetables?"
-      ],
-      "medium": [
-       "On which island does Jonathan live?",
-       "What is his official birth date?",
-       "What appears on a five-pence coin?"
-      ],
-      "hard": [
-       "A few years ago, Jonathan arrived on the island, and from where?",
-       "What was the proof of life published by the authorities?",
-       "What did scientists find when they sequenced his genome?"
-      ]
-     },
-     "questions": [
-      "What do you think is the secret to a long life? Explain.",
-      "Did you ever have a pet at home? Tell about it.",
-      "What big changes in the world have you seen in your lifetime? Tell about one of them."
-     ]
-    },
-    "ru": {
-     "title": "Джонатан, самая старая черепаха в мире, отмечает 194",
-     "easy": "Джонатан — огромная черепаха.\nОн живет на острове Святой Елены.\nОн празднует 194-й день рождения.\nОн ест фрукты и овощи.\nОн любит гулять по траве.\nОн самое старое живущее пресмыкающееся в мире.",
-     "medium": "Джонатан — огромная черепаха альдабрского вида, и он считается самым старым живущим пресмыкающимся в мире. Он живет на острове Святой Елены в южной части Атлантического океана, во дворе резиденции губернатора. Никто точно не знает, когда он родился, и в 2022 году он получил официальную дату рождения: 4 декабря 1832 года. Поэтому в этом году он отпраздновал 194-й день рождения. Он прибыл на остров с Сейшельских островов 144 года назад в качестве подарка губернатору. Он ест в больших количествах фрукты и овощи и любит долгие прогулки по траве. Его изображение появляется на монете в пять пенсов и на почтовой марке.",
-     "hard": "Джонатан — огромная черепаха альдабрского вида, и он считается самым старым живущим пресмыкающимся в мире. Он живет на острове Святой Елены, изолированной британской территории в южной части Атлантического океана, во дворе резиденции губернатора. Никто точно не знает, когда он родился. В 2022 году бывший губернатор острова Найджел Филлипс пожаловал ему официальную дату рождения: 4 декабря 1832 года, и согласно ей он отпраздновал в этом году 194-й день рождения. Он прибыл на остров с Сейшельских островов 144 года назад, будучи взрослой черепахой, в качестве подарка губернатору. Он ест в больших количествах фрукты и овощи, и его изображение появляется на монете в пять пенсов и на почтовой марке. Он любит долгие прогулки по траве, и статья называет его «главным амбассадором долголетия». Ранее в этом году распространялись ложные слухи о его смерти, и власти опубликовали его фотографию с айпадом, на котором открыт сайт Би-би-си, в качестве доказательства того, что он жив. Ученые расшифровали его геном, и, согласно статье, секрет его долголетия заключается не только в определенных генах, но и в почти полном отсутствии накопившегося генетического износа. В статье отмечается, что за его жизнь были построены Эйфелева башня в 1887 году, затонул «Титаник» в 1912 году, Нил Армстронг ступил на Луну в 1969 году и был выпущен первый айфон в 2007 году.",
-     "qlevels": {
-      "easy": [
-       "Джонатан — черепаха?",
-       "Джонатан живет на острове или в городе?",
-       "Ест ли Джонатан фрукты и овощи?"
-      ],
-      "medium": [
-       "На каком острове живет Джонатан?",
-       "Какова его официальная дата рождения?",
-       "Что изображено на монете в пять пенсов?"
-      ],
-      "hard": [
-       "Несколько лет назад Джонатан прибыл на остров, и откуда?",
-       "Какое доказательство жизни опубликовали власти?",
-       "Что обнаружили ученые, когда расшифровали его геном?"
-      ]
-     },
-     "questions": [
-      "Каков, по вашему мнению, секрет долгой жизни? Объясните.",
-      "Был ли у вас когда-нибудь дома питомец? Расскажите о нем.",
-      "Какие большие изменения в мире вы видели за свою жизнь? Расскажите об одном из них."
-     ]
-    },
-    "es": {
-     "title": "Jonathan, la tortuga más vieja del mundo, celebra 194",
-     "easy": "Jonathan es una tortuga gigante.\nVive en la isla Santa Elena.\nCelebra su cumpleaños 194.\nCome frutas y verduras.\nLe gusta pasear por el césped.\nEs el reptil vivo más viejo del mundo.",
-     "medium": "Jonathan es una tortuga gigante de tipo Aldabra, y es considerada el reptil vivo más viejo del mundo. Vive en la isla Santa Elena en el sur del océano Atlántico, en el patio de la residencia del gobernador. Nadie sabe con certeza cuándo nació, y en el año 2022 recibió una fecha de nacimiento oficial: el 4 de diciembre de 1832. Por lo tanto, celebró este año su cumpleaños 194. Llegó a la isla desde las islas Seychelles hace 144 años, como un regalo para el gobernador. Come grandes cantidades de frutas y verduras y disfruta de largos paseos por el césped. Su figura aparece en una moneda de cinco peniques y en un sello postal.",
-     "hard": "Jonathan es una tortuga gigante de tipo Aldabra, y es considerada el reptil vivo más viejo del mundo. Vive en la isla Santa Elena, un territorio británico aislado en el sur del océano Atlántico, en el patio de la residencia del gobernador. Nadie sabe con certeza cuándo nació. En el año 2022, el exgobernador de la isla, Nigel Phillips, le otorgó una fecha de nacimiento oficial: el 4 de diciembre de 1832, y según ella celebró este año su cumpleaños 194. Llegó a la isla desde las islas Seychelles hace 144 años, cuando era una tortuga adulta, como un regalo para el gobernador. Come grandes cantidades de frutas y verduras, y su figura aparece en una moneda de cinco peniques y en un sello postal. Disfruta de largos paseos por el césped, y el artículo lo llama \"el superportavoz de la longevidad\". A principios de este año se difundieron falsos rumores sobre su muerte, y las autoridades publicaron una foto suya con un iPad que muestra el sitio de la BBC, como prueba de vida. Los científicos secuenciaron su genoma, y según el artículo el secreto de su longevidad no está solo en ciertos genes sino también en la ausencia casi total de desgaste genético acumulado. El artículo señala que en su vida se construyó la Torre Eiffel en 1887, se hundió el Titanic en 1912, Neil Armstrong caminó sobre la Luna en 1969 y se lanzó el primer iPhone en 2007.",
-     "qlevels": {
-      "easy": [
-       "¿Es Jonathan una tortuga?",
-       "¿Jonathan vive en una isla o en una ciudad?",
-       "¿Come Jonathan frutas y verduras?"
-      ],
-      "medium": [
-       "¿En qué isla vive Jonathan?",
-       "¿Cuál es su fecha de nacimiento oficial?",
-       "¿Qué aparece en una moneda de cinco peniques?"
-      ],
-      "hard": [
-       "¿Hace cuántos años llegó Jonathan a la isla, y de dónde?",
-       "¿Cuál fue la prueba de vida que publicaron las autoridades?",
-       "¿Qué encontraron los científicos al secuenciar su genoma?"
-      ]
-     },
-     "questions": [
-      "¿Cuál creen que es el secreto para una vida larga? Expliquen su respuesta.",
-      "¿Tuvieron alguna vez una mascota en casa? Cuéntennos sobre ella.",
-      "¿Qué grandes cambios en el mundo han visto en sus vidas? Cuéntennos sobre uno de ellos."
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-07-weather-1",
-   "topic": "weather",
-   "title": "החורף ממשיך: קר, גשם מדי פעם ושלג בחרמון",
-   "easy": "בימים הקרובים יהיה קר מהרגיל.\nיירד גשם מדי פעם.\nבחרמון יירד שלג.\nבצפון הגולן אולי יירד שלג קל.\nהחורף התחיל בגשם רב מאוד.",
-   "medium": "ביום שני צפוי להיות קר מהרגיל. יירדו גשמים מדי פעם מהצפון ועד צפון הנגב, ואפשר שיהיו גם סופות רעמים בודדות. בחרמון יירד שלג, ונשאר חשש להצפות בנחלים. ביום שלישי צפוי גשם מקומי, ושלג קל בחרמון ואולי גם בצפון הגולן, עם ירידה קלה נוספת בטמפרטורות. ביום רביעי יירד גשם מדי פעם, ושוב שלג קל בחרמון. לפי הכתבה, זו פתיחת העונה הגשומה ביותר בשפלה ובמישור החוף מזה 35 שנה. מאז יום רביעי נמדדו בניצן 185 מ\"מ גשם.",
-   "hard": "לפי התחזית שפורסמה ביום ראשון בבוקר, ביום שני יהיה קר מהרגיל. יירדו גשמים מדי פעם מהצפון ועד צפון הנגב, ואפשר שיהיו סופות רעמים בודדות. בחרמון יירד שלג, ונשאר חשש להצפות בנחלים. ביום שלישי צפוי גשם מקומי מהצפון ועד הנגב, שלג קל בחרמון ואולי גם בצפון הגולן, וירידה קלה נוספת בטמפרטורות. ביום רביעי יירד שוב גשם מדי פעם, עם שלג קל בחרמון ואולי בבוקר גם בצפון הגולן. הכתבה מגדירה את תחילת העונה כגשומה ביותר מזה 35 שנה בשפלה ובמישור החוף: אשדוד עברה 50 אחוז מהממוצע השנתי, ותל אביב 40 אחוז. ד\"ר אמיר גבעתי, מנהל השירות המטאורולוגי, אמר שכמויות כאלה לא נרשמו בתחילת עונה מאז 1991. מאז יום רביעי נמדדו בניצן 185 מ\"מ, באשקלון 151, בתל אביב ובהרצליה 108 ובירושלים כ-93 מ\"מ. הכתבה מזכירה שנות אל ניניו קודמות, בהן 1986, 1991, 1994, 2015 ו-2018. לפי הכתבה, ביום ראשון הטמפרטורות הצפויות היו בין 8 ל-11 מעלות בירושלים, בין 13 ל-17 בתל אביב ובין 13 ל-20 באילת.",
-   "questions": [
-    "איך אתם אוהבים את החורף? ספרו על זיכרון חורפי.",
-    "מה אתם אוהבים לאכול או לשתות ביום גשום? מדוע?",
-    "איזה מנהג יש לכם לימים קרים בבית?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם יהיה קר מהרגיל?",
-     "בחרמון צפוי שלג או חום?",
-     "האם יירד גשם מדי פעם?"
-    ],
-    "medium": [
-     "מה צפוי ביום שני?",
-     "איפה יירד שלג?",
-     "מה צפוי ביום שלישי?"
-    ],
-    "hard": [
-     "כמה מ\"מ גשם נמדדו בניצן?",
-     "מאיזו שנה לא נרשמו כמויות כאלה בתחילת עונה?",
-     "כמה אחוזים מהממוצע השנתי עברה אשדוד?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet: החורף כאן כדי להישאר: כמויות הגשם החריגות, והנתון ההיסטורי, 6.12.2026",
-     "url": "https://www.ynet.co.il/news/article/pow35mjle"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-07",
-   "ts": 1796597487,
-   "tr": {
-    "en": {
-     "title": "Winter continues: cold, occasional rain and snow on Mount Hermon",
-     "easy": "In the coming days it will be colder than usual.\nRain will fall occasionally.\nSnow will fall on Mount Hermon.\nLight snow might fall in the northern Golan Heights.\nWinter started with very heavy rain.",
-     "medium": "On Monday it is expected to be colder than usual. Occasional rains will fall from the north to the northern Negev, and there might also be isolated thunderstorms. Snow will fall on Mount Hermon, and the concern for flooding in streams remains. On Tuesday, local rain is expected, with light snow on Mount Hermon and perhaps also in the northern Golan Heights, along with another slight drop in temperatures. On Wednesday, rain will fall occasionally, and again light snow on Mount Hermon. According to the report, this is the rainiest start to the season in the Shephelah and the coastal plain in 35 years. Since Wednesday, 185 mm of rain have been measured in Nitzan.",
-     "hard": "According to the forecast published on Sunday morning, on Monday it will be colder than usual. Occasional rains will fall from the north to the northern Negev, and there might be isolated thunderstorms. Snow will fall on Mount Hermon, and the concern for flooding in streams remains. On Tuesday, local rain is expected from the north to the Negev, light snow on Mount Hermon and perhaps also in the northern Golan Heights, and another slight drop in temperatures. On Wednesday, rain will fall occasionally again, with light snow on Mount Hermon and perhaps in the morning also in the northern Golan Heights. The report defines the beginning of the season as the rainiest in 35 years in the Shephelah and the coastal plain: Ashdod has passed 50 percent of the annual average, and Tel Aviv 40 percent. Dr. Amir Givati, director of the Meteorological Service, said such amounts have not been recorded at the start of a season since 1991. Since Wednesday, 185 mm have been measured in Nitzan, 151 in Ashkelon, 108 in Tel Aviv and Herzliya, and about 93 mm in Jerusalem. The report mentions previous El Niño years, including 1986, 1991, 1994, 2015 and 2018. According to the report, on Sunday the expected temperatures were between 8 and 11 degrees in Jerusalem, between 13 and 17 in Tel Aviv, and between 13 and 20 in Eilat.",
-     "questions": [
-      "How do you like the winter? Tell us about a winter memory.",
-      "What do you like to eat or drink on a rainy day? Why?",
-      "What habit do you have for cold days at home?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Will it be colder than usual?",
-       "Is snow or heat expected on Mount Hermon?",
-       "Will it rain occasionally?"
-      ],
-      "medium": [
-       "What is expected on Monday?",
-       "Where will snow fall?",
-       "What is expected on Tuesday?"
-      ],
-      "hard": [
-       "How many mm of rain were measured in Nitzan?",
-       "Since which year have such amounts not been recorded at the start of a season?",
-       "What percentage of the annual average has Ashdod passed?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Зима продолжается: холодно, временами дождь и снег на Хермоне",
-     "easy": "В ближайшие дни будет холоднее, чем обычно.\nВременами будет идти дождь.\nНа Хермоне пойдет снег.\nНа севере Голанских высот возможно пройдет небольшой снег.\nЗима началась с очень обильных дождей.",
-     "medium": "В понедельник ожидается холоднее, чем обычно. Временами будут идти дожди от севера до севера Негева, возможны также отдельные грозы. На Хермоне пойдет снег, сохраняется опасность затоплений в ручьях. Во вторник ожидается местный дождь, небольшой снег на Хермоне и, возможно, также на севере Голанских высот, с еще одним небольшим понижением температуры. В среду временами будет идти дождь и снова небольшой снег на Хермоне. Согласно статье, это начало самого дождливого сезона в Шфеле и прибрежной равнине за последние 35 лет. С среды в Ницане было зафиксировано 185 мм осадков.",
-     "hard": "Согласно прогнозу, опубликованному в воскресенье утром, в понедельник будет холоднее, чем обычно. Временами будут идти дожди от севера до севера Негева, возможны отдельные грозы. На Хермоне пойдет снег, сохраняется опасность затоплений в ручьях. Во вторник ожидается местный дождь от севера до Негева, небольшой снег на Хермоне и, возможно, также на севере Голанских высот, а также дополнительное небольшое понижение температуры. В среду снова временами будет идти дождь, с небольшим снегом на Хермоне и, возможно, утром также на севере Голанских высот. В статье начало сезона определяется как самое дождливое за 35 лет в Шфеле и прибрежной равнине: в Ашдоде выпало 50 процентов от годовой нормы, а в Тель-Авиве — 40 процентов. Доктор Амир Гивати, директор Метеорологической службы, сказал, что такие количества не регистрировались в начале сезона с 1991 года. С среды было измерено в Ницане 185 мм, в Ашкелоне 151, в Тель-Авиве и Герцлии 108 и в Иерусалиме около 93 мм. В статье упоминаются предыдущие годы Эль-Ниньо, включая 1986, 1991, 1994, 2015 и 2018. Согласно статье, в воскресенье ожидаемая температура составляла от 8 до 11 градусов в Иерусалиме, от 13 до 17 в Тель-Авиве и от 13 до 20 в Эйлате.",
-     "questions": [
-      "Как вы любите зиму? Расскажите о зимнем воспоминании.",
-      "Что вы любите есть или пить в дождливый день? Почему?",
-      "Какая у вас есть привычка для холодных дней дома?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Будет ли холоднее, чем обычно?",
-       "На Хермоне ожидается снег или тепло?",
-       "Будет ли время от времени идти дождь?"
-      ],
-      "medium": [
-       "Что ожидается в понедельник?",
-       "Где выпадет снег?",
-       "Что ожидается во вторник?"
-      ],
-      "hard": [
-       "Сколько миллиметров дождя было измерено в Ницане?",
-       "С какого года такие количества не регистрировались в начале сезона?",
-       "Какой процент от годовой нормы осадков преодолел Ашдод?"
-      ]
-     }
-    },
-    "es": {
-     "title": "El invierno continúa: frío, lluvia de vez en cuando y nieve en el Monte Hermón",
-     "easy": "En los próximos días hará más frío de lo normal.\nLoverá de vez en cuando.\nEn el Monte Hermón caerá nieve.\nEn el norte del Golán tal vez caiga nieve ligera.\nEl invierno comenzó con muchísima lluvia.",
-     "medium": "El lunes se espera que haga más frío de lo normal. Habrá lluvias de vez en cuando desde el norte hasta el norte del Néguev, y es posible que también haya tormentas eléctricas aisladas. En el Monte Hermón caerá nieve, y sigue habiendo temor de inundaciones en los arroyos. El martes se espera lluvia local, y nieve ligera en el Monte Hermón y tal vez también en el norte del Golán, con otro ligero descenso en las temperaturas. El miércoles lloverá de vez en cuando, y nuevamente nieve ligera en el Monte Hermón. Según la noticia, este es el inicio de temporada más lluvioso en la Sefela y la llanura costera desde hace 35 años. Desde el miércoles se midieron en Nitzan 185 mm de lluvia.",
-     "hard": "Según el pronóstico publicado el domingo por la mañana, el lunes hará más frío de lo normal. Habrá lluvias de vez en cuando desde el norte hasta el norte del Néguev, y es posible que haya tormentas eléctricas aisladas. En el Monte Hermón caerá nieve, y sigue habiendo temor de inundaciones en los arroyos. El martes se espera lluvia local desde el norte hasta el Néguev, nieve ligera en el Monte Hermón y tal vez también en el norte del Golán, y otro ligero descenso en las temperaturas. El miércoles volverá a llover de vez en cuando, con nieve ligera en el Monte Hermón y tal vez por la mañana también en el norte del Golán. La noticia define el inicio de la temporada como el más lluvioso desde hace 35 años en la Sefela y la llanura costera: Ashdod superó el 50 por ciento del promedio anual, y Tel Aviv el 40 por ciento. El Dr. Amir Givati, director del Servicio Meteorológico, dijo que no se habían registrado cantidades así a principios de temporada desde 1991. Desde el miércoles se midieron en Nitzan 185 mm, en Ashkelon 151, en Tel Aviv y Herzliya 108 y en Jerusalén unos 93 mm. La noticia menciona años de El Niño anteriores, entre ellos 1986, 1991, 1994, 2015 y 2018. Según la noticia, el domingo las temperaturas previstas eran de entre 8 y 11 grados en Jerusalén, entre 13 y 17 en Tel Aviv y entre 13 y 20 en Eilat.",
-     "questions": [
-      "¿Cómo les gusta el invierno? Cuéntennos sobre un recuerdo invernal.",
-      "¿Qué les gusta comer o beber en un día lluvioso? ¿Por qué?",
-      "¿Qué costumbre tienen para los días fríos en casa?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Hará más frío de lo normal?",
-       "¿En el Monte Hermón se espera nieve o calor?",
-       "¿Lloverá de vez en cuando?"
-      ],
-      "medium": [
-       "¿Qué se espera para el lunes?",
-       "¿Dónde caerá nieve?",
-       "¿Qué se espera para el martes?"
-      ],
-      "hard": [
-       "¿Cuántos mm de lluvia se midieron en Nitzan?",
-       "¿Desde qué año no se registraban cantidades así a principios de temporada?",
-       "¿Qué porcentaje del promedio anual superó Ashdod?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-07-onthisday-1",
-   "topic": "onthisday",
-   "title": "7 בדצמבר 1972: צולמה תמונת \"הגולה הכחולה\" של כדור הארץ",
-   "easy": "ב-7 בדצמבר 1972 שוגרה החללית אפולו 17.\nאסטרונאוט צילם בדרך לירח תמונה של כדור הארץ.\nהתמונה נקראת \"הגולה הכחולה\".\nבתמונה רואים את כל כדור הארץ מואר.\nאפריקה נראית בתמונה בגדול.\nהתמונה הפכה לסמל של שמירה על הסביבה.",
-   "medium": "ב-7 בדצמבר 1972 שוגרה אפולו 17, משימת הירח האחרונה של תוכנית אפולו. כחמש שעות אחרי השיגור צילם אחד מאנשי הצוות תמונה של כדור הארץ מרחק של כ-29,400 קילומטרים. הצילום פורסם ב-23 בדצמבר 1972. התמונה נקראת \"הגולה הכחולה\", והיא הצילום הראשון בו נראה רוב כדור הארץ מואר בשמש במלואו. בתמונה נראים בין היתר אפריקה, מדגסקר, מדבר ערב והאוקיינוס ההודי. כ-50 אחוז מהתמונה מכוסים עננים. אחרי שפורסמה, הפכה התמונה לאחת המפורסמות בעולם ולסמל של תנועת הסביבה.",
-   "hard": "ב-7 בדצמבר 1972 שוגרה אפולו 17, משימת הירח האחרונה של תוכנית אפולו. כחמש שעות אחרי השיגור צילם אחד מאנשי הצוות תמונה של כדור הארץ, ממרחק של כ-29,400 קילומטרים, במצלמת הסלבלד. התמונה, שהמזהה שלה אצל נאס\"א הוא AS17-148-22727, נקראת \"הגולה הכחולה\". היא נחשבת לצילום ראשון שבו נראה כמעט כל כדור הארץ מואר באור יום. הצילום פונה דרומה, כך שהקוטב הדרומי נמצא למעלה, ובמרכז בולטת אפריקה. נראים גם מדגסקר, מדבר ערב והאוקיינוס ההודי, וכ-50 אחוז מהשטח מכוסים עננים. נאס\"א מייחסת בדרך כלל תמונות לכל הצוות, ושלושה אנשי צוות טענו שצילמו אותה; ראיות שנבדקו מרמזות שהצלם הוא הריסון שמיט. התמונה פורסמה ב-23 בדצמבר 1972, והפכה לתמונה המבוקשת ביותר של נאס\"א. היא פורסמה בתקופה של עלייה בפעילות סביבתית, ונחשבת לסמל של תנועת הסביבה ושל שבריריות כדור הארץ. זה היה גם הצילום הראשון של כיפת הקרח הדרומית. התמונה הופיעה על שער ה\"בוסטון גלוב\" בגיליון חג המולד, ובשנת 2022 פרסמה נאס\"א תמונות השוואה מהלוויין DSCOVR, ובהן פחות קרח באנטארקטיקה.",
-   "questions": [
-    "האם אתם זוכרים את הנחיתה על הירח? איפה הייתם אז?",
-    "מה לדעתכם מרגיש אדם שרואה את כדור הארץ מרחוק? נמקו.",
-    "איזו תמונה מפורסמת נשארה לכם בזיכרון?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם אפולו 17 שוגרה ב-1972?",
-     "\"הגולה הכחולה\" היא תמונה של הירח או של כדור הארץ?",
-     "האם אפריקה נראית בתמונה?"
-    ],
-    "medium": [
-     "באיזו שנה צולמה התמונה?",
-     "מאיזו משימה היא צולמה?",
-     "איזו יבשת בולטת בתמונה?"
-    ],
-    "hard": [
-     "מה היה המרחק של המצלם מכדור הארץ?",
-     "כמה אחוזים מהתמונה מכוסים עננים?",
-     "מי נחשב לצלם לפי הראיות שנבדקו?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ויקיפדיה (באנגלית): Blue Marble",
-     "url": "https://en.wikipedia.org/wiki/Blue_Marble"
-    },
-    {
-     "title": "ויקיפדיה (באנגלית): December 7",
-     "url": "https://en.wikipedia.org/wiki/December_7"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-07",
-   "ts": 1796597487,
-   "tr": {
-    "en": {
-     "title": "December 7, 1972: The \"Blue Marble\" photo of Earth was taken",
-     "easy": "On December 7, 1972, the Apollo 17 spacecraft was launched.\nAn astronaut took a picture of Earth on the way to the moon.\nThe picture is called \"The Blue Marble\".\nIn the picture, the entire Earth can be seen illuminated.\nAfrica is seen largely in the picture.\nThe picture became a symbol of environmental protection.",
-     "medium": "On December 7, 1972, Apollo 17, the final lunar mission of the Apollo program, was launched. About five hours after the launch, one of the crew members took a picture of Earth from a distance of about 29,400 kilometers. The photograph was published on December 23, 1972. The picture is called \"The Blue Marble\", and it is the first photograph in which most of the Earth is seen fully illuminated by the sun. Among other things, Africa, Madagascar, the Arabian Peninsula and the Indian Ocean are visible in the picture. About 50 percent of the picture is covered by clouds. After it was published, the picture became one of the most famous in the world and a symbol of the environmental movement.",
-     "hard": "On 7 December 1972 Apollo 17 was launched, the final moon mission of the Apollo program. About five hours after the launch, one of the crew members took a picture of Earth, from a distance of about 29,400 kilometers, with a Hasselblad camera. The image, whose NASA identifier is AS17-148-22727, is called \"The Blue Marble\". It is considered the first photograph in which almost the entire Earth is seen lit by daylight. The photo faces south, so the South Pole is at the top, and Africa stands out in the center. Madagascar, the Arabian Desert and the Indian Ocean are also seen, and about 50 percent of the area is covered by clouds. NASA usually attributes pictures to the entire crew, and three crew members claimed to have taken it; examined evidence suggests the photographer is Harrison Schmitt. The picture was published on 23 December 1972, and became NASA's most requested image. It was published during a period of rise in environmental activity, and is considered a symbol of the environmental movement and of Earth's fragility. It was also the first photograph of the southern ice cap. The picture appeared on the cover of the \"Boston Globe\" in the Christmas edition, and in 2022 NASA published comparison images from the DSCOVR satellite, in which less ice is seen in Antarctica.",
-     "qlevels": {
-      "easy": [
-       "Was Apollo 17 launched in 1972?",
-       "\"The Blue Marble\" is a picture of the moon or of Earth?",
-       "Is Africa visible in the picture?"
-      ],
-      "medium": [
-       "In what year was the picture taken?",
-       "From which mission was it taken?",
-       "Which continent stands out in the picture?"
-      ],
-      "hard": [
-       "What was the distance of the photographer from Earth?",
-       "How many percent of the picture are covered by clouds?",
-       "Who is considered a photographer according to the evidence examined?"
-      ]
-     },
-     "questions": [
-      "Do you remember the moon landing? Where were you then?",
-      "What do you think a person feels when seeing Earth from afar? Explain.",
-      "Which famous photo has stayed in your memory?"
-     ]
-    },
-    "ru": {
-     "title": "7 декабря 1972: была сделана фотография Земли «Голубой шар»",
-     "easy": "7 декабря 1972 года был запущен космический корабль Аполлон-17.\nАстронавт сфотографировал по дороге к Луне Землю.\nЭта фотография называется «Голубой шарик».\nНа фотографии видна вся освещенная Земля.\nАфрика выглядит на фотографии большой.\nФотография стала символом охраны окружающей среды.",
-     "medium": "7 декабря 1972 года стартовал «Аполлон-17» — последняя лунная миссия программы «Аполлон». Примерно через пять часов после запуска один из членов экипажа сфотографировал Землю на расстоянии около 29 400 километров. Фотография была опубликована 23 декабря 1972 года. Фотография называется «Голубой мрамор», и это первая фотография, на которой большая часть Земли видна полностью освещенной Солнцем. На картине изображены, среди прочего, Африка, Мадагаскар, Аравийская пустыня и Индийский океан. Около 50 процентов изображения покрыто облаками. После публикации фотография стала одной из самых известных в мире и символом экологического движения.",
-     "hard": "7 декабря 1972 года была запущена «Аполлон-17», последняя лунная миссия программы «Аполлон». Примерно через пять часов после запуска один из членов экипажа сфотографировал Землю с расстояния около 29,400 километров на камеру Hasselblad. Эта фотография, имеющая в NASA идентификатор AS17-148-22727, называется «Голубая точка» [прим: «Синий шарик»]. Она считается первым снимком, на котором видна почти вся освещенная дневным светом Земля. Снимком направлен на юг, так что Южный полюс находится наверху, а в центре выделяется Африка. Также видны Мадагаскар, Аравийский полуостров и Индийский океан, а около 50 процентов площади покрыто облаками. NASA обычно приписывает фотографии всему экипажу, и три члена экипажа утверждали, что сделали ее; проверенные свидетельства указывают на то, что фотографом является Харрисон Шмитт. Снимка была опубликована 23 декабря 1972 года и стала самой запрашиваемой фотографией NASA. Она была опубликована в период роста экологической активности и считается символом экологического движения и хрупкости Земли. Это была также первая фотография южной ледяной шапки. Снимка появилась на обложке газеты «Бостон глоуб» в рождественском выпуске, а в 2022 году NASA опубликовало сравнительные фотографии со спутника DSCOVR, на которых в Антарктиде меньше льда.",
-     "qlevels": {
-      "easy": [
-       "Была ли «Аполлон-17» запущена в 1972 году?",
-       "«Голубая точка» — это фотография Луны или Земли?",
-       "Видна ли Африка на фотографии?"
-      ],
-      "medium": [
-       "В каком году была сделана фотография?",
-       "Из какой миссии она была сфотографирована?",
-       "Какая часть света [континент] выделяется на фотографии?"
-      ],
-      "hard": [
-       "Каково было расстояние от фотографа до Земли?",
-       "Сколько процентов снимка покрыто облаками?",
-       "Кто считается фотографом согласно проверенным свидетельствам?"
-      ]
-     },
-     "questions": [
-      "Помните ли вы посадку на Луну? Где вы тогда были?",
-      "Что, по вашему мнению, чувствует человек, который видит Землю издалека? Объясните.",
-      "какая знаменитая фотография осталась у вас в памяти?"
-     ]
-    },
-    "es": {
-     "title": "7 de diciembre de 1972: se fotografió la imagen de \"La canica azul\" de la Tierra",
-     "easy": "El 7 de diciembre de 1972 fue lanzada la nave espacial Apolo 17.\nUn astronauta fotografió camino a la Luna una imagen de la Tierra.\nLa imagen se llama \"La canica azul\".\nEn la imagen se ve toda la Tierra iluminada.\nÁfrica se ve grande en la imagen.\nLa imagen se convirtió en un símbolo de la protección del medio ambiente.",
-     "medium": "El 7 de diciembre de 1972 se lanzó el Apolo 17, la última misión lunar del programa Apolo. Unas cinco horas después del lanzamiento, uno de los tripulantes fotografió una imagen de la Tierra a una distancia de unos 29.400 kilómetros. La fotografía fue publicada el 23 de diciembre de 1972. La imagen se llama \"La canica azul\", y es la primera fotografía en la que se ve la mayor parte de la Tierra completamente iluminada por el Sol. En la imagen se ven, entre otros, África, Madagascar, la península arábiga y el océano Índico. Unos 50 por ciento de la imagen están cubiertos de nubes. Después de ser publicada, la imagen se convirtió en una de las más famosas del mundo y en un símbolo del movimiento ambientalista.",
-     "hard": "El 7 de diciembre de 1972 se lanzó el Apolo 17, la última misión lunar del programa Apolo. Unas cinco horas después del lanzamiento, uno de los miembros de la tripulación tomó una foto de la Tierra, desde una distancia de unos 29.400 kilómetros, con una cámara Hasselblad. La foto, cuyo identificador en la NASA es AS17-148-22727, se llama \"La canica azul\". Se considera la primera fotografía en la que se ve casi toda la Tierra iluminada por la luz del día. La toma apunta hacia el sur, de modo que el polo sur está arriba, y en el centro destaca África. También se ven Madagascar, la península arábiga y el océano Índico, y alrededor del 50 por ciento de la superficie está cubierto de nubes. La NASA suele atribuir las fotos a toda la tripulación, y tres miembros de la tripulación afirmaron haberla tomado; las pruebas examinadas sugieren que el fotógrafo es Harrison Schmitt. La foto fue publicada el 23 de diciembre de 1972 y se convirtió en la imagen más solicitada de la NASA. Fue publicada en una época de aumento de la actividad medioambiental y se considera un símbolo del movimiento ecologista y de la fragilidad de la Tierra. Fue también la primera fotografía de la capa de hielo del polo sur. La foto apareció en la portada del \"Boston Globe\" en la edición de Navidad, y en el año 2022 la NASA publicó imágenes comparativas del satélite DSCOVR en las que se ve menos hielo en la Antártida.",
-     "qlevels": {
-      "easy": [
-       "¿El Apolo 17 fue lanzado en 1972?",
-       "\"La canica azul\" es una foto de la Luna o de la Tierra?",
-       "¿Se ve África en la foto?"
-      ],
-      "medium": [
-       "¿En qué año fue tomada la foto?",
-       "¿De qué misión fue tomada?",
-       "¿Qué continente destaca en la foto?"
-      ],
-      "hard": [
-       "¿Cuál era la distancia del fotógrafo a la Tierra?",
-       "¿Qué porcentaje de la foto está cubierto de nubes?",
-       "¿Quién es considerado el fotógrafo según las pruebas examinadas?"
-      ]
-     },
-     "questions": [
-      "¿Recuerdan la llegada a la Luna? ¿Dónde estaban en ese momento?",
-      "¿Qué creen que siente una persona que ve la Tierra desde lejos? Expliquen su respuesta.",
-      "¿Qué foto famosa se les quedó grabada en la memoria?"
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-07-birthdays-1",
-   "topic": "birthdays",
-   "title": "נולדו היום, 7 בדצמבר: אלי וולאק וג'רארד קויפר",
-   "easy": "שני אנשים מפורסמים נולדו ב-7 בדצמבר.\nאלי וולאק היה שחקן אמריקאי.\nהוא שיחק בסרט \"הטוב, הרע והמכוער\".\nג'רארד קויפר היה אסטרונום.\nהוא גילה ירחים של כוכבי לכת.\nחגורת קויפר קרויה על שמו.",
-   "medium": "ב-7 בדצמבר נולדו שני אנשים מפורסמים. אלי וולאק נולד בשנת 1915 בברוקלין שבניו יורק, בבית שדיברו בו יידיש. הוא היה שחקן קולנוע, טלוויזיה ותיאטרון, וזכה בפרס טוני בשנת 1951. בין סרטיו: \"שבעת המופלאים\" ו\"הטוב, הרע והמכוער\". ג'רארד קויפר נולד בשנת 1905 בכפר בהולנד, בן לחייט. הוא היה אסטרונום, גילה שני ירחים של כוכבי לכת, וזיהה אטמוספירה עשירה במתאן מעל הירח טיטאן. חגורת קויפר, אזור של גופים קטנים מעבר לנפטון, קרויה על שמו.",
-   "hard": "אלי וולאק נולד ב-7 בדצמבר 1915 בברוקלין שבניו יורק, בבית שדיברו בו יידיש. אביו היה הבעלים של חנות ממתקים. הוא למד באוניברסיטת טקסס, קיבל תואר שני בחינוך ב-1938, ושירת במלחמת העולם השנייה כמנהל רפואי בצרפת ובצפון אפריקה. אחר כך למד משחק ב-Actors Studio, ובשנת 1967 גילם את מיסטר פריז בסדרה \"באטמן\". ב-1951 זכה בפרס טוני על המחזה \"פרח הוורד\", ובסרט הבכורה שלו, \"בייבי דול\" משנת 1956, זכה בפרס בפטא. הוא שיחק ב\"שבעת המופלאים\", ב\"הטוב, הרע והמכוער\" משנת 1966 וב\"הסנדק 3\", ונפטר בשנת 2014. ג'רארד קויפר נולד ב-7 בדצמבר 1905 בכפר טוייטנהורן שבהולנד, בן לחייט. בשנת 1933 קיבל דוקטורט מאוניברסיטת ליידן, וב-1937 קיבל אזרחות אמריקאית. הוא גילה את הירחים מיראנדה של אורנוס ונראיד של נפטון, מצא פחמן דו-חמצני באטמוספירה של מאדים, ובשנת 1944 זיהה אטמוספירה של מתאן מעל טיטאן. ב-1960 הקים את המעבדה לחקר הירח וכוכבי הלכת באוניברסיטת אריזונה, ועזר לזהות אתרי נחיתה לתוכנית אפולו. הוא נחשב בעיני רבים לאבי מדע כוכבי הלכת המודרני. חגורת קויפר קרויה על שמו, והוא נפטר בשנת 1973.",
-   "questions": [
-    "איזה סרט ישן אתם הכי זוכרים? ספרו על הזיכרון שקשור אליו.",
-    "האם הסתכלתם פעם בכוכבים בלילה? מה ראיתם?",
-    "מה לדעתכם חשוב יותר בשחקן, כישרון או עבודה קשה? נמקו."
-   ],
-   "qlevels": {
-    "easy": [
-     "האם אלי וולאק היה שחקן?",
-     "ג'רארד קויפר היה אסטרונום או שחקן?",
-     "האם חגורת קויפר קרויה על שמו?"
-    ],
-    "medium": [
-     "באיזו שנה נולד אלי וולאק?",
-     "באיזו שנה נולד ג'רארד קויפר?",
-     "מה גילה קויפר מעל הירח טיטאן?"
-    ],
-    "hard": [
-     "באיזה פרס זכה וולאק ב-1951?",
-     "באיזו שנה קיבל קויפר אזרחות אמריקאית?",
-     "אילו שני ירחים גילה קויפר?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "בריטניקה (באנגלית): Eli Wallach",
-     "url": "https://www.britannica.com/biography/Eli-Wallach"
-    },
-    {
-     "title": "ויקיפדיה (באנגלית): Gerard Kuiper",
-     "url": "https://en.wikipedia.org/wiki/Gerard_Kuiper"
-    },
-    {
-     "title": "ויקיפדיה (באנגלית): December 7",
-     "url": "https://en.wikipedia.org/wiki/December_7"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-07",
-   "ts": 1796597487,
-   "people": [
-    "אלי וולאק",
-    "ג'רארד קויפר"
-   ],
-   "tr": {
-    "en": {
-     "title": "Born today, December 7: Eli Wallach and Gerard Kuiper",
-     "easy": "Two famous people were born on December 7.\nEli Wallach was an American actor.\nHe acted in the movie \"The Good, the Bad and the Ugly\".\nGerard Kuiper was an astronomer.\nHe discovered moons of planets.\nThe Kuiper Belt is named after him.",
-     "medium": "On December 7, two famous people were born. Eli Wallach was born in 1915 in Brooklyn, New York, in a home where Yiddish was spoken. He was a film, television and theater actor, and won a Tony Award in 1951. Among his films: \"The Magnificent Seven\" and \"The Good, the Bad and the Ugly\". Gerard Kuiper was born in 1905 in a village in the Netherlands, the son of a tailor. He was an astronomer, discovered two moons of planets, and identified a methane-rich atmosphere above the moon Titan. The Kuiper Belt, a region of small bodies beyond Neptune, is named after him.",
-     "hard": "Eli Wolak was born on December 7, 1915 in Brooklyn, New York, in a house where Yiddish was spoken. His father owned a candy store. He attended the University of Texas, received a master's degree in education in 1938, and served in World War II as a medical director in France and North Africa. Then he studied acting at the Actors Studio, and in 1967 he played Mr. Freeze in the \"Batman\" series. In 1951 he won a Tony Award for the play \"The Rose Flower\", and his debut film, \"Baby Doll\" from 1956, won a PETA Award. He played in \"The Magnificent Seven\", \"The Good, the Bad and the Ugly\" from 1966 and \"The Godfather 3\", and died in 2014. Gerard Kuiper was born on December 7, 1905 in the village of Tuitenhorn in the Netherlands, the son of a tailor. In 1933 he received a doctorate from Leiden University, and in 1937 he received American citizenship. He discovered the moons Miranda of Uranus and Nereid of Neptune, found carbon dioxide in the atmosphere of Mars, and in 1944 detected a methane atmosphere above Titan. In 1960 he founded the Lunar and Planetary Research Laboratory at the University of Arizona, and helped identify landing sites for the Apollo program. He is considered by many to be the father of modern planetary science. The Kuiper Belt is named after him, and he died in 1973.",
-     "qlevels": {
-      "easy": [
-       "Was Eli Wallach an actor?",
-       "Was Gerard Kuiper an astronomer or an actor?",
-       "Is the Kuiper Belt named after him?"
-      ],
-      "medium": [
-       "In what year was Eli Wallach born?",
-       "In what year was Gerard Kuiper born?",
-       "What did Kuiper discover above the moon Titan?"
-      ],
-      "hard": [
-       "What prize did Wolzak win in 1951?",
-       "In what year did Kuiper receive American citizenship?",
-       "Which two moons did Kuiper discover?"
-      ]
-     },
-     "questions": [
-      "Which old movie do you remember best? Tell about the memory connected to it.",
-      "Have you ever looked at the stars at night? What did you see?",
-      "What do you think is more important in a player, talent or hard work? Explain."
-     ]
-    },
-    "ru": {
-     "title": "Родившиеся сегодня, 7 декабря: Илай Уоллак и Джерард Койпер",
-     "easy": "Два известных человека родились 7 декабря.\nИлай Уоллак был американским актером.\nОн играл в фильме «Хороший, плохой, злой».\nДжерард Койпер был астрономом.\nОн открыл спутники планет.\nПояс Койпера назван в его честь.",
-     "medium": "7 декабря родились два известных человека. Илай Уоллак родился в 1915 году в Бруклине в Нью-Йорке, в семье, где говорили на идише. Он был актером кино, телевидения и театра и получил премию «Тони» в 1951 году. Среди его фильмов: «Великолепная семерка» и «Хороший, плохой, злой». Джерард Койпер родился в 1905 году в деревне в Нидерландах, в семье портного. Он был астрономом, открыл два спутника планет и обнаружил атмосферу, богатую метаном, над луной Титан. Пояс Койпера, область малых тел за Нептуном, назван в его честь.",
-     "hard": "Илай Уоллак родился 7 декабря 1915 года в Бруклине в Нью-Йорке, в семье, где говорили на идише. Его отец был владельцем магазина сладостей. Он учился в Техасском университете, получил степень магистра в области образования в 1938 году и служил во Второй мировой войне медицинским администратором во Франции и Северной Африке. Затем он изучал актерское мастерство в Actors Studio, а в 1967 году сыграл Мистера Фриза в сериале «Бэтмен». В 1951 году он получил премию «Тони» за пьесу «Татуированная роза», а за свой дебютный фильм «Куколка» 1956 года получил премию BAFTA. Он играл в «Великолепной семерке», в «Хорошем, плохом, злом» 1966 года и в «Крестном отце 3», и умер в 2014 году. Джерард Койпер родился 7 декабря 1905 года в деревне Тюйтенхорн в Нидерландах, в семье портного. В 1933 году он получил докторскую степень в Лейденском университете, а в 1937 году получил американское гражданство. Он открыл спутники Урана Миранду и Нептуна Нереиду, обнаружил углекислый газ в атмосфере Марса и в 1944 году обнаружил атмосферу метана над Титаном. В 1960 году он основал Лабораторию лунных и планетарных исследований в Аризонском университете и помог определить места посадки для программы «Аполлон». Многими он считается отцом современной планетологии. Пояс Койпера назван в его честь, и он умер в 1973 году.",
-     "qlevels": {
-      "easy": [
-       "Был ли Илай Уоллак актером?",
-       "Был ли Джерард Койпер астрономом или актером?",
-       "Назван ли пояс Койпера в его честь?"
-      ],
-      "medium": [
-       "В каком году родился Илай Уоллак?",
-       "В каком году родился Джерард Койпер?",
-       "Что обнаружил Койпер над луной Титан?"
-      ],
-      "hard": [
-       "Какую премию получил Волак в 1951?",
-       "В каком году Койпер получил американское гражданство?",
-       "Какие две луны открыл Койпер?"
-      ]
-     },
-     "questions": [
-      "Какой старый фильм вы помните лучше всего? Расскажите о воспоминании, которое с ним связано.",
-      "Смотрели ли вы когда-нибудь на звезды ночью? Что вы увидели?",
-      "Что, по вашему мнению, важнее в актере — талант или упорный труд? Объясните."
-     ]
-    },
-    "es": {
-     "title": "Nacidos hoy, 7 de diciembre: Eli Wallach y Gerard Kuiper",
-     "easy": "Dos personas famosas nacieron el 7 de diciembre.\nEli Wallach fue un actor estadounidense.\nActuó en la película \"El bueno, el malo y el feo\".\nGerard Kuiper fue un astrónomo.\nDescubrió lunas de planetas.\nEl cinturón de Kuiper lleva su nombre.",
-     "medium": "El 7 de diciembre nacieron dos personas famosas. Eli Wallach nació en el año 1915 en Brooklyn, Nueva York, en un hogar donde se hablaba yidis. Fue actor de cine, televisión y teatro, y ganó un premio Tony en el año 1951. Entre sus películas: \"Los siete magníficos\" y \"El bueno, el malo y el feo\". Gerard Kuiper nació en el año 1905 en un pueblo de los Países Bajos, hijo de un sastre. Fue astrónomo, descubrió dos lunas de planetas e identificó una atmósfera rica en metano sobre la luna Titán. El cinturón de Kuiper, una zona de pequeños cuerpos más allá de Neptuno, lleva su nombre.",
-     "hard": "Eli Wallach nació el 7 de diciembre de 1915 en Brooklyn, Nueva York, en un hogar donde se hablaba yidis. Su padre era dueño de una tienda de dulces. Estudió en la Universidad de Texas, obtuvo una maestría en educación en 1938 y sirvió en la Segunda Guerra Mundial como administrador médico en Francia y el norte de África. Después estudió actuación en el Actors Studio, y en el año 1967 interpretó a Míster Frío en la serie \"Batman\". En 1951 ganó un premio Tony por la obra \"La rosa tatuada\", y en su película debut, \"Baby Doll\" del año 1956, ganó un premio BAFTA. Actuó en \"Los siete magníficos\", en \"El bueno, el malo y el feo\" del año 1966 y en \"El Padrino 3\", y falleció en el año 2014. Gerard Kuiper nació el 7 de diciembre de 1905 en el pueblo de Tuitjenhorn, en los Países Bajos, hijo de un sastre. En el año 1933 obtuvo un doctorado de la Universidad de Leiden, y en 1937 obtuvo la ciudadanía estadounidense. Descubrió las lunas Miranda de Urano y Nereida de Neptuno, encontró dióxido de carbono en la atmósfera de Marte y en el año 1944 identificó una atmósfera de metano sobre Titán. En 1960 fundó el Laboratorio Lunar y Planetario en la Universidad de Arizona y ayudó a identificar sitios de aterrizaje para el programa Apolo. Es considerado por muchos como el padre de la ciencia planetaria moderna. El cinturón de Kuiper lleva su nombre, y falleció en el año 1973.",
-     "qlevels": {
-      "easy": [
-       "¿Eli Wallach era actor?",
-       "¿Gerard Kuiper era astrónomo o actor?",
-       "¿El cinturón de Kuiper lleva su nombre?"
-      ],
-      "medium": [
-       "¿En qué año nació Eli Wallach?",
-       "¿En qué año nació Gerard Kuiper?",
-       "¿Qué descubrió Kuiper sobre la luna Titán?"
-      ],
-      "hard": [
-       "¿Qué premio ganó Walack en 1951?",
-       "¿En qué año recibió Kuiper la ciudadanía estadounidense?",
-       "¿Qué dos lunas descubrió Kuiper?"
-      ]
-     },
-     "questions": [
-      "¿Qué película antigua es la que más recuerdan? Cuéntennos el recuerdo que tienen de ella.",
-      "¿Miraron alguna vez las estrellas de noche? ¿Qué vieron?",
-      "En su opinión, ¿qué es más importante en un actor, el talento o el trabajo duro? Expliquen su respuesta."
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-07-science-1",
-   "topic": "science",
-   "title": "23 חורים שחורים רדומים התגלו בשביל החלב, בסיוע חוקרים מתל אביב",
-   "easy": "חוקרים גילו 23 חורים שחורים.\nהם נמצאים בשביל החלב, הגלקסיה שלנו.\nבין החוקרים היו חוקרים מתל אביב.\nחור שחור רדום לא פולט אור.\nמזהים אותו לפי תנועה של כוכב סמוך.\nהנתונים הגיעו מהטלסקופ גאיה.",
-   "medium": "צוות אסטרונומים בינלאומי, בהשתתפות חוקרים מאוניברסיטת תל אביב, חשף 23 חורים שחורים רדומים בגלקסיית שביל החלב. חור שחור רדום אינו צורך גז מסביבו, ולכן אינו פולט אור ואי אפשר לראות אותו בטלסקופ רגיל. החוקרים זיהו אותם לפי תנודות זעירות בתנועת כוכבים סמוכים, שכוח המשיכה שלהם משפיע עליהם. הנתונים הגיעו מהטלסקופ גאיה של סוכנות החלל האירופית. לפי הסוכנות, בין הממצאים גם החור השחור הרדום הכבד ביותר שנרשם, בערך פי 37 ממסת השמש.",
-   "hard": "צוות אסטרונומים בינלאומי, בהשתתפות חוקרים מאוניברסיטת תל אביב, חשף 23 חורים שחורים רדומים בגלקסיית שביל החלב. חור שחור רדום אינו צורך גז מסביבו, ולכן אינו פולט אור ואי אפשר לראות אותו בטלסקופ רגיל. החוקרים עקבו אחר תנודות מחזוריות וזעירות בתנועת כוכבים סמוכים, וממדידת הסטיות הסיקו גם את קיומו של כל חור שחור וגם את מסתו. הנתונים הגיעו ממהדורה חדשה שפרסמה סוכנות החלל האירופית מהטלסקופ גאיה, שממפה את שביל החלב בתלת-ממד: כ-1.5 טריליון תצפיות של 2.8 מיליארד עצמים בשמיים, שנאספו במשך חמש שנים וחצי. מהמהדורה סומנו גם אלפי מועמדים חדשים לכוכבי לכת מחוץ למערכת השמש. לפי הסוכנות, הממצאים שוברים שני שיאים: החור השחור הקרוב ביותר לכדור הארץ שהתגלה עד היום, והחור השחור הכוכבי הרדום המסיבי ביותר שנרשם, בערך פי 37 ממסת השמש. חוקרי תל אביב לקחו חלק מרכזי בסריקת מאגר הנתונים ובבידוד מועמדים לעצמים קומפקטיים בגלקסיה. הכתבה מצטטת את האסטרופיזיקאי פסקואלה פנוצו ממצפה הכוכבים של פריז, שאמר על אחד הכוכבים שהוא נע \"במסלול סביב כלום\".",
-   "questions": [
-    "מה אתם מרגישים כשאתם מסתכלים על שמיים מלאי כוכבים?",
-    "האם אתם זוכרים מתי שמעתם לראשונה על החלל? מה זכור לכם?",
-    "לדעתכם, למה חשוב לחקור את החלל? נמקו."
-   ],
-   "qlevels": {
-    "easy": [
-     "האם התגלו 23 חורים שחורים?",
-     "האם חור שחור רדום פולט אור?",
-     "האם חוקרים מתל אביב השתתפו בגילוי?"
-    ],
-    "medium": [
-     "כמה חורים שחורים התגלו?",
-     "באיזו גלקסיה הם נמצאים?",
-     "איך נקרא הטלסקופ שאסף את הנתונים?"
-    ],
-    "hard": [
-     "פי כמה ממסת השמש היה החור השחור הרדום המסיבי ביותר?",
-     "כמה שנים נאספו הנתונים?",
-     "איך זיהו החוקרים את החורים השחורים?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ישראל היום: בסיוע חוקרים מתל אביב: 23 חורים שחורים התגלו ליד כדור הארץ, 4.12.2026",
-     "url": "https://www.israelhayom.co.il/tech/space/article/21995675"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-07",
-   "ts": 1796597487,
-   "tr": {
-    "en": {
-     "title": "23 dormant black holes were discovered in the Milky Way, with the assistance of researchers from Tel Aviv",
-     "easy": "Researchers discovered 23 black holes.\nThey are located in the Milky Way, our galaxy.\nAmong the researchers were researchers from Tel Aviv.\nA dormant black hole does not emit light.\nIt is identified by the movement of a nearby star.\nThe data came from the Gaia telescope.",
-     "medium": "An international team of astronomers, with the participation of researchers from Tel Aviv University, has revealed 23 dormant black holes in the Milky Way galaxy. A dormant black hole does not consume gas around it, and therefore does not emit light and cannot be seen with a regular telescope. The researchers identified them by tiny fluctuations in the movement of neighboring stars, whose gravity affects them. The data came from the European Space Agency's Gaia telescope. According to the agency, the findings also include the heaviest dormant black hole ever recorded, approximately 37 times the mass of the Sun.",
-     "hard": "An international team of astronomers, with the participation of researchers from Tel Aviv University, has revealed 23 dormant black holes in the Milky Way galaxy. A dormant black hole does not consume gas around it, and therefore does not emit light and cannot be seen with a regular telescope. The researchers tracked cyclical and tiny fluctuations in the movement of neighboring stars, and from measuring the deviations deduced both the existence of each black hole and its mass. The data came from a new edition published by the European Space Agency from the Gaia telescope, which maps the Milky Way in 3D: about 1.5 trillion observations of 2.8 billion objects in the sky, collected over five and a half years. From the edition, thousands of new candidates for planets outside the solar system were also marked. According to the agency, the findings break two records: the black hole closest to Earth discovered to date, and the most massive stellar dormant black hole ever recorded, approximately 37 times the mass of the Sun. Tel Aviv researchers took a central part in scanning the database and isolating candidates for compact objects in the galaxy. The article quotes astrophysicist Pasquale Panuzzo from the Paris Observatory, who said about one of the stars that it moves \"in an orbit around nothing\".",
-     "qlevels": {
-      "easy": [
-       "Were 23 black holes discovered?",
-       "Does a dormant black hole emit light?",
-       "Did researchers from Tel Aviv participate in the discovery?"
-      ],
-      "medium": [
-       "How many black holes were discovered?",
-       "In which galaxy are they located?",
-       "What is the name of the telescope that collected the data?"
-      ],
-      "hard": [
-       "How many times the mass of the Sun was the most massive dormant black hole?",
-       "How many years was the data collected?",
-       "How did the researchers identify the black holes?"
-      ]
-     },
-     "questions": [
-      "What do you feel when you look at a sky full of stars?",
-      "Do you remember when you first heard about space? What do you remember?",
-      "In your opinion, why is it important to explore space? Explain."
-     ]
-    },
-    "ru": {
-     "title": "23 спящих черных дыры были обнаружены в Млечном Пути при содействии исследователей из Тель-Авива",
-     "easy": "Исследователи обнаружили 23 черные дыры.\nОни находятся в Млечном Пути, нашей галактике.\nСреди исследователей были ученые из Тель-Авива.\nСпящая черная дыра не излучает свет.\nЕе определяют по движению соседней звезды.\nДанные поступили с телескопа Гайя.",
-     "medium": "Международная группа астрономов с участием исследователей из Тель-Авивского университета обнаружила 23 спящие черные дыры в галактике Млечный Путь. Спящая черная дыра не поглощает газ вокруг себя, поэтому не излучает свет и ее невозможно увидеть в обычный телескоп. Исследователи выявили их по крошечным колебаниям в движении соседних звезд, на которые влияет их гравитация. Данные поступили с телескопа Гайя Европейского космического агентства. По данным агентства, среди находок также самая тяжелая из зарегистрированных спящих черных дыр, примерно в 37 раз массивнее Солнца.",
-     "hard": "Международная группа астрономов с участием исследователей из Тель-Авивского университета обнаружила 23 спящие черные дыры в галактике Млечный Путь. Спящая черная дыра не поглощает газ вокруг себя, поэтому не излучает свет и ее невозможно увидеть в обычный телескоп. Исследователи следили за циклическими и крошечными колебаниями в движении соседних звезд, и по измерению отклонений вывели как существование каждой черной дыры, так и ее массу. Данные поступили из нового издания телескопа Гайя, опубликованного Европейским космическим агентством, которое картографирует Млечный Путь в 3D: около 1.5 триллиона наблюдений 2.8 миллиарда объектов в небе, собранных за пять с половиной лет. В этом издании также были отмечены тысячи новых кандидатов в экзопланеты за пределами Солнечной системы. По данным агентства, находки бьют два рекорда: ближайшая к Земле черная дыра из обнаруженных на сегодняшний день и самая массивная из зарегистрированных спящих звездных черных дыр, примерно в 37 раз массивнее Солнца. Исследователи из Тель-Авива приняли ключевое участие в сканировании базы данных и выделении кандидатов в компактные объекты в галактике. В статье цитируется астрофизик Паскуале Паноццо из Парижской обсерватории, который сказал об одной из звезд, что она движется «по орбите вокруг ничего».",
-     "qlevels": {
-      "easy": [
-       "Были ли обнаружены 23 черные дыры?",
-       "Излучает ли свет спящая черная дыра?",
-       "Участвовали ли исследователи из Тель-Авива в открытии?"
-      ],
-      "medium": [
-       "Сколько черных дыр было обнаружено?",
-       "В какой галактике они находятся?",
-       "Как называется телескоп, который собрал данные?"
-      ],
-      "hard": [
-       "Во сколько раз массивнее Солнца была самая массивная спящая черная дыра?",
-       "Сколько лет собирались данные?",
-       "Как исследователи опознали черные дыры?"
-      ]
-     },
-     "questions": [
-      "Что вы чувствуете, когда смотрите на небо, полное звезд?",
-      "Помните ли вы, когда впервые услышали о космосе? Что вам запомнилось?",
-      "Как вы думаете, почему важно исследовать космос? Объясните."
-     ]
-    },
-    "es": {
-     "title": "23 agujeros negros durmientes fueron descubiertos en la Vía Láctea, con la ayuda de investigadores de Tel Aviv",
-     "easy": "Investigadores descubrieron 23 agujeros negros.\nSe encuentran en la Vía Láctea, nuestra galaxia.\nEntre los investigadores había investigadores de Tel Aviv.\nUn agujero negro durmiente no emite luz.\nSe le identifica según el movimiento de una estrella cercana.\nLos datos llegaron desde el telescopio Gaia.",
-     "medium": "Un equipo internacional de astrónomos, con la participación de investigadores de la Universidad de Tel Aviv, reveló 23 agujeros negros durmientes en la galaxia de la Vía Láctea. Un agujero negro durmiente no consume gas a su alrededor, por lo que no emite luz y es imposible verlo con un telescopio común. Los investigadores los identificaron según diminutas oscilaciones en el movimiento de estrellas cercanas, cuya fuerza de gravedad les afecta. Los datos llegaron desde el telescopio Gaia de la Agencia Espacial Europea. Según la agencia, entre los hallazgos se encuentra también el agujero negro durmiente más pesado registrado, aproximadamente 37 veces la masa del Sol.",
-     "hard": "Un equipo internacional de astrónomos, con la participación de investigadores de la Universidad de Tel Aviv, reveló 23 agujeros negros durmientes en la galaxia de la Vía Láctea. Un agujero negro durmiente no consume gas a su alrededor, por lo que no emite luz y es imposible verlo con un telescopio común. Los investigadores siguieron oscilaciones periódicas y diminutas en el movimiento de estrellas cercanas, y a partir de la medición de las desviaciones dedujeron tanto la existencia de cada agujero negro como su masa. Los datos llegaron de una nueva edición publicada por la Agencia Espacial Europea del telescopio Gaia, que mapea la Vía Láctea en tres dimensiones: cerca de 1.5 billones de observaciones de 2.8 mil millones de objetos en el cielo, recopiladas durante cinco años y medio. De la edición también se señalaron miles de nuevos candidatos a planetas fuera del sistema solar. Según la agencia, los hallazgos rompen dos récords: el agujero negro más cercano a la Tierra descubierto hasta hoy, y el agujero negro estelar durmiente más masivo registrado, aproximadamente 37 veces la masa del Sol. Los investigadores de Tel Aviv tomaron una parte central en el escaneo de la base de datos y en el aislamiento de candidatos a objetos compactos en la galaxia. La nota cita al astrofísico Pasquale Panuzzo del Observatorio de París, quien dijo sobre una de las estrellas que se mueve «en una órbita alrededor de la nada».",
-     "qlevels": {
-      "easy": [
-       "¿Se descubrieron 23 agujeros negros?",
-       "¿Emite luz un agujero negro durmiente?",
-       "¿Participaron investigadores de Tel Aviv en el descubrimiento?"
-      ],
-      "medium": [
-       "¿Cuántos agujeros negros se descubrieron?",
-       "¿En qué galaxia se encuentran?",
-       "¿Cómo se llama el telescopio que recopiló los datos?"
-      ],
-      "hard": [
-       "¿Cuántas veces la masa del Sol fue el agujero negro durmiente más masivo?",
-       "¿Cuántos años se recopilaron los datos?",
-       "¿Cómo identificaron los investigadores los agujeros negros?"
-      ]
-     },
-     "questions": [
-      "¿Qué sienten cuando miran un cielo lleno de estrellas?",
-      "¿Recuerdan cuándo escucharon hablar del espacio por primera vez? ¿Qué recuerdan?",
-      "En su opinión, ¿por qué es importante explorar el espacio? Expliquen su respuesta."
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-07-sport-1",
-   "topic": "sport",
-   "title": "מכבי תל אביב: יותר משלושה שערים למשחק, ובלי הפסד בליגה",
-   "easy": "מכבי תל אביב כובשת הרבה שערים.\nהיא כבשה 37 שערים ב-12 משחקים.\nהיא עוד לא הפסידה בליגה.\nדור פרץ כבש 11 שערים העונה.\nזו הקבוצה של קני מילר.",
-   "medium": "מכבי תל אביב כבשה העונה 37 שערים ב-12 מחזורי ליגה, ממוצע של 3.08 שערים למשחק. לפי בדיקה שפורסמה ב-ynet, זה המקום החמישי מבין 392 קבוצות ב-25 הליגות הבכירות באירופה, לפני ריאל מדריד, פ.ס.ז' ובאיירן מינכן. מכבי היא גם אחת משמונה קבוצות ביבשת שלא הפסידו בליגה, עם תשעה ניצחונות ושלושה תיקו. דור פרץ כבש 11 שערים העונה, ואסטר סוקלר כבש שבעה. הקבוצה של קני מילר היא היחידה מבין השמונה שכובשת יותר משלושה שערים למשחק.",
-   "hard": "מכבי תל אביב כבשה העונה 37 שערים ב-12 מחזורי ליגה, ממוצע של 3.08 שערים למשחק. לפי בדיקה שפורסמה ב-ynet, זה המקום החמישי מבין 392 קבוצות ב-25 הליגות הבכירות באירופה, נכון לבוקר 3 בדצמבר. לפני מכבי נמצאות ברצלונה, פ.ס.וו איינדהובן, ראפיד וינה ור.ב לייפציג, ואחריה פ.ס.ז', שכבשה עשרה שערים פחות באותו מספר משחקים, וריאל מדריד, שכבשה 38 שערים בשלושה משחקים יותר. הבדיקה כללה את 25 המדינות הראשונות בדירוג אופ\"א בסוף עונת 2025/26. מכבי היא אחת משמונה קבוצות ביבשת שלא הפסידו בליגה, עם תשעה ניצחונות ושלושה תיקו, ומביניהן היחידה שכובשת יותר משלושה שערים למשחק. דור פרץ כבש 11 שערים העונה, ואסטר סוקלר כבש שבעה. מכבי כבשה 19 שערים במשחקי חוץ ו-18 בבית, וארבעה שערים נגד הפועל באר שבע בטרנר ושלושה שערים נגד מכבי חיפה. מוחמד עלי קמארה כבש צמד בשישייה שכבשה מכבי מול הפועל חיפה, ובדרבי האחרון כבשו ארבעה שחקנים שונים. הנתון השלילי היחיד שהכתבה מזכירה הוא שני משחקים רצופים שהסתיימו 0:0, מול סכנין ובית\"ר ירושלים.",
-   "questions": [
-    "איזו קבוצה אהבתם לעודד בצעירותכם? ספרו על משחק זכור.",
-    "האם הלכתם פעם למשחק כדורגל באצטדיון? איך זה היה?",
-    "מה חשוב יותר בקבוצה, שחקן כוכב או עבודת צוות? נמקו."
-   ],
-   "qlevels": {
-    "easy": [
-     "האם מכבי תל אביב כבשה הרבה שערים?",
-     "האם מכבי הפסידה בליגה?",
-     "דור פרץ כבש 11 שערים או שבעה?"
-    ],
-    "medium": [
-     "כמה שערים כבשה מכבי ב-12 משחקים?",
-     "איזה מקום קיבלה מכבי בדירוג האירופי?",
-     "מי כבש 11 שערים העונה?"
-    ],
-    "hard": [
-     "כמה קבוצות נבדקו בבדיקה?",
-     "כמה קבוצות באירופה לא הפסידו בליגה?",
-     "מול אילו שתי קבוצות היו שני משחקי 0:0?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet: מעל ריאל מדריד, פ.ס.ז' ובאיירן: ההישג המדהים של מכבי ת\"א, 5.12.2026",
-     "url": "https://ynet.co.il/sport/israelisoccer/article/rjgknhck7e"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-07",
-   "ts": 1796597487,
-   "tr": {
-    "en": {
-     "title": "Maccabi Tel Aviv: More than three goals per game, and without a league loss",
-     "easy": "Maccabi Tel Aviv scores many goals.\nIt scored 37 goals in 12 games.\nIt has not lost in the league yet.\nDor Peretz scored 11 goals this season.\nThis is Kenny Miller's team.",
-     "medium": "Maccabi Tel Aviv has scored 37 goals this season in 12 league rounds, an average of 3.08 goals per game. According to an examination published on ynet, this is the fifth place out of 392 teams in the 25 top leagues in Europe, ahead of Real Madrid, PSG and Bayern Munich. Maccabi is also one of eight teams on the continent that have not lost in the league, with nine wins and three draws. Dor Peretz scored 11 goals this season, and Astrit Selmani scored seven. Kenny Miller's team is the only one among the eight that scores more than three goals per game.",
-     "hard": "Maccabi Tel Aviv scored 37 goals this season in 12 league matchdays, an average of 3.08 goals per game. According to an investigation published on ynet, this is fifth place among 392 teams in the 25 top leagues in Europe, as of the morning of 3 December. Ahead of Maccabi are Barcelona, PSV Eindhoven, Rapid Wien, and RB Leipzig, and behind it are PSG, which scored ten goals less in the same number of matches, and Real Madrid, which scored 38 goals in three more matches. The investigation included the top 25 countries in the UEFA ranking at the end of the 2025/26 season. Maccabi is one of eight teams on the continent that have not lost in the league, with nine wins and three draws, and among them the only one scoring more than three goals per game. Dor Peretz scored 11 goals this season, and Ester Sokler scored seven. Maccabi scored 19 goals in away games and 18 at home, and four goals against Hapoel Be'er Sheva in Turner and three goals against Maccabi Haifa. Mohamed Ali Camara scored a brace in the six goals Maccabi scored against Hapoel Haifa, and in the recent derby four different players scored. The only negative statistic the article mentions is two consecutive games that ended 0:0, against Sakhnin and Beitar Jerusalem.",
-     "qlevels": {
-      "easy": [
-       "Did Maccabi Tel Aviv score many goals?",
-       "Did Maccabi lose in the league?",
-       "Did Dor Peretz score 11 goals or seven?"
-      ],
-      "medium": [
-       "How many goals did Maccabi score in 12 matches?",
-       "What place did Maccabi get in the European ranking?",
-       "Who scored 11 goals this season?"
-      ],
-      "hard": [
-       "How many teams were checked in the investigation?",
-       "How many teams in Europe did not lose in the league?",
-       "Against which two teams were the two 0:0 games?"
-      ]
-     },
-     "questions": [
-      "Which team did you like to cheer for in your youth? Tell about a memorable game.",
-      "Did you ever go to a soccer match in a stadium? How was it?",
-      "What is more important in a team, a star player or teamwork? Explain."
-     ]
-    },
-    "ru": {
-     "title": "Маккаби Тель-Авив: более трех голов за матч и без поражений в лиге",
-     "easy": "Маккаби Тель-Авив забивает много голов.\nКоманда забила 37 голов в 12 матчах.\nОна еще не проигрывала в лиге.\nДор Перец забил 11 голов в этом сезоне.\nЭто команда Кенни Миллера.",
-     "medium": "Маккаби Тель-Авив забил в этом сезоне 37 голов в 12 турах лиги, в среднем 3.08 гола за матч. Согласно проверке, опубликованной на ynet, это пятое место среди 392 команд в 25 ведущих лиги Европы, впереди Реал Мадрид, ПСЖ и Бавария Мюнхен. Маккаби также является одной из восьми команд на континенте, не потерпевших поражений в лиге, с девятью победами и тремя ничьими. Дор Перец забил 11 голов в этом сезоне, а Эстер Соклер забил семь. Команда Кенни Миллера — единственная из восьми, которая забивает больше трех голов за матч.",
-     "hard": "«Маккаби» (Тель-Авив) забила в этом сезоне 37 голов в 12 турах лиги, в среднем 3.08 гола за матч. Согласно проверке, опубликованной на ynet, это пятое место среди 392 команд в 25 ведущих лигах Европы по состоянию на утро 3 декабря. Перед «Маккаби» находятся «Барселона», ПСВ «Эйндховен», «Рапид» (Вена) и «РБ Лейпциг», а после нее — ПСЖ, забивший на десять голов меньше за такое же количество матчей, и «Реал» (Мадрид), забивший 38 голов на три матча больше. Проверка охватила первые 25 стран в рейтинге УЕФА по окончании сезона 2025/26. «Маккаби» — одна из восьми команд на континенте, не потерпевших поражений в лиге, с девятью победами и тремя ничьями, и среди них единственная, которая забивает больше трех голов за матч. Дор Перец забил 11 голов в этом сезоне, а Эстер Соклер забил семь. «Маккаби» забила 19 голов в гостевых матчах и 18 дома, а также четыре гола против «Хапоэля» (Беэр-Шева) на стадионе «Тернер» и три гола против «Маккаби» (Хайфа). Мохамед Али Камара забил дубль в матче, завершившемся со счетом 6:0, который «Маккаби» выиграла у «Хапоэля» (Хайфа), а в последнем дерби забили четыре разных игрока. Единственный негативный показатель, упоминаемый в статье, — это две подряд игры, закончившиеся со счетом 0:0, против «Сэхнина» и «Бейтара» (Иерусалим).",
-     "qlevels": {
-      "easy": [
-       "Забила ли «Маккаби» (Тель-Авив) много голов?",
-       "Проигрывала ли «Маккаби» в лиге?",
-       "Дор Перец забил 11 голов или семь?"
-      ],
-      "medium": [
-       "Сколько голов забила «Маккаби» в 12 матчах?",
-       "Какое место заняла «Маккаби» в европейском рейтинге?",
-       "Кто забил 11 голов в этом сезоне?"
-      ],
-      "hard": [
-       "Сколько команд было проверено в ходе проверки?",
-       "Сколько команд в Европе не проигрывали в лиге?",
-       "Против каких двух команд было два матча со счетом 0:0?"
-      ]
-     },
-     "questions": [
-      "Какую команду вы любили поддерживать в молодости? Расскажите о запомнившемся матче.",
-      "Ходили ли вы когда-нибудь на футбольный матч на стадион? Как это было?",
-      "Что важнее в команде — звездный игрок или командная работа? Объясните."
-     ]
-    },
-    "es": {
-     "title": "Maccabi Tel Aviv: más de tres goles por partido, y sin derrotas en la liga",
-     "easy": "Maccabi Tel Aviv marca muchos goles.\nMarcó 37 goles en 12 partidos.\nAún no ha perdido en la liga.\nDor Peretz marcó 11 goles esta temporada.\nEste es el equipo de Kenny Miller.",
-     "medium": "Maccabi Tel Aviv marcó esta temporada 37 goles en 12 jornadas de liga, un promedio de 3.08 goles por partido. Según una revisión publicada en ynet, este es el quinto lugar entre 392 equipos en las 25 ligas principales de Europa, antes que el Real Madrid, el PSG y el Bayern Múnich. Maccabi es también uno de los ocho equipos en el continente que no han perdido en la liga, con nueve victorias y tres empates. Dor Peretz marcó 11 goles esta temporada, y Eror Sokler marcó siete. El equipo de Kenny Miller es el único de los ocho que marca más de tres goles por partido.",
-     "hard": "Maccabi Tel Aviv ha marcado esta temporada 37 goles en 12 jornadas de liga, un promedio de 3.08 goles por partido. Según un análisis publicado en ynet, este es el quinto puesto entre 392 equipos en las 25 ligas principales de Europa, a fecha de la mañana del 3 de diciembre. Delante de Maccabi se encuentran Barcelona, PSV Eindhoven, Rapid Viena y RB Leipzig, y detrás de él PSG, que marcó diez goles menos en el mismo número de partidos, y Real Madrid, que marcó 38 goles en tres partidos más. El análisis incluyó a los primeros 25 países en el ranking de la UEFA al final de la temporada 2025/26. Maccabi es uno de los ocho equipos del continente que no han perdido en la liga, con nueve victorias y tres empates, y entre ellos es el único que marca más de tres goles por partido. Dor Peretz ha marcado 11 goles esta temporada, y Elad Madmon ha marcado siete. Maccabi marcó 19 goles en partidos fuera de casa y 18 en casa, y cuatro goles contra Hapoel Beer Sheva en Turner y tres goles contra Maccabi Haifa. Mohamed Ali Camara marcó un doblete en los seis goles que marcó Maccabi contra Hapoel Haifa, y en el último derbi marcaron cuatro jugadores diferentes. El único dato negativo que menciona el artículo son dos partidos consecutivos que terminaron 0:0, contra Sakhnin y Beitar Jerusalén.",
-     "qlevels": {
-      "easy": [
-       "¿Marcó Maccabi Tel Aviv muchos goles?",
-       "¿Perdió Maccabi en la liga?",
-       "¿Dor Peretz marcó 11 goles o siete?"
-      ],
-      "medium": [
-       "¿Cuántos goles marcó Maccabi en 12 partidos?",
-       "¿Qué puesto obtuvo Maccabi en el ranking europeo?",
-       "¿Quién marcó 11 goles esta temporada?"
-      ],
-      "hard": [
-       "¿Cuántos equipos fueron analizados en la revisión?",
-       "¿Cuántos equipos en Europa no han perdido en la liga?",
-       "¿Contra qué dos equipos hubo dos partidos de 0:0?"
-      ]
-     },
-     "questions": [
-      "¿A qué equipo les gustaba animar en su juventud? Cuéntennos sobre un partido que recuerden.",
-      "¿Fueron alguna vez a un partido de fútbol en un estadio? ¿Cómo fue?",
-      "¿Qué es más importante en un equipo, un jugador estrella o el trabajo en equipo? Expliquen su respuesta."
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-07-health-1",
-   "topic": "health",
-   "title": "מידע מעניין: איך מוחם של \"סופר-אייג'רס\" נשאר צעיר",
-   "easy": "אנשים בני 80 זוכרים כמו בני 50.\nקוראים להם \"סופר-אייג'רס\".\nחוקרים בדקו רקמת מוח אחרי המוות.\nהם מצאו אצלם נוירונים צעירים רבים.\nנוירון הוא תא מוח.\nתזונה נכונה ופעילות גופנית חשובות למוח.",
-   "medium": "מידע מעניין לפי כתבה מ-8 במרץ 2026: חוקרים בדקו מה מיוחד בסופר-אייג'רס, אנשים בני 80 ויותר עם זיכרון כמו של בני 50. הם בדקו רקמה מאזור ההיפוקמפוס במוח, שנלקחה אחרי המוות מצעירים, מקשישים בריאים, מחולי אלצהיימר ומהסופר-אייג'רס. אצל חולי אלצהיימר נמצאה ירידה במספר הנוירונים הצעירים, ואצל הסופר-אייג'רס עלייה. לדברי החוקרת הראשית, אצלם נוצרים נוירונים חדשים בקצב כפול בערך מאצל קשישים בריאים אחרים. החוקרת הראשית למדה לדוקטורט במכון ויצמן. המחקר פורסם בכתב העת Nature.",
-   "hard": "מידע מעניין לפי כתבה מ-8 במרץ 2026: מחקר שהובילה פרופ' אורלי לזרוב, מאוניברסיטת אילינוי בשיקגו, שקיבלה את הדוקטורט שלה במכון ויצמן, בדק מה מיוחד בסופר-אייג'רס, אנשים בני 80 ויותר עם זיכרון כמו של בני 50. החוקרים בדקו רקמה מאזור ההיפוקמפוס במוח, שנלקחה אחרי המוות מצעירים, מקשישים בריאים, מחולי אלצהיימר ומהסופר-אייג'רס, וניתחו כ-356 אלף גרעיני תאים בשיטת ריצוף גנטי של תא בודד. אצל חולי אלצהיימר נמצאה ירידה משמעותית במספר הנוירונים הצעירים, ואצל הסופר-אייג'רס עלייה. לדברי פרופ' לזרוב, אצלם נוצרים נוירונים חדשים בקצב כפול בערך מאצל קשישים בריאים אחרים. החוקרים מצאו גם שינויים בגנים שמופיעים עוד לפני שהתפקוד נפגע, ויכול להיות שבעתיד ישמשו סמן מוקדם לאבחון. הכתבה מציינת מגבלות: המחקר מבוסס על דגימות מנקודת זמן אחת, מספר הנבדקים קטן יחסית, ונדרשים מחקרי המשך גדולים יותר. החוקרים המליצו להקפיד על בריאות המוח, למנוע מחלות כרוניות, לאכול נכון ולעשות פעילות גופנית. הכתבה מוסיפה, מדעתה ולא בשם החוקרים, שאפשר לאתגר את המוח בלמידת שפה חדשה, בניווט למקום לא מוכר בלי אפליקציה או במשחקי אסטרטגיה.",
-   "questions": [
-    "מה אתם עושים כדי לשמור על הזיכרון? ספרו על הרגל שלכם.",
-    "האם הכרתם אדם מבוגר עם זיכרון מצוין? ספרו עליו.",
-    "לדעתכם, מה חשוב יותר לבריאות המוח, תזונה, תנועה או חברה? נמקו."
-   ],
-   "qlevels": {
-    "easy": [
-     "האם יש אנשים בני 80 עם זיכרון של בני 50?",
-     "האם החוקרים בדקו רקמת מוח?",
-     "האם תזונה ופעילות גופנית חשובות למוח?"
-    ],
-    "medium": [
-     "איך קוראים לאנשים בני 80 עם זיכרון של בני 50?",
-     "איזה חלק במוח נבדק?",
-     "באיזה כתב עת פורסם המחקר?"
-    ],
-    "hard": [
-     "איפה למדה פרופ' לזרוב לדוקטורט?",
-     "בכמה בערך מהיר קצב יצירת הנוירונים אצל הסופר-אייג'רס?",
-     "אילו מגבלות מציינת הכתבה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet: גיל 80, זיכרון של בן 50: מדענים ישראלים פיצחו את סוד ה\"סופר-אייג'רס\", 8.3.2026",
-     "url": "https://www.ynet.co.il/health/article/h1og5ycfbe"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-07",
-   "ts": 1796597487,
-   "tr": {
-    "en": {
-     "title": "Interesting information: How the brain of \"Super-Agers\" stays young",
-     "easy": "People aged 80 remember like 50-year-olds.\nThey are called \"Super-Agers\".\nResearchers checked brain tissue after death.\nThey found many young neurons in them.\nA neuron is a brain cell.\nProper nutrition and physical activity are important for the brain.",
-     "medium": "Interesting information according to an article from 8 March 2026: Researchers checked what is special about Super-Agers, people aged 80 and over with the memory of 50-year-olds. They checked tissue from the hippocampus area in the brain, taken after death from young people, healthy elderly people, Alzheimer's patients, and Super-Agers. Among Alzheimer's patients, a decrease in the number of young neurons was found, and among Super-Agers, an increase. According to the lead researcher, new neurons are created in them at about double the rate of other healthy elderly people. The lead researcher studied for a PhD at the Weizmann Institute. The research was published in the journal Nature.",
-     "hard": "Interesting information according to an article from 8 March 2026: Research led by Prof. Orly Lazarov, from the University of Illinois at Chicago, who received her PhD from the Weizmann Institute, checked what is special about Super-Agers, people aged 80 and over with the memory of 50-year-olds. The researchers checked tissue from the hippocampus area in the brain, taken after death from young people, healthy elderly people, Alzheimer's patients, and Super-Agers, and analyzed about 356 thousand cell nuclei using single-cell genetic sequencing method. Among Alzheimer's patients, a significant decrease in the number of young neurons was found, and among Super-Agers, an increase. According to Prof. Lazarov, new neurons are created in them at about double the rate of other healthy elderly people. The researchers also found changes in genes that appear even before function is impaired, and it is possible that in the future they will serve as an early marker for diagnosis. The article notes limitations: the research is based on samples from a single time point, the number of subjects is relatively small, and larger follow-up studies are required. The researchers recommended maintaining brain health, preventing chronic diseases, eating properly, and doing physical activity. The article adds, from its own opinion and not on behalf of the researchers, that the brain can be challenged by learning a new language, navigating to an unfamiliar place without an app, or playing strategy games.",
-     "qlevels": {
-      "easy": [
-       "Are there 80-year-old people with the memory of 50-year-olds?",
-       "Did the researchers check brain tissue?",
-       "Are diet and physical activity important for the brain?"
-      ],
-      "medium": [
-       "What are people aged 80 with the memory of 50-year-olds called?",
-       "Which part of the brain was examined?",
-       "In which journal was the study published?"
-      ],
-      "hard": [
-       "Where did Prof. Lazarov study for her doctorate?",
-       "About how much faster is the rate of neuron creation in SuperAgers?",
-       "What limitations does the article mention?"
-      ]
-     },
-     "questions": [
-      "What do you do to preserve your memory? Tell about a habit of yours.",
-      "Did you know an older person with an excellent memory? Tell about them.",
-      "In your opinion, what is more important for brain health: nutrition, movement, or company? Explain."
-     ]
-    },
-    "ru": {
-     "title": "Интересная информация: как мозг «суперстариков» остается молодыми",
-     "easy": "Люди в возрасте 80 лет обладают памятью 50-летних.\nИх называют «суперстариками».\nИсследователи изучили мозговую ткань после смерти.\nОни обнаружили у них множество молодых нейронов.\nНейрон — это клетка мозга.\nПравильное питание и физическая активность важны для мозга.",
-     "medium": "Интересная информация по статье от 8 марта 2026 года: исследователи изучили, что особенного в «суперстариках» — людях в возрасте 80 лет и старше с памятью, как у 50-летних. Они исследовали ткань из области гиппокампа в мозге, взятую после смерти у молодых людей, здоровых пожилых людей, больных болезнью Альцгеймера и «суперстариков». У больных болезнью Альцгеймера было обнаружено уменьшение количества молодых нейронов, а у «суперстариков» — увеличение. По словам главного исследователя, у них новые нейроны образуются примерно вдвое быстрее, чем у других здоровых пожилых людей. Главный исследователь получила докторскую степень в Институте Вейцмана. Исследование было опубликовано в журнале Nature.",
-     "hard": "Интересная информация по статье от 8 марта 2026 года: исследование под руководством проф. Орли Лазаров из Иллинойсского университета в Чикаго, получившей докторскую степень в Институте Вейцмана, изучило, что особенного в «суперстариках» — людях в возрасте 80 лет и старше с памятью, как у 50-летних. Исследователи изучили ткань из области гиппокампа в мозге, взятую после смерти у молодых людей, здоровых пожилых людей, больных болезнью Альцгеймера и «суперстариков», и проанализировали около 356 тысяч клеточных ядер методом секвенирования ДНК отдельной клетки. У больных болезнью Альцгеймера было обнаружено значительное уменьшение количества молодых нейронов, а у «суперстариков» — увеличение. По словам проф. Лазаров, у них новые нейроны образуются примерно вдвое быстрее, чем у других здоровых пожилых людей. Исследователи также обнаружили изменения в генах, которые проявляются еще до того, как нарушается функция, и в будущем они могут послужить ранним маркером для диагностики. В статье отмечаются ограничения: исследование основано на образцах из одной точки во времени, количество испытуемых относительно невелико, и требуются более масштабные последующие исследования. Исследователи рекомендовали заботиться о здоровье мозга, предотвращать хронические заболевания, правильно питаться и заниматься физической активностью. Статья добавляет от себя, а не от имени исследователей, что мозг можно задействовать, изучая новый язык, ориентируясь в незнакомом месте без приложения или играя в стратегические игры.",
-     "qlevels": {
-      "easy": [
-       "Есть ли люди в возрасте 80 лет с памятью 50-летних?",
-       "Проверяли ли исследователи ткани мозга?",
-       "Важны ли питание и физическая активность для мозга?"
-      ],
-      "medium": [
-       "Как называют людей в возрасте 80 лет с памятью 50-летних?",
-       "Какая часть мозга проверялась?",
-       "В каком журнале было опубликовано исследование?"
-      ],
-      "hard": [
-       "Где профессор Лазарев училась в докторантуре?",
-       "Примерно во сколько раз быстрее темп образования нейронов у супер-эйджеров?",
-       "Какие ограничения отмечает статья?"
-      ]
-     },
-     "questions": [
-      "Что вы делаете для того, чтобы сохранить память? Расскажите о своей привычке.",
-      "Знали ли вы пожилого человека с отличной памятью? Расскажите о нем.",
-      "Что, по вашему мнению, важнее для здоровья мозга — питание, движение или общение? Объясните."
-     ]
-    },
-    "es": {
-     "title": "Información interesante: cómo el cerebro de los «súper ancianos» se mantiene joven",
-     "easy": "Las personas de 80 años recuerdan como las de 50.\nLos llaman «súper ancianos».\nLos investigadores examinaron tejido cerebral después de la muerte.\nEncontraron en ellos muchas neuronas jóvenes.\nUna neurona es una célula cerebral.\nUna nutrición adecuada y la actividad física son importantes para el cerebro.",
-     "medium": "Información interesante según un artículo del 8 de marzo de 2026: los investigadores examinaron qué tiene de especial los súper ancianos, personas de 80 años o más con una memoria como la de los de 50. Examinaron tejido del área del hipocampo en el cerebro, tomado después de la muerte de jóvenes, ancianos sanos, enfermos de Alzheimer y de los súper ancianos. En los enfermos de Alzheimer se encontró una disminución en el número de neuronas jóvenes, y en los súper ancianos un aumento. Según la investigadora principal, en ellos se forman nuevas neuronas a un ritmo aproximadamente el doble que en otros ancianos sanos. La investigadora principal se doctoró en el Instituto Weizmann. La investigación fue publicada en la revista Nature.",
-     "hard": "Información interesante según un artículo del 8 de marzo de 2026: una investigación dirigida por la prof. Orly Lazarov, de la Universidad de Illinois en Chicago, que obtuvo su doctorado en el Instituto Weizmann, examinó qué tiene de especial los súper ancianos, personas de 80 años o más con una memoria como la de los de 50. Los investigadores examinaron tejido del área del hipocampo en el cerebro, tomado después de la muerte de jóvenes, ancianos sanos, enfermos de Alzheimer y de los súper ancianos, y analizaron unos 356 mil núcleos celulares mediante un método de secuenciación genética de célula única. En los enfermos de Alzheimer se encontró una disminución significativa en el número de neuronas jóvenes, y en los súper ancianos un aumento. Según la prof. Lazarov, en ellos se forman nuevas neuronas a un ritmo aproximadamente el doble que en otros ancianos sanos. Los investigadores también encontraron cambios en los genes que aparecen incluso antes de que la función se vea afectada, y es posible que en el futuro sirvan como un marcador temprano para el diagnóstico. El artículo señala limitaciones: la investigación se basa en muestras de un solo punto en el tiempo, el número de sujetos es relativamente pequeño, y se requieren investigaciones de seguimiento más grandes. Los investigadores recomendaron mantener la salud cerebral, prevenir enfermedades crónicas, comer adecuadamente y hacer actividad física. El artículo añade, por iniciativa propia y no en nombre de los investigadores, que es posible desafiar al cerebro aprendiendo un nuevo idioma, navegando a un lugar desconocido sin una aplicación o con juegos de estrategia.",
-     "qlevels": {
-      "easy": [
-       "¿Hay personas de 80 años con memoria de personas de 50?",
-       "¿Los investigadores examinaron tejido cerebral?",
-       "¿Son la nutrición y la actividad física importantes para el cerebro?"
-      ],
-      "medium": [
-       "¿Cómo se llama a las personas de 80 años con memoria de personas de 50?",
-       "¿Qué parte del cerebro fue examinada?",
-       "¿En qué revista científica se publicó la investigación?"
-      ],
-      "hard": [
-       "¿Dónde estudió la profesora Lazarov para su doctorado?",
-       "¿Por cuánto aproximadamente es más rápido el ritmo de creación de neuronas en los superagers?",
-       "¿Qué limitaciones señala el artículo?"
-      ]
-     },
-     "questions": [
-      "¿Qué hacen para mantener activa la memoria? Cuéntennos sobre algún hábito que tengan.",
-      "¿Conocieron a alguna persona mayor con una memoria excelente? Cuéntennos sobre ella.",
-      "En su opinión, ¿qué es más importante para la salud del cerebro: la alimentación, el movimiento o la vida social? Expliquen su respuesta."
-     ]
     }
    },
    "audio": [
