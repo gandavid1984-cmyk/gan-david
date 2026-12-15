@@ -42,7 +42,115 @@
    ],
    "verified": true,
    "date": "2026-12-16",
-   "ts": 1797375600
+   "ts": 1797375600,
+   "tr": {
+    "en": {
+     "title": "For the first time: Morocco has appointed an official female ambassador to Israel",
+     "easy": "The King of Morocco has appointed a female ambassador to Israel.\nHer name is Zineb Benhila.\nThis is the first time there is a female ambassador.\nUntil now there was only a liaison office in Israel.\nPrime Minister Eisenkot thanked the King.",
+     "medium": "The King of Morocco, Mohammed VI, announced the appointment of an official female ambassador to Israel, for the first time. Her name is Zineb Benhila, and she currently serves at the Moroccan embassy in Washington. The appointment was approved on Monday, December 14, at the meeting of the Council of Ministers in Rabat, as part of 17 new ambassador appointments by the kingdom around the world. Since the Abraham Accords in 2020, a Moroccan liaison office operated in Israel, and now relations are being upgraded to a full embassy. Prime Minister Gadi Eisenkot thanked the King and said it is an exciting event, especially for Israelis of Moroccan origin. Foreign Minister Yair Lapid said the ambassador will receive a warm welcome.",
+     "hard": "The King of Morocco, Mohammed VI, announced the appointment of an official female ambassador to Israel, for the first time. Her name is Zineb Benhila, and she currently serves at the Moroccan embassy in Washington. The appointment was approved on Monday, December 14, at the Council of Ministers meeting in the royal palace in Rabat, headed by the King, as part of a round of 17 new ambassador appointments by the kingdom around the world. Since the signing of the Abraham Accords in 2020, a Moroccan liaison office operated in Israel and not a full embassy, and Israel has an ambassador in Morocco. Now relations are being upgraded to the rank of an embassy. Prime Minister Gadi Eisenkot thanked the King for the historic decision, and said it is an exciting event, especially for Israelis of Moroccan origin. Foreign Minister Yair Lapid said there is an opportunity to deepen relations and that the ambassador will receive a warm welcome in Israel. Lapid spoke after the swearing-in of the government with Moroccan Foreign Minister Nasser Bourita. The article describes the appointment as an expression of trust in the new government led by Eisenkot. Jared Kushner, President Trump's envoy, congratulated on the appointment and said there is unrealized potential in the Abraham Accords. Steve Witkoff, Trump's Middle East envoy, wrote that the step would not have happened without Trump's leadership on the issue of the Abraham Accords.",
+     "questions": [
+      "Do you have a personal memory of a connection with Jews from Morocco or with Morocco?",
+      "What in your opinion changes when a country upgrades relations with another country from a \"liaison office\" to an embassy? Explain.",
+      "What would you want to show a new ambassador arriving in Israel?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did Morocco appoint a female ambassador to Israel?",
+       "Is the ambassador's name Zineb Benhila?",
+       "Until now was there a liaison office or an embassy in Israel?"
+      ],
+      "medium": [
+       "Who announced the appointment of the ambassador?",
+       "What is the name of the ambassador?",
+       "Which office operated in Israel since 2020?"
+      ],
+      "hard": [
+       "How many ambassador appointments were approved in that meeting?",
+       "In which city does the ambassador currently serve?",
+       "Who said that there is unrealized potential in the Abraham Accords?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Вперше: Марокко назначило официального посла в Израиле",
+     "easy": "Король Марокко назначил посла в Израиль.\nЕе зовут Зайнаб Бентехила.\nЭто первый раз, когда есть женщина-посол.\nДо сих пор в Израиле было только бюро связи.\nПремьер-министр Гади Айзенкот поблагодарил короля.",
+     "medium": "Король Марокко Мухаммед VI впервые объявил о назначении официального посла в Израиль. Ее зовут Зайнаб Бентехила, и в настоящее время она служит в посольстве Марокко в Вашингтоне. Назначение было утверждено в понедельник, 14 декабря, на заседании Совета министров в Рабате в рамках 17 новых назначений послов королевства в мире. Со времени подписания Соглашений Авраама в 2020 году в Израиле действовало бюро связи Марокко, а теперь отношения повышены до уровня полноценного посольства. Премьер-министр Гади Айзенкот поблагодарил короля и сказал, что это волнующее событие, особенно для израильтян марокканского происхождения. Министр иностранных дел Яир Лапид сказал, что у посла будет теплый прием.",
+     "hard": "Король Марокко Мухаммед VI впервые объявил о назначении официального посла в Израиль. Ее зовут Зайнаб Бентехила, и в настоящее время она служит в посольстве Марокко в Вашингтоне. Назначение было утверждено в понедельник, 14 декабря, на заседании Совета министров во дворце монарха в Рабате под председательством короля в рамках серии из 17 новых назначений послов королевства в мире. Со времени подписания Соглашений Авраама в 2020 году в Израиле действовало бюро связи Марокко, а не полноценное посольство, и у Израиля есть посол в Марокко. Теперь отношения повышены до ранга посольства. Премьер-министр Гади Айзенкот поблагодарил короля за историческое решение и сказал, что это волнующее событие, особенно для израильтян марокканского происхождения. Министр иностранных дел Яир Лапид сказал, что есть возможность углубить отношения и что у посла будет теплый прием в Израиле. После приведения правительства к присяге Лапид побеседовал с министром иностранных дел Марокко Насером Буритой. В статье описывается назначение как выражение доверия новому правительству во главе с Гади Айзенкотом. Джаред Кушнер, посланник президента Трампа, приветствовал назначение и сказал, что в Соглашениях Авраама есть нереализованный потенциал. Стив Уиткофф, посланник Трампа на Ближнем Востоке, написал, что этот шаг не произошел бы без лидерства Трампа в вопросе Соглашений Авраама.",
+     "questions": [
+      "Есть ли у вас личное воспоминание о связи с евреями из Марокко или с Марокко?",
+      "Что, по вашему мнению, меняется, когда страна повышает уровень отношений с другой страной с «бюро связи» до посольства? Объясните.",
+      "Что вы хотели бы показать новому послу, который приезжает в Израиль?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Назначило ли Марокко посла в Израиль?",
+       "Зовут ли посла Зайнаб Бентехила?",
+       "До сих пор в Израиле было бюро связи или посольство?"
+      ],
+      "medium": [
+       "Кто объявил о назначении посла?",
+       "Как зовут посла?",
+       "Какое ведомство действовало в Израиле с 2020 года?"
+      ],
+      "hard": [
+       "Сколько назначений послов были утверждены на том же заседании?",
+       "В каком городе в настоящее время служит посол?",
+       "Кто сказал, что в Соглашениях Авраама есть нереализованный потенциал?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Por primera vez: Marruecos nombró una embajadora oficial en Israel",
+     "easy": "El rey de Marruecos nombró una embajadora en Israel.\nSe llama Zeineb Benhila.\nEsta es la primera vez que hay una embajadora.\nHasta ahora hubo en Israel solo una oficina de enlace.\nEl primer ministro Gadi Eisenkot le agradeció al rey.",
+     "medium": "El rey de Marruecos, Mohamed VI, anunció el nombramiento de una embajadora oficial en Israel, por primera vez. Su nombre es Zeineb Benhila, y actualmente sirve en la embajada de Marruecos en Washington. El nombramiento fue aprobado el lunes, 14 de diciembre, en la reunión del consejo de ministros en Rabat, como parte de 17 nuevos nombramientos de embajadores del reino en el mundo. Desde los Acuerdos de Abraham en 2020 operó en Israel una oficina de enlace de Marruecos, y ahora las relaciones se actualizan a una embajada completa. El primer ministro Gadi Eisenkot le agradeció al rey y dijo que es un evento emocionante, principalmente para los israelíes de origen marroquí. El ministro de Relaciones Exteriores Yair Lapid dijo que la embajadora tendrá una cálida bienvenida.",
+     "hard": "El rey de Marruecos, Mohamed VI, anunció el nombramiento de una embajadora oficial en Israel, por primera vez. Su nombre es Zeineb Benhila, y actualmente sirve en la embajada de Marruecos en Washington. El nombramiento fue aprobado el lunes, 14 de diciembre, en la reunión del consejo de ministros en el palacio real en Rabat, bajo la presidencia del rey, como parte de una ronda de 17 nuevos nombramientos de embajadores del reino en el mundo. Desde la firma de los Acuerdos de Abraham en 2020 operó en Israel una oficina de enlace de Marruecos y no una embajada completa, y Israel tiene un embajador en Marruecos. Ahora las relaciones se actualizan al rango de embajada. El primer ministro Gadi Eisenkot le agradeció al rey por la decisión histórica, y dijo que es un evento emocionante, principalmente para los israelíes de origen marroquí. El ministro de Relaciones Exteriores Yair Lapid dijo que hay una oportunidad de profundizar las relaciones y que la embajadora tendrá una cálida bienvenida en Israel. Lapid conversó después de la juramentación del gobierno con el ministro de Relaciones Exteriores marroquí Nasser Bourita. La nota describe el nombramiento como una expresión de confianza en el nuevo gobierno encabezado por Gadi Eisenkot. Jared Kushner, el enviado del presidente Trump, felicitó el nombramiento y dijo que en los Acuerdos de Abraham hay un potencial que no se realizó. Steve Witkoff, el enviado de Trump para el Medio Oriente, escribió que el paso no habría sucedido sin el liderazgo de Trump en el tema de los Acuerdos de Abraham.",
+     "questions": [
+      "¿Tienen ustedes un recuerdo personal de una conexión con judíos de Marruecos o con Marruecos?",
+      "¿Qué creen ustedes que cambia cuando un país eleva las relaciones con otro país de \"oficina de enlace\" a embajada? Expliquen.",
+      "¿Qué les gustaría mostrarle a una nueva embajadora que llega a Israel?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Nombró Marruecos una embajadora en Israel?",
+       "¿Es el nombre de la embajadora Zeineb Benhila?",
+       "¿Hasta ahora hubo en Israel una oficina de enlace o una embajada?"
+      ],
+      "medium": [
+       "¿Quién anunció el nombramiento de la embajadora?",
+       "¿Cuál es el nombre de la embajadora?",
+       "¿Qué oficina operó en Israel desde 2020?"
+      ],
+      "hard": [
+       "¿Cuántos nombramientos de embajadores fueron aprobados en esa misma reunión?",
+       "¿En qué ciudad sirve la embajadora actualmente?",
+       "¿Quién dijo que en los Acuerdos de Abraham hay un potencial que no se realizó?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-16-israel-2",
@@ -85,7 +193,115 @@
    ],
    "verified": true,
    "date": "2026-12-16",
-   "ts": 1797375600
+   "ts": 1797375600,
+   "tr": {
+    "en": {
+     "title": "An Israeli chef won a first Michelin star in New York",
+     "easy": "An Israeli chef won a Michelin star.\nHis name is Nadav Greenberg.\nHis restaurant is in New York.\nIt opened less than ten months ago.\nThe restaurant is called Or Ash.",
+     "medium": "Israeli chef Nadav Greenberg won the first Michelin star for his restaurant \"Or Ash\" in Soho in Manhattan, New York. The restaurant opened last February, meaning the star arrived less than ten months after the opening. The cuisine is Mediterranean, with live-fire cooking inspired by the Levant, on a charcoal grill built especially for the restaurant. Greenberg was born in Jerusalem. Michelin inspectors described the menu as accessible, creative and meticulous. Or Ash is one of six restaurants in the city that received a first star this year. The news was published on December 15 in the newspapers ynet and Israel Hayom.",
+     "hard": "Israeli chef Nadav Greenberg won his first Michelin star for his restaurant \"Or'esh\", at the Michelin Guide ceremony in Manhattan. The restaurant is located on West Broadway street in the Soho neighborhood, and opened last February in partnership with the Catch Hospitality Group of restaurateur Eugene Rem. The star came less than ten months after the opening. The cuisine is Mediterranean, with cooking over an open fire inspired by the Levant, on a charcoal grill built especially for the restaurant and on Greenberg's Moroccan heritage. The name of the restaurant connects the words light and fire. Greenberg was born in Jerusalem, and in 2019 began working with chef Eyal Shani on opening \"North Miznon\" in Manhattan. In 2022 he took over the management of the kitchen of \"Shmone\", and the restaurant won a Michelin star in 2023 under his leadership. Michelin reviewers described the menu as accessible, creative and meticulous. The day before the recognition, the restaurant was ranked first in the new restaurants category for 2026 on the Beli app, with an average score of 9.5 out of 10. That same evening, chef Dan Barber's restaurant Blue Hill at Stone Barns in Tarrytown was awarded three stars. The articles also mention other Israeli chefs who received recognition from the guide: Assaf Granit, Moshik Roth and Gilad Peled.",
+     "questions": [
+      "Do you like food cooked over a fire? What did you like best to eat prepared this way?",
+      "In your opinion, what causes the success of a new restaurant?",
+      "Which dish from Israeli cuisine would you serve to guests from abroad?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is Nadav Greenberg an Israeli chef?",
+       "Is his restaurant in New York?",
+       "Did he win a Michelin star?"
+      ],
+      "medium": [
+       "What is the chef's name?",
+       "What is the restaurant called?",
+       "In which New York neighborhood is it located?"
+      ],
+      "hard": [
+       "How long after the opening did the star arrive?",
+       "In which city was Greenberg born?",
+       "What score did the restaurant receive on the Beli app?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Израильский шеф-повар получил первую звезду Мишлен в Нью-Йорке",
+     "easy": "Израильский шеф-повар получил звезду Мишлен.\nЕго зовут Надав Гринберг.\nЕго ресторан находится в Нью-Йорке.\nОн открылся менее десяти месяцев назад.\nРесторан называется Ор Эш.",
+     "medium": "Израильский шеф-повар Надав Гринберг получил первую звезду Мишлен для своего ресторана «Ор Эш» в Сохо на Манхэттене, в Нью-Йорке. Ресторан открылся в феврале прошлого года, то есть звезда появилась менее чем через десять месяцев после открытия. Кухня средиземноморская, с приготовлением пищи на живом огне по мотивам Леванта, на угольном гриле, построенном специально для ресторана. Гринберг родился в Иерусалиме. Ресторанные критики Мишлен охарактеризовали меню как доступное, творческое и тщательное. «Ор Эш» — один из шести ресторанов в городе, получивших в этом году первую звезду. Новость была опубликована 15 декабря в газетах ynet и «Исраэль ха-йом».",
+     "hard": "Израильский шеф-повар Надав Гринберг получил первую звезду Мишлен для своего ресторана «Ор эш» (Or'esh) на церемонии гида Мишлен на Манхэттене. Ресторан находится на улице Уэст-Бродвей в районе Сохо и открылся в феврале прошлого года в партнерстве с группой Catch Hospitality Group ресторатора Юджина Рама. Звезда появилась меньше чем через 10 месяцев после открытия. Кухня средиземноморская, с приготовлением на живом огне в левантийском стиле, на угольном гриле, созданном специально для ресторана, и с опорой на марокканское наследие Гринберга. Название ресторана объединяет слова «ор» (свет) и «эш» (огонь). Гринберг родился в Иерусалиме, а в 2019 году начал работать с шеф-поваром Эялем Шани на открытии «Норт Мазнон» на Манхэттене. В 2022 году он возглавил кухню ресторана «Шмона», и под его руководством в 2023 году ресторан получил звезду Мишлен. Ресторанные критики Мишлен охарактеризовали меню как доступное, творческое и тщательно проработанное. За день до признания ресторан занял первое место в категории новых ресторанов 2026 года в приложении Beli со средней оценкой 9.5 из 10. В тот же вечер ресторан Blue Hill at Stone Barns шеф-повара Дэна Барбера в Тритауне поднялся до трех звезд. В статьях также упоминаются другие израильские шеф-повара, получившие признание гида: Асаф Гранит, Мошик Рот и Гилад Пелед.",
+     "questions": [
+      "Любите ли вы еду, приготовленную на огне? Что вам больше всего нравилось есть в таком виде?",
+      "Что, по вашему мнению, приносит успех новому ресторану?",
+      "Какое блюдо из израильской кухни вы бы подали гостям из-за границы?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Надав Гринберг — израильский шеф-повар?",
+       "Его ресторан находится в Нью-Йорке?",
+       "Он получил звезду Мишлен?"
+      ],
+      "medium": [
+       "Как зовут шеф-повара?",
+       "Как называется ресторан?",
+       "В каком районе Нью-Йорка он находится?"
+      ],
+      "hard": [
+       "Через какое время после открытия появилась звезда?",
+       "В каком городе родился Гринберг?",
+       "Какой балл получила ресторан в приложении Beli?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Un chef israelí ganó su primera estrella Michelin en Nueva York",
+     "easy": "Un chef israelí ganó una estrella Michelin.\nSe llama Nadav Greenberg.\nSu restaurante está en Nueva York.\nAbrió hace menos de diez meses.\nEl restaurante se llama Or Ash.",
+     "medium": "El chef israelí Nadav Greenberg ganó la primera estrella Michelin para su restaurante \"Or Ash\" en Soho, en Manhattan, Nueva York. El restaurante abrió el pasado febrero, es decir, la estrella llegó menos de diez meses después de la apertura. La cocina es mediterránea, con cocción a fuego vivo inspirada en el Levante, en una parrilla de carbón construida especialmente para el restaurante. Greenberg nació en Jerusalén. Los críticos de Michelin describieron el menú como accesible, creativo y meticuloso. Or Ash es uno de los seis restaurantes en la ciudad que recibieron este año una primera estrella. La noticia fue publicada el 15 de diciembre en los periódicos ynet y Israel Hayom.",
+     "hard": "El chef israelí Nadav Greenberg ganó su primera estrella Michelin para su restaurante \"Or'esh\" (Or'esh), en la ceremonia de la guía Michelin en Manhattan. El restaurante está ubicado en la calle West Broadway en el barrio de Soho, y abrió en febrero pasado en asociación con el grupo Catch Hospitality Group del restaurador Eugene Rem. La estrella llegó menos de diez meses después de la apertura. La cocina es mediterránea, con cocción a fuego vivo inspirada en el Levante, en una parrilla de carbón construida especialmente para el restaurante y basada en la herencia marroquí de Greenberg. El nombre del restaurante une las palabras luz y fuego. Greenberg nació en Jerusalén, y en 2019 comenzó a trabajar con el chef Eyal Shani en la apertura de \"North Miznon\" en Manhattan. En 2022 asumió la dirección de la cocina de \"Shmone\", y el restaurante ganó una estrella Michelin en 2023 bajo su liderazgo. Los críticos de Michelin describieron el menú como accesible, creativo y cuidado. Un día antes del reconocimiento, el restaurante fue clasificado en el primer lugar en la categoría de restaurantes nuevos para 2026 en la aplicación Beli, con una puntuación media de 9.5 sobre 10. Esa misma noche, el restaurante Blue Hill at Stone Barns del chef Dan Barber en Tarrytown subió a tres estrellas. En los artículos también se menciona a otros chefs israelíes que obtuvieron reconocimiento de la guía: Assaf Granit, Moshik Roth y Gilad Peled.",
+     "questions": [
+      "¿Les gusta la comida cocinada a fuego? ¿Qué es lo que más les ha gustado comer así?",
+      "¿Qué creen que hace que un nuevo restaurante tenga éxito?",
+      "¿Qué plato de la cocina israelí le servirían a invitados del extranjero?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Es Nadav Greenberg un chef israelí?",
+       "¿Está su restaurante en Nueva York?",
+       "¿Ganó una estrella Michelin?"
+      ],
+      "medium": [
+       "¿Cómo se llama el chef?",
+       "¿Cómo se llama el restaurante?",
+       "¿En qué barrio de Nueva York se encuentra?"
+      ],
+      "hard": [
+       "¿Cuánto tiempo después de la apertura llegó la estrella?",
+       "¿En qué ciudad nació Greenberg?",
+       "¿Qué puntuación recibió el restaurante en la aplicación Beli?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-16-world-1",
@@ -128,7 +344,115 @@
    ],
    "verified": true,
    "date": "2026-12-16",
-   "ts": 1797375600
+   "ts": 1797375600,
+   "tr": {
+    "en": {
+     "title": "Princess Diana's \"revenge dress\" sold for 7.2 million dollars",
+     "easy": "A dress belonging to Princess Diana was sold.\nIt was sold at an auction in New York.\nThe price was 7.2 million dollars.\nThe buyer is a businessman from Chile.\nThe dress will be exhibited in an exhibition in Paris.",
+     "medium": "A well-known dress of Princess Diana, called the \"revenge dress\", was sold at an auction in New York for 7.2 million dollars, a record sum, at a Sotheby's auction on Wednesday, December 9. Now the buyer's name has been revealed: Jorge Yarur, 65, a Chilean businessman of Palestinian descent. Yarur said he was willing to pay even more. Diana wore the dress in 1994. Yarur owns about 40 items from the princess's wardrobe, and the dress will be exhibited in Paris. He is the grandson of a Palestinian immigrant from Bethlehem, who was one of the founders of one of the largest banks in Chile.",
+     "hard": "The dress called Princess Diana's \"revenge dress\" was sold at Sotheby's in New York, on December 9, for 7.2 million dollars, a record sum, which includes a hammer price of 5.8 million dollars. The sale took place at Sotheby's on Wednesday, December 9. The buyer, who is now revealed, is Jorge Yarur, 65, a Chilean businessman of Palestinian descent. According to him, he was willing to pay even more. Diana wore the dress on June 29, 1994, at a fundraising event at the Serpentine Gallery in London. That same evening, a television interview was broadcast with her then-husband, Prince Charles, in which he admitted he was not faithful in his marriage. The dress is black, made of silk and off-the-shoulder, and the media called it the \"revenge dress\". The designer is the Greek Christina Stambolian, who designed it in 1991, and according to her, Diana initially thought the design was too daring. In 1997 Diana sold the dress, alongside other dresses from her closet, at Christie's New York, for about 39,000 British pounds, and the money was transferred to charities. The pre-sale estimate for the current auction was 150 to 300 thousand dollars. Yarur owns about 40 items from the princess's wardrobe, and the dress will be exhibited in Paris. He is the grandson of a Palestinian immigrant from Bethlehem, who was one of the founders of one of the largest banks in Chile.",
+     "questions": [
+      "Do you remember Princess Diana? What do you remember about her?",
+      "In your opinion, what makes people pay large sums for items belonging to famous people?",
+      "Which items from the past would you keep as a memento?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was the dress sold for 7.2 million dollars?",
+       "Is the buyer a businessman?",
+       "Will the dress be exhibited in Paris or in London?"
+      ],
+      "medium": [
+       "Who is the buyer of the dress?",
+       "For how much was the dress sold?",
+       "Where will the dress be displayed?"
+      ],
+      "hard": [
+       "In what year did Diana wear the dress?",
+       "How many items from Diana's wardrobe does Jarrar have?",
+       "From which city was the immigrant, Jarrar's grandfather?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "«Платье мести» принцессы Дианы было продано за 7.2 миллиона долларов",
+     "easy": "Платье принцессы Дианы было продано.\nОно было продано на аукционе в Нью-Йорке.\nЦена составила 7.2 миллиона долларов.\nПокупатель — бизнесмен из Чили.\nПлатье будет выставлено на выставке в Париже.",
+     "medium": "Известное платье принцессы Дианы, которое называют «платьем мести», было продано на аукционе в Нью-Йорке за 7.2 миллиона долларов, что стало рекордной суммой, на торгах Sotheby's в среду, 9 декабря. Теперь раскрыто имя покупателя: Хорхе Ярур, 65 лет, чилийский бизнесмен палестинского происхождения. Ярур заявил, что был готов заплатить еще больше. Диана надевала это платье в 1994 году. Ярур владеет примерно 40 предметами из гардероба принцессы, и платье будет выставлено на выставке в Париже. Он внук палестинского иммигранта из Вифлеема, который был одним из основателей одного из крупнейших банков Чили.",
+     "hard": "Платье принцессы Дианы, известное как «платье мести», было продано на аукционе Sotheby's в Нью-Йорке 9 декабря за 7.2 миллиона долларов, что является рекордной суммой, причем цена молотка составила 5.8 миллиона долларов. Торги прошли на аукционе Sotheby's в среду, 9 декабря. Покупателем, чье имя теперь раскрыто, является Хорхе Ярур, 65 лет, чилийский бизнесмен палестинского происхождения. По его словам, он был готов заплатить даже больше. Диана надевала это платье 29 июня 1994 года на благотворительный вечер в галерее Серпентайн в Лондоне. В тот вечер вышло в эфир телевизионное интервью с ее тогдашним мужем, принцем Чарльзом, в котором он признался, что был не верен в браке. Платье черное, из шелка и с открытыми плечами, и пресса назвала его «платьем мести». Дизайнером является гречанка Кристина Стамболян, которая создала его в 1991 году, и, по ее словам, Диана сначала посчитала дизайн слишком смелым. В 1997 году Диана продала это платье вместе с другими нарядами из своего гардероба на аукционе Christie's в Нью-Йорке примерно за 39,000 фунтов стерлингов, и вырученные деньги были переданы благотворительным организациям. Оценка перед нынешним аукционом составляла от 150 до 300 тысяч долларов. Ярур владеет примерно 40 предметами из гардероба принцессы, и платье будет выставлено на выставке в Париже. Он внук палестинского иммигранта из Вифлеема, который был одним из основателей одного из крупнейших банков Чили.",
+     "questions": [
+      "Помните ли вы принцессу Диану? Что вам запомнилось из того, что с ней связано?",
+      "Как вы думаете, что заставляет людей платить огромные суммы за вещи известных людей?",
+      "Какие вещи из прошлого вы бы сохранили на память?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Платье было продано за 7.2 миллиона долларов?",
+       "Покупатель — бизнесмен?",
+       "Платье будет выставлено в Париже или в Лондоне?"
+      ],
+      "medium": [
+       "Кто является покупателем платья?",
+       "За сколько было продано платье?",
+       "Где будет выставлено платье?"
+      ],
+      "hard": [
+       "В каком году Диана надевала это платье?",
+       "Сколько вещей из гардероба Дианы есть у Ярура?",
+       "Из какого города был эмигрант, дедушка Ярура?"
+      ]
+     }
+    },
+    "es": {
+     "title": "El \"vestido de la venganza\" de la princesa Diana se vendió por 7.2 millones de dólares",
+     "easy": "Un vestido de la princesa Diana fue vendido.\nFue vendido en una subasta en Nueva York.\nEl precio fue de 7.2 millones de dólares.\nEl comprador es un empresario de Chile.\nEl vestido será expuesto en una exposición en París.",
+     "medium": "Un vestido conocido de la princesa Diana, llamado el \"vestido de la venganza\", fue vendido en una subasta en Nueva York por 7.2 millones de dólares, una cifra récord, en una subasta en Sotheby's el miércoles 9 de diciembre. Ahora se ha revelado el nombre del comprador: Jorge Yarur, de 65 años, un empresario chileno de origen palestino. Yarur dijo que estaba dispuesto a pagar aún más. Diana usó el vestido en 1994. Yarur posee unos 40 artículos del guardarropa de la princesa, y el vestido será expuesto en una exposición en París. Es nieto de un inmigrante palestino de Belén, que fue uno de los fundadores de uno de los bancos más grandes de Chile.",
+     "hard": "El vestido llamado el \"vestido de la venganza\" de la princesa Diana fue vendido en Sotheby's en Nueva York, el 9 de diciembre, por 7.2 millones de dólares, una cifra récord, que incluye un precio de martillo de 5.8 millones de dólares. La venta se llevó a cabo en Sotheby's el miércoles 9 de diciembre. El comprador, que ahora ha sido revelado, es Jorge Yarur, de 65 años, un empresario chileno de origen palestino. Según dijo, estaba dispuesto a pagar aún más. Diana usó el vestido el 29 de junio de 1994, en un evento benéfico en la Serpentine Gallery en Londres. Esa misma noche se transmitió una entrevista televisiva con su entonces esposo, el príncipe Carlos, en la que admitió que no había sido fiel en su matrimonio. El vestido es negro, de seda y de hombros descubiertos, y la prensa lo llamó el \"vestido de la venganza\". La diseñadora es la griega Christina Stambolian, quien lo diseñó en 1991, y según ella, Diana pensó al principio que el diseño era demasiado atrevido. En 1997, Diana vendió el vestido, junto con otros vestidos de su armario, en Christie's Nueva York, por unas 39,000 libras esterlinas, y el dinero fue donado a organizaciones benéficas. La estimación antes de la venta actual era de 150 a 300 mil dólares. Yarur posee unos 40 artículos del guardarropa de la princesa, y el vestido será expuesto en una exposición en París. Es nieto de un inmigrante palestino de Belén, que fue uno de los fundadores de uno de los bancos más grandes de Chile.",
+     "questions": [
+      "¿Recuerdan a la princesa Diana? ¿Qué recuerdan de ella?",
+      "¿Qué creen que hace que la gente pague grandes sumas por objetos de personas famosas?",
+      "¿Qué objetos del pasado guardarían como recuerdo?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se vendió el vestido por 7.2 millones de dólares?",
+       "¿Es el comprador un empresario?",
+       "¿El vestido será expuesto en París o en Londres?"
+      ],
+      "medium": [
+       "¿Quién es el comprador del vestido?",
+       "¿Por cuánto se vendió el vestido?",
+       "¿Dónde se exhibirá el vestido?"
+      ],
+      "hard": [
+       "¿En qué año usó Diana el vestido?",
+       "¿Cuántos artículos del guardarropa de Diana tiene Julien?",
+       "¿De qué ciudad era el inmigrante, el abuelo de Julien?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-16-weather-1",
@@ -167,7 +491,115 @@
    ],
    "verified": true,
    "date": "2026-12-16",
-   "ts": 1797375600
+   "ts": 1797375600,
+   "tr": {
+    "en": {
+     "title": "Colder than usual: rain and thunderstorms until Thursday",
+     "easy": "Today, Wednesday, it is colder than usual.\nIn the north and along the coast, it is raining.\nThere are also thunderstorms.\nAt night the rain intensifies.\nOn Thursday the rain weakens.\nOn Friday it will get a bit warmer.",
+     "medium": "Today, Wednesday, it is colder than usual. In the north and the coastal plain, there is rain with thunderstorms, and in the afternoon, light local rain is also expected in the south. Temperatures are dropping and remaining lower than usual. During the night between Wednesday and Thursday, the rain intensifies, and flooding is expected along the coast as well as flash floods in the streams of the Judean Desert and the Dead Sea. On Thursday, intermittent rain falls from the north to the center of the Negev, with thunderstorms, and it gradually weakens during the day. Winds are blowing in most areas. On Friday it will get a bit warmer, but it will still be colder than usual for the season.",
+     "hard": "According to the ynet forecast published on Tuesday morning, December 15, at 05:56, in the coming days it will be colder than usual, with rain and thunderstorms. On Tuesday there was light local rain in the north and along the coast. Today, Wednesday, the rain in the north and the coastal plain continues with thunderstorms, and in the afternoon light local rain is also expected in the south. Temperatures are dropping and remaining lower than usual. During the night between Wednesday and Thursday, the rains intensify, and flooding is expected along the coast and flash floods in the streams of the Judean Desert and the Dead Sea. There is also a concern of flooding in the southern and central coastal plain, and in the streams of the Arava and the northwest Negev. On Thursday, sporadic rain falls from the north to the center of the Negev, with thunderstorms, and the rain weakens and gradually decreases during the day, as winds blow in most areas. On Friday it will warm up, but it will still be colder than usual. In the forecast for Tuesday, temperature ranges were recorded: Jerusalem 6 to 12 degrees, Tel Aviv 12 to 17, Haifa 13 to 17, Beersheba 6 to 15, and Eilat 12 to 21. The forecast does not mention an official warning, and does not refer to the state of the sea or snow.",
+     "questions": [
+      "How do you like the winter? What do you do when it rains?",
+      "What did you remember from a rainy winter in your childhood?",
+      "How can one prepare for a rainy and cold day?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is it colder than usual today?",
+       "Is it raining in the north?",
+       "On Thursday, does the rain intensify or weaken?"
+      ],
+      "medium": [
+       "Where is it raining today with thunderstorms?",
+       "When does the rain intensify?",
+       "Which day is expected to warm up?"
+      ],
+      "hard": [
+       "Where are flash floods expected during the night between Wednesday and Thursday?",
+       "Up to which area does rain fall on Thursday?",
+       "What were the temperatures recorded in Jerusalem in the Tuesday forecast?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Холоднее обычного: дождь и грозы до четверга",
+     "easy": "Сегодня, в среду, холоднее обычного.\nНа севере и побережье идет дождь.\nБывают и грозы.\nНочью дождь усиливается.\nВ четверг дождь ослабевает.\nВ пятницу немного потеплеет.",
+     "medium": "Сегодня, в среду, холоднее обычного. На севере и в прибрежной равнине идет дождь с грозами, а во второй половине дня ожидается слабый местный дождь и на юге. Температура падает и остается ниже обычного. В ночь со среды на четверг дождь усиливается, и ожидаются затопления вдоль побережья и наводнения в руслах рек Иудейской пустыни и Мертвого моря. В четверг идет дождь временами от севера и до центра Негева, с грозами, и он постепенно ослабевает в течение дня. В большинстве районов дуют ветра. В пятницу немного потеплеет, но все равно будет холоднее обычного для этого сезона.",
+     "hard": "Согласно прогнозу ynet, опубликованному утром во вторник, 15 декабря, в 05:56, в ближайшие дни будет холоднее обычного, с дождем и грозами. Во вторник шел слабый местный дождь на севере и вдоль побережья. Сегодня, в среду, дождь на севере и в прибрежной равнине продолжается с грозами, а во второй половине дня ожидается слабый местный дождь и на юге. Температура падает и остается ниже обычного. В ночь со среды на четверг дожди усиливаются, и ожидаются затопления вдоль побережья и наводнения в руслах рек Иудейской пустыни и Мертвого моря. Существует также опасение затоплений в южной и центральной прибрежной равнине, а также в руслах рек Арава и северо-западного Негева. В четверг идет дождь временами от севера и до центра Негева, с грозами, и дождь постепенно ослабевает и уменьшается в течение дня, в то время как в большинстве районов дуют ветра. В пятницу потеплеет, но все равно будет холоднее обычного. В прогнозе на вторник были указаны диапазоны температур: Иерусалим от 6 до 12 градусов, Тель-Авив от 12 до 17, Хайфа от 13 до 17, Беэр-Шева от 6 до 15 и Эйлат от 12 до 21. Прогноз не указывает официального предупреждения и не касается состояния моря или снега.",
+     "questions": [
+      "Как вы любите зиму? Что вы делаете, когда идет дождь?",
+      "Что вы запомнили из дождливой зимы в своем детстве?",
+      "Как можно подготовиться к дождливому и холодному дню?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Сегодня холоднее обычного?",
+       "На севере идет дождь?",
+       "В четверг дождь усиливается или ослабевает?"
+      ],
+      "medium": [
+       "Где сегодня идет дождь с грозами?",
+       "Когда дождь усиливается?",
+       "Какой день, как ожидается, будет теплее?"
+      ],
+      "hard": [
+       "Где ожидаются наводнения в ночь со среды на четверг?",
+       "До какого района идет дождь в четверг?",
+       "Какие температуры были зарегистрированы в Иерусалиме в прогнозе на вторник?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Más frío de lo habitual: lluvia y tormentas eléctricas hasta el jueves",
+     "easy": "Hoy, miércoles, hace más frío de lo habitual.\nEn el norte y en la costa llueve.\nTambién hay tormentas eléctricas.\nPor la noche la lluvia se intensifica.\nEl jueves la lluvia se debilita.\nEl viernes hará un poco más de calor.",
+     "medium": "Hoy, miércoles, hace más frío de lo habitual. En el norte y en la llanura costera llueve con tormentas eléctricas, y por la tarde se espera lluvia ligera local también en el sur. Las temperaturas bajan y se mantienen más bajas de lo habitual. En la noche entre el miércoles y el jueves la lluvia se intensifica, y se esperan inundaciones a lo largo de la costa y riadas en los arroyos del desierto de Judea y del mar Muerto. El jueves llueve de forma intermitente desde el norte hasta el centro del Néguev, con tormentas eléctricas, y se debilita gradualmente durante el día. Soplan vientos en la mayoría de las zonas. El viernes hará un poco más de calor, pero todavía hará más frío de lo habitual para la temporada.",
+     "hard": "Según el pronóstico de ynet publicado por la mañana del martes, 15 de diciembre, a las 05:56, en los próximos días hará más frío de lo habitual, con lluvia y tormentas eléctricas. El martes hubo lluvia local ligera en el norte y a lo largo de la costa. Hoy, miércoles, la lluvia en el norte y en la llanura costera continúa con tormentas eléctricas, y por la tarde se espera lluvia local ligera también en el sur. Las temperaturas bajan y se mantienen más bajas de lo habitual. En la noche entre el miércoles y el jueves las lluvias se intensifican, y se esperan inundaciones a lo largo de la costa y riadas en los arroyos del desierto de Judea y del mar Muerto. También hay temor de inundaciones en la llanura costera del sur y del centro, y en los arroyos de la Aravá y del noroeste del Néguev. El jueves llueve a intervalos desde el norte hasta el centro del Néguev, con tormentas eléctricas, y la lluvia se debilita y disminuye gradualmente durante el día, mientras soplan vientos en la mayoría de las zonas. El viernes hará calor, pero todavía hará más frío de lo habitual. En el pronóstico para el martes se registraron rangos de temperatura: Jerusalén 6 a 12 grados, Tel Aviv 12 a 17, Haifa 13 a 17, Beerseba 6 a 15 y Eilat 12 a 21. El pronóstico no indica una advertencia oficial, y no se refiere al estado del mar ni a la nieve.",
+     "questions": [
+      "¿Cómo les gusta el invierno? ¿Qué hacen cuando llueve?",
+      "¿Qué recuerdan de un invierno lluvioso en su infancia?",
+      "¿Cómo se puede preparar uno para un día lluvioso y frío?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Hace hoy más frío de lo habitual?",
+       "¿Llueve en el norte?",
+       "¿El jueves la lluvia se intensifica o se debilita?"
+      ],
+      "medium": [
+       "¿Dónde llueve hoy con tormentas eléctricas?",
+       "¿Cuándo se intensifica la lluvia?",
+       "¿Qué día se espera que haga más calor?"
+      ],
+      "hard": [
+       "¿Dónde se esperan riadas en la noche entre el miércoles y el jueves?",
+       "¿Hasta qué zona llueve el jueves?",
+       "¿Cuáles son las temperaturas que se registraron en Jerusalén en el pronóstico para el martes?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-16-onthisday-1",
@@ -206,7 +638,115 @@
    ],
    "verified": true,
    "date": "2026-12-16",
-   "ts": 1797375600
+   "ts": 1797375600,
+   "tr": {
+    "en": {
+     "title": "December 16, 1968: Spain cancelled the expulsion decree of the Jews of Spain",
+     "easy": "In 1492 Jews were expelled from Spain.\nKings Isabella and Ferdinand signed the decree.\nOn December 16, 1968 the decree was cancelled.\nThis was a symbolic cancellation.\nIn 2015 Spain granted citizenship to descendants.",
+     "medium": "On March 31, 1492, Kings Isabella and Ferdinand signed a decree that expelled from Spain the Jews who did not convert. The decree was called the Alhambra Decree. On December 16, 1968, 58 years ago, the decree was officially cancelled, in a symbolic cancellation, during the rule of Francisco Franco. In 1992, at a ceremony marking 500 years since the decree, King Juan Carlos of Spain prayed with Israel's President Chaim Herzog at the \"Beth Yaacov\" Synagogue in Madrid. In 2015 Spain passed a law that allowed Spanish citizenship to the descendants of the expellees. By November 2015 about 4,300 people received citizenship.",
+     "hard": "On March 31, 1492, the Catholic Monarchs Isabella I of Castile and Ferdinand II of Aragon signed the Alhambra Decree, which expelled from Spain the Jews who did not convert to Christianity, by July 31, 1492. According to Wikipedia, there is no agreed-upon number of expellees, and the purpose of the decree was to reduce the influence of Jews on the conversos, Jews who converted, and to prevent them from secretly practicing their previous religion. And the number is probably lower than 100,000, and perhaps even about 40,000 people. In addition, about 200,000 Jews converted in order to remain in Spain. On December 16, 1968, 58 years ago, the decree was officially revoked, a symbolic revocation that came a hundred years after Jews began to publicly practice their religion in Spain, by the regime of Francisco Franco, following the Second Vatican Council. In 1992, at a ceremony marking 500 years since the decree, the King of Spain Juan Carlos, wearing a kippah, prayed together with the President of Israel Chaim Herzog and members of the Jewish community at the \"Beth Yaacov\" Synagogue in Madrid. In 2015, the Spanish government passed a law that allowed dual citizenship for descendants of Sephardic Jews, who prove they are descendants of the expellees. By November 2015, about 4,300 people received citizenship. The law expired in 2019. Descendants of the expellees from the Iberian Peninsula can still apply for Portuguese citizenship.",
+     "questions": [
+      "Do you have Spanish roots or a Sephardic Jewish tradition in your family? What do you know about them?",
+      "What in your opinion is the meaning of a symbolic revocation of an old decision?",
+      "Which customs or dishes of Sephardic Jews do you know?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was the decree revoked in 1968?",
+       "Did Isabella and Ferdinand sign the decree?",
+       "Was the decree revoked before or after 2015?"
+      ],
+      "medium": [
+       "Who signed the decree in 1492?",
+       "When was the decree revoked?",
+       "What law did Spain pass in 2015?"
+      ],
+      "hard": [
+       "How many people received Spanish citizenship by November 2015?",
+       "Where did Juan Carlos pray with President Herzog in 1992?",
+       "Who ruled Spain when the decree was revoked in 1968?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "16 декабря 1968 года: Испания отменила указ об изгнании испанских евреев",
+     "easy": "В 1492 году евреи были изгнаны из Испании.\nКороли Изабелла и Фердинанд подписали указ.\n16 декабря 1968 года указ был отменен.\nЭто была символическая отмена.\nВ 2015 году Испания предоставила гражданство потомкам.",
+     "medium": "31 марта 1492 года короли Изабелла и Фердинанд подписали указ, изгонявший из Испании тех евреев, которые не приняли христианство. Указ назывался Альгамбрским декретом. 16 декабря 1968 года, 58 лет назад, указ был официально отменен в ходе символической отмены во времена правления Франсиско Франко. В 1992 году на церемонии в честь 500-летия издания указа король Испании Хуан Карлос молился вместе с президентом Израиля Хаимом Герцогом в синагоге «Бейт Яаков» в Мадриде. В 2015 году Испания приняла закон, разрешивший испанское гражданство потомкам изгнанников. До ноября 2015 года гражданство получили около 4300 человек.",
+     "hard": "31 марта 1492 года католические короли Изабелла I Кастильская и Фердинанд II Арагонский подписали Альгамбрский декрет, изгнавший из Испании евреев, которые не приняли христианство, до 31 июля 1492 года. Согласно Википедии, общепринятого числа изгнанных нет, и целью декрета было уменьшить влияние евреев на марранов, евреев, принявших христианство, и помешать им тайно исповедовать свою прежнюю религию. И число, по-видимому, ниже 100,000, а возможно, даже около 40,000 человек. Кроме того, около 200,000 евреев приняли христианство, чтобы остаться в Испании. 16 декабря 1968 года, 58 лет назад, декрет был официально отменен — символическая отмена, последовавшая спустя сто лет после того, как евреи начали открыто исповедовать свою религию в Испании, режимом Франсиско Франко в результате Второго Ватиканского собора. В 1992 году на церемонии в память 500-летия декрета король Испании Хуан Карлос в кипе молился вместе с президентом Израиля Хаимом Герцогом и членами еврейской общины в синагоге «Бейт-Яаков» в Мадриде. В 2015 году правительство Испании приняло закон, разрешающий двойное гражданство потомкам сефардских евреев, которые докажут, что они являются потомками изгнанных. К ноябрю 2015 года гражданство получили около 4,300 человек. Действие закона истекло в 2019 году. Потомки изгнанных с Пиренейского полуострова до сих пор могут запросить португальское гражданство.",
+     "questions": [
+      "Есть ли в вашей семье сефардские корни или традиция испанских евреев? Что вы о них знаете?",
+      "Каково, по вашему мнению, значение символической отмены старого решения?",
+      "Какие обычаи или блюда испанских евреев вы знаете?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Был ли декрет отменен в 1968 году?",
+       "Подписали ли Изабелла и Фердинанд указ?",
+       "Был ли указ отменен до или после 2015 года?"
+      ],
+      "medium": [
+       "Кто подписал указ в 1492 году?",
+       "Когда указ был отменен?",
+       "Какой закон Испания приняла в 2015 году?"
+      ],
+      "hard": [
+       "Сколько людей получили испанское гражданство до ноября 2015 года?",
+       "Где молился Хуан Карлос с президентом Герцогом в 1992 году?",
+       "Кто правил в Испании, когда указ был отменен в 1968 году?"
+      ]
+     }
+    },
+    "es": {
+     "title": "16 de diciembre de 1968: España anuló el decreto de expulsión de los judíos de España",
+     "easy": "En el año 1492 los judíos fueron expulsados de España.\nLos reyes Isabel y Fernando firmaron el decreto.\nEl 16 de diciembre de 1968 el decreto fue anulado.\nEsta fue una anulación simbólica.\nEn el año 2015 España otorgó ciudadanía a los descendientes.",
+     "medium": "El 31 de marzo de 1492 los reyes Isabel y Fernando firmaron un decreto que expulsó de España a los judíos que no se convirtieron. El decreto se llamó el decreto de la Alhambra. El 16 de diciembre de 1968, hace 58 años, el decreto fue anulado oficialmente, en una anulación simbólica, en los días del gobierno de Francisco Franco. En 1992, en una ceremonia para conmemorar 500 años del decreto, el rey de España Juan Carlos rezó con el presidente de Israel Chaim Herzog en la sinagoga \"Bet Yaakov\" en Madrid. En 2015 España aprobó una ley que permitió la ciudadanía española a los descendientes de los expulsados. Hasta noviembre de 2015 recibieron la ciudadanía unas 4,300 personas.",
+     "hard": "El 31 de marzo de 1492, los Reyes Católicos, Isabel I de Castilla y Fernando II de Aragón, firmaron el Edicto de Granada, que expulsó de España a los judíos que no se convirtieron al cristianismo antes del 31 de julio de 1492. Según Wikipedia, no hay una cifra acordada de expulsados, y el objetivo del edicto era reducir la influencia de los judíos sobre los conversos, judíos que se convirtieron, y evitar que siguieran practicando en secreto su religión anterior. Y el número probablemente sea inferior a 100,000, y quizás incluso alrededor de 40,000 personas. Además, unos 200,000 judíos se convirtieron para quedarse en España. El 16 de diciembre de 1968, hace 58 años, el edicto fue anulado oficialmente, una anulación simbólica que llegó cien años después de que los judíos comenzaran a practicar públicamente su religión en España, por el régimen de Francisco Franco, a raíz del Concilio Vaticano II. En 1992, en una ceremonia para conmemorar los 500 años del edicto, el rey de España Juan Carlos, con kipá, rezó junto con el presidente de Israel Chaim Herzog y miembros de la comunidad judía en la sinagoga Bet Yaakov de Madrid. En 2015, el gobierno español aprobó una ley que permitía la doble nacionalidad a los descendientes de judíos sefardíes que demostraran ser descendientes de los expulsados. Hasta noviembre de 2015, unas 4,300 personas obtuvieron la nacionalidad. La ley expiró en 2019. Los descendientes de los expulsados de la península ibérica todavía pueden solicitar la nacionalidad portuguesa.",
+     "questions": [
+      "¿Tienen ustedes raíces sefardíes o alguna tradición de los judíos de España en su familia? ¿Qué saben acerca de ellos?",
+      "¿Cuál consideran ustedes que es el significado de la anulación simbólica de una decisión antigua?",
+      "¿Qué costumbres o platos de los judíos de España conocen ustedes?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Fue anulado el edicto en 1968?",
+       "¿Firmaron Isabel y Fernando el edicto?",
+       "¿Fue anulado el edicto antes o después de 2015?"
+      ],
+      "medium": [
+       "¿Quién firmó el edicto en 1492?",
+       "¿Cuándo se anuló el edicto?",
+       "¿Qué ley aprobó España en 2015?"
+      ],
+      "hard": [
+       "¿Cuántas personas obtuvieron la nacionalidad española hasta noviembre de 2015?",
+       "¿Dónde rezó Juan Carlos con el presidente Herzog en 1992?",
+       "¿Quién gobernaba en España cuando el edicto fue anulado en 1968?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-16-birthdays-1",
@@ -253,7 +793,114 @@
    "people": [
     "מנחם פרסלר",
     "וסילי קנדינסקי"
-   ]
+   ],
+   "tr": {
+    "en": {
+     "title": "Born today: Menahem Pressler and Wassily Kandinsky",
+     "easy": "Today two famous people are celebrating a birthday.\nMenahem Pressler was a pianist.\nHe was born in Germany and arrived in Haifa.\nWassily Kandinsky was a painter.\nHe was born in Russia, in Moscow.\nHe painted abstract paintings.",
+     "medium": "Menahem Pressler, pianist, was born on December 16, 1923 in Magdeburg, Germany. In 1939 his family fled Germany, via Italy, to Haifa. In 1946 he won the international piano competition named after Debussy in San Francisco, and launched a career in the USA. In 1955 the \"Beaux Arts Trio\" was founded, in which he played until it broke up in 2008. Wassily Kandinsky, painter, was born on the same date in 1866 in Moscow. He studied law and economics, and at the age of 30 left a career in law teaching to study painting in Munich. He is considered one of the pioneers of abstract art. Pressler passed away in 2023 and Kandinsky in 1944.",
+     "hard": "Menahem Pressler, pianist, was born on December 16, 1923 in Magdeburg, Germany, named Max Jacob Pressler. In 1939 his family fled Nazi Germany, first to Italy and afterwards to Haifa, and he began using the name Menahem. In 1946 he won the international piano competition named after Debussy in San Francisco, and in 1947 played at Carnegie Hall with the Philadelphia Orchestra conducted by Eugene Ormandy. In 1955 the \"Beaux Arts Trio\" was founded, and Pressler was the only member who played in it throughout its entire existence, until it broke up in 2008. From 1955 he taught at Indiana University. In December 2013, at the age of 90, he performed for the first time with the Berlin Philharmonic, at the New Year's Eve concert. He also received an honorary doctorate degree from Ben-Gurion University, and passed away in 2023. Wassily Kandinsky was born on December 16, 1866 in Moscow (December 4 according to the Julian calendar). He studied law and economics, and taught law at Moscow University. In 1896, at the age of 30, he left this career and studied painting in Munich. After 1911 he established with other artists the \"Blue Rider\" group. In 1922 he began teaching at the Bauhaus, after being invited by its founder Walter Gropius, and taught there until it closed in 1933. In his paintings color and music were connected: according to Wikipedia, he heard sounds while painting. His book \"Concerning the Spiritual in Art\" was published in 1911. He passed away in 1944.",
+     "questions": [
+      "Do you like classical music? What do you remember listening to?",
+      "Which painting or painter is your favorite, and why?",
+      "Is there music that makes you see colors or images? Tell about it."
+     ],
+     "qlevels": {
+      "easy": [
+       "Was Menahem Pressler a pianist?",
+       "Was Kandinsky a painter?",
+       "Did Pressler go to Haifa or to Paris?"
+      ],
+      "medium": [
+       "In which city was Kandinsky born?",
+       "What did Kandinsky study before he started painting?",
+       "In which city in Israel did the Pressler family settle?"
+      ],
+      "hard": [
+       "In what year did Pressler win the Debussy competition?",
+       "At what age did Kandinsky decide to study painting?",
+       "Until what year did Pressler play in the Beaux Arts Trio?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Родились сегодня: Менахем Преслер и Василий Кандинский",
+     "easy": "Сегодня два известных человека празднуют день рождения.\nМенахем Преслер был пианистом.\nОн родился в Германии и приехал в Хайфу.\nВасилий Кандинский был художником.\nОн родился в России, в Москве.\nОн писал абстрактные картины.",
+     "medium": "Менахем Преслер, пианист, родился 16 декабря 1923 года в Магдебурге в Германии. В 1939 году его семья бежала из Германии через Италию в Хайфу. В 1946 году он победил на Международном конкурсе пианистов имени Дебюсси в Сан-Франциско и начал карьеру в США. В 1955 году было создано «Трио Боз-Ар», в котором он играл до его распада в 2008 году. Василий Кандинский, художник, родился в ту же дату в 1866 году в Москве. Он изучал юриспруденцию и экономику, а в возрасте 30 лет оставил карьеру преподавателя права, чтобы изучать живопись в Мюнхене. Он считается одним из основоположников абстрактного искусства. Преслер скончался в 2023 году, а Кандинский в 1944 году.",
+     "hard": "Менахем Преслер, пианист, родился 16 декабря 1923 года в Магдебурге в Германии под именем Макс Якоб Преслер. В 1939 году его семья бежала из нацистской Германии сначала в Италию, а затем в Хайфу, и он начал использовать имя Менахем. В 1946 году он победил на Международном конкурсе пианистов имени Дебюсси в Сан-Франциско, а в 1947 году играл в Карнеги-холле с Филадельфийским оркестром под управлением Юджина Орманди. В 1955 году было создано «Трио Боз-Ар», и Преслер был единственным участником, который играл в нем на протяжении всего его существования, вплоть до распада в 2008 году. С 1955 года он преподавал в Индианском университете. В декабре 2013 года в возрасте 90 лет он впервые выступил с Берлинским филармоническим оркестром на Новогоднем концерте. Он также получил звание почетного доктора Университета имени Бен-Гуриона и скончался в 2023 году. Василий Кандинский родился 16 декабря 1866 года в Москве (4 декабря по юлианскому календарю). Он изучал юриспруденцию и экономику и преподавал право в Московском университете. В 1896 году в возрасте 30 лет он оставил эту карьеру и изучал живопись в Мюнхене. После 1911 года он вместе с другими художниками создал группу «Синий всадник». В 1922 году он начал преподавать в Баухаусе после приглашения его основателя Вальтера Гропиуса и преподавал там до его закрытия в 1933 году. В его картинах были связаны цвет и музыка: согласно Википедии, во время рисования он слышал звуки. Его книга «О духовном в искусстве» вышла в свет в 1911 году. Он скончался в 1944 году.",
+     "questions": [
+      "Любите ли вы классическую музыку? Что вам запомнилось из того, что вы слышали?",
+      "Какая картина или какой художник ваши любимые, и почему?",
+      "Есть ли музыка, которая заставляет вас видеть цвета или образы? Расскажите."
+     ],
+     "qlevels": {
+      "easy": [
+       "Был ли Менахем Преслер пианистом?",
+       "Был ли Кандинский художником?",
+       "Приехал ли Преслер в Хайфу или в Париж?"
+      ],
+      "medium": [
+       "В каком городе родился Кандинский?",
+       "Что изучал Кандинский до того, как начал рисовать?",
+       "В каком городе в Израиле поселилась семья Преслер?"
+      ],
+      "hard": [
+       "В каком году Преслер выиграл конкурс имени Дебюсси?",
+       "В каком возрасте Кандинский решил заняться живописью?",
+       "До какого года Преслер играл в Трио Бозар?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Nacidos hoy: Menahem Pressler y Vasili Kandinsky",
+     "easy": "Hoy dos personas famosas celebran su cumpleaños.\nMenahem Pressler fue pianista.\nNació en Alemania y llegó a Haifa.\nVasili Kandinsky fue pintor.\nNació en Rusia, en Moscú.\nPintaba cuadros abstractos.",
+     "medium": "Menahem Pressler, pianista, nació el 16 de diciembre de 1923 en Magdeburgo, Alemania. En 1939 su familia huyó de Alemania, a través de Italia, hacia Haifa. En 1946 ganó el Concurso Internacional de Piano Claude Debussy en San Francisco y comenzó una carrera en EE. UU. En 1955 se fundó el Trío Beaux Arts, en el que tocó hasta su disolución en 2008. Vasili Kandinsky, pintor, nació en la misma fecha en 1866 en Moscú. Estudió derecho y economía, y a los 30 años dejó una carrera en la enseñanza del derecho para estudiar pintura en Múnich. Es considerado uno de los pioneros del arte abstracto. Pressler falleció en 2023 y Kandinsky en 1944.",
+     "hard": "Menahem Pressler, pianista, nació el 16 de diciembre de 1923 en Magdeburgo, Alemania, con el nombre de Max Jacob Pressler. En 1939 su familia huyó de la Alemania nazi, primero a Italia y luego a Haifa, y él comenzó a usar el nombre Menahem. En 1946 ganó el Concurso Internacional de Piano Claude Debussy en San Francisco, y en 1947 tocó en el Carnegie Hall con la Orquesta de Filadelfia bajo la dirección de Eugene Ormandy. En 1955 se fundó el Trío Beaux Arts, y Pressler fue el único miembro que tocó en él durante toda su existencia, hasta que se disolvió en 2008. Desde 1955 enseñó en la Universidad de Indiana. En diciembre de 2013, a los 90 años, actuó por primera vez con la Filarmónica de Berlín en el concierto de Nochevieja. También recibió un doctorado honoris causa de la Universidad Ben-Gurión, y falleció en 2023. Vasili Kandinsky nació el 16 de diciembre de 1866 en Moscú (4 de diciembre según el calendario juliano). Estudió derecho y economía, y enseñó derecho en la Universidad de Moscú. En 1896, a los 30 años, dejó esa carrera y estudió pintura en Múnich. Después de 1911 fundó junto con otros artistas el grupo El Jinete Azul. En 1922 comenzó a enseñar en la Bauhaus, tras ser invitado por su fundador Walter Gropius, y enseñó allí hasta su cierre en 1933. En sus pinturas, el color y la música estaban conectados: según Wikipedia, escuchaba sonidos mientras pintaba. Su libro De lo espiritual en el arte se publicó en 1911. Falleció en 1944.",
+     "questions": [
+      "¿Les gusta la música clásica a ustedes? ¿Qué recuerdan haber escuchado?",
+      "¿Cuál es su cuadro o pintor favorito, y por qué?",
+      "¿Hay alguna música que les haga ver colores o imágenes a ustedes? Cuéntennos."
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Fue Menahem Pressler pianista?",
+       "¿Fue Kandinsky un pintor?",
+       "¿Llegó Pressler a Haifa o a París?"
+      ],
+      "medium": [
+       "¿En qué ciudad nació Kandinsky?",
+       "¿Qué estudió Kandinsky antes de empezar a pintar?",
+       "¿En qué ciudad de Israel se instaló la familia Pressler?"
+      ],
+      "hard": [
+       "¿En qué año ganó Pressler el concurso Debussy?",
+       "¿A qué edad decidió Kandinsky estudiar pintura?",
+       "¿Hasta qué año tocó Pressler en el Trío Beaux Arts?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-16-transport-1",
@@ -296,7 +943,114 @@
    ],
    "verified": true,
    "date": "2026-12-16",
-   "ts": 1797375600
+   "ts": 1797375600,
+   "tr": {
+    "en": {
+     "title": "More trains during peak hours: From 26 December",
+     "easy": "The trains will arrive at a higher frequency.\nThe change starts on 26 December.\nThis is on the Be'er Sheva-Lod line.\nThis is also on the Modi'in-Jerusalem line.\nThe change is during rush hours.",
+     "medium": "The Ministry of Transport and Israel Railways announced the reinforcement of trains, starting from Saturday night, 26 December. On the Be'er Sheva-Lod line, there will be five trains an hour in each direction at Be'er Sheva stations during most peak hours. At the Lahavim-Rahat, Kiryat Gat, Kiryat Mal'achi-Yo'av, Mazkeret Batya, Ramla and Lod stations, the frequency will also be reinforced during most peak hours. On the Modi'in-Jerusalem line, two trains an hour will operate in each direction during peak hours. Minister of Transport Keren Turner said that these are significant steps in improving the service to the public. The new direct line will connect the stations on the way to Haifa, with one train an hour, without transferring.",
+     "hard": "The Ministry of Transport and Israel Railways announced on 15 December an increase in the frequency of trains on the southern line and on the line between Modi'in and Jerusalem, starting from Saturday night, 26 December. On the Be'er Sheva-Lod line, the frequency at Be'er Sheva stations will be reinforced to \"five trains per hour in each direction during most peak hours.\" Reinforcement of frequency during most peak hours will also be at the Lahavim-Rahat, Kiryat Gat, Kiryat Mal'achi-Yo'av, Mazkeret Batya, Ramla and Lod stations. On the Modi'in-Jerusalem line, two trains per hour will operate in each direction during peak hours. It was further announced about a new direct line: the route of the trains on the Rosh HaAyin North-Hadera East line will be extended to the Haifa Hof HaCarmel station, with one train an hour, to enable a direct journey, without transferring, between the Rosh HaAyin North, Tira-Kochav Ya'ir, Shomron-Tayibe and Hadera East stations and Haifa. On the Modi'in-Jerusalem line, the frequency already rose last month to 3 trains an hour during peak hours. On the Eastern Railway, the frequency will be updated to two trains an hour during peak hours and one train an hour during off-peak hours. The move is made possible thanks to the ETCS level 2 signaling and safety system, which makes it possible to increase frequency on the existing track. Minister of Transport Keren Turner said: \"These are significant steps in improving the service to the public and in making public transport an efficient and attractive alternative to the private car.\" The articles do not state the exact peak hours.",
+     "questions": [
+      "What trains did you travel on in the past? What do you remember from the journey?",
+      "What in your opinion is most important in good public transport?",
+      "Where would you travel by train if there were more trains?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Will there be more trains during rush hours?",
+       "Does the change start on 26 December?",
+       "Is the change also on the Modi'in-Jerusalem line?"
+      ],
+      "medium": [
+       "Which minister said these are significant steps?",
+       "How many trains an hour will there be on the Modi'in-Jerusalem line during peak hours?",
+       "From what date does the reinforcement start?"
+      ],
+      "hard": [
+       "How many trains per hour in each direction will there be in Be'er Sheva during most peak hours?",
+       "Which additional stations are getting reinforcement on the Be'er Sheva-Lod line?",
+       "Where will the new direct line announced from the Eastern Railway and Hadera East lead?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Больше поездов в часы пик: с 26 декабря",
+     "easy": "Поезда будут ходить чаще.\nИзменение вступает в силу 26 декабря.\nЭто на линии Беэр-Шева — Лод.\nЭто также на линии Модиин — Иерусалим.\nИзменение касается часов пик.",
+     "medium": "Министерство транспорта и компания «Израильские железные дороги» сообщили об увеличении числа поездов, начиная с исхода субботы, 26 декабря. На линии Беэр-Шева — Лод на станциях Беэр-Шевы будет ходить пять поездов в час в каждом направлении в большинство часов пик. Также на станциях Лахавим-Рахат, Кирьят-Гат, Кирьят-Малахи — Йоав, Мазкерет-Батья, Рамла и Лод частота движения увеличится в большинство часов пик. На линии Модиин — Иерусалим поезда будут ходить два раза в час в каждом направлении в часы пик. Министр транспорта Мири Регев (здесь имя из текста: Керен Тернер) отметила, что это значительные шаги по улучшению обслуживания населения. Новая прямая линия соединит станции на пути в Хайфу — по одному поезду в час без пересадок.",
+     "hard": "Министерство транспорта и компания «Израильские железные дороги» объявили 15 декабря об увеличении частоты движения поездов на южной линии и на линии между Модиином и Иерусалимом, начиная с исхода субботы, 26 декабря. На линии Беэр-Шева — Лод частота движения на станциях Беэр-Шевы увеличится до «пяти поездов каждый час в каждом направлении в большинство часов пик». Увеличение частоты в большинство часов пик произойдет также на станциях Лахавим-Рахат, Кирьят-Гат, Кирьят-Малахи — Йоав, Мазкерет-Батья, Рамла и Лод. На линии Модиин — Иерусалим будут ходить два поезда каждый час в каждом направлении в часы пик. Было также объявлено о новой прямой линии: маршрут поездов на линии Рош ха-Аин Цафон — Хадера Мизрах будет продлен до станции Хайфа Хоф ха-Кармель — по одному поезду в час, чтобы обеспечить прямую поездку без пересадок между станциями Рош ха-Аин Цафон, Тира — Кохав Яир, Шомрон — Тайбе и Хадера Мизрах и Хайфой. На линии Модиин — Иерусалим частота уже в прошлом месяце выросла до 3 поездов в час в часы пик. На Восточной железнодорожной ветке частота будет скорректирована до двух поездов в час в часы пик и одного поезда в час в часы затишья. Этот шаг стал возможным благодаря системе сигнализации и безопасности ETCS уровня 2, которая позволяет увеличить частоту движения на существующей колее. Министр транспорта Керен Тернер сказала: «Это значительные шаги по улучшению обслуживания населения и превращению общественного транспорта в эффективную и привлекательную альтернативу личному автомобилю». В статьях не указаны точные часы пик.",
+     "questions": [
+      "На каких поездах вы ездили в прошлом? Что вам запомнилось из поездки?",
+      "Что, по вашему мнению, самое главное в хорошем общественном транспорте?",
+      "Куда бы вы поехали на поезде, если бы поездов стало больше?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Станет ли больше поездов в часы пик?",
+       "Начинается ли изменение 26 декабря?",
+       "Касается ли изменение также линии Модиин — Иерусалим?"
+      ],
+      "medium": [
+       "Какой министр сказала, что это значительные шаги?",
+       "Сколько поездов в час будет ходить на линии Модиин — Иерусалим в часы пик?",
+       "С какой даты начинается усиление движения?"
+      ],
+      "hard": [
+       "Сколько поездов каждый час в каждом направлении будет в Беэр-Шеве в большинство часов пик?",
+       "Какие дополнительные станции получают усиление движения на линии Беэр-Шева — Лод?",
+       "Куда будет вести новая прямая линия, объявленная с Восточной ветки и Хадеры Мизрах?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Más trenes en las horas punta: a partir del 26 de diciembre",
+     "easy": "Los trenes llegarán con mayor frecuencia.\nEl cambio empieza el 26 de diciembre.\nEs en la línea Beersheva-Lod.\nTambién es en la línea Modiín-Jerusalén.\nEl cambio es en las horas punta.",
+     "medium": "El Ministerio de Transporte y Ferrocarriles de Israel anunciaron el reforzamiento de los trenes, a partir de la salida del sábado, 26 de diciembre. En la línea Beersheva-Lod habrá en las estaciones de Beersheva cinco trenes por hora en cada dirección, en la mayoría de las horas punta. También en las estaciones de Lahavim-Rahat, Kiryat Gat, Kiryat Malaji-Yoav, Mefaseret Tziyon, Ramla y Lod se reforzará la frecuencia en la mayoría de las horas punta. En la línea Modiín-Jerusalén funcionarán dos trenes por hora en cada dirección en las horas punta. La ministra de Transporte, Miri Regev, dijo que estos son pasos significativos para mejorar el servicio al público. La nueva línea directa conectará las estaciones en el camino a Haifa, en un tren por hora, sin transbordo.",
+     "hard": "El Ministerio de Transporte y Ferrocarriles de Israel anunciaron el 15 de diciembre el aumento de la frecuencia de los trenes en la línea del sur y en la línea entre Modiín y Jerusalén, a partir de la salida del sábado, 26 de diciembre. En la línea Beersheva-Lod se reforzará la frecuencia en las estaciones de Beersheva a \"cinco trenes por hora en cada dirección en la mayoría de las horas punta\". Habrá un reforzamiento en la frecuencia en la mayoría de las horas punta también en las estaciones de Lahavim-Rahat, Kiryat Gat, Kiryat Malaji-Yoav, Mefaseret Tziyon, Ramla y Lod. En la línea Modiín-Jerusalén funcionarán dos trenes por hora en cada dirección en las horas punta. Además se anunció una nueva línea directa: el recorrido de los trenes en la línea Rosh HaAyin Norte-Hadera Este se prolongará hasta la estación de Haifa Hof HaCarmel, en un tren por hora, para permitir un viaje directo, sin transbordo, entre las estaciones de Rosh HaAyin Norte, Tira-Kochav Yair, Shomron-Tayibe y Hadera Este y Haifa. En la línea Modiín-Jerusalén la frecuencia ya aumentó el mes pasado a 3 trenes por hora en las horas punta. En la vía férrea oriental la frecuencia se actualizará a dos trenes por hora en las horas punta y a un tren por hora en las horas valle. La medida es posible gracias al sistema de señalización y seguridad ETCS nivel 2, que permite aumentar la frecuencia en la vía existente. La ministra de Transporte, Miri Regev, dijo: \"Estos son pasos significativos para mejorar el servicio al público y para convertir el transporte público en una alternativa eficiente y atractiva al vehículo privado\". Las notas no señalan las horas punta exactas.",
+     "questions": [
+      "¿En qué trenes viajaron en el pasado? ¿Qué recuerdan del viaje?",
+      "¿Qué creen que es lo más importante en un buen transporte público?",
+      "¿A dónde viajarían en tren si hubiera más trenes?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Habrá más trenes en las horas punta?",
+       "¿Empieza el cambio el 26 de diciembre?",
+       "¿Es el cambio también en la línea Modiín-Jerusalén?"
+      ],
+      "medium": [
+       "¿Qué ministra dijo que estos son pasos significativos?",
+       "¿Cuántos trenes por hora habrá en la línea Modiín-Jerusalén en las horas punta?",
+       "¿Desde qué fecha empieza el reforzamiento?"
+      ],
+      "hard": [
+       "¿Cuántos trenes por hora en cada dirección habrá en Beersheva en la mayoría de las horas punta?",
+       "¿Qué estaciones adicionales reciben un reforzamiento en la línea Beersheva-Lod?",
+       "¿A dónde conducirá la nueva línea directa anunciada desde la vía férrea oriental y Hadera Este?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-15-israel-1",
@@ -434,6 +1188,7 @@
      "hard"
     ],
     "ru": [
+     "easy",
      "medium",
      "hard"
     ],
@@ -2460,9 +3215,9 @@
       ]
      },
      "questions": [
-      "Have you ever come across two people who started working together after a period of distance? How was it?",
-      "In your opinion, why is it important for two senior officials to speak with each other? Explain.",
-      "In your opinion, what helps people start a good first conversation?"
+      "Have you ever encountered two people who started working together after a period of estrangement? What was it like?",
+      "In your opinion, why is it important that two senior functionaries talk to each other? Explain.",
+      "What in your opinion helps people start a good first conversation?"
      ]
     },
     "ru": {
@@ -2488,9 +3243,9 @@
       ]
      },
      "questions": [
-      "Встречали ли вы когда-нибудь двух людей, которые начали работать вместе после периода отчуждения? Как это было?",
-      "Как вы думаете, почему важно, чтобы два руководителя вели диалог друг с другом? Объясните свой ответ.",
-      "Что, по вашему мнению, помогает людям успешно начать первый разговор?"
+      "Сталкивались ли вы когда-нибудь с двумя людьми, которые начали работать вместе после периода отчуждения? Как это было?",
+      "Как вы думаете, почему важно, чтобы два высокопоставленных должностных лица разговаривали друг с другом? Обоснуйте.",
+      "Что, по вашему мнению, помогает людям начать хороший первый разговор?"
      ]
     },
     "es": {
@@ -2516,9 +3271,9 @@
       ]
      },
      "questions": [
-      "¿Alguna vez conocieron a dos personas que comenzaron a trabajar juntas después de un período de distanciamiento? ¿Cómo fue?",
-      "En su opinión, ¿por qué es importante que dos altos funcionarios hablen entre sí? Expliquen su respuesta.",
-      "En su opinión, ¿qué ayuda a las personas a iniciar una buena primera conversación?"
+      "¿Se han encontrado alguna vez con dos personas que empezaron a trabajar juntas después de un periodo de distanciamiento? ¿Cómo fue?",
+      "En su opinión, ¿por qué es importante que dos cargos directivos hablen entre sí? Justifiquen.",
+      "¿Qué creen que ayuda a las personas a iniciar una buena primera conversación?"
      ]
     }
    },
@@ -7171,892 +7926,6 @@
        "¿Cuál es el motivo de la interrupción de los trenes en la línea Karmiel?",
        "¿Durante cuánto tiempo no se permitirá girar a la izquierda en el cruce de Ibn Gabirol y Shoshana Parsitz?",
        "¿Cuántas líneas en Nazaret cambiarán su recorrido durante el fin de semana?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-08-israel-1",
-   "topic": "israel",
-   "title": "איזנקוט: השבעת הממשלה לא לפני יום חמישי",
-   "easy": "גדי איזנקוט הודיע שהצליח להרכיב ממשלה.\nההשבעה בכנסת לא תהיה לפני יום חמישי.\nהמגעים עם יהדות התורה נמשכים.\nיהדות התורה תצביע נגד בלי הסכמות.\nההשבעה צריכה להתקיים תוך שבעה ימים.",
-   "medium": "גוש השינוי בראשות גדי איזנקוט לא יישבע את הממשלה בכנסת לפני יום חמישי, כך דיווח אתר ynet ביום שני. איזנקוט אמר שבידו להרכיב ממשלה, ובימים אלה נמשכים המגעים עם יהדות התורה על הצטרפותה. יו\"ר הכנסת, מתן כהנא, מסר שהתקבלה אצלו הודעתו הרשמית של איזנקוט, ושההשבעה צריכה להתקיים בתוך שבעה ימים, כלומר עד יום שני הבא. חברי כנסת מתלבטים בגוש יכולים לשקול בינתיים אם להתפטר מהכנסת. ביהדות התורה מסרו שיצביעו נגד הממשלה אם לא יהיו הסכמות עם מפלגתו של איזנקוט. מפלגת ש\"ס מתחה ביקורת חריפה על ההכרזה.",
-   "hard": "גוש השינוי בראשות גדי איזנקוט לא יישבע את הממשלה בכנסת לפני יום חמישי, כך דיווח אתר ynet ביום שני. איזנקוט, יו\"ר מפלגת ישר!, אמר שבידו להרכיב ממשלה, ובימים אלה נמשכים המגעים עם יהדות התורה על הצטרפותה. יו\"ר הכנסת, מתן כהנא, מסר שהתקבלה אצלו הודעתו הרשמית של איזנקוט, ושההשבעה צריכה להתקיים בתוך שבעה ימים, כלומר עד יום שני הבא. לשכתו מסרה שהודעה על מועד הישיבה תימסר בהמשך. חברי כנסת מתלבטים בגוש יכולים לשקול בינתיים אם להתפטר מהכנסת. יו\"ר יהדות התורה, יעקב אשר, וחבר הכנסת יצחק פינדרוס נפגשו עם הרב משה הילל הירש להתייעצות. ביהדות התורה מסרו שיצביעו נגד הממשלה אם לא יהיו סיכומים עם ישר!, והעריכו שגם ביום שני הרבנים לא יכריעו. מצד ישר! נמסר לחרדים שההכרזה תינתן עם הסכם או בלעדיו. מפלגת ש\"ס מתחה ביקורת חריפה על ההכרזה וטענה שמדובר באובדן ערכים מוחלט. לפי הדיווח, גוש נתניהו יחד עם יהדות התורה מונה 53 מנדטים. הכתבה מציינת גם שאיזנקוט עשוי להסתמך על הצבעה של כמה מחברי הרשימה המשותפת.",
-   "questions": [
-    "האם אתם זוכרים תקופה שבה הקמת ממשלה לקחה זמן? איך הרגשתם?",
-    "לדעתכם, למה כדאי לתת לכל הצדדים זמן לשקול את צעדיהם? נמקו.",
-    "מה הייתם רוצים לשאול ראש ממשלה חדש?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם ההשבעה תהיה לפני יום חמישי?",
-     "האם המגעים עם יהדות התורה נמשכים?",
-     "ההשבעה צריכה להתקיים תוך שבעה ימים או תוך שנה?"
-    ],
-    "medium": [
-     "מי יו\"ר הכנסת שמסר על ההודעה הרשמית?",
-     "תוך כמה ימים צריכה להתקיים ההשבעה?",
-     "איזו מפלגה מתחה ביקורת חריפה על ההכרזה?"
-    ],
-    "hard": [
-     "כמה מנדטים מונה גוש נתניהו יחד עם יהדות התורה, לפי הדיווח?",
-     "מי יו\"ר יהדות התורה שנפגש עם הרב משה הילל הירש?",
-     "על מה הצהירו ביהדות התורה לגבי ההצבעה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet: איזנקוט לא ישביע ממשלה לפני חמישי, הדדליין: יום שני הבא, 7.12.2026",
-     "url": "https://www.ynet.co.il/news/article/rylfo0qemg"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-08",
-   "ts": 1796683801,
-   "tr": {
-    "en": {
-     "title": "Eisenkot: Government swearing-in not before Thursday",
-     "easy": "Gadi Eisenkot announced that he succeeded in forming a government.\nThe swearing-in in the Knesset will not be before Thursday.\nContacts with United Torah Judaism continue.\nUnited Torah Judaism will vote against without agreements.\nThe swearing-in must take place within seven days.",
-     "medium": "The change bloc led by Gadi Eisenkot will not swear in the government in the Knesset before Thursday, ynet reported on Monday. Eisenkot said that he is able to form a government, and these days contacts continue with United Torah Judaism regarding its joining. Knesset Speaker Matan Kahana delivered that Eisenkot's official announcement was received by him, and that the swearing-in must take place within seven days, meaning until next Monday. Hesitant Knesset members in the bloc can consider in the meantime whether to resign from the Knesset. In United Torah Judaism they delivered that they will vote against the government if there are no agreements with Eisenkot's party. Shas party sharply criticized the declaration.",
-     "hard": "The change bloc led by Gadi Eisenkot will not swear in the government in the Knesset before Thursday, ynet reported on Monday. Eisenkot, chairman of the Yashar party!, said that he is able to form a government, and these days contacts continue with United Torah Judaism regarding its joining. Knesset Speaker Matan Kahana delivered that Eisenkot's official announcement was received by him, and that the swearing-in must take place within seven days, meaning until next Monday. His office delivered that an announcement on the date of the session will be delivered later. Hesitant Knesset members in the bloc can consider in the meantime whether to resign from the Knesset. United Torah Judaism Chairman Yitzhak Goldknopf and Knesset Member Yitzhak Pindrus met with Rabbi Moshe Hillel Hirsch for consultation. In United Torah Judaism they delivered that they will vote against the government if there are no understandings with Yashar!, and estimated that even on Monday the rabbis will not decide. From Yashar! it was delivered to the ultra-Orthodox that the declaration will be given with an agreement or without it. Shas party sharply criticized the declaration and claimed it is a matter of complete loss of values. According to the report, Netanyahu's bloc together with United Torah Judaism numbers 53 mandates. The article also notes that Eisenkot may rely on a vote of some members of the Joint List.",
-     "qlevels": {
-      "easy": [
-       "Will the swearing-in be before Thursday?",
-       "Do contacts with United Torah Judaism continue?",
-       "Must the swearing-in take place within seven days or within a year?"
-      ],
-      "medium": [
-       "Who is the Knesset Speaker who delivered on the official announcement?",
-       "Within how many days must the swearing-in take place?",
-       "Which party sharply criticized the declaration?"
-      ],
-      "hard": [
-       "How many mandates does Netanyahu's bloc together with United Torah Judaism number, according to the report?",
-       "Who is the United Torah Judaism chairman who met with Rabbi Moshe Hillel Hirsch?",
-       "What did they declare in United Torah Judaism regarding the vote?"
-      ]
-     },
-     "questions": [
-      "Do you remember a time when forming a government took time? How did you feel?",
-      "In your opinion, why is it worthwhile to give all parties time to consider their moves? Explain.",
-      "What would you like to ask a new prime minister?"
-     ]
-    },
-    "ru": {
-     "title": "Айзенкот: приведение правительства к присяге состоится не раньше четверга",
-     "easy": "Гади Айзенкот сообщил, что сумел сформировать правительство.\nПриведение к присяге в Кнессете состоится не раньше четверга.\nПереговоры с «Яадут ха-Тора» продолжаются.\n«Яадут ха-Тора» проголосует против без достижения договоренностей.\nПриведение к присяге должно состояться в течение 7 дней.",
-     "medium": "Блок перемен под руководством Гади Айзенкота не приведет правительство к присяге в Кнессете раньше четверга, как сообщил сайт ynet в понедельник. Айзенкот заявил, что ему удалось сформировать правительство, и в эти дни продолжаются переговоры с «Яадут ха-Тора» о ее присоединении. Председатель Кнессета Матан Кахана сообщил, что им было получено официальное уведомление от Айзенкота и что приведение к присяге должно состояться в течение 7 дней, то есть до следующего понедельника. Колеблющиеся депутаты Кнессета в блоке могут тем временем подумать о том, чтобы уйти в отставку из Кнессета. В «Яадут ха-Тора» сообщили, что проголосуют против правительства, если не будет договоренностей с партией Айзенкота. Партия ШАС выступила с резкой критикой этого заявления.",
-     "hard": "Блок перемен под руководством Гади Айзенкота не приведет правительство к присяге в Кнессете раньше четверга, как сообщил сайт ynet в понедельник. Айзенкот, председатель партии «Яшар», заявил, что ему удалось сформировать правительство, и в эти дни продолжаются переговоры с «Яадут ха-Тора» о ее присоединении. Председатель Кнессета Матан Кахана сообщил, что им было получено официальное уведомление от Айзенкота и что приведение к присяге должно состояться в течение 7 дней, то есть до следующего понедельника. Его канцелярия сообщила, что сообщение о дате заседания будет передано позже. Колеблющиеся депутаты Кнессета в блоке могут тем временем подумать о том, чтобы уйти в отставку из Кнессета. Председатель «Яадут ха-Тора» Яков Ашер и депутат Кнессета Ицхак Пиндрус встретились с раввином Моше Гилелем Хиршем для консультации. В «Яадут ха-Тора» сообщили, что проголосуют против правительства, если не будет договоренностей с «Яшар!», и предположили, что и в понедельник раввины не примут решение. Со стороны «Яшар!» ультраортодоксам было передано, что заявление будет сделано с соглашением или без него. Партия ШАС выступила с резкой критикой этого заявления и утверждает, что речь идет об абсолютной утрате ценностей. Согласно сообщению, блок Нетаньяху вместе с «Яадут ха-Тора» насчитывает 53 мандата. В статье также отмечается, что Айзенкот может положиться на голоса нескольких депутатов из Объединенного списка.",
-     "qlevels": {
-      "easy": [
-       "Состоится ли приведение к присяге до четверга?",
-       "Продолжаются ли переговоры с «Яадут ха-Тора»?",
-       "Приведение к присяге должно состояться в течение 7 дней или в течение года?"
-      ],
-      "medium": [
-       "Кто председатель Кнессета, который сообщил об официальном уведомлении?",
-       "В течение скольких дней должно состояться приведение к присяге?",
-       "Какая партия выступила с резкой критикой объявления?"
-      ],
-      "hard": [
-       "Сколько мандатов насчитывает блок Нетаньяху вместе с «Яадут ха-Тора», согласно сообщению?",
-       "Кто председатель «Яадут ха-Тора», который встретился с раввином Моше Гилелем Хиршем?",
-       "Что заявили в «Яадут ха-Тора» по поводу голосования?"
-      ]
-     },
-     "questions": [
-      "Помните ли вы времена, когда формирование правительства занимало много времени? Что вы тогда чувствовали?",
-      "Как вы думаете, почему стоит дать всем сторонам время обдумать свои шаги? Объясните свой ответ.",
-      "О чём бы вы хотели спросить нового премьер-министра?"
-     ]
-    },
-    "es": {
-     "title": "Eisenkot: La jura del gobierno no será antes del jueves",
-     "easy": "Gadi Eisenkot anunció que logró formar un gobierno.\nLa jura en la Knéset no será antes del jueves.\nLos contactos con el Judaísmo Unificado de la Torá continúan.\nEl Judaísmo Unificado de la Torá votará en contra sin acuerdos.\nLa jura debe llevarse a cabo en el plazo de siete días.",
-     "medium": "El bloque del cambio encabezado por Gadi Eisenkot no jurará el gobierno en la Knéset antes del jueves, según informó el sitio ynet el lunes. Eisenkot dijo que está en sus manos formar un gobierno, y en estos días continúan los contactos con el Judaísmo Unificado de la Torá sobre su ingreso. El presidente de la Knéset, Matan Kahana, informó que recibió la notificación oficial de Eisenkot, y que la jura debe llevarse a cabo en el plazo de siete días, es decir, hasta el próximo lunes. Los miembros de la Knéset indecisos del bloque pueden evaluar entretanto si renunciar a la Knéset. Desde el Judaísmo Unificado de la Torá informaron que votarán en contra del gobierno si no hay acuerdos con el partido de Eisenkot. El partido Shas criticó duramente el anuncio.",
-     "hard": "El bloque del cambio encabezado por Gadi Eisenkot no jurará el gobierno en la Knéset antes del jueves, según informó el sitio ynet el lunes. Eisenkot, presidente del partido Yashar, dijo que está en sus manos formar un gobierno, y en estos días continúan los contactos con el Judaísmo Unificado de la Torá sobre su ingreso. El presidente de la Knéset, Matan Kahana, informó que recibió la notificación oficial de Eisenkot, y que la jura debe llevarse a cabo en el plazo de siete días, es decir, hasta el próximo lunes. Su oficina informó que el aviso sobre la fecha de la sesión se dará más adelante. Los miembros de la Knéset indecisos del bloque pueden evaluar entretanto si renunciar a la Knéset. El presidente del Judaísmo Unificado de la Torá, Yitzhak Goldknopf, y el miembro de la Knéset Yitzhak Pindrus se reunieron con el rabino Moshe Hillel Hirsch para realizar una consulta. Desde el Judaísmo Unificado de la Torá informaron que votarán en contra del gobierno si no hay entendimientos con Yashar, y estimaron que tampoco el lunes los rabinos decidirán. Desde Yashar se le transmitió a los ultraortodoxos que el anuncio se dará con acuerdo o sin él. El partido Shas criticó duramente el anuncio y argumentó que se trata de una pérdida absoluta de valores. Según el informe, el bloque de Netanyahu junto con el Judaísmo Unificado de la Torá cuenta con 53 mandatos. El artículo también señala que Eisenkot podría basarse en el voto de algunos de los miembros de la Lista Conjunta.",
-     "qlevels": {
-      "easy": [
-       "¿La jura será antes del jueves?",
-       "¿Continúan los contactos con el Judaísmo Unificado de la Torá?",
-       "¿La jura debe llevarse a cabo en el plazo de siete días o en el plazo de un año?"
-      ],
-      "medium": [
-       "¿Quién es el presidente de la Knéset que informó sobre la notificación oficial?",
-       "¿En el plazo de cuántos días debe llevarse a cabo la jura?",
-       "¿Qué partido criticó duramente el anuncio?"
-      ],
-      "hard": [
-       "¿Cuántos mandatos cuenta el bloque de Netanyahu junto con el Judaísmo Unificado de la Torá, según el informe?",
-       "¿Quién es el presidente del Judaísmo Unificado de la Torá que se reunió con el rabino Moshe Hillel Hirsch?",
-       "¿Qué declararon en el Judaísmo Unificado de la Torá respecto a la votación?"
-      ]
-     },
-     "questions": [
-      "¿Recuerdan alguna época en la que formar un gobierno tomó tiempo? ¿Cómo se sintieron?",
-      "En su opinión, ¿por qué conviene dar tiempo a todas las partes para sopesar sus pasos? Expliquen su respuesta.",
-      "¿Qué les gustaría preguntarle a un nuevo primer ministro?"
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-08-israel-2",
-   "topic": "israel",
-   "title": "לפני ההצבעה על הממשלה: מי מתלבט ומה הצעדים הבאים",
-   "easy": "איזנקוט הודיע ליו\"ר הכנסת שהקים ממשלה.\nהממשלה צריכה אישור של הכנסת.\nההצבעה צפויה ביום חמישי או ביום ראשון.\nחברי כנסת מתלבטים אם להתפטר.\nאחד מהם הוא אליסף פרץ.\nהוא לא יתמוך בממשלה.",
-   "medium": "ביום שני הודיע גדי איזנקוט ליו\"ר הכנסת, מתן כהנא, שהצליח להרכיב ממשלה, כך לפי כתבה בישראל היום. עליו להציג לכנסת את הממשלה ואת ההסכמים הקואליציוניים, ולפי הכתבה מספיק רוב רגיל. ההצבעה צפויה ביום חמישי או ביום ראשון, כדי לתת זמן לחברי כנסת מתלבטים להתפטר, כי התפטרות נכנסת לתוקף 48 שעות אחרי מכתב ההתפטרות. חבר הכנסת אליסף פרץ מישר! אמר שהציבור לא יסלח על ממשלה שנשענת על מי שלא מכירים בחמאס כארגון טרור, והציע להשביע ממשלה ולהמשיך מיד לבחירות. עמדתו לא התקבלה, ולפי הכתבה הוא לא יתמוך בממשלה. בכתבה אין תגובה של הליכוד.",
-   "hard": "ביום שני הודיע גדי איזנקוט ליו\"ר הכנסת, מתן כהנא, שהצליח להרכיב ממשלה, כך לפי כתבה בישראל היום. יום קודם הוא הודיע על כך לנשיא המדינה, יצחק הרצוג. עליו להציג לכנסת את הממשלה ואת ההסכמים הקואליציוניים, ולפי הכתבה מספיק רוב רגיל ולא נדרשים 61 תומכים. ההצבעה צפויה ביום חמישי או ביום ראשון, כדי לתת זמן לחברי כנסת מתלבטים להתפטר, כי התפטרות נכנסת לתוקף 48 שעות אחרי מכתב ההתפטרות. חבר הכנסת אליסף פרץ מישר!, מקום 20 ברשימה, אמר בישיבת הסיעה בזום שהציבור לא יסלח על ממשלה שנשענת על מי שלא מכירים בחמאס כארגון טרור. הוא הציע להשביע ממשלה שבראשה איזנקוט ולהמשיך מיד לבחירות. עמדתו לא התקבלה, ולפי הכתבה הוא צפוי להתפטר או להצביע נגד. הכתבה מעריכה שחברי כנסת נוספים מישר! יתפטרו מראש כדי לאפשר לממשלה לעבור. אליסף פרץ אמר שיהיה זה אסון למדינה, אך ציין שאיזנקוט הוא האדם הראוי להוביל. עוד נמסר שניצן אלון צפוי להתמנות לראש המל\"ל. בכתבה אין תגובה של הליכוד או של נתניהו.",
-   "questions": [
-    "איך לדעתכם צריכה להתנהל ההחלפה בין ממשלה ישנה לחדשה?",
-    "מה חשוב לכם שחבר כנסת יעשה כשהוא חולק על מפלגתו? נמקו.",
-    "איזו שאלה הייתם שואלים חבר כנסת?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם הממשלה צריכה אישור של הכנסת?",
-     "ההצבעה צפויה ביום חמישי או ביום ראשון?",
-     "האם אליסף פרץ יתמוך בממשלה?"
-    ],
-    "medium": [
-     "למי הודיע איזנקוט ביום שני שהצליח להרכיב ממשלה?",
-     "תוך כמה שעות נכנסת התפטרות לתוקף?",
-     "מי צפוי להתמנות לראש המל\"ל?"
-    ],
-    "hard": [
-     "מה מקומו של אליסף פרץ ברשימת ישר!?",
-     "מה הציע פרץ לעשות אחרי ההשבעה?",
-     "איזה רוב נדרש לאישור הממשלה, לפי הכתבה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ישראל היום: המתנגדים, ההשבעה והחפיפה עם נתניהו: הדרך של איזנקוט לשלטון, 7.12.2026",
-     "url": "https://www.israelhayom.co.il/news/politics/article/22012869"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-08",
-   "ts": 1796683801,
-   "tr": {
-    "en": {
-     "title": "Before the vote on the government: Who is hesitant and what are the next steps",
-     "easy": "Eisenkot announced to the Knesset Speaker that he formed a government.\nThe government needs approval of the Knesset.\nThe vote is expected on Thursday or on Sunday.\nKnesset members hesitate whether to resign.\nOne of them is Elisaf Peretz.\nHe will not support the government.",
-     "medium": "On Monday Gadi Eisenkot announced to Knesset Speaker Matan Kahana that he succeeded in forming a government, so according to an article in Israel Hayom. He must present to the Knesset the government and the coalition agreements, and according to the article a regular majority is enough. The vote is expected on Thursday or on Sunday, in order to give time to hesitant Knesset members to resign, because resignation enters into effect 48 hours after the resignation letter. Knesset Member Elisaf Peretz from Yashar! said that the public will not forgive a government that relies on those who do not recognize Hamas as a terror organization, and suggested swearing in a government and continuing immediately to elections. His position was not accepted, and according to the article he will not support the government. In the article there is no response from Likud.",
-     "hard": "On Monday, Gadi Eisenkot informed Knesset Speaker Matan Kahana that he succeeded in forming a government, according to an article in Israel Hayom. The previous day, he informed the President of the State, Isaac Herzog. He must present the government and the coalition agreements to the Knesset, and according to the article, a regular majority is sufficient and 61 supporters are not required. The vote is expected on Thursday or on Sunday, to give hesitant Knesset members time to resign, because a resignation takes effect 48 hours after the resignation letter. Knesset member Elyasaf Peretz from Yashar!, spot 20 on the list, said in the faction meeting on Zoom that the public will not forgive a government that relies on those who do not recognize Hamas as a terrorist organization. He proposed swearing in a government headed by Eisenkot and immediately proceeding to elections. His position was not accepted, and according to the article, he is expected to resign or vote against. The article estimates that additional Knesset members from Yashar! will resign in advance to allow the government to pass. Elyasaf Peretz said it would be a disaster for the country, but noted that Eisenkot is the proper person to lead. It was also reported that Nitzan Alon is expected to be appointed head of the National Security Council. The article contains no response from Likud or from Netanyahu.",
-     "qlevels": {
-      "easy": [
-       "Does the government need approval from the Knesset?",
-       "Is the vote expected on Thursday or on Sunday?",
-       "Will Elyasaf Peretz support the government?"
-      ],
-      "medium": [
-       "Who did Eisenkot inform on Monday that he succeeded in forming a government?",
-       "Within how many hours does a resignation take effect?",
-       "Who is expected to be appointed head of the National Security Council?"
-      ],
-      "hard": [
-       "What is Elyasaf Peretz's spot on the Yashar! list?",
-       "What did Peretz propose to do after the swearing-in?",
-       "What majority is required for the approval of the government, according to the article?"
-      ]
-     },
-     "questions": [
-      "In your opinion, how should the transition between an old government and a new one be conducted?",
-      "What is important to you that a Knesset member do when he disagrees with his party? Explain.",
-      "What question would you ask a Knesset member?"
-     ]
-    },
-    "ru": {
-     "title": "Перед голосованием по правительству: кто колеблется и каковы следующие шаги",
-     "easy": "Айзенкот сообщил председателю Кнессета, что создал правительство.\nПравительство нуждается в утверждении Кнессета.\nГолосование ожидается в четверг или в воскресенье.\nДепутаты Кнессета колеблются, уходить ли в отставку.\nОдин из них — Элисаф Перец.\nОн не поддержит правительство.",
-     "medium": "В понедельник Гади Айзенкот сообщил председателю Кнессета Матану Кахане, что сумел сформировать правительство, согласно статье в «Исраэль ха-йом». Он должен представить Кнессету правительство и коалиционные соглашения, и, согласно статье, достаточно обычного большинства. Голосование ожидается в четверг или в воскресенье, чтобы дать колеблющимся депутатам Кнессета время подать в отставку, так как отставка вступает в силу через 48 часов после письма об отставке. Депутат Кнессета Элисаф Перец из «Яшар!» заявил, что общественность не простит правительство, которое опирается на тех, кто не признает ХАМАС террористической организацией, и предложил привести правительство к присяге и немедленно продолжить выборами. Его позиция не была принята, и, согласно статье, он не поддержит правительство. В статье нет реакции «Ликуда».",
-     "hard": "В понедельник Гади Айзенкот сообщил спикеру Кнессета Матану Кахане, что ему удалось сформировать правительство, об этом говорится в статье в газете «Исраэль ха-йом». Днем ранее он сообщил об этом президенту страны Ицхаку Герцогу. Он должен представить Кнессет правительство и коалиционные соглашения, и, согласно статье, достаточно простого большинства и 61 сторонник не требуется. Голосование ожидается в четверг или в воскресенье, чтобы дать время сомневающимся депутатам Кнессета подать в отставку, так как отставка вступает в силу через 48 часов после письма об отставке. Депутат Кнессета Элисаф Перец от партии «Йошер!», занимающий 20 место в списке, заявил на заседании фракции в зуме, что общественность не простит правительство, которое опирается на тех, кто не признает ХАМАС террористической организацией. Он предложил привести к присяге правительство во главе с Айзенкотом и сразу же перейти к выборам. Его позиция не была принята, и, согласно статье, он, как ожидается, подает в отставку или проголосует против. В статье предполагается, что другие депутаты Кнессета от партии «Йошер!» уйдут в отставку заранее, чтобы позволить правительству пройти. Элисаф Перец сказал, что это будет катастрофой для страны, но отметил, что Айзенкот — подходящий человек для руководства. Также сообщается, что Ницан Алон должен быть назначен главой Совета национальной безопасности. В статье нет реакции «Ликуд» или Нетаньяху.",
-     "qlevels": {
-      "easy": [
-       "Нужно ли правительству одобрение Кнессета?",
-       "Голосование ожидается в четверг или в воскресенье?",
-       "Поддержит ли Элисаф Перец правительство?"
-      ],
-      "medium": [
-       "Кому Айзенкот сообщил в понедельник, что ему удалось сформировать правительство?",
-       "Через сколько часов отставка вступает в силу?",
-       "Кто должен быть назначен главой Совета национальной безопасности?"
-      ],
-      "hard": [
-       "Каково место Элисафа Переца в списке «Йошер!»?",
-       "Что предложил Перец сделать после приведения к присяге?",
-       "Какое большинство требуется для утверждения правительства, согласно статье?"
-      ]
-     },
-     "questions": [
-      "Как, по вашему мнению, должна проходить передача дел от старого правительства новому?",
-      "Что, по-вашему, важно сделать депутату Кнессета, когда он не согласен со своей партией? Объясните свой ответ.",
-      "Какой вопрос вы бы задали депутату Кнессета?"
-     ]
-    },
-    "es": {
-     "title": "Antes de la votación sobre el gobierno: quién duda y cuáles son los próximos pasos",
-     "easy": "Eisenkot le anunció al presidente de la Knéset que formó un gobierno.\nEl gobierno necesita la aprobación de la Knéset.\nLa votación está prevista para el jueves o para el domingo.\nLos miembros de la Knéset dudan si renunciar.\nUno de ellos es Elyasaf Peretz.\nÉl no apoyará al gobierno.",
-     "medium": "El lunes, Gadi Eisenkot le anunció al presidente de la Knéset, Matan Kahana, que logró formar un gobierno, según un artículo en Israel Hayom. Él debe presentar a la Knéset el gobierno y los acuerdos de coalición, y según el artículo alcanza con una mayoría simple. La votación está prevista para el jueves o para el domingo, para dar tiempo a los miembros de la Knéset indecisos a renunciar, porque una renuncia entra en vigencia 48 horas después de la carta de renuncia. El miembro de la Knéset Elyasaf Peretz de Yashar dijo que el público no perdonará un gobierno que se apoya en quienes no reconocen a Hamás como una organización terrorista, y propuso jurar un gobierno e ir inmediatamente a elecciones. Su postura no fue aceptada, y según el artículo él no apoyará al gobierno. En el artículo no hay respuesta del Likud.",
-     "hard": "El lunes, Gadi Eisenkot le comunicó al presidente de la Knéset, Matan Kahana, que logró formar gobierno, según un artículo en Israel Hayom. Un día antes se lo había comunicado al presidente del Estado, Itzhak Herzog. Debe presentar a la Knéset el gobierno y los acuerdos de coalición, y según el artículo basta con una mayoría simple y no se requieren 61 partidarios. La votación está prevista para el jueves o el domingo, para dar tiempo a los miembros de la Knéset indecisos a renunciar, ya que la renuncia entra en vigor 48 horas después de la carta de renuncia. El miembro de la Knéset Elisaf Peretz de Yashar!, el puesto 20 en la lista, dijo en la reunión de la facción por Zoom que el público no perdonará un gobierno que se apoye en quienes no reconocen a Hamás como una organización terrorista. Propuso investir un gobierno encabezado por Eisenkot e ir inmediatamente a elecciones. Su postura no fue aceptada, y según el artículo se espera que renuncie o vote en contra. El artículo estima que más miembros de la Knéset de Yashar! renunciarán de antemano para permitir que el gobierno pase. Elisaf Peretz dijo que sería un desastre para el país, pero señaló que Eisenkot es la persona adecuada para liderar. También se informó que se espera que Nitzan Alon sea nombrado jefe del Consejo de Seguridad Nacional. En el artículo no hay reacción del Likud ni de Netanyahu.",
-     "qlevels": {
-      "easy": [
-       "¿Necesita el gobierno la aprobación de la Knéset?",
-       "¿La votación está prevista para el jueves o para el domingo?",
-       "¿Apoyará Elisaf Peretz al gobierno?"
-      ],
-      "medium": [
-       "¿A quién le comunicó Eisenkot el lunes que logró formar gobierno?",
-       "¿Dentro de cuántas horas entra en vigor una renuncia?",
-       "¿Quién se espera que sea nombrado jefe del Consejo de Seguridad Nacional?"
-      ],
-      "hard": [
-       "¿Cuál es el puesto de Elisaf Peretz en la lista de Yashar!?",
-       "¿Qué propuso Peretz hacer después de la investidura?",
-       "¿Qué mayoría se requiere para la aprobación del gobierno, según el artículo?"
-      ]
-     },
-     "questions": [
-      "¿Cómo creen que debería llevarse a cabo el cambio entre un gobierno anterior y uno nuevo?",
-      "¿Qué es importante para ustedes que haga un miembro de la Knéset cuando no está de acuerdo con su partido? Expliquen su respuesta.",
-      "¿Qué pregunta le harían a un miembro de la Knéset?"
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-08-world-1",
-   "topic": "world",
-   "title": "בגמביה מצביעים בגולות: הקלפי מצלצלת בכל הצבעה",
-   "easy": "בגמביה שבאפריקה התקיימו בחירות.\nהמצביעים לא קיבלו פתק.\nכל מצביע קיבל גולת זכוכית.\nהוא הטיל אותה למכל של המועמד.\nבכל הצבעה נשמע צלצול.",
-   "medium": "בגמביה שבאפריקה התקיימו ביום שבת בחירות לנשיאות, ושיטת ההצבעה בהן ייחודית: במקום פתק מקבל כל מצביע גולת זכוכית אחת. מאחורי הפרגוד מחכים מכלי מתכת, צבועים בצבעי המפלגות ועליהם תמונות המועמדים, והמצביע מטיל את הגולה אל המכל של מי שבחר. בתוך כל מכל מותקן פעמון, ולכן בכל הצבעה נשמע צלצול. עובדי הקלפי יודעים שנעשתה הצבעה, בלי לדעת למי. הנשיא המכהן, אדמה בארו, ניצח עם 39.3 אחוזים מהקולות וזכה בכהונה שלישית. יריבו העיקרי, אוסיינו דרבו, קיבל 34.5 אחוזים.",
-   "hard": "בגמביה שבאפריקה התקיימו ביום שבת בחירות לנשיאות, ושיטת ההצבעה בהן ייחודית: במקום פתק מקבל כל מצביע גולת זכוכית אחת. מאחורי הפרגוד מחכים מכלי מתכת, צבועים בצבעי המפלגות ועליהם תמונות המועמדים, והמצביע מטיל את הגולה דרך צינור קטן אל המכל של מי שבחר. בתוך כל מכל מותקן פעמון, ולכן בכל הצבעה נשמע צלצול. עובדי הקלפי יודעים שנעשתה הצבעה, בלי לדעת למי, והצלצולים החוזרים חושפים גם ניסיון להטיל יותר מגולה אחת. בסגירת הקלפיות פותחים את המכלים וסופרים את הגולות במגשים לעיני נציגי המפלגות. השיטה נהוגה מ-1960, בתקופה שבה מעט תושבים ידעו קרוא וכתוב. לדברי יו\"ר ועדת הבחירות, ג'וזף קולי, היא מהירה לספירה וידידותית לסביבה, כי אפשר להשתמש בגולות ובמכלים שוב ושוב. בבחירות היו כ-1.15 מיליון בעלי זכות בחירה, כ-1,800 קלפיות ושבעה מועמדים. שיעור ההצבעה היה 68.8 אחוזים. הנשיא המכהן, אדמה בארו, ניצח עם 39.3 אחוזים וזכה בכהונה שלישית, ויריבו אוסיינו דרבו קיבל 34.5 אחוזים. בארו ניצח ב-2017 את יחיא ג'אמה, ששלט במדינה 22 שנה.",
-   "questions": [
-    "האם הייתם רוצים להצביע בגולה במקום בפתק? למה?",
-    "איזו דרך הצבעה זכורה לכם מהבחירות הראשונות שבהן השתתפתם?",
-    "מה לדעתכם חשוב שיהיה בשיטת הצבעה טובה? נמקו."
-   ],
-   "qlevels": {
-    "easy": [
-     "האם כל מצביע קיבל גולת זכוכית?",
-     "הגולה מוטלת למכל של המועמד או לפתק?",
-     "האם בכל הצבעה נשמע צלצול?"
-    ],
-    "medium": [
-     "באיזה יום התקיימו הבחירות?",
-     "מה מותקן בתוך כל מכל?",
-     "מי ניצח בבחירות?"
-    ],
-    "hard": [
-     "מאיזו שנה נהוגה השיטה?",
-     "כמה קלפיות היו בבחירות?",
-     "מה היה שיעור ההצבעה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet: הקלפי מצלצלת בכל הצבעה: באפריקה בוחרים נשיא באמצעות גולות, 6.12.2026",
-     "url": "https://www.ynet.co.il/news/article/h1kntxxlme"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-08",
-   "ts": 1796683801,
-   "tr": {
-    "en": {
-     "title": "In Gambia they vote with marbles: the ballot box rings with every vote",
-     "easy": "In Gambia in Africa, elections were held.\nThe voters did not receive a slip.\nEvery voter received a glass marble.\nHe dropped it into the candidate's container.\nIn every vote a ring is heard.",
-     "medium": "In Gambia in Africa, presidential elections were held on Saturday, and the voting method in them is unique: instead of a slip, each voter receives one glass marble. Behind the curtain wait metal containers, painted in the parties' colors and bearing the candidates' pictures, and the voter drops the marble into the container of the one they chose. Inside each container a bell is installed, and therefore in every vote a ring is heard. The polling station workers know that a vote was cast, without knowing for whom. The incumbent president, Adama Barrow, won with 39.3 percent of the votes and won a third term. His main rival, Ousainou Darboe, received 34.5 percent.",
-     "hard": "In Gambia in Africa, presidential elections were held on Saturday, and the voting method in them is unique: instead of a slip, each voter receives one glass marble. Behind the curtain wait metal containers, painted in the parties' colors and bearing the candidates' pictures, and the voter drops the marble through a small pipe into the container of the one they chose. Inside each container a bell is installed, and therefore in every vote a ring is heard. The polling station workers know that a vote was cast, without knowing for whom, and the repeating rings also expose an attempt to drop more than one marble. Upon the closing of the polling stations, the containers are opened and the marbles are counted in trays in front of the party representatives. The method has been practiced since 1960, during a period when few residents knew how to read and write. According to the chairman of the election committee, Joseph Colley, it is fast to count and environmentally friendly, because the marbles and containers can be used over and over again. In the elections there were about 1.15 million eligible voters, about 1,800 polling stations and seven candidates. The voter turnout was 68.8 percent. The incumbent president, Adama Barrow, won with 39.3 percent and won a third term, and his rival Ousainou Darboe received 34.5 percent. Barrow defeated Yahya Jammeh in 2017, who ruled the country for 22 years.",
-     "qlevels": {
-      "easy": [
-       "Did every voter receive a glass marble?",
-       "Is the marble dropped into the candidate's container or to a slip?",
-       "Is a ring heard in every vote?"
-      ],
-      "medium": [
-       "On which day were the elections held?",
-       "What is installed inside each container?",
-       "Who won the elections?"
-      ],
-      "hard": [
-       "Since which year has the method been practiced?",
-       "How many polling stations were there in the elections?",
-       "What was the voter turnout?"
-      ]
-     },
-     "questions": [
-      "Would you like to vote with a marble instead of a slip? Why?",
-      "What voting method do you remember from the first elections you took part in?",
-      "In your opinion, what is important to have in a good voting system? Explain."
-     ]
-    },
-    "ru": {
-     "title": "В Гамбии голосуют стеклянными шариками: урна звонит при каждом голосовании",
-     "easy": "В Гамбии в Африке прошли выборы.\nИзбиратели не получили бюллетень.\nКаждый избиратель получил стеклянный шарик.\nОн бросил его в контейнер кандидата.\nПри каждом голосовании слышен звон.",
-     "medium": "В Гамбии в Африке в субботу прошли президентские выборы, и система голосования в них уникальна: вместо бюллетеня каждый избиратель получает один стеклянный шарик. За ширмой ждут металлические контейнеры, окрашенные в цвета партий и с фотографиями кандидатов на них, и избиратель бросает шарик в контейнер того, кого он выбрал. Внутри каждого контейнера установлен колокольчик, и поэтому при каждом голосовании слышен звон. Работники избирательного участка знают, что было совершено голосование, не зная, за кого. Действующий президент Адама Бэрроу победил с 39.3 процента голосов и завоевал третий срок. Его главный оппонент Усейну Дарбо получил 34.5 процента.",
-     "hard": "В Гамбии в Африке в субботу прошли президентские выборы, и система голосования в них уникальна: вместо бюллетеня каждый избиратель получает один стеклянный шарик. За ширмой ждут металлические контейнеры, окрашенные в цвета партий и с фотографиями кандидатов на них, и избиратель бросает шарик через небольшую трубку в контейнер того, кого он выбрал. Внутри каждого контейнера установлен колокольчик, и поэтому при каждом голосовании слышен звон. Работники избирательного участка знают, что было совершено голосование, не зная, за кого, а повторяющиеся звонки также разоблачают попытку бросить больше одного шарика. При закрытии участков контейнеры открывают и считают шарики на подносах на глазах у представителей партий. Система применяется с 1960 года, в период, когда мало жителей умели читать и писать. По словам председателя избирательной комиссии Джозефа Коли, она быстра в подсчете и экологична, так как шариками и контейнерами можно пользоваться снова и снова. На выборах было около 1.15 миллиона имеющих право голоса, около 1,800 избирательных участков и семь кандидатов. Явка избирателей составила 68.8 процента. Действующий президент Адама Бэрроу победил с 39.3 процента и завоевал третий срок, а его оппонент Усейну Дарбо получил 34.5 процента. Бэрроу победил в 2017 году Яхью Джамме, который правил страной 22 года.",
-     "qlevels": {
-      "easy": [
-       "Получил ли каждый избиратель стеклянный шарик?",
-       "Шарик бросается в контейнер кандидата или в бюллетень?",
-       "Слышен ли при каждом голосовании звон?"
-      ],
-      "medium": [
-       "В какой день прошли выборы?",
-       "Что установлено внутри каждого контейнера?",
-       "Кто победил на выборах?"
-      ],
-      "hard": [
-       "С какого года применяется система?",
-       "Сколько избирательных участков было на выборах?",
-       "Какова была явка избирателей?"
-      ]
-     },
-     "questions": [
-      "Хотели бы вы голосовать шариком вместо бюллетеня? Почему?",
-      "Какой способ голосования вам запомнился с первых выборов, в которых вы участвовали?",
-      "Что, по вашему мнению, должно быть в хорошей системе голосования? Объясните свой ответ."
-     ]
-    },
-    "es": {
-     "title": "En Gambia votan con canicas: la urna suena en cada votación",
-     "easy": "En Gambia, en África, se celebraron elecciones.\nLos votantes no recibieron una papeleta.\nCada votante recibió una canica de vidrio.\nLa arrojó en el recipiente del candidato.\nEn cada votación se escucha un sonido.",
-     "medium": "En Gambia, en África, se celebraron el sábado elecciones presidenciales, y el sistema de votación en ellas es único: en lugar de una papeleta, cada votante recibe una canica de vidrio. Detrás del biombo esperan recipientes de metal, pintados con los colores de los partidos y con las fotos de los candidatos encima, y el votante arroja la canica al recipiente de aquel a quien eligió. Dentro de cada recipiente hay instalada una campana, y por lo tanto en cada votación se escucha un sonido. Los trabajadores de la urna saben que se ha realizado una votación, sin saber a quién. El presidente en funciones, Adama Barrow, ganó con el 39.3 por ciento de los votos y obtuvo un tercer mandato. Su principal rival, Ousainou Darboe, obtuvo el 34.5 por ciento.",
-     "hard": "En Gambia, en África, se celebraron el sábado elecciones presidenciales, y el sistema de votación en ellas es único: en lugar de una papeleta, cada votante recibe una canica de vidrio. Detrás del biombo esperan recipientes de metal, pintados con los colores de los partidos y con las fotos de los candidatos encima, y el votante arroja la canica a través de un tubo pequeño al recipiente de aquel a quien eligió. Dentro de cada recipiente hay instalada una campana, y por lo tanto en cada votación se escucha un sonido. Los trabajadores de la urna saben que se ha realizado una votación, sin saber a quién, y los sonidos repetidos también revelan un intento de arrojar más de una canica. Al cierre de las urnas se abren los recipientes y se cuentan las canicas en bandejas ante los representantes de los partidos. El sistema se utiliza desde 1960, en la época en que pocos residentes sabían leer y escribir. Según el presidente de la comisión electoral, Joseph Colley, es rápido de contar y respetuoso con el medio ambiente, porque se puede usar las canicas y los recipientes una y otra vez. En las elecciones hubo unos 1.15 millones de personas con derecho a voto, unas 1,800 urnas y siete candidatos. La tasa de participación fue del 68.8 por ciento. El presidente en funciones, Adama Barrow, ganó con el 39.3 por ciento y obtuvo un tercer mandato, y su rival Ousainou Darboe obtuvo el 34.5 por ciento. Barrow venció en 2017 a Yahya Jammeh, que gobernó el país durante 22 años.",
-     "qlevels": {
-      "easy": [
-       "¿Recibió cada votante una canica de vidrio?",
-       "¿La canica se arroja al recipiente del candidato o a una papeleta?",
-       "¿Se escucha un sonido en cada votación?"
-      ],
-      "medium": [
-       "¿Qué día se celebraron las elecciones?",
-       "¿Qué hay instalado dentro de cada recipiente?",
-       "¿Quién ganó las elecciones?"
-      ],
-      "hard": [
-       "¿Desde qué año se utiliza el sistema?",
-       "¿Cuántas mesas electorales hubo en las elecciones?",
-       "¿Cuál fue el porcentaje de participación?"
-      ]
-     },
-     "questions": [
-      "¿Les gustaría votar con una canica en lugar de con una papeleta? ¿Por qué?",
-      "¿Qué método de votación recuerdan de las primeras elecciones en las que participaron?",
-      "En su opinión, ¿qué es importante que tenga un buen sistema de votación? Expliquen su respuesta."
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-08-weather-1",
-   "topic": "weather",
-   "title": "מזג האוויר: גשם מקומי וקור עד יום חמישי, שלג בחרמון",
-   "easy": "היום, יום שלישי, ירד גשם מקומי.\nהגשם יהיה מהצפון ועד הנגב.\nבחרמון ירד שלג קל.\nאתר החרמון סגור למבקרים.\nיהיה קר מהרגיל לעונה.",
-   "medium": "לפי תחזית שפורסמה במעריב ביום שני, היום, יום שלישי, ירדו גשמים מקומיים מהצפון ועד הנגב, בעיקר באזור המרכז. בחרמון ירד שלג קל, ואתר החרמון סגור למבקרים. לאורך מישור החוף יהיו רוחות, תהיה ירידה קלה בטמפרטורות, והמזג יישאר קר מהרגיל לעונה. ביום רביעי יירד גשם מדי פעם מהצפון ועד צפון הנגב, ובבוקר יירד שלג קל בחרמון. ביום חמישי יירדו גשמים מקומיים בצפון ובמרכז, ובצפון ייתכנו סופות רעמים בודדות. תהיה עלייה קלה בטמפרטורות, אך עדיין קר מהרגיל.",
-   "hard": "לפי תחזית שפורסמה במעריב ביום שני, היום, יום שלישי, ירדו גשמים מקומיים מהצפון ועד הנגב, בעיקר באזור המרכז. בחרמון ירד שלג קל, אולי גם בצפון רמת הגולן, ואתר החרמון סגור למבקרים. לאורך מישור החוף יהיו רוחות, תהיה ירידה קלה בטמפרטורות, והמזג יישאר קר מהרגיל לעונה. ביום רביעי יירד גשם מדי פעם מהצפון ועד צפון הנגב, ובבוקר יירד שלג קל בחרמון. ביום חמישי יירדו גשמים מקומיים בצפון ובמרכז, ובצפון ייתכנו סופות רעמים בודדות. בחרמון צפוי שלג קל מדי פעם גם ביום חמישי. תהיה עלייה קלה בטמפרטורות, אך עדיין קר מהרגיל לעונה. הכתבה פורסמה ביום שני בשעה 17:21. בטבלת הטמפרטורות שבכתבה מופיעות 17 מעלות בתל אביב, 10 בירושלים, 16 בחיפה, ו-20 בבאר שבע ובאילת. הכתבה מזכירה גם את הגשמים הכבדים של יום ראשון, שגרמו להצפות ולחילוצים, ושבמהלכם נמדדו 42 מילימטר בהרצליה ו-39 בתל אביב בין השעות 6:00 ל-12:00. מתחילת המערכת נמדדו 226 מילימטר בניצן ו-140 בתל אביב. בתקציר הכתבה מצוין חשש משיטפונות בנחלי המדבר.",
-   "questions": [
-    "איך אתם מתלבשים בימים קרים וגשומים? מה עוזר לכם להתחמם?",
-    "איזה זיכרון יש לכם משלג או מגשם חזק מהעבר?",
-    "מה אתם אוהבים לעשות בבית כשיורד גשם? נמקו."
-   ],
-   "qlevels": {
-    "easy": [
-     "האם ירד גשם מקומי ביום שלישי?",
-     "האם אתר החרמון סגור למבקרים?",
-     "בחרמון ירד שלג או ברד?"
-    ],
-    "medium": [
-     "באיזה אזור יירד גשם בעיקר ביום שלישי?",
-     "מה יירד בחרמון ביום רביעי בבוקר?",
-     "באיזה יום ייתכנו סופות רעמים בצפון?"
-    ],
-    "hard": [
-     "כמה מעלות מופיעות בטבלה לירושלים?",
-     "כמה מילימטר נמדדו בניצן מתחילת המערכת?",
-     "כמה מילימטר נמדדו בהרצליה בין 6:00 ל-12:00?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "מעריב: חורף לא שקט: הגשם עדיין איתנו - וממש לא ייפסק בקרוב, 7.12.2026",
-     "url": "https://www.maariv.co.il/news/weather/article-1395919"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-08",
-   "ts": 1796683801,
-   "tr": {
-    "en": {
-     "title": "Weather: Local rain and cold until Thursday, snow on Mount Hermon",
-     "easy": "Today, Tuesday, local rain fell.\nThe rain will be from the north to the Negev.\nLight snow fell on Mount Hermon.\nThe Mount Hermon site is closed to visitors.\nIt will be colder than usual for the season.",
-     "medium": "According to a forecast published in Maariv on Monday, today, Tuesday, local rains will fall from the north to the Negev, mainly in the central area. Light snow will fall on Mount Hermon, and the Mount Hermon site is closed to visitors. Along the coastal plain there will be winds, there will be a slight drop in temperatures, and the weather will remain colder than usual for the season. On Wednesday, rain will fall occasionally from the north to the northern Negev, and in the morning light snow will fall on Mount Hermon. On Thursday, local rains will fall in the north and center, and in the north isolated thunderstorms are possible. There will be a slight rise in temperatures, but still colder than usual.",
-     "hard": "According to a forecast published in Maariv on Monday, today, Tuesday, local rains will fall from the north to the Negev, mainly in the central area. Light snow will fall on Mount Hermon, maybe also in the northern Golan Heights, and the Mount Hermon site is closed to visitors. Along the coastal plain there will be winds, there will be a slight drop in temperatures, and the weather will remain colder than usual for the season. On Wednesday, rain will fall occasionally from the north to the northern Negev, and in the morning light snow will fall on Mount Hermon. On Thursday, local rains will fall in the north and center, and in the north isolated thunderstorms are possible. Light snow is expected on Mount Hermon occasionally also on Thursday. There will be a slight rise in temperatures, but still colder than usual for the season. The article was published on Monday at 17:21. In the temperature table in the article, 17 degrees appear in Tel Aviv, 10 in Jerusalem, 16 in Haifa, and 20 in Beersheba and Eilat. The article also mentions the heavy rains of Sunday, which caused flooding and rescues, and during which 42 millimeters were measured in Herzliya and 39 in Tel Aviv between the hours 6:00 and 12:00. Since the beginning of the system, 22.6 millimeters were measured in Nitzan and 140 in Tel Aviv. In the article summary, a concern of floods in desert streams is noted.",
-     "qlevels": {
-      "easy": [
-       "Did local rain fall on Tuesday?",
-       "Is the Mount Hermon site closed to visitors?",
-       "Did snow or hail fall on Mount Hermon?"
-      ],
-      "medium": [
-       "In which area will rain fall mainly on Tuesday?",
-       "What will fall on Mount Hermon on Wednesday morning?",
-       "On which day are thunderstorms possible in the north?"
-      ],
-      "hard": [
-       "How many degrees appear in the table for Jerusalem?",
-       "How many millimeters were measured in Nitzan since the beginning of the system?",
-       "How many millimeters were measured in Herzliya between 6:00 and 12:00?"
-      ]
-     },
-     "questions": [
-      "How do you dress on cold and rainy days? What helps you warm up?",
-      "What memory do you have of snow or heavy rain from the past?",
-      "What do you like to do at home when it rains? Explain."
-     ]
-    },
-    "ru": {
-     "title": "Погода: местный дождь и холодно до четверга, снег на Хермоне",
-     "easy": "Сегодня, во вторник, прошел местный дождь.\nДождь пройдет от севера и до Негева.\nНа Хермоне прошел легкий снег.\nКурорт Хермон закрыт для посетителей.\nБудет холоднее, чем обычно в этот сезон.",
-     "medium": "Согласно прогнозу, опубликованному в газете «Маарив» в понедельник, сегодня, во вторник, пройдут местные дожди от севера и до Негева, в основном в районе центра. На Хермоне пройдет легкий снег, и курорт Хермон закрыт для посетителей. Вдоль прибрежной равнины будут дуть ветра, произойдет небольшое понижение температуры, и погода останется холоднее, чем обычно в сезоне. В среду время от времени будет идти дождь от севера и до севера Негева, а утром на Хермоне пройдет легкий снег. В четверг пройдут местные дожди на севере и в центре, а на севере возможны отдельные грозы. Произойдет небольшое повышение температуры, но все еще будет холоднее, чем обычно.",
-     "hard": "Согласно прогнозу, опубликованному в газете «Маарив» в понедельник, сегодня, во вторник, пройдут местные дожди от севера и до Негева, в основном в районе центра. На Хермоне пройдет легкий снег, возможно, также на севере Голанских высот, и курорт Хермон закрыт для посетителей. Вдоль прибрежной равнины будут дуть ветра, произойдет небольшое понижение температуры, и погода останется холоднее, чем обычно в сезоне. В среду время от времени будет идти дождь от севера и до севера Негева, а утром на Хермоне пройдет легкий снег. В четверг пройдут местные дожди на севере и в центре, а на севере возможны отдельные грозы. На Хермоне временами ожидается легкий снег также и в четверг. Произойдет небольшое повышение температуры, но все еще будет холоднее, чем обычно в сезоне. Заметка была опубликована в понедельник в 17:21. В температурной таблице в заметке указано 17 градусов в Тель-Авиве, 10 в Иерусалиме, 16 в Хайфе и 20 в Беэр-Шеве и Эйлате. В заметке также упоминаются сильные дожди воскресенья, которые вызвали наводнения и спасательные работы, и во время которых было зафиксировано 42 миллиметра в Герцлии и 39 в Тель-Авиве с 6:00 до 12:00. С начала циклона было зафиксировано 226 миллиметров в Ницане и 140 в Тель-Авиве. В кратком содержании заметки отмечается опасение наводнений в ручьях пустыни.",
-     "qlevels": {
-      "easy": [
-       "Шел ли местный дождь во вторник?",
-       "Закрыт ли курорт Хермон для посетителей?",
-       "На Хермоне шел снег или град?"
-      ],
-      "medium": [
-       "В каком районе в основном пройдет дождь во вторник?",
-       "Что пройдет на Хермоне в среду утром?",
-       "В какой день на севере возможны грозы?"
-      ],
-      "hard": [
-       "Сколько градусов указано в таблице для Иерусалима?",
-       "Сколько миллиметров было зафиксировано в Ницане с начала циклона?",
-       "Сколько миллиметров было зафиксировано в Герцлии с 6:00 до 12:00?"
-      ]
-     },
-     "questions": [
-      "Как вы одеваетесь в холодные и дождливые дни? Что помогает вам согреться?",
-      "Какое воспоминание из прошлого сохранилось у вас о снеге или сильном дожде?",
-      "Что вы любите делать дома, когда идёт дождь? Объясните свой ответ."
-     ]
-    },
-    "es": {
-     "title": "El tiempo: lluvia local y frío hasta el jueves, nieve en el Hermon",
-     "easy": "Hoy, martes, llovió de forma local.\nLa lluvia será desde el norte y hasta el Néguev.\nEn el Hermon cayó nieve ligera.\nEl sitio del Hermon está cerrado a los visitantes.\nEstará más frío de lo habitual para la temporada.",
-     "medium": "Según un pronóstico publicado en Maariv el lunes, hoy, martes, lloverá de forma local desde el norte y hasta el Néguev, principalmente en la zona del centro. En el Hermon caerá nieve ligera, y el sitio del Hermon está cerrado a los visitantes. A lo largo de la llanura costera habrá vientos, habrá un ligero descenso en las temperaturas, y el tiempo se mantendrá más frío de lo habitual para la temporada. El miércoles lloverá de vez en cuando desde el norte y hasta el norte del Néguev, y por la mañana caerá nieve ligera en el Hermon. El jueves lloverá de forma local en el norte y en el centro, y en el norte podría haber tormentas eléctricas aisladas. Habrá un ligero aumento en las temperaturas, pero seguirá estando más frío de lo habitual.",
-     "hard": "Según un pronóstico publicado en Maariv el lunes, hoy, martes, lloverán lluvias locales desde el norte y hasta el Néguev, principalmente en la zona del centro. En el Hermon bajará nieve ligera, tal vez también en el norte de los Altos del Golán, y el sitio del Hermon está cerrado a los visitantes. A lo largo de la llanura costera habrá vientos, habrá un ligero descenso en las temperaturas, y el tiempo se mantendrá más frío de lo habitual para la temporada. El miércoles lloverá de vez en cuando desde el norte y hasta el norte del Néguev, y por la mañana caerá nieve ligera en el Hermon. El jueves lloverán lluvias locales en el norte y en el centro, y en el norte podría haber tormentas eléctricas aisladas. En el Hermon se espera nieve ligera de vez en cuando también el jueves. Habrá un ligero aumento en las temperaturas, pero seguirá estando más frío de lo habitual para la temporada. La noticia fue publicada el lunes a las 17:21. En la tabla de temperaturas que aparece en la noticia figuran 17 grados en Tel Aviv, 10 en Jerusalén, 16 en Haifa, y 20 en Berseba y en Eilat. La noticia también menciona las fuertes lluvias del domingo, que provocaron inundaciones y rescates, y durante las cuales se midieron 42 milímetros en Herzliya y 39 en Tel Aviv entre las 6:00 y las 12:00. Desde el comienzo del sistema se midieron 226 milímetros en Nitsanim y 140 en Tel Aviv. En el resumen de la noticia se señala temor a inundaciones en los arroyos del desierto.",
-     "qlevels": {
-      "easy": [
-       "¿Llovió de forma local el martes?",
-       "¿Está el sitio del Hermon cerrado a los visitantes?",
-       "¿En el Hermon cayó nieve o granizo?"
-      ],
-      "medium": [
-       "¿En qué zona lloverá principalmente el martes?",
-       "¿Qué caerá en el Hermon el miércoles por la mañana?",
-       "¿Qué día podría haber tormentas eléctricas en el norte?"
-      ],
-      "hard": [
-       "¿Cuántos grados figuran en la tabla para Jerusalén?",
-       "¿Cuántos milímetros se midieron en Nitsanim desde el comienzo del sistema?",
-       "¿Cuántos milímetros se midieron en Herzliya entre las 6:00 y las 12:00?"
-      ]
-     },
-     "questions": [
-      "¿Cómo se visten en los días fríos y lluviosos? ¿Qué les ayuda a entrar en calor?",
-      "¿Qué recuerdo del pasado tienen de una nevada o de una lluvia fuerte?",
-      "¿Qué les gusta hacer en casa cuando llueve? Expliquen su respuesta."
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-08-onthisday-1",
-   "topic": "onthisday",
-   "title": "8 בדצמבר 1955: אומץ דגל אירופה עם שנים-עשר כוכבים",
-   "easy": "ב-8 בדצמבר 1955 אומץ דגל אירופה.\nמועצת אירופה אימצה אותו.\nעל הדגל שנים-עשר כוכבים זהובים.\nהכוכבים מסודרים במעגל.\nהרקע של הדגל כחול.",
-   "medium": "לפי ויקיפדיה, ב-8 בדצמבר 1955 אימצה מועצת אירופה את דגל אירופה. בתיבת המידע של הערך מופיע התאריך 9 בדצמבר. על הדגל מעגל של שנים-עשר כוכבים זהובים על רקע כחול, והכוכבים מרוחקים זה מזה בשווה, כמו שעות על לוח שעון. לפי מועצת אירופה, המספר שנים-עשר קבוע, והוא סמל לשלמות. הכוכבים מסמלים את עמי אירופה במעגל, סימן של איחוד. ועדת השרים של המועצה בחרה במספר הקבוע. הצבעים הם כחול וצהוב. את הדגל הציגו לראשונה ב-13 בדצמבר 1955 בפריז.",
-   "hard": "לפי ויקיפדיה (באנגלית), ב-8 בדצמבר 1955 אימצה מועצת אירופה את דגל אירופה. בתיבת המידע של הערך מופיע התאריך 9 בדצמבר. על הדגל מעגל של שנים-עשר כוכבים זהובים על רקע כחול, והכוכבים מרוחקים זה מזה בשווה, כמו שעות על לוח שעון. לפי מועצת אירופה, המספר שנים-עשר קבוע, והוא סמל לשלמות. הצעה קודמת, עם חמישה-עשר כוכבים, נדחתה בגלל התנגדות של מערב גרמניה. הערך מייחס את השרטוט המדויק לפול לוי, שהיה אז מנהל המידע במועצה. ארסן הייץ, עובד דואר במועצה, הציע הצעות עם מעגל כוכבים, אך לפי הערך אף אחת מהן לא זהה לדגל שאומץ, והייחוס שנוי במחלוקת. את הדגל הציגו לראשונה ב-13 בדצמבר 1955 בארמון שאטו דה לה מואט בפריז. ב-2004 הוצג הדגל על תחנת החלל הבינלאומית בידי האסטרונאוט ההולנדי אנדרה קויפרס. ב-9 במאי נחוג יום אירופה, והדגל מוצג בו לרוב. ועדת השרים של המועצה היא שבחרה במספר הקבוע. הערך מביא גם פרשנות לפיה הצהוב, צבע השמש, מסמל תהילה והארה, והכחול מסמל אמת ושכל.",
-   "questions": [
-    "איזה דגלים אתם זוכרים מימי ילדותכם? מה הם סימלו עבורכם?",
-    "למה לדעתכם בוחרים סמלים משותפים למדינות שונות? נמקו.",
-    "אילו צבעים או צורות אתם אוהבים בדגל? למה?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם על הדגל שנים-עשר כוכבים?",
-     "הכוכבים זהובים או כסופים?",
-     "האם הרקע של הדגל כחול?"
-    ],
-    "medium": [
-     "מי אימצה את הדגל?",
-     "איפה הציגו את הדגל לראשונה?",
-     "מה מסמל המספר שנים-עשר, לפי מועצת אירופה?"
-    ],
-    "hard": [
-     "באיזה תאריך הציגו את הדגל לראשונה?",
-     "כמה כוכבים הוצעו בהצעה שנדחתה?",
-     "מה היה תפקידו של פול לוי במועצה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ויקיפדיה (באנגלית): Flag of Europe",
-     "url": "https://en.wikipedia.org/wiki/Flag_of_Europe"
-    },
-    {
-     "title": "ויקיפדיה (באנגלית): December 8",
-     "url": "https://en.wikipedia.org/wiki/December_8"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-08",
-   "ts": 1796683801,
-   "tr": {
-    "en": {
-     "title": "December 8, 1955: The flag of Europe was adopted with twelve stars",
-     "easy": "On December 8, 1955, the flag of Europe was adopted.\nThe Council of Europe adopted it.\nOn the flag are twelve golden stars.\nThe stars are arranged in a circle.\nThe background of the flag is blue.",
-     "medium": "According to Wikipedia, on December 8, 1955, the Council of Europe adopted the flag of Europe. In the information box of the entry, the date December 9 appears. On the flag is a circle of twelve golden stars on a blue background, and the stars are equidistant from each other, like hours on a clock face. According to the Council of Europe, the number twelve is fixed, and it is a symbol of perfection. The stars symbolize the peoples of Europe in a circle, a sign of unity. The Committee of Ministers of the Council chose the fixed number. The colors are blue and yellow. The flag was presented for the first time on December 13, 1955, in Paris.",
-     "hard": "According to Wikipedia (in English), on 8 December 1955 the Parliamentary Assembly of the Council of Europe adopted the European Flag. The article's infobox lists the date 9 December. The flag features a circle of 12 golden stars on a blue background, and the stars are spaced equally, like hours on a clock face. According to the Council of Europe, the number 12 is fixed, and it is a symbol of perfection. A previous proposal, with 15 stars, was rejected due to opposition from West Germany. The article attributes the exact design to Paul Lévy, who was then the director of information at the council. Arsène Heitz, a post office employee at the council, submitted proposals featuring a circle of stars, but according to the article none of them is identical to the flag that was adopted, and the attribution is disputed. The flag was presented for the first time on 13 December 1955 at the Château de la Muette in Paris. In 2004 the flag was displayed on the International Space Station by the Dutch astronaut André Kuipers. On 9 May Europe Day is celebrated, and the flag is mostly displayed on it. The Committee of Ministers of the council is the one that chose the fixed number. The article also brings an interpretation according to which yellow, the color of the sun, symbolizes glory and enlightenment, and blue symbolizes truth and mind.",
-     "qlevels": {
-      "easy": [
-       "Are there 12 stars on the flag?",
-       "Are the stars golden or silver?",
-       "Is the background of the flag blue?"
-      ],
-      "medium": [
-       "Who adopted the flag?",
-       "Where was the flag presented for the first time?",
-       "What does the number 12 symbolize, according to the Council of Europe?"
-      ],
-      "hard": [
-       "On what date was the flag presented for the first time?",
-       "How many stars were proposed in the proposal that was rejected?",
-       "What was Paul Lévy's role in the council?"
-      ]
-     },
-     "questions": [
-      "Which flags do you remember from your childhood days? What did they symbolize for you?",
-      "In your opinion, why are common symbols chosen for different countries? Explain.",
-      "Which colors or shapes do you like in a flag? Why?"
-     ]
-    },
-    "ru": {
-     "title": "8 декабря 1955 года: принят флаг Европы с двенадцатью звездами",
-     "easy": "8 декабря 1955 года был принят флаг Европы.\nСовет Европы принял его.\nНа флаге двенадцать золотых звезд.\nЗвезды расположены по кругу.\nФон флага синий.",
-     "medium": "Согласно Википедии, 8 декабря 1955 года Совет Европы принял флаг Европы. В информационной рамке статьи указана дата 9 декабря. На флаге изображен круг из двенадцати золотых звезд на синем фоне, причем звезды находятся на равном расстоянии друг от друга, как часы на циферблате. По данным Совета Европы, число двенадцать является постоянным и служит символом совершенства. Звезды символизируют народы Европы в кругу — знак единства. Комитет министров Совета выбрал это постоянное число. Цвета — синий и желтый. Впервые флаг представили 13 декабря 1955 года в Париже.",
-     "hard": "Согласно Википедии (на английском языке), 8 декабря 1955 года Совет Европы принял флаг Европы. В информационной карточке статьи указана дата 9 декабря. На флаге изображен круг из 12 золотых звезд на синем фоне, причем звезды расположены на одинаковом расстоянии друг от друга, как часы на циферблате. По данным Совета Европы, число 12 является постоянным и символизирует совершенство. Предыдущее предложение, с 15 звездами, было отклонено из-за возражений Западной Германии. В статье точный рисунок приписывается Поль-Анри Леви, который в то время был директором по информации в Совете. Арсен Хайт, почтовый служащий Совета, предлагал варианты с кругом из звезд, но, согласно статье, ни один из них не идентичен принятому флагу, и авторство оспаривается. Впервые флаг был представлен 13 декабря 1955 года во дворце Шато-де-ла-Мюэт в Париже. В 2004 году флаг был поднят на Международной космической станции голландским астронавтом Андре Кейперсом. 9 мая отмечается День Европы, и на нем обычно вывешивают этот флаг. Именно Комитет министров Совета выбрал постоянное число. В статье также приводится толкование, согласно которому желтый цвет — цвет солнца — символизирует славу и просвещение, а синий символизирует правду и разум.",
-     "qlevels": {
-      "easy": [
-       "На флаге 12 звезд?",
-       "Звезды золотые или серебряные?",
-       "Фон флага синий?"
-      ],
-      "medium": [
-       "Кто принял флаг?",
-       "Где впервые представили флаг?",
-       "Что символизирует число 12, по данным Совета Европы?"
-      ],
-      "hard": [
-       "Какого числа впервые представили флаг?",
-       "Сколько звезд предлагалось в отклоненном проекте?",
-       "Какова была роль Поль-Анри Леви в Совете?"
-      ]
-     },
-     "questions": [
-      "Какие флаги вы помните из своего детства? Что они значили для вас?",
-      "Как вы думаете, почему для разных стран выбирают общие символы? Объясните свой ответ.",
-      "Какие цвета или формы вам нравятся на флаге? Почему?"
-     ]
-    },
-    "es": {
-     "title": "8 de diciembre de 1955: Se adoptó la bandera de Europa con doce estrellas",
-     "easy": "El 8 de diciembre de 1955 se adoptó la bandera de Europa.\nEl Consejo de Europa la adoptó.\nEn la bandera hay doce estrellas doradas.\nLas estrellas están dispuestas en círculo.\nEl fondo de la bandera es azul.",
-     "medium": "Según Wikipedia, el 8 de diciembre de 1955 el Consejo de Europa adoptó la bandera de Europa. En el cuadro de información del artículo figura la fecha 9 de diciembre. En la bandera hay un círculo de doce estrellas doradas sobre un fondo azul, y las estrellas están separadas entre sí por igual, como las horas en la esfera de un reloj. Según el Consejo de Europa, el número doce es fijo, y es un símbolo de perfección. Las estrellas simbolizan a los pueblos de Europa en círculo, un signo de unidad. El comité de ministros del consejo eligió el número fijo. Los colores son azul y amarillo. Presentaron la bandera por primera vez el 13 de diciembre de 1955 en París.",
-     "hard": "Según Wikipedia (en inglés), el 8 de diciembre de 1955 el Consejo de Europa adoptó la bandera de Europa. En la ficha informativa del artículo aparece la fecha 9 de diciembre. En la bandera hay un círculo de doce estrellas doradas sobre un fondo azul, y las estrellas están equidistantemente separadas, como las horas en la esfera de un reloj. Según el Consejo de Europa, el número doce es fijo y es un símbolo de perfección. Una propuesta anterior, con quince estrellas, fue rechazada debido a la oposición de Alemania Occidental. El artículo atribuye el diseño exacto a Paul Lévy, quien entonces era el director de información del Consejo. Arsène Heitz, un empleado postal del Consejo, propuso diseños con un círculo de estrellas, pero según el artículo ninguno de ellos es idéntico a la bandera adoptada, y la autoría es discutida. La bandera fue presentada por primera vez el 13 de diciembre de 1955 en el Palacio Château de la Muette en París. En 2004 la bandera fue exhibida en la Estación Espacial Internacional por el astronauta holandés André Kuipers. El 9 de mayo se celebra el Día de Europa, y la bandera se exhibe en él mayormente. El Comité de Ministros del Consejo fue el que eligió el número fijo. El artículo también aporta una interpretación según la cual el amarillo, el color del sol, simboliza la gloria y la iluminación, y el azul simboliza la verdad y el intelecto.",
-     "qlevels": {
-      "easy": [
-       "¿Tiene la bandera doce estrellas?",
-       "¿Las estrellas son doradas o plateadas?",
-       "¿Es azul el fondo de la bandera?"
-      ],
-      "medium": [
-       "¿Quién adoptó la bandera?",
-       "¿Dónde presentaron la bandera por primera vez?",
-       "¿Qué simboliza el número doce, según el Consejo de Europa?"
-      ],
-      "hard": [
-       "¿En qué fecha presentaron la bandera por primera vez?",
-       "¿Cuántas estrellas se propusieron en la propuesta que fue rechazada?",
-       "¿Cuál era el cargo de Paul Lévy en el Consejo?"
-      ]
-     },
-     "questions": [
-      "¿Qué banderas recuerdan de los días de su infancia? ¿Qué simbolizaban para ustedes?",
-      "En su opinión, ¿por qué se eligen símbolos comunes para diferentes países? Expliquen su respuesta.",
-      "¿Qué colores o formas les gustan en una bandera? ¿Por qué?"
-     ]
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-08-culture-1",
-   "topic": "culture",
-   "title": "גוגנהיים אבו דאבי ייפתח ביום שישי: מוזיאון עם עשרה קונוסים",
-   "easy": "מוזיאון גוגנהיים חדש ייפתח באבו דאבי.\nהוא ייפתח ביום שישי.\nהוא תוכנן על ידי האדריכל פרנק גרי.\nיש בו עשרה קונוסים גדולים.\nבפנים 28 גלריות.\nהכניסה חינם לבני 60 ומעלה.",
-   "medium": "מוזיאון גוגנהיים אבו דאבי, הגדול ברשת גוגנהיים, צפוי להיפתח ביום שישי, 11 בדצמבר, אחרי כ-20 שנה מאז שהפרויקט הוכרז. זו יצירתו האחרונה של האדריכל פרנק גרי. מעל המבנה עשרה קונוסים ענקיים, הגבוה שבהם 88 מטר, ובפנים 28 גלריות המחוברות באטריום מרכזי. באוסף יצירות של יותר מ-500 אמנים מ-80 מדינות, בהם ג'קסון פולוק ואנדי וורהול. בשלושת ימי הפתיחה יהיו מופעי מוזיקה וריקוד. כרטיס רגיל עולה 70 דירהם, כ-65 שקלים, והכניסה חינם לבני פחות מ-18 ולבני 60 ומעלה.",
-   "hard": "מוזיאון גוגנהיים אבו דאבי, הגדול ברשת גוגנהיים, צפוי להיפתח ביום שישי, 11 בדצמבר, אחרי כ-20 שנה מאז שהפרויקט הוכרז, כך לפי כתבה במעריב. המוזיאון, באי סעדיאת, הוא יצירתו האחרונה של האדריכל פרנק גרי, שתכנן גם את גוגנהיים בילבאו. מעל המבנה עשרה קונוסים ענקיים, הגבוה שבהם 88 מטר, והם מספקים צל ואוורור טבעי. בפנים 28 גלריות המחוברות באטריום מרכזי, כך שכל מבקר בוחר את סדר הביקור. שטח התצוגה הפנימי כ-11,600 מטרים רבועים. האוסף נבנה מאז 2009 וכולל יצירות של יותר מ-500 אמנים מיותר מ-80 מדינות, בהם ג'קסון פולוק, מארק רותקו, אנדי וורהול ולואיז בורז'ואה, וגם פסל באורך 7 מטרים של טקאשי מורקמי. יש דגש על אמנות מקומית, כולל יותר מ-70 עבודות של האמן האמירתי חסן שריף. בשלושת ימי הפתיחה, 11 עד 13 בדצמבר, יהיו מופעי מוזיקה וריקוד, והמוזיאון יהיה פתוח בין 10:30 ל-22:00. כרטיס משולב עם מוזיאונים אחרים באי, כמו הלובר אבו דאבי, חוסך עד 39 אחוזים. כרטיס רגיל עולה 70 דירהם, כ-65 שקלים, והכניסה חינם לבני פחות מ-18 ולבני 60 ומעלה.",
-   "questions": [
-    "האם ביקרתם פעם במוזיאון? מה זכור לכם ממנו?",
-    "איזו יצירת אמנות אתם אוהבים במיוחד? למה?",
-    "מה לדעתכם צריך להיות במוזיאון כדי שיהיה נעים לבקר בו?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם המוזיאון ייפתח ביום שישי?",
-     "האם הכניסה חינם לבני 60 ומעלה?",
-     "יש בו עשרה קונוסים או שניים?"
-    ],
-    "medium": [
-     "מי האדריכל של המוזיאון?",
-     "מה גובהו של הקונוס הגבוה ביותר?",
-     "כמה גלריות יש במוזיאון?"
-    ],
-    "hard": [
-     "מה שטח התצוגה הפנימי של המוזיאון?",
-     "איזה פסל של טקאשי מורקמי יוצג, לפי הכתבה?",
-     "באילו שעות המוזיאון פתוח בימי הפתיחה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "מעריב: 20 שנה של המתנה: המוזיאון שנפתח ביום שישי במרחק שלוש שעות טיסה, 7.12.2026",
-     "url": "https://www.maariv.co.il/lifestyle/travel/article-1396095"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-08",
-   "ts": 1796683801,
-   "tr": {
-    "en": {
-     "title": "Guggenheim Abu Dhabi to open on Friday: A museum with 10 cones",
-     "easy": "A new Guggenheim museum will open in Abu Dhabi.\nIt will open on Friday.\nIt was designed by architect Frank Gehry.\nThere are 10 large cones in it.\nInside are 28 galleries.\nAdmission is free for ages 60 and over.",
-     "medium": "The Guggenheim Abu Dhabi museum, the largest in the Guggenheim network, is expected to open on Friday, 11 December, about 20 years since the project was announced. This is the final work of architect Frank Gehry. Above the structure are 10 giant cones, the highest of which is 88 meters, and inside are 28 galleries connected by a central atrium. The collection features works by more than 500 artists from 80 countries, including Jackson Pollock and Andy Warhol. During the 3 opening days there will be music and dance performances. A standard ticket costs 70 dirhams, about 65 shekels, and admission is free for those under 18 and for ages 60 and over.",
-     "hard": "The Guggenheim Abu Dhabi museum, the largest in the Guggenheim network, is expected to open on Friday, 11 December, about 20 years since the project was announced, according to an article in Maariv. The museum, on Saadiyat Island, is the final work of architect Frank Gehry, who also designed the Guggenheim Bilbao. Above the structure are 10 giant cones, the highest of which is 88 meters, and they provide shade and natural ventilation. Inside are 28 galleries connected by a central atrium, so that every visitor chooses the order of the visit. The internal exhibition area is about 11,600 square meters. The collection has been built since 2009 and includes works by more than 500 artists from more than 80 countries, including Jackson Pollock, Mark Rothko, Andy Warhol and Louise Bourgeois, as well as a 7-meter-long sculpture by Takashi Murakami. There is an emphasis on local art, including more than 70 works by Emirati artist Hassan Sharif. On the 3 opening days, 11 to 13 December, there will be music and dance performances, and the museum will be open between 10:30 and 22:00. A combined ticket with other museums on the island, such as the Louvre Abu Dhabi, saves up to 39 percent. A standard ticket costs 70 dirhams, about 65 shekels, and admission is free for those under 18 and for ages 60 and over.",
-     "questions": [
-      "Have you ever visited a museum? What do you remember from it?",
-      "Which work of art do you particularly like? Why?",
-      "What do you think needs to be in a museum for it to be pleasant to visit?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Will the museum open on Friday?",
-       "Is admission free for ages 60 and over?",
-       "Are there 10 cones in it or two?"
-      ],
-      "medium": [
-       "Who is the architect of the museum?",
-       "What is the height of the highest cone?",
-       "How many galleries are in the museum?"
-      ],
-      "hard": [
-       "What is the internal exhibition area of the museum?",
-       "Which sculpture by Takashi Murakami will be displayed, according to the article?",
-       "What are the museum opening hours on opening days?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Музей Гуггенхайма в Абу-Даби откроется в пятницу: музей с 10 конусами",
-     "easy": "Новый музей Гуггенхайма откроется в Абу-Даби.\nОн откроется в пятницу.\nОн был спроектирован архитектором Фрэнком Гери.\nВ нем есть 10 больших конусов.\nВнутри находятся 28 галерей.\nВход бесплатный для людей в возрасте 60 лет и старше.",
-     "medium": "Музей Гуггенхайма в Абу-Даби, крупнейший в сети Гуггенхайма, должен открыться в пятницу, 11 декабря, примерно через 20 лет после объявления о проекте. Это последняя работа архитектора Фрэнка Гери. Над зданием возвышаются 10 гигантских конусов, самый высокий из которых достигает 88 метров, а внутри находятся 28 галерей, соединенных центральным атриумом. В коллекции представлены работы более чем 500 художников из 80 стран, в том числе Джексона Поллока и Энди Уорхола. В первые 3 дня открытия пройдут музыкальные и танцевальные выступления. Обычный билет стоит 70 дирхамов, около 65 шекелей, а для детей до 18 лет и людей в возрасте 60 лет и старше вход бесплатный.",
-     "hard": "Музей Гуггенхайма в Абу-Даби, крупнейший в сети Гуггенхайма, должен открыться в пятницу, 11 декабря, примерно через 20 лет после объявления о проекте, сообщается в статье в газете «Маарив». Музей на острове Саадият — последняя работа архитектора Фрэнка Гери, который также спроектировал музей Гуггенхайма в Бильбао. Над зданием возвышаются 10 гигантских конусов, самый высокий из которых достигает 88 метров, и они обеспечивают тень и естественную вентиляцию. Внутри находятся 28 галерей, соединенных центральным атриумом, так что каждый посетитель выбирает порядок осмотра самостоятельно. Внутренняя выставочная площадь составляет около 11600 квадратных метров. Коллекция формируется с 2009 года и включает в себя работы более чем 500 художников из более чем 80 стран, включая Джексона Поллока, Марка Ротко, Энди Уорхола и Луизу Буржуа, а также 7-метровую скульптуру Такаси Муракамы. Сделан акцент на местное искусство, включая более 70 работ эмиратовского художника Хасана Шарифа. В первые 3 дня открытия, с 11 по 13 декабря, пройдут музыкальные и танцевальные выступления, а музей будет открыт с 10:30 до 22:00. Комплексный билет, включающий другие музеи на острове, такие как Лувр Абу-Даби, позволяет сэкономить до 39 процентов. Обычный билет стоит 70 дирхамов, около 65 шекелей, а для детей до 18 лет и людей в возрасте 60 лет и старше вход бесплатный.",
-     "questions": [
-      "Вы когда-нибудь бывали в музее? Что вам из этого запомнилось?",
-      "Какое произведение искусства вы любите больше всего? Почему?",
-      "Что, по вашему мнению, должно быть в музее, чтобы его было приятно посетить?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Музей откроется в пятницу?",
-       "Вход для людей в возрасте 60 лет и старше бесплатный?",
-       "В нем 10 конусов или два?"
-      ],
-      "medium": [
-       "Кто является архитектором музея?",
-       "Какова высота самого высокого конуса?",
-       "Сколько галерей в музее?"
-      ],
-      "hard": [
-       "Какова внутренняя выставочная площадь музея?",
-       "Какая скульптура Такаси Мураками будет представлена, согласно статье?",
-       "В какие часы музей открыт в дни работы?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Guggenheim Abu Dhabi abrirá el viernes: un museo con diez conos",
-     "easy": "Un nuevo museo Guggenheim se abrirá en Abu Dhabi.\nSe abrirá el viernes.\nFue diseñado por el arquitecto Frank Gehry.\nHay en él diez conos grandes.\nAdentro hay 28 galerías.\nLa entrada es gratuita para mayores de 60 años.",
-     "medium": "El museo Guggenheim Abu Dhabi, el más grande de la red Guggenheim, está previsto que abra el viernes, 11 de diciembre, después de unos 20 años desde que el proyecto fue anunciado. Esta es la última obra del arquitecto Frank Gehry. Encima del edificio hay diez conos gigantes, el más alto de ellos de 88 metros, y adentro hay 28 galerías conectadas por un atrio central. En la colección hay obras de más de 500 artistas de 80 países, entre ellos Jackson Pollock y Andy Warhol. En los tres días de apertura habrá espectáculos de música y danza. Una entrada regular cuesta 70 dirhams, unos 65 séquels, y la entrada es gratuita para menores de 18 años y mayores de 60 años.",
-     "hard": "El museo Guggenheim Abu Dhabi, el más grande de la red Guggenheim, está previsto que abra el viernes, 11 de diciembre, después de unos 20 años desde que el proyecto fue anunciado, así según un artículo en Maariv. El museo, en la isla de Saadiyat, es la última obra del arquitecto Frank Gehry, quien también diseñó el Guggenheim Bilbao. Encima del edificio hay diez conos gigantes, el más alto de ellos de 88 metros, y ellos proporcionan sombra y ventilación natural. Adentro hay 28 galerías conectadas por un atrio central, de modo que cada visitante elige el orden de la visita. La superficie de exposición interior es de unos 11.600 metros cuadrados. La colección se ha construido desde 2009 e incluye obras de más de 500 artistas de más de 80 países, entre ellos Jackson Pollock, Mark Rothko, Andy Warhol y Louise Bourgeois, y también una escultura de 7 metros de longitud de Takashi Murakami. Hay un hincapié en el arte local, incluyendo más de 70 obras del artista emiratí Hassan Sharif. En los tres días de apertura, del 11 al 13 de diciembre, habrá espectáculos de música y danza, y el museo estará abierto entre las 10:30 y las 22:00. Una entrada combinada con otros museos en la isla, como el Louvre Abu Dhabi, ahorra hasta un 39 por ciento. Una entrada regular cuesta 70 dirhams, unos 65 séquels, y la entrada es gratuita para menores de 18 años y mayores de 60 años.",
-     "questions": [
-      "¿Alguna vez han visitado un museo? ¿Qué recuerdan de él?",
-      "¿Qué obra de arte les gusta especialmente? ¿Por qué?",
-      "¿Qué creen que debe haber en un museo para que sea agradable visitarlo?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Se abrirá el museo el viernes?",
-       "¿Es gratuita la entrada para mayores de 60 años?",
-       "¿Hay en él diez conos o dos?"
-      ],
-      "medium": [
-       "¿Quién es el arquitecto del museo?",
-       "¿Cuál es la altura del cono más alto?",
-       "¿Cuántas galerías hay en el museo?"
-      ],
-      "hard": [
-       "¿Cuál es la superficie de exposición interior del museo?",
-       "¿Qué escultura de Takashi Murakami se exhibirá, según el artículo?",
-       "¿A qué hora está abierto el museo en los días de apertura?"
       ]
      }
     }
