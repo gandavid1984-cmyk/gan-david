@@ -42,7 +42,115 @@
    ],
    "verified": true,
    "date": "2026-12-18",
-   "ts": 1797547705
+   "ts": 1797547705,
+   "tr": {
+    "en": {
+     "title": "For the first time: Ayelet Shaked will serve as Director General of the Ministry of Defense",
+     "easy": "The Minister of Defense is Avigdor Liberman. He decided on a new appointment. Ayelet Shaked will be Director General of the Ministry of Defense. A woman has not served in this position until today. The government still needs to approve the appointment.",
+     "medium": "The Minister of Defense, Avigdor Liberman, decided to appoint Ayelet Shaked as Director General of the Ministry of Defense. According to the article, this is the first time in the history of the country that a woman will serve in this position. Liberman said that he decided on this out of a deep conviction that she is the most suitable person for the task at this time. He added that he did not look for a woman specifically, but rather for the most deserving person, and that he is glad the choice also makes history. Shaked previously served as Minister of Justice and Minister of the Interior. The appointment will now be brought for government approval. The article does not bring a response from Shaked or from other parties.",
+     "hard": "On December 17, 2026 it was reported that Minister of Defense Avigdor Liberman decided to appoint Ayelet Shaked to the position of Director General of the Ministry of Defense. According to the article in ynet, the appointment will be brought for government approval, and it is considered historic: this is the first time in the history of the country that a woman will serve in this position. Liberman explained his decision: he acted out of a deep conviction that she is the most suitable person for the task at this time. He emphasized that he did not look for a woman for the position but rather the most deserving person, and added that he is glad the choice also makes history. Shaked previously served in two ministerial positions: Minister of Justice and Minister of the Interior. The article does not state when she will assume her position. It also does not bring a response from Shaked herself or from other parties, and therefore at this stage only Liberman's words and the decision itself are known. The appointment will now be brought for government approval. The news item was published on ynet on Thursday morning, December 17, at 07:51. The article presents the decision as an unprecedented step, since a woman has not served in this position in the past. If the government approves the appointment, Shaked will be the first woman in the position. The authors of the article are Moran Azulay and Elisha Ben Kimon. Liberman currently serves as Minister of Defense.",
+     "questions": [
+      "What roles in work and public life once belonged only to men, and what has changed since then?",
+      "What in your opinion is important to check before appointing a person to a senior position? Elaborate.",
+      "Do you remember another historic appointment that stayed in your memory?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is Liberman the Minister of Defense?",
+       "Will Shaked be Director General or Minister of the Interior?",
+       "Does the government need to approve the appointment?"
+      ],
+      "medium": [
+       "Who appointed Ayelet Shaked?",
+       "To which position will she be appointed?",
+       "In which ministerial positions did she serve in the past?"
+      ],
+      "hard": [
+       "What did Liberman say about the reason for choosing Shaked?",
+       "What was new in the history of the position according to the article?",
+       "What does the article not state regarding the date of her entry into the position?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Впервые: Аекед Шакед станет генеральным директором министерства обороны",
+     "easy": "Министр обороны — Авигдор Либерман. Он принял решение о новом назначении. Аекед Шакед будет генеральным директором министерства обороны. Женщина до сегодняшнего дня не занимала эту должность. Правительство еще должно утвердить назначение.",
+     "medium": "Министр обороны Авигдор Либерман решил назначить Аекед Шакед генеральным директором министерства обороны. Согласно статье, это первый раз в истории страны, когда женщина займет эту должность. Либерман сказал, что принял это решение из глубокого убеждения в том, что она является наиболее подходящим человеком для этой задачи в настоящее время. Он добавил, что искал не обязательно женщину, а самого достойного человека, и что он рад, что выбор также творит историю. Шакед ранее занимала посты министра юстиции и министра внутренних дел. Назначение будет вынесено сейчас на утверждение правительства. Статья не приводит реакцию Шакед или других официальных лиц.",
+     "hard": "17 декабря 2026 года сообщалось, что министр обороны Авигдор Либерман решил назначить Аекед Шакед на должность генерального директора министерства обороны. Согласно статье на ynet, назначение будет вынесено на утверждение правительства, и оно считается историческим: это первый раз в истории страны, когда женщина займет эту должность. Либерман объяснил свое решение: он действовал из глубокого убеждения в том, что она является наиболее подходящим человеком для этой задачи в настоящее время. Он подчеркнул, что искал на должность не женщину, а самого достойного человека, и добавил, что рад тому, что выбор также творит историю. Шакед ранее занимала два министерских поста: министра юстиции и министра внутренних дел. Статья не указывает, когда она вступит в должность. Она также не приводит реакцию самой Шакед или других официальных лиц, поэтому на данном этапе известны лишь слова Либермана и само решение. Назначение будет вынесено сейчас на утверждение правительства. Новость была опубликована на ynet утром в четверг, 17 декабря, в 07:51. Статья представляет решение как прецедентный шаг, поскольку женщина ранее не занимала эту должность. Если правительство утвердит назначение, Шакед станет первой женщиной на этой должности. Авторами статьи являются Моран Азулай и Элиша Бен Кимон. Либерман в настоящее время занимает должность министра обороны.",
+     "questions": [
+      "Какие роли на работе и в общественной жизни раньше принадлежали только мужчинам, и что изменилось с тех пор?",
+      "Что, по вашему мнению, важно проверить перед назначением человека на высокую должность? Обоснуйте.",
+      "Помните ли вы какое-либо другое историческое назначение, которое осталось в вашей памяти?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Является ли Либерман министром обороны?",
+       "Будет ли Шакед генеральным директором или министром внутренних дел?",
+       "Должно ли правительство утвердить назначение?"
+      ],
+      "medium": [
+       "Кто назначил Аекед Шакед?",
+       "На какую должность она будет назначена?",
+       "На каких министерских постах она занимала должности в прошлом?"
+      ],
+      "hard": [
+       "Что сказал Либерман о причине выбора Шакед?",
+       "Что было новым в истории должности согласно статье?",
+       "Что не указывает статья относительно даты вступления в должность?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Por primera vez: Ayelet Shaked asumirá el cargo de directora general del Ministerio de Defensa",
+     "easy": "El ministro de Defensa es Avigdor Lieberman. Él decidió un nuevo nombramiento. Ayelet Shaked será la directora general del Ministerio de Defensa. Ninguna mujer ha ejercido este cargo hasta hoy. El gobierno todavía tiene que aprobar el nombramiento.",
+     "medium": "El ministro de Defensa, Avigdor Lieberman, decidió nombrar a Ayelet Shaked como directora general del Ministerio de Defensa. Según el artículo, esta es la primera vez en la historia del país que una mujer ejercerá este cargo. Lieberman dijo que decidió esto a partir del profundo convencimiento de que ella es la persona más adecuada para la misión en este momento. Agregó que no buscó específicamente a una mujer, sino a la persona más idónea, y que se alegra de que la elección también haga historia. Shaked se desempeñó anteriormente como ministra de Justicia y ministra del Interior. El nombramiento será presentado ahora para la aprobación del gobierno. El artículo no incluye una reacción de Shaked ni de otros factores.",
+     "hard": "El 17 de diciembre de 2026 se informó que el ministro de Defensa Avigdor Lieberman decidió nombrar a Ayelet Shaked para el puesto de directora general del Ministerio de Defensa. Según el artículo en ynet, el nombramiento será presentado para la aprobación del gobierno, y se considera histórico: esta es la primera vez en la historia del país que una mujer ejercerá este cargo. Lieberman explicó su decisión: actuó a partir del profundo convencimiento de que ella es la persona más adecuada para la misión en este momento. Destacó que no buscó a una mujer para el puesto sino a la persona más idónea, y agregó que se alegra de que la elección también haga historia. Shaked se desempeñó anteriormente en dos puestos ministeriales: ministra de Justicia y ministra del Interior. El artículo no señala cuándo asumirá su cargo. Tampoco incluye una reacción de la propia Shaked ni de otros factores, por lo que en esta etapa solo se conocen las palabras de Lieberman y el hecho de la decisión. El nombramiento será presentado ahora para la aprobación del gobierno. La noticia fue publicada en ynet en la mañana del jueves, 17 de diciembre, a las 07:51. El artículo presenta la decisión como un paso sin precedentes, ya que ninguna mujer ha ejercido este cargo en el pasado. Si el gobierno aprueba el nombramiento, Shaked será la primera mujer en el puesto. Los autores del artículo son Moran Azulay y Elisha Ben Kimon. Lieberman ejerce actualmente como ministro de Defensa.",
+     "questions": [
+      "¿Qué puestos en el trabajo y en la vida pública pertenecían antes solo a los hombres, y qué ha cambiado desde entonces?",
+      "¿Qué consideran importante verificar antes de nombrar a una persona para un puesto de alto nivel? Expliquen su respuesta.",
+      "¿Recuerdan algún otro nombramiento histórico que haya quedado en su memoria?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Es Lieberman el ministro de Defensa?",
+       "¿Será Shaked directora general o ministra del Interior?",
+       "¿Tiene que aprobar el gobierno el nombramiento?"
+      ],
+      "medium": [
+       "¿Quién nombró a Ayelet Shaked?",
+       "¿Para qué puesto será nombrada?",
+       "¿En qué puestos ministeriales se desempeñó en el pasado?"
+      ],
+      "hard": [
+       "¿Qué dijo Lieberman sobre el motivo de la elección de Shaked?",
+       "¿Qué había de nuevo en la historia del puesto según el artículo?",
+       "¿Qué no señala el artículo con respecto a la fecha de su entrada en el cargo?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-18-israel-2",
@@ -85,7 +193,115 @@
    ],
    "verified": true,
    "date": "2026-12-18",
-   "ts": 1797547705
+   "ts": 1797547705,
+   "tr": {
+    "en": {
+     "title": "Eisenkot will meet next week with Trump in Florida",
+     "easy": "Prime Minister Gadi Eisenkot will travel to the United States. He will meet with President Trump. The meeting will be in Florida. It will take place next week. This will be a short trip.",
+     "medium": "Prime Minister Gadi Eisenkot will meet next week with United States President Trump. According to an article in Maariv from December 17, the diplomatic visit to Washington was originally planned for early January, and Trump asked to advance it. The Prime Minister's Office defined the meeting as an introductory and working meeting. The trip is short and modest: Eisenkot will not stay overnight in a hotel in Florida, contrary to the customary practice of Prime Minister visits to the United States. The decision was intended among other things to reduce expenses. The article notes that no additional meetings were announced other than the meeting with Trump. According to the article, the goal is an introductory meeting between the two leaders.",
+     "hard": "According to an article in Maariv from December 17, 2026, Prime Minister Gadi Eisenkot will travel next week to Florida for a meeting with United States President Trump. The diplomatic visit to Washington was originally planned for early January, but Trump asked to advance it. The Prime Minister's Office defined the meeting as an introductory and working meeting. The trip will be short and limited: Eisenkot will not stay overnight in a hotel in Florida, contrary to the customary practice of prime ministerial visits to the United States, and this decision is intended, among other things, to reduce expenses. No additional meetings were announced other than the meeting with Trump. According to the article, the agenda is expected to include the implementation of Trump's 20-point plan for Gaza, contacts for security arrangements in Syria and Lebanon, the expansion of the Abraham Accords and normalization with Saudi Arabia, and American arms deals with countries in the region. The article also notes that this is a condensed trip, with no additional meetings beyond the meeting with the American president, and that the format was deliberately chosen to be short and limited. Ynet published a flash report on the same day stating that the Prime Minister's Office announced that the meeting with Trump will take place on Tuesday, and that immediately afterward Eisenkot will return to Israel. This is therefore a very short trip, without a long stay abroad.",
+     "questions": [
+      "Do you remember a prime minister's visit abroad that stayed in your memory?",
+      "What do you think is important to have in a first meeting between two leaders? Explain.",
+      "What would you ask a leader who is going out to such a meeting?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Will Eisenkot meet with Trump?",
+       "Will the meeting be next week?",
+       "Will the meeting be in Florida or in Israel?"
+      ],
+      "medium": [
+       "Who will meet with Trump?",
+       "Where will the prime minister travel?",
+       "How was the meeting defined by the Prime Minister's Office?"
+      ],
+      "hard": [
+       "When was the visit to Washington originally planned?",
+       "What will be different about the trip compared to the customary hotel practice?",
+       "Which topics are expected to be on the agenda according to the article?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Гади Айзенкот встретится на следующей неделе с Трампом во Флориде",
+     "easy": "Премьер-министр Гади Айзенкот поедет в Соединенные Штаты. Он встретится с президентом Трампом. Встреча пройдет во Флориде. Она состоится на следующей неделе. Это будет короткая поездка.",
+     "medium": "Премьер-министр Гади Айзенкот встретится на следующей неделе с президентом Соединенных Штатов Трампом. Согласно статье в «Маарив» от 17 декабря, дипломатический визит в Вашингтон изначально планировался на начало января, и Трамп попросил перенести его на более ранний срок. Канцелярия премьер-министра охарактеризовала встречу как ознакомительную и рабочую. Поездка короткая и скромная: Айзенкот не будет ночевать в отеле во Флориде, вопреки общепринятой практике визитов премьер-министров в Соединенные Штаты. Решение призвано, среди прочего, сократить расходы. В статье отмечается, что никаких других встреч, кроме встречи с Трампом, объявлено не было. Согласно статье, цель заключается в ознакомительной встрече между двумя лидерами.",
+     "hard": "Согласно статье в «Маарив» от 17 декабря 2026 года, премьер-министр Гади Айзенкот на следующей неделе поедет во Флориду на встречу с президентом Соединенных Штатов Трампом. Дипломатический визит в Вашингтон изначально планировался на начало января, но Трамп попросил перенести его на более ранний срок. Канцелярия премьер-министра охарактеризовала встречу как ознакомительную и рабочую. Поездка будет короткой и сжатой: Айзенкот не станет ночевать в отеле во Флориде, в отличие от принятой практики визитов премьер-министров в Соединенные Штаты, и это решение призвано, среди прочего, сократить расходы. Никаких дополнительных встреч, кроме встречи с Трампом, объявлено не было. Согласно статье, на повестке дня ожидаются реализация плана Трампа из 20 пунктов по Газе, переговоры о мерах безопасности в Сирии и Ливане, расширение Соглашений Авраама и нормализация отношений с Саудовской Аравией, а также американские сделки с оружием со странами региона. В статье также отмечается, что речь идет об усеченной поездке без каких-либо дополнительных встреч помимо встречи с американским президентом, и что такой формат был выбран намеренно, чтобы поездка была короткой и сжатой. В ynet в тот же день была опубликована молния о том, что канцелярия премьер-министра сообщила, что встреча с Трампом состоится во вторник и что сразу после нее Айзенкот вернется в Израиль. Таким образом, речь идет об очень короткой поездке без долгого пребывания за границей.",
+     "questions": [
+      "Помните ли вы какой-либо визит премьер-министра за границу, который остался у вас в памяти?",
+      "Что, по вашему мнению, важно на первой встрече между двумя лидерами? Обоснуйте.",
+      "Что вы спросили бы у лидера, который отправляется на такую встречу?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Встретится ли Айзенкот с Трампом?",
+       "Состоится ли встреча на следующей неделе?",
+       "Состоится ли встреча во Флориде или в Израиле?"
+      ],
+      "medium": [
+       "Кто встретится с Трампом?",
+       "Куда поедет премьер-министр?",
+       "Как была охарактеризована встреча канцелярией премьер-министра?"
+      ],
+      "hard": [
+       "Когда изначально планировался визит в Вашингтон?",
+       "Что будет отличаться в поездке по сравнению с принятой практикой насчет отеля?",
+       "Какие темы, согласно статье, ожидаются на повестке дня?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Eisenkot se reunirá la próxima semana con Trump en Florida",
+     "easy": "El primer ministro Gadi Eisenkot viajará a Estados Unidos. Se reunirá con el presidente Trump. La reunión será en Florida. Se llevará a cabo la próxima semana. Este será un viaje corto.",
+     "medium": "El primer ministro Gadi Eisenkot se reunirá la próxima semana con el presidente de Estados Unidos Trump. Según un artículo en Maariv del 17 de diciembre, la visita política a Washington fue planeada originalmente para principios de enero, y Trump pidió adelantarla. La oficina del primer ministro definió el encuentro como una reunión de presentación y trabajo. El viaje es corto y modesto: Eisenkot no pernoctará en un hotel en Florida, a diferencia de la práctica habitual en las visitas de primeros ministros a Estados Unidos. La decisión fue diseñada, entre otras cosas, para reducir gastos. El artículo señala que no se anunciaron reuniones adicionales aparte del encuentro con Trump. Según el artículo, el objetivo es una reunión de presentación entre ambos líderes.",
+     "hard": "Según un artículo en Maariv del 17 de diciembre de 2026, el primer ministro Gadi Eisenkot viajará la próxima semana a Florida para una reunión con el presidente de Estados Unidos, Trump. La visita diplomática a Washington se planeó originalmente para principios de enero, pero Trump pidió adelantarla. La oficina del primer ministro definió el encuentro como una reunión de presentación y trabajo. El viaje será corto y reducido: Eisenkot no pernoctará en un hotel en Florida, a diferencia de la práctica habitual en las visitas de primeros ministros a Estados Unidos, y esta decisión tiene como fin, entre otros, reducir gastos. No se han anunciado otras reuniones además del encuentro con Trump. Según el artículo, en la agenda se prevé que estén la implementación del plan de 20 puntos de Trump para Gaza, contactos para acuerdos de seguridad en Siria y Líbano, la ampliación de los Acuerdos de Abraham y la normalización con Arabia Saudita, y acuerdos de armas estadounidenses con países de la región. El artículo también señala que se trata de un viaje resumido, sin reuniones adicionales más allá del encuentro con el presidente estadounidense, y que el formato se eligió de forma intencional para que sea corto y reducido. En ynet se publicó el mismo día un boletín según el cual la oficina del primer ministro informó que la reunión con Trump se llevará a cabo el martes, y que inmediatamente después Eisenkot regresará a Israel. Se trata, por lo tanto, de un viaje muy corto, sin una estancia prolongada en el extranjero.",
+     "questions": [
+      "¿Recuerdan alguna visita de un primer ministro al extranjero que haya quedado en su memoria?",
+      "¿Qué consideran que es importante que haya en una primera reunión entre dos líderes? Expliquen su respuesta.",
+      "¿Qué le preguntarían ustedes a un líder que sale a un encuentro así?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se reunirá Eisenkot con Trump?",
+       "¿Será la reunión la próxima semana?",
+       "¿Será la reunión en Florida o en Israel?"
+      ],
+      "medium": [
+       "¿Quién se reunirá con Trump?",
+       "¿A dónde viajará el primer ministro?",
+       "¿Cómo fue definida la reunión por la oficina del primer ministro?"
+      ],
+      "hard": [
+       "¿Cuándo se planeó originalmente la visita a Washington?",
+       "¿Qué será diferente en el viaje en comparación con la práctica habitual en el hotel?",
+       "¿Qué temas se prevé que estén en la agenda según el artículo?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-18-world-1",
@@ -124,7 +340,115 @@
    ],
    "verified": true,
    "date": "2026-12-18",
-   "ts": 1797547705
+   "ts": 1797547705,
+   "tr": {
+    "en": {
+     "title": "A 7 dollar bracelet that looks like expensive jewelry: the South Korean president explained",
+     "easy": "The wife of the South Korean president wore a bracelet. People thought it was very expensive. The president told that he bought it at the market. It cost less than 10,000 won. That is about 7 dollars.",
+     "medium": "Kim Ha-kyoung, the wife of the South Korean president, was photographed at the G20 summit in Miami shaking hands with Melania Trump. On her left wrist she wore a bracelet, and netizens in Korea estimated that it was luxury brand jewelry worth tens of millions of won. The post went viral. Then President Lee Jae-myung wrote on network X that he bought the bracelet at the Namdaemun market in Seoul for less than 10,000, about 7 dollars. He added with a smile that if everyone thinks the bracelet is worth 100 million won, then it is worth it. The watch she wore was also sold at a relatively small price and sold out on e-commerce sites.",
+     "hard": "At the G20 summit in Miami, Kim Ha-kyoung, the wife of the South Korean president, was photographed shaking hands with Melania Trump, the First Lady of the United States. On her left wrist a bracelet was seen, and netizens in Korea estimated that it was from the luxury jewelry of Boucheron, Cartier and Graff, and that its value is tens of millions of won and perhaps 100 million won and more, as reported in the Korea Herald. The post went viral, and users claimed that tax money \"goes down the drain\". Then President Lee Jae-myung wrote on network X that he purchased the bracelet for his wife at the Namdaemun market in Seoul, for less than 10,000 won, about 7.40 dollars. He wrote that even if they paid 10,000 won, the item is worth 100 million won if everyone thinks so, and invited people to come to the market and look for accessories that look expensive at a price of several thousand won. The watch she wore, from a model of the brand Lloyd, also cost 129,000 won, about 320 shekels, and sold out on several commercial sites after the publication of the pictures. The netizens' estimates spoke of 100 million won and more, and therefore the gap from the real price was huge. The article also adds background on bags of previous presidents' wives in South Korea.",
+     "questions": [
+      "Have you ever bought something cheap that looked expensive? Tell about it.",
+      "Do you think it matters how much what leaders wear costs? Explain.",
+      "Where do you like to buy small and pretty things?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was the bracelet very cheap?",
+       "Did the president buy the bracelet at the market?",
+       "Was the bracelet on the left hand or the right hand?"
+      ],
+      "medium": [
+       "Who wore the bracelet?",
+       "Where did the president buy the bracelet?",
+       "How much did the bracelet cost approximately in dollars?"
+      ],
+      "hard": [
+       "At which summit was the president's wife photographed?",
+       "What did internet users estimate the value of the bracelet to be?",
+       "How much did the watch she wore cost and what happened to it after the pictures were published?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Браслет за 7 долларов, который выглядит как дорогое украшение: президент Южной Кореи дал объяснение",
+     "easy": "Супруга президента Южной Кореи носила браслет. Люди думали, что он очень дорогой. Президент рассказал, что купил его на рынке. Он стоил меньше чем 10,000 вон. Это примерно 7 долларов.",
+     "medium": "Ким Ха Кён, супруга президента Южной Кореи, была сфотографирована на саммите G20 в Майами, когда она жмет руку Мелании Трамп. На ее левом запястье был браслет, и интернет-пользователи в Корее предположили, что речь идет об украшении люксового бренда стоимостью в десятки миллионов вон. Пост стал вирусным. Тогда президент Ли Чжэ Мён написал в сети X, что купил браслет на рынке Намдэмун в Сеуле меньше чем за 10,000 вон, примерно за 7 долларов. Он с улыбкой добавил, что раз все считают браслет стоящим 100 миллионов вон, значит, он столько и стоит. Часы, которые она носила, также продавались по относительно низкой цене и были распроданы на торговых сайтах.",
+     "hard": "На саммите G20 в Майами Ким Ха Кён, супруга президента Южной Кореи, была сфотографирована пожимающей руку Мелании Трамп, первой леди Соединенных Штатов. На ее левом запястье был виден браслет, и пользователи в Корее посчитали, что это одно из роскошных украшений от Boucheron, Cartier и Graff, и что его стоимость составляет десятки миллионов вон, а может, 100 миллионов вон и больше, как сообщалось в Korea Herald. Пост стал вирусным, и пользователи утверждали, что «деньги налогоплательщиков уходят на ветер». Тогда президент Ли Чжэ Мён написал в сети X, что приобрел браслет для своей супруги на рынке Намдэмун в Сеуле меньше чем за 10,000 вон, примерно за 7.40 долларов. Он написал, что даже если заплатили 10,000 вон, вещь стоит 100 миллионов вон, если все так считают, и пригласил людей прийти на рынок и поискать аксессуары, которые выглядят дорогими, по цене в несколько тысяч вон. Часы, которые она носила, модели марки Lloyd, также стоили 129,000 вон, примерно 320 шекелей, и были распроданы на нескольких торговых сайтах после публикации фотографий. Оценки пользователей говорили о 100 миллионах вон и более, поэтому разрыв с реальной ценой оказался огромным. Статья также добавляет предысторию о сумках жен предыдущих президентов в Южной Корее.",
+     "questions": [
+      "Покупали ли вы когда-нибудь что-то дешевое, что выглядит дорогим? Расскажите.",
+      "Как вы считаете, важно ли, сколько стоит то, что носят лидеры? Обоснуйте.",
+      "Где вы любите покупать маленькие и красивые вещи?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Был ли браслет очень дешевым?",
+       "Купил ли президент браслет на рынке?",
+       "Был ли браслет на левой или на правой руке?"
+      ],
+      "medium": [
+       "Кто носил браслет?",
+       "Где президент купил браслет?",
+       "Сколько примерно стоил браслет в долларах?"
+      ],
+      "hard": [
+       "На каком саммите была сфотографирована жена президента?",
+       "Что предположили интернет-пользователи относительно стоимости браслета?",
+       "Сколько стоили часы, которые она носила, и что с ними произошло после публикации снимков?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Una pulsera de 7 dólares que parece una joya cara: el presidente surcoreano explicó",
+     "easy": "La esposa del presidente de Corea del Sur lució una pulsera. La gente pensó que era muy cara. El presidente contó que la compró en un mercado. Costó menos de 10.000 wones. Son unos 7 dólares.",
+     "medium": "Kim Ha-kyung, esposa del presidente de Corea del Sur, fue fotografiada en la cumbre del G20 en Miami mientras estrechaba la mano de Melania Trump. En su muñeca izquierda llevaba una pulsera, y usuarios en Corea estimaron que se trataba de una joya de marcas de lujo valorada en decenas de millones de wones. La publicación se volvió viral. Entonces, el presidente Lee Jae-myung escribió en la red X que compró la pulsera en el mercado Namdaemun en Seúl por menos de 10.000 wones, unos 7 dólares. Añadió con una sonrisa que si todos piensan que la pulsera vale 100 millones de wones, entonces lo vale. El reloj que llevaba también se vendió a un precio relativamente bajo y se agotó en los sitios de comercio.",
+     "hard": "En la cumbre del G20 en Miami fue fotografiada Kim Ha-kyung, esposa del presidente de Corea del Sur, estrechando la mano de Melania Trump, la primera dama de Estados Unidos. En su muñeca izquierda se vio una pulsera, y usuarios en Corea estimaron que era de las joyas de lujo de Boucheron, Cartier y Graff, y que su valor era de decenas de millones de wones y tal vez 100 millones de wones o más, según informó el Korea Herald. La publicación se volvió viral, y usuarios afirmaron que el dinero de los impuestos \"se va a la basura\". Entonces, el presidente Lee Jae-myung escribió en la red X que adquirió la pulsera para su esposa en el mercado Namdaemun en Seúl, por menos de 10.000 wones, unos 7.40 dólares. Escribió que incluso si pagaron 10.000 wones, el objeto vale 100 millones de wones si todos piensan así, e invitó a la gente a venir al mercado y buscar accesorios que parezcan caros al precio de unos pocos miles de wones. El reloj que llevaba, de un modelo de la marca Lloyd, también costó 129.000 wones, unos 320 shékels, y se agotó en varios sitios de comercio tras la publicación de las fotos. Las estimaciones de los usuarios hablaban de 100 millones de wones y más, por lo que la brecha frente al precio real fue enorme. El artículo también añade antecedentes sobre bolsos de esposas de presidentes anteriores en Corea del Sur.",
+     "questions": [
+      "¿Han comprado alguna vez algo barato que parecía caro? Cuéntennos.",
+      "¿Consideran que importa cuánto cuesta lo que llevan puesto los líderes? Expliquen su respuesta.",
+      "¿Dónde les gusta a ustedes comprar cosas pequeñas y bonitas?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Era la pulsera muy barata?",
+       "¿Compró el presidente la pulsera en el mercado?",
+       "¿Estaba la pulsera en la mano izquierda o en la derecha?"
+      ],
+      "medium": [
+       "¿Quién llevó puesta la pulsera?",
+       "¿Dónde compró el presidente la pulsera?",
+       "¿Cuánto costó la pulsera aproximadamente en dólares?"
+      ],
+      "hard": [
+       "¿En qué cumbre fue fotografiada la esposa del presidente?",
+       "¿Qué estimaron los internautas sobre el valor del brazalete?",
+       "¿Cuánto costó el reloj que llevaba puesto y qué le pasó después de la publicación de las fotos?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-18-weather-1",
@@ -167,7 +491,115 @@
    ],
    "verified": true,
    "date": "2026-12-18",
-   "ts": 1797547705
+   "ts": 1797547705,
+   "tr": {
+    "en": {
+     "title": "Colder than usual but gradually warming up: The weekend forecast",
+     "easy": "The rain is supposed to stop towards the end of the week. On Friday it will be a little warmer. On Saturday it will be a little warmer still. It will still be colder than usual for the season. On Saturday there will be strong winds in the north.",
+     "medium": "According to the forecast published on 16 December, the rains are expected to stop towards the end of the week. On Friday there will be a rise in temperatures, but it will still be slightly colder than usual for the season. On Saturday there will be another slight rise, and temperatures will remain slightly lower than usual. On Saturday strong eastern winds will blow, mainly in the northern mountains. According to the ynet forecast from Thursday morning, in Tel Aviv on Friday a range of 10 to 17 degrees is expected, and on Saturday 9 to 18 degrees. Meaning, after the rainy days it will be drier over the weekend.",
+     "hard": "The forecast published in Maariv on 16 December 2026 describes a cold and rainy week that ends gradually. On Wednesday temperatures were lower than usual, and at night the rains were expected to intensify, with a fear of flooding along the central and southern coastal plain and flash floods in the Judean Desert and the Dead Sea. On Thursday intermittent rains were expected from northern Israel to the center of the Negev, with isolated thunderstorms, and gale-force winds in most of the country, but during the day the rains are supposed to weaken. Towards the end of the week the rains are expected to stop. On Friday there will be a rise in temperatures, but still slightly lower than usual for the season. On Saturday there will be another slight rise, and in the north strong eastern winds will blow in the mountains. According to ynet, in Tel Aviv on Friday a range of 10 to 17 degrees is expected, and on Saturday 9 to 18. Meaning, even after the rain stops, the coming days will remain relatively cool for the season, with a gradual rise in warmth from day to day. On Thursday 7 to 11 degrees were measured in Jerusalem, in Haifa 12 to 14, in Be'er Sheva 8 to 15 and in Eilat 12 to 21. According to ynet, the sea in Tel Aviv was high, with waves of 100 to 240 centimeters, and the water temperature 21 degrees.",
+     "questions": [
+      "How do you like to spend a cold winter day?",
+      "What do you prepare at home when it is cold outside? Explain.",
+      "What memory do you have of a rainy day?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Will it be a little warmer on Friday?",
+       "Is the rain supposed to stop over the weekend?",
+       "Will there be strong winds in the north on Saturday?"
+      ],
+      "medium": [
+       "What is expected to happen to temperatures on Friday?",
+       "Where will strong winds blow on Saturday?",
+       "What is expected for the rain over the weekend?"
+      ],
+      "hard": [
+       "What temperature range is expected in Tel Aviv on Friday according to ynet?",
+       "From which areas were floods and flash floods feared?",
+       "What wind direction is expected on Saturday and in which mountains?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Холоднее обычного, но постепенно теплеет: прогноз погоды на выходные",
+     "easy": "Дождь должен прекратиться к концу недели. В пятницу будет немного теплее. В субботу будет еще немного теплее. По-прежнему будет холоднее, чем обычно в этот сезон. В субботу на севере будут сильные ветры.",
+     "medium": "Согласно прогнозу, опубликованному 16 декабря, дожди ожидаются прекратиться к концу недели. В пятницу будет повышение температуры, но все еще будет немного холоднее, чем обычно в этот сезон. В субботу будет еще одно небольшое повышение, и температуры останутся немного ниже обычного. В субботу будут дуть сильные восточные ветры, в основном в горах севера. Согласно прогнозу ynet от утра четверга, в Тель-Авиве в пятницу ожидается диапазон от 10 до 17 градусов, а в субботу от 9 до 18 градусов. То есть после дождливых дней в выходные будет суше.",
+     "hard": "Прогноз, опубликованный в газете «Маарив» 16 декабря 2026 года, описывает холодную и дождливую неделю, которая постепенно завершается. В среду температуры были ниже обычного, а ночью ожидалось усиление дождей, с опасением затоплений вдоль центрального и южного прибрежных районов и наводнений в Иудейской пустыне и на Мертвом море. В четверг ожидались дожди временами от севера страны до центра Негева, с отдельными грозами и сильными ветрами на большей части территории страны, но в течение дня дожди должны ослабеть. К концу недели дожди ожидаются прекратиться. В пятницу будет повышение температуры, но все же немного ниже обычного для сезона. В субботу будет еще одно небольшое повышение, а на севере в горах будут дуть сильные восточные ветры. Согласно ynet, в Тель-Авиве в пятницу ожидается диапазон от 10 до 17 градусов, а в субботу от 9 до 18. То есть даже после того, как дождь прекратится, ближайшие дни останутся относительно прохладными для сезона, с постепенным повышением тепла изо дня в день. В четверг в Иерусалиме было зафиксировано от 7 до 11 градусов, в Хайфе от 12 до 14, в Беэр-Шеве от 8 до 15 и в Эйлате от 12 до 21. Согласно ynet, море в Тель-Авиве было высоким, с волнами от 100 до 240 сантиметров, а температура воды 21 градус.",
+     "questions": [
+      "Как вы любите проводить время в холодный зимний день?",
+      "Что вы готовите дома, когда на улице холодно? Обоснуйте.",
+      "Какое у вас есть воспоминание дождливого дня?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Станет ли в пятницу немного теплее?",
+       "Должен ли дождь прекратиться в выходные?",
+       "Будут ли в субботу сильные ветры на севере?"
+      ],
+      "medium": [
+       "Что ожидается с температурами в пятницу?",
+       "Где в субботу будут дуть сильные ветры?",
+       "Что ожидается с дождем в выходные?"
+      ],
+      "hard": [
+       "Какой диапазон температур ожидается в Тель-Авиве в пятницу по данным ynet?",
+       "Из каких районов опасались затоплений и наводнений?",
+       "Какое направление ветра ожидается в субботу и в каких горах?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Frío de lo normal pero calentándose gradualmente: el pronóstico para el fin de semana",
+     "easy": "Se supone que la lluvia cesará hacia el final de la semana. El viernes hará un poco más de calor. El sábado hará otro poco más de calor. Todavía hará más frío de lo normal para la temporada. El sábado habrá vientos fuertes en el norte.",
+     "medium": "Según el pronóstico publicado el 16 de diciembre, se espera que las lluvias cesen hacia el final de la semana. El viernes habrá un aumento en las temperaturas, pero todavía hará un poco de frío de lo normal para la temporada. El sábado habrá otro ligero aumento adicional, y las temperaturas se mantendrán ligeramente por debajo de lo normal. El sábado soplarán vientos del este fuertes, principalmente en los montes del norte. Según el pronóstico de ynet del jueves por la mañana, en Tel Aviv se espera para el viernes un rango de 10 a 17 grados, y el sábado de 9 a 18 grados. Es decir, después de los días de lluvia el fin de semana estará más seco.",
+     "hard": "El pronóstico publicado en Maariv el 16 de diciembre de 2026 describe una semana fría y lluviosa que termina gradualmente. El miércoles las temperaturas fueron inferiores a lo normal, y por la noche se esperaba que las lluvias se intensificaran, con temor a inundaciones a lo largo de la llanura costera central y meridional y a riadas en el desierto de Judea y en el mar Muerto. El jueves se esperaban lluvias intermitentes desde el norte del país hasta el centro del Néguev, con tormentas eléctricas aisladas, y vientos huracanados en la mayor parte del país, pero durante el día se supone que las lluvias disminuirán. Hacia el fin de semana se espera que las lluvias cesen. El viernes habrá un aumento en las temperaturas, pero todavía un poco por debajo de lo normal para la temporada. El sábado habrá otro ligero aumento adicional, y en el norte soplarán vientos del este fuertes en los montes. Según ynet, en Tel Aviv se espera para el viernes un rango de 10 a 17 grados, y el sábado de 9 a 18. Es decir, incluso después de que la lluvia cese, los próximos días se mantendrán relativamente frescos para la temporada, con un aumento gradual del calor de un día para el otro. El jueves se midieron en Jerusalén 7 a 11 grados, en Haifa 12 a 14, en Beerseba 8 a 15 y en Eilat 12 a 21. Según ynet, el mar en Tel Aviv estuvo alto, con olas de 100 a 240 centímetros, y la temperatura del agua de 21 grados.",
+     "questions": [
+      "¿Cómo les gusta pasar el tiempo en un día de invierno frío?",
+      "¿Qué preparan en casa cuando hace frío afuera? Expliquen su respuesta.",
+      "¿Qué recuerdo tienen de un día lluvioso?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Hará un poco más de calor el viernes?",
+       "¿Se supone que la lluvia cesará el fin de semana?",
+       "¿Habrá vientos fuertes en el norte el sábado?"
+      ],
+      "medium": [
+       "¿Qué se espera que suceda con las temperaturas el viernes?",
+       "¿Dónde soplarán vientos fuertes el sábado?",
+       "¿Qué se espera para la lluvia en el fin de semana?"
+      ],
+      "hard": [
+       "¿Qué rango de temperaturas se espera en Tel Aviv el viernes según ynet?",
+       "¿De qué zonas se temían inundaciones y riadas?",
+       "¿Qué dirección de viento se espera el sábado y en qué montes?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-18-onthisday-1",
@@ -210,7 +642,115 @@
    ],
    "verified": true,
    "date": "2026-12-18",
-   "ts": 1797547705
+   "ts": 1797547705,
+   "tr": {
+    "en": {
+     "title": "18 December 1892: Tchaikovsky's \"The Nutcracker\" was premiered",
+     "easy": "On 18 December 1892 a new ballet was presented. Its name is \"The Nutcracker\". The composer was Tchaikovsky. The performance was in the city of Saint Petersburg. Today it is a very beloved ballet at Christmas.",
+     "medium": "On 18 December 1892, more than 130 years ago, the ballet \"The Nutcracker\" was performed for the first time at the Mariinsky Theatre in Saint Petersburg in Russia. The music is by Pyotr Tchaikovsky. The story is based on a story by E.T.A. Hoffmann, in a short version by Alexandre Dumas. It is surprising to know that the first performance was not considered a success: the critics complained about the story and the fact that the ballerina appears only towards the end. The music was liked more. The ballet only became beloved years later, and today it is presented at Christmas in many places around the world.",
+     "hard": "On December 18, 1892 (December 6 according to the old Russian calendar), the ballet \"The Nutcracker\", with music written by Pyotr Tchaikovsky, was presented at the Mariinsky Theatre in Saint Petersburg. The performance was presented that same evening along with Tchaikovsky's last opera, \"Iolanta\". The story is based on E.T.A. Hoffmann's 1816 story \"The Nutcracker and the Mouse King\", in an abridged version by Alexandre Dumas. The libretto was written by Marius Petipa, who started the choreography but fell ill. Lev Ivanov completed the work, and the conductor was Riccardo Drigo. At first, the reviews were lukewarm: they focused on the story, the central role of children, and the fact that the ballerina appears only towards the end of the second act. The music was received better. Even before the premiere, in March 1892, Tchaikovsky performed a suite from the music at a concert, and it immediately became popular. The ballet itself became a Christmas classic mostly thanks to George Balanchine's version in New York in 1954. The ballet was shortened to two acts, and Hoffmann's long subplot was omitted. Tchaikovsky chose eight pieces from it and created \"The Nutcracker Suite\", and at the premiere almost every piece was requested to be performed again. According to the entry, major American ballet companies receive about 40% of their annual ticket revenues from performances of the work.",
+     "questions": [
+      "Have you ever seen a ballet or listened to Tchaikovsky's music? Tell us.",
+      "Which music reminds you of the holiday season? Explain.",
+      "Which winter custom do you especially like?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is \"The Nutcracker\" a ballet?",
+       "Was the composer Tchaikovsky?",
+       "Was the ballet first presented in Saint Petersburg?"
+      ],
+      "medium": [
+       "Who wrote the music?",
+       "In which city was the ballet first presented?",
+       "On what date was it first presented?"
+      ],
+      "hard": [
+       "In which theatre was the ballet presented in 1892?",
+       "Whose story is it based on?",
+       "Who helped make it a Christmas classic in New York?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "18 декабря 1892 года: «Щелкунчик» Чайковского был показан впервые",
+     "easy": "18 декабря 1892 года был представлен новый балет. Его название — «Щелкунчик». Композитором был Чайковский. Представление прошло в городе Санкт-Петербург. Сегодня это очень любимый балет в праздник Рождества.",
+     "medium": "18 декабря 1892 года, более 130 лет назад, балет «Щелкунчик» был впервые показан в Мариинском театре в Санкт-Петербурге в России. Музыка принадлежит Петру Чайковскому. Сюжет основан на сказке Э. Т. А. Гофмана в кратком пересказе Александра Дюма. Удивительно узнать, что первый показ не считался успехом: критики жаловались на сюжет и на то, что балерина появляется только ближе к концу. Музыка понравилась больше. Балет стал любимым только годы спустя, и сегодня его ставят на Рождество во многих местах по всему миру.",
+     "hard": "18 декабря 1892 года (6 декабря по старому русскому календарю) в Мариинском театре в Санкт-Петербурге был представлен балет «Щелкунчик», музыку к которому написал Петр Чайковский. Спектакль шел в тот вечер вместе с последней оперой Чайковского «Иоланта». Сюжет основан на сказке Э.Т.А. Гофмана «Повелитель блох и Щелкунчик» 1816 года в сокращенной версии Александра Дюма. Либретто написал Мариус Петипа, который начал работу над хореографией, но заболел. Эту работу завершил Лев Иванов, а дирижером был Риккардо Дриго. Поначалу отзывы были сдержанными: критики сосредоточились на сюжете, детских ролях и на том, что балерина появляется только ближе к концу второго действия. Музыку приняли лучше. Еще до премьеры, в марте 1892 года, Чайковский исполнил сюиту из музыки на концерте, и она сразу стала популярной. Сам балет стал рождественской классикой во многом благодаря версии Джорджа Баланчина в Нью-Йорке в 1954 году. Балет был сокращен до двух действий, и из него была убрана длинная побочная сюжетная линия Гофмана. Чайковский выбрал восемь фрагментов из него и создал «Сюиту из балета „Щелкунчик“», а на премьере почти каждый номер потребовалось исполнить на бис. Согласно статье, крупные американские балетные труппы получают около 40% своих годовых доходов от продажи билетов на показы этого произведения.",
+     "questions": [
+      "Вы когда-нибудь видели балет или слушали музыку Чайковского? Расскажите.",
+      "Какая музыка напоминает вам о праздниках? Обоснуйте.",
+      "Какой зимний обычай вы любите особенно?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Является ли «Щелкунчик» балетом?",
+       "Был ли композитором Чайковский?",
+       "Был ли балет впервые поставлен в Санкт-Петербурге?"
+      ],
+      "medium": [
+       "Кто написал музыку?",
+       "В каком городе балет был показан впервые?",
+       "Какого числа он был показан впервые?"
+      ],
+      "hard": [
+       "В каком театре балет был поставлен в 1892 году?",
+       "На чьем рассказе он основан?",
+       "Кто помог превратить его в рождественскую классику в Нью-Йорке?"
+      ]
+     }
+    },
+    "es": {
+     "title": "18 de diciembre de 1892: \"El cascanueces\" de Chaikovski fue presentado por primera vez",
+     "easy": "El 18 de diciembre de 1892 se presentó un ballet nuevo. Su nombre era \"El cascanueces\". El compositor era Chaikovski. La función fue en la ciudad de San Petersburgo. Hoy es un ballet muy querido en Navidad.",
+     "medium": "El 18 de diciembre de 1892, hace más de 130 años, se presentó por primera vez el ballet \"El cascanueces\" en el Teatro Mariinski en San Petersburgo, en Rusia. La música es de Piotr Chaikovski. La historia está basada en un relato de E. T. A. Hoffmann, en una versión corta de Alejandro Dumas. Sorprende saber que la primera función no fue considerada un éxito: los críticos se quejaron de la historia y de que la bailarina aparece solo hacia el final. La música gustó más. El ballet llegó a ser querido solo años después, y hoy lo presentan en Navidad en muchos lugares del mundo.",
+     "hard": "El 18 de diciembre de 1892 (6 de diciembre según el viejo calendario ruso) se presentó en el Teatro Mariinski de San Petersburgo el ballet \"El cascanueces\", cuya música fue escrita por Piotr Chaikovski. La obra se presentó esa misma tarde junto con la última ópera de Chaikovski, \"Iolanta\". La historia está basada en el cuento de E. T. A. Hoffmann \"El rey de los ratones y el cascanueces\" de 1816, en una versión abreviada de Alejandro Dumas. El libreto fue escrito por Marius Petipa, quien comenzó con la coreografía pero enfermó. El trabajo fue completado por Lev Ivánov, y el director de orquesta fue Riccardo Drigo. Al principio las críticas fueron tibias: se centraron en la historia, en el papel principal de los niños y en el hecho de que la bailarina aparece solo hacia el final del segundo acto. La música fue recibida de mejor manera. Ya antes del estreno, en marzo de 1892, Chaikovski interpretó una suite de la música en un concierto, y esta se volvió popular de inmediato. El ballet en sí se convirtió en un clásico navideño principalmente gracias a la versión de George Balanchine en Nueva York en 1954. El ballet fue acortado a dos actos, y en él se omitió la larga historia secundaria de Hoffmann. Chaikovski eligió ocho fragmentos del mismo y creó con ellos la \"Suite de El cascanueces\", y en el estreno casi cada fragmento exigió una repetición. Según la entrada, las grandes compañías de ballet estadounidenses obtienen aproximadamente el 40% de sus ingresos anuales por venta de entradas de las presentaciones de la obra.",
+     "questions": [
+      "Alguna vez vieron un ballet o escucharon la música de Chaikovski? Cuéntennos.",
+      "¿Qué música les recuerda la época de las fiestas? Expliquen su respuesta.",
+      "¿Qué costumbre de invierno les gusta especialmente?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Es \"El cascanueces\" un ballet?",
+       "¿Fue el compositor Chaikovski?",
+       "¿Se presentó el ballet por primera vez en San Petersburgo?"
+      ],
+      "medium": [
+       "¿Quién escribió la música?",
+       "¿En qué ciudad se presentó el ballet por primera vez?",
+       "¿En qué fecha se presentó por primera vez?"
+      ],
+      "hard": [
+       "¿En qué teatro se presentó el ballet en 1892?",
+       "¿Sobre la historia de quién está basado?",
+       "¿Quién ayudó a convertirlo en un clásico navideño en Nueva York?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-18-birthdays-1",
@@ -261,7 +801,115 @@
    "people": [
     "סטיבן שפילברג",
     "ז'אק פפן"
-   ]
+   ],
+   "tr": {
+    "en": {
+     "title": "Born today: Steven Spielberg and Jacques Pépin",
+     "easy": "Steven Spielberg was born on December 18, 1946. He is a famous film director. Jacques Pépin was born on December 18, 1935. He is a famous chef from France. Both were born on the same date.",
+     "medium": "Steven Spielberg was born on December 18, 1946 in Cincinnati, Ohio, the eldest of four children. His mother was a pianist, and his father was an electrical engineer. Already at age 12, he filmed a toy train crash with an 8 mm camera, and fell in love with cinema. He directed, among others, \"Jaws\", \"E.T.\", and \"Jurassic Park\". Jacques Pépin was born on December 18, 1935 in Bourg-en-Bresse, France. At age 13 he began an apprenticeship at a hotel, and later served as the personal chef for three French heads of state, among them Charles de Gaulle. In 1959 he moved to the United States, and wrote many cookbooks.",
+     "hard": "Steven Spielberg was born on December 18, 1946 in Cincinnati, Ohio, the eldest of four children. His mother, Leah, was a pianist and even managed a kosher dairy restaurant, and his father, Arnold, was an electrical engineer who worked in computer development. His grandmother taught English to Holocaust survivors, and they taught him numbers. At age 12, he recreated a train crash from a movie he saw using a Lego toy train, and filmed it with an 8 mm camera. He directed \"Jaws\" in 1975, \"E.T.\" in 1982, and \"Jurassic Park\" as well as \"Schindler's List\" in 1993, winning the Academy Award for Best Director for the latter. Jacques Pépin was born on December 18, 1935 in Bourg-en-Bresse, France. At age 13 he began an apprenticeship at a hotel, and at age 16 he worked in Paris at the Plaza Athénée hotel. Later he served as the personal chef for three French heads of state, among them Charles de Gaulle. In 1959 he moved to the United States, and in 1961 he declined an offer from President Kennedy to be the White House chef. He is a friend of Julia Child and after a car accident in 1974 became a teacher and writer. Pépin is also a teacher: since 1989 he has been teaching in the culinary program at Boston University, and published his first book, \"La Technique\", in 1976. In 2004 he received the Legion of Honour from France.",
+     "questions": [
+      "Which Spielberg movie do you remember, and what did you like about it?",
+      "What is your favorite French dish? Explain.",
+      "Which profession would have seemed suitable for you to start already at age 13?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is Spielberg a film director?",
+       "Is Jacques Pépin a chef?",
+       "Were both born on the same date?"
+      ],
+      "medium": [
+       "In which city was Spielberg born?",
+       "In which country was Pépin born?",
+       "At what age did Pepin begin an internship at a hotel?"
+      ],
+      "hard": [
+       "What did Spielberg film at the age of 12 with an 8 mm camera?",
+       "What did the Holocaust survivors teach Spielberg according to the entry?",
+       "Whom did Pepin refuse in 1961, and in what year did the accident occur that made him a teacher and writer?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Родились сегодня: Стивен Спилберг и Жак Пепен",
+     "easy": "Стивен Спилберг родился 18 декабря 1946 года. Он известный кинорежиссер. Жак Пепен родился 18 декабря 1935 года. Он известный шеф-повар из Франции. Оба они родились в одну и ту же дату.",
+     "medium": "Стивен Спилберг родился 18 декабря 1946 года в Цинциннати, штат Огайо, и был старшим из четырех детей. Его мать была пианисткой, а отец — инженером-электриком. Уже в возрасте 12 лет он снял на 8-миллиметровую камеру игрушечную автокатастрофу и влюбился в кино. Он снимал, среди прочего, фильмы «Челюсти», «И.Т.» и «Парк юрского периода». Жак Пепен родился 18 декабря 1935 года в Бур-ан-Брессе во Франции. В возрасте 13 лет он начал стажировку в отеле, а в дальнейшем был личным шеф-поваром трех французских президентов, в том числе Шарля де Голля. В 1959 году он переехал в США и написал множество кулинарных книг.",
+     "hard": "Стивен Спилберг родился 18 декабря 1946 года в Цинциннати, штат Огайо, и был старшим из четырех детей. Его мать, Лия, была пианисткой и даже управляла кошерным молочным рестораном, а его отец, Арнольд, был инженером-электриком и занимался разработкой компьютеров. Его бабушка учила английскому языку людей, переживших Холокост, а они учили его цифрам. В возрасте 12 лет он воссоздал с помощью игрушечного поезда LEGO железнодорожную катастрофу из увиденного фильма и снял ее на 8-миллиметровую камеру. «Челюсти» он снял в 1975 году, «И.Т.» — в 1982 году, а «Парк юрского периода», а также «Список Шиндлера» — в 1993 году, и за последний фильм получил премию «Оскар» за режиссуру. Жак Пепен родился 18 декабря 1935 года в Бур-ан-Брессе во Франции. В возрасте 13 лет он начал стажировку в отеле, а в возрасте 16 лет работал в Париже в отеле «Плаза Атене». В дальнейшем он был личным шеф-поваром трех французских президентов, включая Шарля де Голля. В 1959 году он переехал в США, а в 1961 году отклонил предложение президента Кеннеди стать шеф-поваром Белого дома. Он друг Джулии Чайлд и после автомобильной аварии в 1974 году стал преподавателем и писателем. Пепен также является преподавателем: с 1989 года он преподает на кулинарном факультете Бостонского университета, а свою первую книгу «Ла Техник» опубликовал в 1976 году. В 2004 году он получил во Франции орден Почетного легиона.",
+     "questions": [
+      "Какой фильм Спилберга вы помните и что вам в нем понравилось?",
+      "Какое французское блюдо вы любите? Обоснуйте.",
+      "Какая профессия показалась бы вам подходящей для начала уже в возрасте 13 лет?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Является ли Спилберг кинорежиссером?",
+       "Является ли Жак Пепен шеф-поваром?",
+       "Родились ли они оба в одну и ту же дату?"
+      ],
+      "medium": [
+       "В каком городе родился Спилберг?",
+       "В какой стране родился Пепен?",
+       "В каком возрасте Пепел начал стажировку в отеле?"
+      ],
+      "hard": [
+       "Что Спилберг снял в возрасте 12 лет на 8-миллиметровую камеру?",
+       "Чему научили Спилберга пережившие Холокост, судя по статье?",
+       "Кому отказал Пепел в 1961 году и в каком году произошла авария, которая сделала его учителем и писателем?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Nacidos hoy: Steven Spielberg y Jacques Pépin",
+     "easy": "Steven Spielberg nació el 18 de diciembre de 1946. Es un famoso director de cine. Jacques Pépin nació el 18 de diciembre de 1935. Es un famoso chef de Francia. Ambos nacieron en la misma fecha.",
+     "medium": "Steven Spielberg nació el 18 de diciembre de 1946 en Cincinnati, Ohio, el mayor de cuatro hijos. Su madre era pianista y su padre ingeniero eléctrico. Ya a la edad de 12 años filmó con una cámara de 8 mm un accidente de tren de juguete y se enamoró del cine. Dirigió, entre otros, \"Tiburón\", \"E.T., el extraterrestre\" y \"Parque Jurásico\". Jacques Pépin nació el 18 de diciembre de 1935 en Bourg-en-Bresse, Francia. A la edad de 13 años comenzó una pasantía en un hotel, y más adelante fue el chef personal de tres jefes de Estado en Francia, entre ellos Charles de Gaulle. En 1959 se mudó a Estados Unidos y escribió numerosos libros de cocina.",
+     "hard": "Steven Spielberg nació el 18 de diciembre de 1946 en Cincinnati, Ohio, el mayor de cuatro hijos. Su madre, Leah, era pianista e incluso administraba un restaurante de lácteos kosher, y su padre, Arnold, era ingeniero eléctrico que se dedicaba al desarrollo de computadoras. Su abuela enseñó inglés a sobrevivientes del Holocausto, y ellos le enseñaron números. A la edad de 12 años recreó con la ayuda de un tren de juguete de Lego un accidente de tren de una película que había visto, y lo filmó con una cámara de 8 mm. \"Tiburón\" la dirigió en 1975, \"E.T., el extraterrestre\" en 1982 y \"Parque Jurásico\" y también \"La lista de Schindler\" en 1993, y por esta última ganó el premio Óscar a la mejor dirección. Jacques Pépin nació el 18 de diciembre de 1935 en Bourg-en-Bresse, Francia. A la edad de 13 años comenzó una pasantía en un hotel, y a la edad de 16 años trabajó en París en el hotel Plaza Athénée. Más adelante fue el chef personal de tres jefes de Estado en Francia, entre ellos Charles de Gaulle. En 1959 se mudó a Estados Unidos, y en 1961 rechazó una oferta del presidente Kennedy para ser el chef de la Casa Blanca. Es amigo de Julia Child y después de un accidente automovilístico en 1974 se convirtió en maestro y escritor. Pépin es también maestro: desde 1989 enseña en el programa culinario de la Universidad de Boston, y su primer libro, \"La técnica\", lo publicó en 1976. En 2004 recibió de Francia la Legión de Honor.",
+     "questions": [
+      "¿Qué película de Spielberg recuerdan y qué les gustó de ella?",
+      "¿Cuál es el plato francés que les gusta? Expliquen su respuesta.",
+      "¿Qué profesión les parecería adecuada para comenzar ya a la edad de 13 años?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Es Spielberg un director de cine?",
+       "¿Es Jacques Pépin un chef?",
+       "¿Nacieron ambos en la misma fecha?"
+      ],
+      "medium": [
+       "¿En qué ciudad nació Spielberg?",
+       "¿En qué país nació Pépin?",
+       "¿A qué edad comenzó Pappen su especialización en el hotel?"
+      ],
+      "hard": [
+       "¿Qué filmó Spielberg a la edad de 12 años con una cámara de 8 mm?",
+       "¿Qué le enseñaron los sobrevivientes del Holocausto a Spielberg según la entrada?",
+       "¿A quién rechazó Pappen en 1961, y en qué año ocurrió el accidente que lo convirtió en maestro y escritor?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-18-history-1",
@@ -304,7 +952,115 @@
    ],
    "verified": true,
    "date": "2026-12-18",
-   "ts": 1797547705
+   "ts": 1797547705,
+   "tr": {
+    "en": {
+     "title": "Interesting information: 1655, a conference in England discussed the return of the Jews",
+     "easy": "In the year 1655, a conference convened in England. It discussed the question of whether Jews would be able to return. Jews were expelled from England in the year 1290. The conference ended on December 18. Most jurists said there is no law that forbids this.",
+     "medium": "Interesting information from Wikipedia: In the year 1290, Jews were expelled from England. Almost 400 years later, in December 1655, Oliver Cromwell convened a conference that discussed the question of whether Jews were allowed to return and settle in England. The conference opened on December 4 and ended on December 18. It did not reach a definitive conclusion, but most jurists agreed that there is no law forbidding their coming. The expulsion in 1290 was done by royal decree and not by a law of Parliament, and therefore this finding was important. Following it, Jews were readmitted in the 1660s. According to the entry, the conference lasted two weeks.",
+     "hard": "Interesting information (according to an entry on English Wikipedia, without a recent update date): In the year 1290, the Jews of England were expelled by a royal expulsion decree. In 1655, Oliver Cromwell convened a conference, which opened on December 4 and ended on December 18, to discuss the question of whether Jews were allowed to return and settle in England. The conference did not reach a definitive conclusion regarding their readmission, but most jurists agreed that there is no law forbidding their coming. The finding was important because the expulsion was done by royal decree and not by legislation of Parliament. Three positions were heard at the conference: London merchants and clergymen opposed, out of fear of economic competition and for religious reasons. Cromwell's officials and military men supported readmission under cautious conditions, such as a probation period and a ban on trying to convert Christians. A third group supported it for reasons of their own. The legal finding was critical to the readmission of the Jews in the 1660s. Although the conference itself did not decide, the legal assumption established in it is considered important for the future. Merchants from London, clergymen, and lawyers participated in the conference, and questions of economy and religion stood at the center of the discussion. The conference lasted two weeks, from December 4 to December 18. This is a historical item and not today's news, and it is brought here on the occasion of the date.",
+     "questions": [
+      "Is there a place you returned to after many years? Tell about it.",
+      "Why in your opinion is it important to check what is written in the law before deciding? Explain.",
+      "What story about Jews in the Diaspora do you remember from home?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Were the Jews expelled from England in the year 1290?",
+       "Did the conference end on December 18?",
+       "Did most jurists say there is no forbidding law?"
+      ],
+      "medium": [
+       "Who convened the conference?",
+       "What was the question that was discussed?",
+       "When were the Jews of England expelled?"
+      ],
+      "hard": [
+       "On what date did the conference open?",
+       "Why was it important that the expulsion was done by royal decree?",
+       "What three positions were heard at the conference?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Интересная информация: в 1655 году конференция в Англии обсуждала возвращение евреев.",
+     "easy": "В 1655 году в Англии собралась конференция. Она обсуждала вопрос о том, смогут ли евреи вернуться. Евреи были изгнаны из Англии в 1290 году. Конференция завершилась 18 декабря. Большинство юристов заявили, что нет закона, запрещающего это.",
+     "medium": "Интересная информация из Википедии: в 1290 году евреи были изгнаны из Англии. Почти 400 лет спустя, в декабре 1655 года, Оливер Кромвель созвал конференцию, которая обсуждала вопрос о том, разрешено ли евреям вернуться и поселиться в Англии. Конференция открылась 4 декабря и завершилась 18 декабря. Она не пришла к однозначному выводу, но большинство юристов сошлись на том, что нет закона, запрещающего их приезд. Изгнание в 1290 году было осуществлено королевским указом, а не законом парламента, и поэтому эта находка была важна. В результате евреи были приняты обратно в 1660-х годах. Согласно статье, конференция длилась две недели.",
+     "hard": "Интересная информация (согласно статье в англоязычной Википедии, без даты последнего обновления): в 1290 году евреи Англии были изгнаны по королевскому указу об изгнании. В 1655 году Оливер Кромвель созвал конференцию, которая открылась 4 декабря и завершилась 18 декабря, чтобы обсудить вопрос о том, разрешено ли евреям вернуться и поселиться в Англии. Конференция не пришла к однозначному выводу относительно их повторного принятия, но большинство юристов согласились с тем, что нет закона, запрещающего их приезд. Находка была важна, потому что изгнание было осуществлено по королевскому указу, а не по закону парламента. На конференции прозвучали три позиции: лондонские торговцы и священники возражали из-за опасений экономической конкуренции и по религиозным соображениям. Чиновники и военные люди Кромвеля поддержали повторный прием на осторожных условиях, таких как испытательный срок и запрет пытаться обращать христиан. Третья группа поддержала по собственным религиозным соображениям. Юридическая находка имела решающее значение для повторного приема евреев в 1660-х годах. Хотя сама конференция не приняла решения, установленное на ней юридическое предположение считается важным для продолжения. В конференции участвовали торговцы из Лондона, священники и адвокаты, а вопросы экономики и религии стояли в центре обсуждения. Конференция длилась две недели, с 4 по 18 декабря. Речь идет об исторической информации, а не о сегодняшних новостях, и она приводится здесь по случаю даты.",
+     "questions": [
+      "Есть ли место, куда вы вернулись спустя много лет? Расскажите.",
+      "Почему, по вашему мнению, важно проверять, что написано в законе, прежде чем принимать решение? Обоснуйте.",
+      "Какую историю о евреях в диаспоре вы помните из дома?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Были ли евреи изгнаны из Англии в 1290 году?",
+       "Завершилась ли конференция 18 декабря?",
+       "Сказали ли большинство юристов, что нет запрещающего закона?"
+      ],
+      "medium": [
+       "Кто созвал конференцию?",
+       "Каков был обсуждавшийся вопрос?",
+       "Когда были изгнаны евреи Англии?"
+      ],
+      "hard": [
+       "В какую дату открылась конференция?",
+       "Почему было важно, что изгнание было совершено по королевскому указу?",
+       "Какие три позиции прозвучали на конференции?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Información interesante: 1655, una conferencia en Inglaterra debatió sobre el regreso de los judíos",
+     "easy": "En el año 1655 se reunió una conferencia en Inglaterra. Discutió la cuestión de si los judíos podrían regresar. Los judíos fueron expulsados de Inglaterra en el año 1290. La conferencia terminó el 18 de diciembre. La mayoría de los juristas dijeron que no hay ninguna ley que lo prohíba.",
+     "medium": "Información interesante de Wikipedia: En el año 1290 los judíos fueron expulsados de Inglaterra. Casi 400 años después, en diciembre de 1655, Oliver Cromwell convocó una conferencia que debatió la cuestión de si estaba permitido que los judíos regresaran y se establecieran en Inglaterra. La conferencia se abrió el 4 de diciembre y terminó el 18 de diciembre. No llegó a una conclusión inequívoca, pero la mayoría de los juristas coincidieron en que no hay ninguna ley que prohíba su llegada. La expulsión en 1290 se hizo por decreto real y no por una ley del Parlamento, y por lo tanto este hallazgo fue importante. A raíz de esto, los judíos fueron readmitidos en los años 1660. Según la entrada, la conferencia duró dos semanas.",
+     "hard": "Información interesante (según una entrada en Wikipedia en inglés, sin fecha de actualización reciente): En el año 1290 los judíos de Inglaterra fueron expulsados por un decreto de expulsión real. En 1655, Oliver Cromwell convocó una conferencia, que se abrió el 4 de diciembre y terminó el 18 de diciembre, para discutir la cuestión de si estaba permitido que los judíos regresaran y se establecieran en Inglaterra. La conferencia no llegó a una conclusión inequívoca sobre su readmisión, pero la mayoría de los juristas coincidieron en que no hay ninguna ley que prohíba su llegada. El hallazgo fue importante, porque la expulsión se hizo por decreto real y no por legislación del Parlamento. En la conferencia se escucharon tres posturas: los comerciantes de Londres y los clérigos se opusieron, por miedo a la competencia económica y por motivos religiosos. Los funcionarios y hombres del ejército de Cromwell apoyaron la readmisión bajo condiciones cautelosas, como un periodo de prueba y la prohibición de intentar convertir a los cristianos. Un tercer grupo apoyó por motivos religiosos propios. El hallazgo legal fue crítico para la readmisión de los judíos en los años 1660. Aunque la conferencia en sí no decidió, la premisa legal que se estableció en ella se considera importante para la continuación. En la conferencia participaron comerciantes de Londres, clérigos y abogados, y cuestiones de economía y de religión estuvieron en el centro del debate. La conferencia duró dos semanas, del 4 al 18 de diciembre. Se trata de un dato histórico y no de noticias de actualidad, y se trae aquí con motivo de la fecha.",
+     "questions": [
+      "¿Hay algún lugar al que hayan regresado después de muchos años? Cuéntennos.",
+      "¿Por qué creen ustedes que es importante verificar qué está escrito en la ley antes de decidir? Expliquen su respuesta.",
+      "¿Qué historia sobre los judíos en la diáspora recuerdan de la casa?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Fueron expulsados los judíos de Inglaterra en el año 1290?",
+       "¿Terminó la conferencia el 18 de diciembre?",
+       "¿Dijeron la mayoría de los juristas que no hay ninguna ley que prohíba?"
+      ],
+      "medium": [
+       "¿Quién convocó la conferencia?",
+       "¿Cuál fue la pregunta que se discutió?",
+       "¿Cuándo fueron expulsados los judíos de Inglaterra?"
+      ],
+      "hard": [
+       "¿En qué fecha se abrió la conferencia?",
+       "¿Por qué era importante que la expulsión se hiciera por decreto real?",
+       "¿Qué tres posturas se escucharon en la conferencia?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-17-israel-1",
@@ -354,11 +1110,6 @@
      "easy": "Two new Knesset members were sworn in.\nTheir names are Nisan Zehavi and Naor Shiri.\nThey entered the Knesset according to the Norwegian Law.\nAccording to the law, a minister can leave the Knesset.\nThen the next candidate on the list enters in their place.\nA minister who leaves the Knesset continues to work in the government.",
      "medium": "Nisan Zehavi and Naor Shiri from the Yahad faction were sworn in at the Knesset plenum, as reported on 16 December 2026. They entered the Knesset as part of what is called the Norwegian Law. According to the law, a Knesset member appointed as a minister can resign from the Knesset and concentrate on government work, and the next candidate on their list enters in their place. The resignation takes effect 48 hours after notification to the Knesset Speaker. An N12 report from 13 December stated that eight ministers had already announced their resignation, and that each such resignation, along with the entry of a replacement, costs an estimated 2 million shekels.",
      "hard": "Nisan Zehavi and Naor Shiri from the Yahad faction were sworn in at the Knesset plenum, as reported on 16 December 2026. They entered the Knesset as part of what is called the Norwegian Law. According to the law, a Knesset member appointed as a minister or deputy minister can resign from the Knesset and concentrate on work in the government, and the next candidate on their list enters in their place. The resignation takes effect 48 hours after notification to the Knesset Speaker, and the Prime Minister and his deputy cannot resign this way. An N12 report from 13 December stated that eight ministers had already announced their resignation. According to the report's estimate, each such resignation, along with the entry of a replacement, costs about 2 million shekels, and a total of about 16 million shekels a year for the eight ministers. The report also estimates that the separation between the roles may ease the work of the Knesset and the government. According to the report, the restriction on the number of resigners depends on the size of the faction: from a faction of 18 Knesset members and above, up to a third of its members can resign. In the current government, a total of about 20 ministers and deputy ministers out of 27 can resign. In the articles read, no response from the government or the opposition was brought.",
-     "questions": [
-      "Do you know anyone who worked in two roles at once? How was it?",
-      "What in your opinion is the advantage and what is the disadvantage in a minister continuing to also be a Knesset member? Explain.",
-      "How in your opinion should it be decided how much money it is appropriate to spend on such a change in the Knesset?"
-     ],
      "qlevels": {
       "easy": [
        "Did two new Knesset members take the oath of allegiance?",
@@ -375,18 +1126,18 @@
        "How much does each resignation together with the entry of a replacement cost according to the report?",
        "Who cannot resign according to the law?"
       ]
-     }
+     },
+     "questions": [
+      "Do you know someone who worked in two roles at once? How was it?",
+      "What in your opinion is the advantage and what is the disadvantage in a minister continuing to also be a Knesset member? Explain.",
+      "How in your opinion should one decide how much money it is appropriate to spend on such a change in the Knesset?"
+     ]
     },
     "ru": {
      "title": "Новые депутаты Кнессета вошли в Кнессет по «норвежскому закону»",
      "easy": "Два новых депутата Кнессета принесли присягу.\nИх зовут Нисан Зави и Наор Шири.\nОни вошли в Кнессет по норвежскому закону.\nСогласно закону, министр может покинуть Кнессет.\nТогда вместо него заходит следующий кандидат по списку.\nМинистр, покидающий Кнессет, продолжает работать в правительстве.",
      "medium": "Нисан Зави и Наор Шири из фракции Бихад принесли присягу на пленарном заседании Кнессета, как сообщалось 16 декабря 2026 года. Они вошли в Кнессет в рамках так называемого норвежского закона. Согласно закону, депутат Кнессета, назначенный министром, может уйти в отставку из Кнессета и сосредоточиться на работе правительства, а вместо него в Кнессет заходит следующий кандидат из его списка. Отставка вступает в силу через 48 часов после уведомления председателя Кнессета. В статье N12 от 13 декабря сообщалось, что восемь министров уже объявили об отставке и что каждая такая отставка вместе с вхождением сменяющего лица обходится, по ее оценке, примерно в 2 миллиона шекелей.",
      "hard": "Нисан Зави и Наор Шири из фракции Бихад принесли присягу на пленарном заседании Кнессета, как сообщалось 16 декабря 2026 года. Они вошли в Кнессет в рамках так называемого норвежского закона. Согласно закону, депутат Кнессета, назначенный министром или заместителем министра, может уйти в отставку из Кнессета и сосредоточиться на работе в правительстве, а вместо него в Кнессет заходит следующий кандидат из его списка. Отставка вступает в силу через 48 часов после уведомления председателя Кнессета, а премьер-министр и его заместитель не могут уйти в отставку таким образом. В статье N12 от 13 декабря сообщалось, что восемь министров уже объявили об отставке. Согласно оценке статьи, каждая такая отставка вместе с вхождением сменяющего лица обходится примерно в 2 миллиона шекелей, а в общей сложности примерно в 16 миллионов шекелей в год для восьми министров. В статье также оценивается, что разделение между должностями может облегчить работу Кнессета и правительства. Согласно статье, ограничение на количество уходящих в отставку зависит от размера фракции: от фракции из 18 депутатов Кнессета и более может уйти в отставку до трети ее членов. В нынешнем правительстве в общей сложности могут уйти в отставку примерно 20 министров и заместителей министров из 27. В прочитанных статьях не приводилась реакция правительства или оппозиции.",
-     "questions": [
-      "Знаете ли вы кого-нибудь, кто работал на двух должностях одновременно? Как это было?",
-      "Каковы, по вашему мнению, преимущество и недостаток того, что министр продолжает оставаться также депутатом Кнессета? Обоснуйте.",
-      "Как, по вашему мнению, следует решать, сколько денег целесообразно тратить на такое изменение в Кнессете?"
-     ],
      "qlevels": {
       "easy": [
        "Принесли ли присягу два новых депутата Кнессета?",
@@ -403,18 +1154,18 @@
        "Сколько стоит согласно статье каждая отставка вместе с вхождением сменяющего лица?",
        "Кто не может уйти в отставку согласно закону?"
       ]
-     }
+     },
+     "questions": [
+      "Знаете ли вы кого-то, кто работал на двух должностях одновременно? Как это было?",
+      "Каковы, по вашему мнению, достоинства и недостатки того, что министр продолжает оставаться и депутатом Кнессета? Обоснуйте.",
+      "Как, по вашему мнению, стоит решать, сколько денег целесообразно тратить на такое изменение в Кнессете?"
+     ]
     },
     "es": {
      "title": "Nuevos diputados entraron a la Knéset según la \"Ley Noruega\"",
      "easy": "Dos nuevos diputados juraron sus cargos.\nSe llaman Nisan Zeevi y Naor Shiri.\nEntraron a la Knéset según la Ley Noruega.\nSegún la ley, un ministro puede dejar la Knéset.\nEntonces entra en su lugar el siguiente candidato de la lista.\nUn ministro que deja la Knéset sigue trabajando en el gobierno.",
      "medium": "Nisan Zeevi y Naor Shiri, de la facción Yahadut, juraron sus cargos en el pleno de la Knéset, según se informó el 16 de diciembre de 2026. Entraron a la Knéset en el marco de la llamada Ley Noruega. Según la ley, un diputado nombrado ministro puede dimitir de la Knéset y concentrarse en la labor gubernamental, y en su lugar entra el siguiente candidato de su lista. La dimisión entra en vigor 48 horas después de la notificación al presidente de la Knéset. Un artículo de N12 del 13 de diciembre indicó que ocho ministros ya anunciaron su dimisión, y que cada una de esas dimisiones, junto con la entrada de un sustituto, cuesta según su estimación unos 2 millones de séquels.",
      "hard": "Nisan Zeevi y Naor Shiri, de la facción Yahadut, juraron sus cargos en el pleno de la Knéset, según se informó el 16 de diciembre de 2026. Entraron a la Knéset en el marco de la llamada Ley Noruega. Según la ley, un diputado nombrado ministro o viceministro puede dimitir de la Knéset y concentrarse en el trabajo en el gobierno, y en su lugar entra el siguiente candidato de su lista. La dimisión entra en vigor 48 horas después de la notificación al presidente de la Knéset, y el primer ministro y su suplente no pueden dimitir de esta manera. Un artículo de N12 del 13 de diciembre indicó que ocho ministros ya anunciaron su dimisión. Según la estimación del artículo, cada una de esas dimisiones, junto con la entrada de un sustituto, cuesta unos 2 millones de séquels, y en total unos 16 millones de séquels al año para los ocho ministros. El artículo también estima que la separación entre los cargos podría facilitar el trabajo de la Knéset y del gobierno. Según el artículo, la limitación en el número de dimisionarios depende del tamaño de la facción: de una facción de 18 diputados en adelante puede dimitir hasta un tercio de sus miembros. En el gobierno actual pueden dimitir en total unos 20 ministros y viceministros de un total de 27. En los artículos leídos no se presentó ninguna reacción del gobierno ni de la oposición.",
-     "questions": [
-      "¿Conocen ustedes a alguien que haya trabajado en dos puestos a la vez? ¿Cómo fue?",
-      "¿Cuál es en opinión de ustedes la ventaja y cuál la desventaja de que un ministro siga siendo también diputado? Justifiquen.",
-      "¿Cómo creen ustedes que conviene decidir cuánto dinero es adecuado gastar en un cambio así en la Knéset?"
-     ],
      "qlevels": {
       "easy": [
        "¿Juraron sus cargos dos nuevos diputados?",
@@ -431,7 +1182,12 @@
        "¿Cuánto cuesta según el artículo cada dimisión junto con la entrada de un sustituto?",
        "¿Quién no puede dimitir según la ley?"
       ]
-     }
+     },
+     "questions": [
+      "¿Conocen ustedes a alguien que haya trabajado en dos puestos a la vez? ¿Cómo fue eso?",
+      "¿Cuál creen ustedes que es la ventaja y cuál la desventaja de que un ministro siga siendo también miembro de la Knéset? Expliquen su respuesta.",
+      "¿Cómo creen ustedes que conviene decidir cuánto dinero es adecuado gastar en un cambio así en la Knéset?"
+     ]
     }
    },
    "audio": [
@@ -501,11 +1257,6 @@
      "easy": "A four-year-old boy celebrated a birthday in a moshav near Beit Shemesh.\nAlmost no child came to the party.\nA video about this spread on the internet.\nMany people wanted to help him.\nThey organized a new party for him.\nClose to 300 children and parents came to it.",
      "medium": "A four-year-old boy celebrated a birthday in a moshav near Beit Shemesh, and almost no children came to it. According to the report, for almost an hour not a single guest arrived, and then three children arrived. The boy asked why the friends are not coming. A video uploaded to the internet sparked mobilization. Amit Eizdorfer, owner of the ROOM 48 club in Tel Aviv, donated the venue, and producer Sahar Frozi produced a repeat celebration on a Spider-Man theme. Close to 300 children and parents arrived, and among other things, pizzas were sent to the celebration. The report does not mention the boy's name.",
      "hard": "A four-year-old boy celebrated a birthday in a moshav near Beit Shemesh, and almost no children came to it. According to an N12 report from 15 December 2026, for almost an hour not a single guest arrived, and then one girl arrived followed by two more children. The boy asked why his friends were not coming. A video uploaded to the internet sparked a wide mobilization. Amit Eisdorfer, owner of the ROOM 48 club in Tel Aviv, donated the venue, and producer Sahar Frozi produced a repeat celebration on the theme of Spider-Man, with balloons, activities and a face painter. Close to 300 children and parents arrived, and a pizza company sent pizzas. The singer Eden Pines wrote in response: \"Let's throw him a new birthday.\" Eisdorfer said they could not remain indifferent. The report does not mention the boy's name.",
-     "questions": [
-      "Do you remember a special birthday that you celebrated? What did you do on it?",
-      "What in your opinion causes strangers to mobilize to help like this? Explain.",
-      "What can be done so that a child or an adult does not feel alone on their celebration day?"
-     ],
      "qlevels": {
       "easy": [
        "Is the boy four years old?",
@@ -522,18 +1273,18 @@
        "Who produced the repeat celebration?",
        "What is the name of the club in Tel Aviv that donated the venue?"
       ]
-     }
+     },
+     "questions": [
+      "Do you remember a special birthday that you celebrated? What did you do on it?",
+      "What in your opinion causes strangers to mobilize to help like this? Explain.",
+      "What can be done so that a child or an adult does not feel alone on their celebration day?"
+     ]
     },
     "ru": {
      "title": "Четырехлетний мальчик, который почти праздновал один, получил вечеринку примерно с 300 гостями",
      "easy": "Четырехлетний мальчик праздновал день рождения в мошаве возле Бейт-Шемеша.\nПочти никакой ребенок не пришел на вечеринку.\nВидео об этом разошлось по сети.\nМногие люди захотели помочь ему.\nОни организовали ему новую вечеринку.\nНа нее пришли близко к 300 детей и родителей.",
      "medium": "Четырехлетний мальчик праздновал день рождения в мошаве возле Бейт-Шемеша, и к нему почти не пришли дети. Согласно статье, на протяжении почти часа не пришел ни один гость, а потом пришли три ребенка. Мальчик спросил, почему друзья не приходят. Видео, выложенное в сеть, вызвало волну поддержки. Амит Айздорфер, владелец клуба ROOM 48 в Тель-Авиве, предоставил место, а продюсер Сахар Прузи организовал повторное празднование на тему Человека-паука. Пришли близко к 300 детей и родителей, и среди прочего на праздник были отправлены пиццы. Статья не указывает имя мальчика.",
      "hard": "Четырехлетний мальчик отпраздновал день рождения в мошаве возле Бейт-Шемеша, и к нему почти не пришли дети. Согласно репортажу на N12 от 15 декабря 2026 года, почти в течение часа не приходил ни один гость, а потом пришла одна девочка, а за ней еще два ребенка. Мальчик спросил, почему друзья не приходят. Видеоролик, выложенный в сеть, вызвал широкий отклик. Амит Айздорфер, владелец клуба ROOM 48 в Тель-Авиве, предоставил помещение, а продюсер Сахар Фрузи организовал повторный праздник на тему Человека-паука, с воздушными шарами, развлечениями и аквагримером. Пришло около 300 детей и родителей, а пиццерия прислала пиццы. Певица Эден Пинес написала в ответ: «Давайте устроим ему новый день рождения». Айздорфер сказал, что они не могли остаться равнодушными. В репортаже не упоминается имя мальчика.",
-     "questions": [
-      "Помните ли вы особенный день рождения, который вы праздновали? Что вы делали в этот день?",
-      "Что, по вашему мнению, заставляет совершенно незнакомых людей так объединяться для помощи? Обоснуйте.",
-      "Что можно сделать, чтобы ребенок или взрослый не чувствовал себя одиноко в свой праздничный день?"
-     ],
      "qlevels": {
       "easy": [
        "Мальчику четыре года?",
@@ -550,18 +1301,18 @@
        "Кто организовал повторный праздник?",
        "Как называется клуб в Тель-Авиве, который предоставил помещение?"
       ]
-     }
+     },
+     "questions": [
+      "Помните ли вы особенный день рождения, который вы праздновали? Что вы делали в этот день?",
+      "Что, по вашему мнению, заставляет незнакомых людей мобилизоваться на такую помощь? Обоснуйте.",
+      "Что можно сделать, чтобы ребенок или взрослый не чувствовал себя одиноким в день своего праздника?"
+     ]
     },
     "es": {
      "title": "El niño de 4 años que casi celebró solo recibió una fiesta con unos 300 invitados",
      "easy": "Un niño de 4 años celebró su cumpleaños en un moshav cerca de Beit Shemesh.\nCasi ningún niño llegó a la fiesta.\nUn video sobre esto circuló en la red.\nMucha gente quiso ayudarlo.\nLe organizaron una fiesta nueva.\nLlegaron a ella cerca de 300 niños y padres.",
      "medium": "Un niño de 4 años celebró su cumpleaños en un moshav cerca de Beit Shemesh, y casi no acudieron niños. Según el artículo, durante casi una hora no llegó ningún invitado, y luego llegaron tres niños. El niño preguntó por qué los amigos no vienen. Un video subido a la red despertó una movilización. Amit Aizdorfer, propietario del club ROOM 48 en Tel Aviv, donó el local, y el productor Sahar Frozi produjo una celebración repetida con la temática de Spider-Man. Llegaron cerca de 300 niños y padres, y entre otras cosas se enviaron pizzas para la celebración. El artículo no menciona el nombre del niño.",
      "hard": "Un niño de 4 años celebró su cumpleaños en un moshav cerca de Beit Shemesh, y casi ningún niño acudió. Según un reportaje en N12 del 15 de diciembre de 2026, durante casi una hora no llegó ningún invitado, y luego llegó una niña y después otros dos niños. El niño preguntó por qué los amigos no venían. Un video subido a la red despertó una movilización amplia. Amit Eisdorfer, propietario del club ROOM 48 en Tel Aviv, donó el lugar, y el productor Saar Frozi produjo una celebración repetida sobre el tema de Spider-Man, con globos, animación y una maquilladora. Acercaron cerca de 300 niños y padres, y una empresa de pizzería envió pizzas. La cantante Eden Pines escribió en respuesta: «Vamos a organizarle un nuevo cumpleaños». Eisdorfer dijo que no podían permanecer indiferentes. El reportaje no menciona el nombre del niño.",
-     "questions": [
-      "¿Recuerdan algún cumpleaños especial que hayan celebrado? ¿Qué hicieron en él?",
-      "¿Qué creen que hace que personas extrañas se movilicen para ayudar de esta manera? Justifiquen.",
-      "¿Qué se puede hacer para que un niño o un adulto no se sienta solo en el día de su celebración?"
-     ],
      "qlevels": {
       "easy": [
        "¿Es el niño de 4 años?",
@@ -578,7 +1329,12 @@
        "¿Quién produjo la celebración repetida?",
        "¿Cómo se llama el club en Tel Aviv que donó el lugar?"
       ]
-     }
+     },
+     "questions": [
+      "¿Recuerdan algún cumpleaños especial que hayan celebrado? ¿Qué hicieron en él?",
+      "¿Qué creen ustedes que hace que personas extrañas se movilicen para ayudar así? Expliquen su respuesta.",
+      "¿Qué se puede hacer para que un niño o un adulto no se sienta solo en su día de celebración?"
+     ]
     }
    },
    "audio": [
@@ -594,7 +1350,8 @@
     ],
     "ru": [
      "easy",
-     "medium"
+     "medium",
+     "hard"
     ],
     "es": [
      "easy",
@@ -4407,8 +5164,8 @@
      },
      "questions": [
       "Have you ever encountered two people who started working together after a period of estrangement? How was it?",
-      "In your opinion, why is it important for two senior officials to talk to each other? Explain.",
-      "In your opinion, what helps people start a good first conversation?"
+      "In your opinion, why is it important that two senior officeholders talk with each other? Explain.",
+      "What in your opinion helps people start a good first conversation?"
      ]
     },
     "ru": {
@@ -4434,8 +5191,8 @@
       ]
      },
      "questions": [
-      "Сталкивались ли вы когда-нибудь с двумя людьми, которые начали работать вместе после периода отчуждения? Каково это было?",
-      "Как по вашему, почему важно, чтобы два высокопоставленных должностных лица разговаривали друг с другом? Обоснуйте.",
+      "Сталкивались ли вы когда-нибудь с двумя людьми, которые начали работать вместе после периода отчуждения? Как это было?",
+      "По вашему мнению, почему важно, чтобы два высокопоставленных должностных лица разговаривали друг с другом? Обоснуйте.",
       "Что, по вашему мнению, помогает людям начать хороший первый разговор?"
      ]
     },
@@ -4462,9 +5219,9 @@
       ]
      },
      "questions": [
-      "¿Se han encontrado ustedes alguna vez con dos personas que empezaron a trabajar juntas después de un período de distanciamiento? ¿Cómo fue?",
-      "En opinión de ustedes, ¿por qué es importante que dos altos cargos hablen entre sí? Justifiquen su respuesta.",
-      "¿Qué creen ustedes que ayuda a la gente a empezar una buena primera conversación?"
+      "¿Se han encontrado alguna vez con dos personas que empezaron a trabajar juntas después de un periodo de distanciamiento? ¿Cómo fue eso?",
+      "En su opinión, ¿por qué es importante que dos altos cargos hablen entre sí? Expliquen su respuesta.",
+      "¿Qué creen ustedes que ayuda a las personas a iniciar una buena primera conversación?"
      ]
     }
    },
@@ -6711,1211 +7468,6 @@
        "¿A cuántos grados se hornean los panecillos?",
        "¿En cuántas partes se divide la masa?",
        "¿Cuánto tiempo se hornean?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-10-israel-1",
-   "topic": "israel",
-   "title": "הממשלה ה-38: הדיון וההצבעה בכנסת ביום חמישי",
-   "easy": "ביום חמישי הכנסת תדון בממשלה החדשה. גדי איזנקוט יציג את הממשלה ראשון. אחריו ידבר נתניהו. בסוף תהיה הצבעת אמון. בממשלה צפויים 25 שרים. עשר מהם נשים.",
-   "medium": "ביום חמישי, 10 בדצמבר, צפוי דיון במליאת הכנסת על הממשלה ה-38. הוועדה המסדרת קבעה את סדר הדוברים: ראש הממשלה המיועד גדי איזנקוט יציג ראשון את קווי היסוד, הרכב הממשלה וחלוקת התפקידים, ואחריו ידבר בנימין נתניהו. בסוף הדיון תתקיים הצבעת אמון, ואחריה ייתנו ראש הממשלה והשרים הצהרת אמונים. לפי ההרכב שפורסם, בממשלה 25 שרים מחמש מפלגות, ועשר מהם נשים. לפי ישראל היום, חלק מחברי הכנסת מיהדות התורה ומ\"ישר!\" הודיעו שלא יתמכו בממשלה.",
-   "hard": "הוועדה המסדרת של הכנסת, בראשות ח\"כ רועי פולקמן, פרסמה ביום רביעי בערב את סדר הדוברים בדיון על הממשלה ה-38, שייערך במליאה ביום חמישי, 10 בדצמבר. ההחלטה התקבלה ברוב של 11 חברי ועדה מול 5. ראש הממשלה המיועד גדי איזנקוט יציג ראשון את קווי היסוד, הרכב הממשלה וחלוקת התפקידים. אחריו ידבר בנימין נתניהו, עד 20 דקות, ולליכוד הוקצבו 30 דקות, וכל אחת מהסיעות ש\"ס, עוצמה יהודית והציונות הדתית תקבל 15 דקות. כל אחת מהסיעות שבהסכם התמיכה, ישר!, ישראל ביתנו, הדמוקרטים, יש עתיד ויהדות התורה, תקבל 9 דקות. בסיום הדיון תתקיים הצבעת אמון, ואחריה ייתנו ראש הממשלה והשרים הצהרת אמונים. לפי ההרכב שפורסם, בממשלה 25 שרים מחמש מפלגות, ועשר מהם נשים. ההסכמים הקואליציוניים הונחו על שולחן הכנסת ביום רביעי בשעה 16:12. לפי ישראל היום, ח\"כ אליקים שטארק מיהדות התורה קיבל הוראה מהאדמו\"ר מבעלזא להתנגד לממשלה, וח\"כ אליסף פרץ מ\"ישר!\" הודיע שיצביע נגדה, משום שלדבריו היא תיסמך על תמיכת מפלגות ערביות. הכתבה אינה כוללת תגובה של איזנקוט לדברים אלה.",
-   "questions": [
-    "זוכרים הקמה של ממשלה חדשה בעבר? איך זה היה אז?",
-    "מה חשוב לכם שממשלה חדשה תעשה למען אזרחים מבוגרים, ולמה?",
-    "איך אתם עוקבים בדרך כלל אחרי החדשות מהכנסת?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם איזנקוט מציג את הממשלה ראשון?",
-     "האם בממשלה צפויים 25 שרים?",
-     "האם עשר מהשרים הן נשים?"
-    ],
-    "medium": [
-     "מי מציג ראשון את קווי היסוד?",
-     "באיזה יום ייערך הדיון במליאה?",
-     "מה מתקיים בסוף הדיון?"
-    ],
-    "hard": [
-     "ברוב של כמה חברי ועדה נקבע סדר הדוברים?",
-     "כמה דקות הוקצבו לליכוד?",
-     "באיזו שעה הונחו ההסכמים הקואליציוניים על שולחן הכנסת?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet, איזנקוט נואם ראשון, נתניהו אחריו: שלב אחר שלב, כך ייראה דיון ההשבעה, 9.12.2026",
-     "url": "https://www.ynet.co.il/news/article/s1w800fvlxx"
-    },
-    {
-     "title": "ישראל היום, שיא בייצוג נשים, מי השר המבוגר ביותר ומי הצעיר ביותר? כל הנתונים על הממשלה ה-38, 9.12.2026",
-     "url": "https://www.israelhayom.co.il/news/politics/article/22033680"
-    },
-    {
-     "title": "ישראל היום, פיצול ביהדות התורה: ח\"כ שטארק יתנגד לממשלה - פרוש לא צפוי לתמוך, 10.12.2026",
-     "url": "https://www.israelhayom.co.il/news/politics/article/22033918"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-10",
-   "ts": 1796856604,
-   "tr": {
-    "en": {
-     "title": "The 38th Government: The debate and vote in the Knesset on Thursday",
-     "easy": "On Thursday, the Knesset will debate the new government. Gadi Eisenkot will present the government first. After him, Netanyahu will speak. At the end, there will be a vote of confidence. 25 ministers are expected in the government. 10 of them are women.",
-     "medium": "On Thursday, December 10, a debate is scheduled in the Knesset plenum on the 38th government. The Arrangements Committee set the order of speakers: Prime Minister-designate Gadi Eisenkot will be the first to present the basic policy guidelines, the composition of the government, and the distribution of roles, and after him Benjamin Netanyahu will speak. At the end of the debate, a vote of confidence will take place, followed by the swearing-in of the Prime Minister and the ministers. According to the published composition, there are 25 ministers in the government from 5 parties, and 10 of them are women. According to Israel Hayom, some Knesset members from United Torah Judaism and \"Yashar!\" announced that they will not support the government.",
-     "hard": "The Knesset Arrangements Committee, headed by MK Roy Folkman, published on Wednesday evening the order of speakers for the debate on the 38th government, which will be held in the plenum on Thursday, December 10. The decision was approved by a majority of 11 committee members to 5. Prime Minister-designate Gadi Eisenkot will be the first to present the basic policy guidelines, the composition of the government, and the distribution of roles. After him, Benjamin Netanyahu will speak for up to 20 minutes, Likud was allotted 30 minutes, and each of the factions Shas, Otzma Yehudit, and Religious Zionism will receive 15 minutes. Each of the factions in the support agreement—Yashar!, Yisrael Beytenu, The Democrats, Yesh Atid, and United Torah Judaism—will receive 9 minutes. At the end of the debate, a vote of confidence will take place, followed by the swearing-in of the Prime Minister and the ministers. According to the published composition, there are 25 ministers in the government from 5 parties, and 10 of them are women. The coalition agreements were laid on the Knesset table on Wednesday at 16:12. According to Israel Hayom, MK Elyakim Stark from United Torah Judaism received an instruction from the Belzer Rebbe to oppose the government, and MK Elyasaf Peretz from \"Yashar!\" announced that he will vote against it, because according to him it will rely on the support of Arab parties. The article does not include a response from Eisenkot to these matters.",
-     "questions": [
-      "Do you remember the formation of a new government in the past? How was it back then?",
-      "What is important to you that a new government do for older citizens, and why?",
-      "How do you usually follow the news from the Knesset?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Does Eisenkot present the government first?",
-       "Are 25 ministers expected in the government?",
-       "Are 10 of the ministers women?"
-      ],
-      "medium": [
-       "Who presents the basic policy guidelines first?",
-       "On which day will the debate in the plenum take place?",
-       "What takes place at the end of the debate?"
-      ],
-      "hard": [
-       "By a majority of how many committee members was the order of speakers determined?",
-       "How many minutes were allotted to Likud?",
-       "At what time were the coalition agreements laid on the Knesset table?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "38-е правительство: обсуждение и голосование в Кнессете в четверг",
-     "easy": "В четверг Кнессет обсудит новое правительство. Гади Айзенкот представит правительство первым. После него выступит Нетаньяху. В конце состоится голосование по вотуму доверия. Ожидается, что в правительстве будет 25 министров. 10 из них — женщины.",
-     "medium": "В четверг, 10 декабря, ожидается обсуждение 38-го правительства на пленарном заседании Кнессета. Организационная комиссия утвердила порядок выступлений: назначенный премьер-министр Гади Айзенкот первым представит основные принципы, состав правительства и распределение должностей, а после него выступит Биньямин Нетаньяху. В конце обсуждения состоится голосование по вотуму доверия, после чего премьер-министр и министры принесут присягу. Согласно опубликованному составу, в правительстве 25 министров из 5 партий, и 10 из них — женщины. По данным «Исраэль хайом», часть депутатов Кнессета от «Яхадут ха-Тора» и «Яшар!» объявили, что не поддержат правительство.",
-     "hard": "Организационная комиссия Кнессета во главе с депутатом Кнессета Рои Фолькманом опубликовала в среду вечером порядок выступлений на обсуждении 38-го правительства, которое пройдет на пленарном заседании в четверг, 10 декабря. Решение было принято большинством в 11 членов комиссии против 5. Назначенный премьер-министр Гади Айзенкот первым представит основные принципы, состав правительства и распределение должностей. После него выступит Биньямин Нетаньяху, до 20 минут, партии «Ликуд» выделено 30 минут, а каждая из фракций ШАС, «Оцма еврейская» («Оцма йегудит») и «Религиозный сионизм» получит по 15 минут. Каждая из фракций, входящих в соглашение о поддержке («Яшар!», «Наш дом Израиль», «Демократы», «Еш атид» и «Яхадут ха-Тора»), получит по 9 минут. По окончании обсуждения состоится голосование по вотуму доверия, после чего премьер-министр и министры принесут присягу. Согласно опубликованному составу, в правительстве 25 министров из 5 партий, и 10 из них — женщины. Коалиционные соглашения были положены на стол Кнессета в среду в 16:12. По данным «Исраэль хайом», депутат Кнессета Эльяким Штарк от «Яхадут ха-Тора» получил указание от Бельзского адмора выступить против правительства, а депутат Кнессета Эльясаф Перец из «Яшар!» объявил, что проголосует против него, поскольку, по его словам, оно будет опираться на поддержку арабских партий. В статье нет комментария Айзенкота по поводу этих заявлений.",
-     "questions": [
-      "Помните ли вы создание нового правительства в прошлом? Как это было тогда?",
-      "Что для вас важно, чтобы новое правительство сделало для пожилых граждан, и почему?",
-      "Как вы обычно следите за новостями из Кнессета?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Представляет ли Айзенкот правительство первым?",
-       "Ожидается ли в правительстве 25 министров?",
-       "Являются ли 10 из министров женщинами?"
-      ],
-      "medium": [
-       "Кто первым представляет основные принципы?",
-       "В какой день пройдет обсуждение на пленарном заседании?",
-       "Что состоится в конце обсуждения?"
-      ],
-      "hard": [
-       "Большинством скольких членов комиссии был определен порядок выступлений?",
-       "Сколько минут выделено «Ликуду»?",
-       "В котором часу коалиционные соглашения были положены на стол Кнессета?"
-      ]
-     }
-    },
-    "es": {
-     "title": "El 38.° gobierno: el debate y la votación en la Knéset el jueves",
-     "easy": "El jueves la Knéset debatirá sobre el nuevo gobierno. Gadi Eisenkot presentará el gobierno primero. Después de él hablará Netanyahu. Al final habrá una votación de confianza. En el gobierno se esperan 25 ministros. 10 de ellos mujeres.",
-     "medium": "El jueves, 10 de diciembre, se espera un debate en el pleno de la Knéset sobre el 38.° gobierno. La Comisión Organizadora determinó el orden de los oradores: el primer ministro designado, Gadi Eisenkot, presentará primero las líneas directrices, la composición del gobierno y la distribución de cargos, y después de él hablará Benjamín Netanyahu. Al final del debate se realizará una votación de confianza, y luego el primer ministro y los ministros prestarán declaración de lealtad. Según la composición publicada, en el gobierno hay 25 ministros de 5 partidos, y 10 de ellos son mujeres. Según Israel Hayom, parte de los miembros de la Knéset de Yahadut HaTorá y de «¡Yashar!» anunciaron que no apoyarán al gobierno.",
-     "hard": "La Comisión Organizadora de la Knéset, encabezada por el miembro de la Knéset Roi Folkman, publicó el miércoles por la noche el orden de los oradores en el debate sobre el 38.° gobierno, que se llevará a cabo en el pleno el jueves, 10 de diciembre. La decisión se tomó por una mayoría de 11 miembros de la comisión frente a 5. El primer ministro designado, Gadi Eisenkot, presentará primero las líneas directrices, la composición del gobierno y la distribución de cargos. Después de él hablará Benjamín Netanyahu, hasta 20 minutos, y al Likud se le asignaron 30 minutos, y cada una de las facciones Shas, Otzmá Yehudit y Sionismo Religioso recibirá 15 minutos. Cada una de las facciones del acuerdo de apoyo, ¡Yashar!, Yisrael Beytenu, Los Demócratas, Yesh Atid y Yahadut HaTorá, recibirá 9 minutos. Al finalizar el debate se llevará a cabo una votación de confianza, y luego el primer ministro y los ministros prestarán declaración de lealtad. Según la composición publicada, en el gobierno hay 25 ministros de 5 partidos, y 10 de ellos son mujeres. Los acuerdos de coalición se colocaron sobre la mesa de la Knéset el miércoles a las 16:12. Según Israel Hayom, el miembro de la Knéset Elyakim Stark de Yahadut HaTorá recibió la orden del Admor de Belz de oponerse al gobierno, y el miembro de la Knéset Elyasaf Peretz de «¡Yashar!» anunció que votará en contra, porque según sus palabras este dependerá del apoyo de partidos árabes. El artículo no incluye una respuesta de Eisenkot a estas declaraciones.",
-     "questions": [
-      "¿Recuerdan la formación de un nuevo gobierno en el pasado? ¿Cómo fue en aquel entonces?",
-      "¿Qué es importante para ustedes que haga un nuevo gobierno por los adultos mayores, y por qué?",
-      "¿Cómo suelen seguir ustedes habitualmente las noticias de la Knéset?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Eisenkot presenta el gobierno primero?",
-       "¿Se esperan 25 ministros en el gobierno?",
-       "¿10 de los ministros son mujeres?"
-      ],
-      "medium": [
-       "¿Quién presenta primero las líneas directrices?",
-       "¿Qué día se llevará a cabo el debate en el pleno?",
-       "¿Qué se realiza al final del debate?"
-      ],
-      "hard": [
-       "¿Por mayoría de cuántos miembros de la comisión se determinó el orden de los oradores?",
-       "¿Cuántos minutos se asignaron al Likud?",
-       "¿A qué hora se colocaron los acuerdos de coalición sobre la mesa de la Knéset?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-10-israel-2",
-   "topic": "israel",
-   "title": "פרס בגין לשנת 2026 הוענק לארבעה זוכים",
-   "easy": "מרכז בגין בירושלים העניק פרס חשוב. זה פרס בגין לשנת 2026. ארבעה זוכים קיבלו אותו השנה. אחת הזוכות היא פרופ' מרים אדלסון. הפרס ניתן כבר 27 שנים. הוא ניתן על מעשה יוצא דופן.",
-   "medium": "מרכז מורשת מנחם בגין בירושלים העניק את פרס בגין לשנת 2026 לארבעה זוכים: פרופ' מרים אדלסון, מו\"לית ישראל היום; מרים עמדי, מנכ\"לית \"פורום נשות המילואימניקים\"; יורם ארידור, שר האוצר לשעבר; ו\"פורום תקנה\", הפועל נגד הטרדות מיניות במגזר הדתי. הפרס ניתן זה 27 שנים, מדי שנה, על מעשה יוצא דופן למען עם ישראל או מדינת ישראל. בטקס השתתפו, בין היתר, שר החוץ גדעון סער וראש עיריית ירושלים משה ליאון. אדלסון אמרה שהפרס הוא כבוד גדול, אחד הגדולים בחייה.",
-   "hard": "מרכז מורשת מנחם בגין בירושלים העניק את פרס בגין לשנת 2026 לארבעה זוכים: פרופ' מרים אדלסון, מו\"לית ישראל היום; מרים עמדי, מנכ\"לית \"פורום נשות המילואימניקים\"; יורם ארידור, שר האוצר לשעבר; ו\"פורום תקנה\", הפועל נגד הטרדות מיניות במגזר הדתי. הפרס ניתן זה 27 שנים, מדי שנה, על מעשה יוצא דופן למען עם ישראל או מדינת ישראל. את הערב הנחה יו\"ר הוועד המנהל של המרכז, הרצי מקוב. בטקס השתתפו גם בני משפחת בגין, שר החוץ גדעון סער וראש עיריית ירושלים משה ליאון. אדלסון אמרה שהפרס הוא כבוד גדול, אחד הגדולים בחייה. ליאון בירך אותה על מחויבותה רבת השנים לעם היהודי ולמדינת ישראל, וראש מרכז בגין, אריאל כהן, אמר שכל זוכה הוא סמל לתרומה יוצאת דופן. ארבעת הזוכים פועלים בתחומים שונים: עיתונות, פעילות למען נשות מילואימניקים, שירות ציבורי ומאבק בהטרדות מיניות במגזר הדתי. הטקס נערך בירושלים, והכתבה פורסמה בשעות הערב של ה-8 בדצמבר. לידיעתכם: הכתבה פורסמה ב-8 בדצמבר בעיתון ישראל היום, שהמו\"לית שלו היא אחת הזוכות.",
-   "questions": [
-    "מהי תרומה יוצאת דופן בעיניכם? מי עשה כזאת למענכם?",
-    "האם הכרתם פעם מישהו שקיבל פרס על התנדבות? ספרו.",
-    "איזה מעשה טוב ראוי לדעתכם לפרס, ולמה?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם ארבעה זוכים קיבלו את הפרס?",
-     "האם הפרס הוענק במרכז בגין בירושלים?",
-     "האם הפרס ניתן כבר 27 שנים?"
-    ],
-    "medium": [
-     "איפה הוענק הפרס?",
-     "מי מהזוכים הוא שר האוצר לשעבר?",
-     "על מה ניתן הפרס?"
-    ],
-    "hard": [
-     "מי הנחה את הערב?",
-     "איזו מהזוכות מנהלת את \"פורום נשות המילואימניקים\"?",
-     "מי הוא ראש מרכז בגין שדיבר בטקס?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ישראל היום, \"תרומה יוצאת דופן\": פרס בגין הוענק לפרופ' מרים אדלסון, 8.12.2026",
-     "url": "https://www.israelhayom.co.il/news/local/article/22024653"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-10",
-   "ts": 1796856604,
-   "tr": {
-    "en": {
-     "title": "The 2026 Begin Prize was awarded to 4 winners",
-     "easy": "The Begin Center in Jerusalem awarded an important prize. It is the 2026 Begin Prize. 4 winners received it this year. One of the winners is Prof. Miriam Adelson. The prize has been given for 27 years already. It is given for an extraordinary deed.",
-     "medium": "The Menachem Begin Heritage Center in Jerusalem awarded the 2026 Begin Prize to 4 winners: Prof. Miriam Adelson, publisher of Israel Hayom; Miriam Amadi, CEO of the Reservists' Wives Forum; Yoram Aridor, former Finance Minister; and the Takana Forum, which works against sexual harassment in the religious sector. The prize has been awarded for 27 years, every year, for an extraordinary deed on behalf of the Jewish people or the State of Israel. Foreign Minister Gideon Sa'ar and Jerusalem Mayor Moshe Lion, among others, attended the ceremony. Adelson said that the prize is a great honor, one of the greatest in her life.",
-     "hard": "The Menachem Begin Heritage Center in Jerusalem awarded the Begin Prize for 2026 to 4 winners: Prof. Miriam Adelson, publisher of Israel Hayom; Miriam Amadi, CEO of the \"Forum of Reservists' Wives\"; Yoram Aridor, former Minister of Finance; and \"Takana Forum\", which works against sexual harassment in the religious sector. The prize has been awarded for 27 years, every year, for an extraordinary deed for the people of Israel or the State of Israel. The evening was hosted by the chairman of the center's board of directors, Herzi Makov. The ceremony was also attended by members of the Begin family, Minister of Foreign Affairs Gideon Sa'ar, and Mayor of Jerusalem Moshe Lion. Adelson said that the prize is a great honor, one of the greatest in her life. Lion congratulated her on her many years of commitment to the Jewish people and the State of Israel, and head of the Begin Center, Ariel Cohen, said that each winner is a symbol of an extraordinary contribution. The 4 winners are active in different fields: journalism, activism for reservists' wives, public service, and the fight against sexual harassment in the religious sector. The ceremony was held in Jerusalem, and the article was published in the evening hours of December 8. For your information: The article was published on December 8 in the Israel Hayom newspaper, whose publisher is one of the winners.",
-     "questions": [
-      "What is an extraordinary contribution in your eyes? Who made one like that for you?",
-      "Did you ever know someone who received an award for volunteering? Tell about it.",
-      "What good deed do you think deserves a prize, and why?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Did 4 winners receive the prize?",
-       "Was the prize awarded at the Begin Center in Jerusalem?",
-       "Has the prize already been given for 27 years?"
-      ],
-      "medium": [
-       "Where was the prize awarded?",
-       "Which of the winners is the former Minister of Finance?",
-       "What is the prize given for?"
-      ],
-      "hard": [
-       "Who hosted the evening?",
-       "Which of the winners directs the \"Forum of Reservists' Wives\"?",
-       "Who is the head of the Begin Center who spoke at the ceremony?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Премия Бегина за 2026 год присуждена 4 лауреатам",
-     "easy": "Центр Бегина в Иерусалиме вручил важную премию. Это премия Бегина за 2026 год. 4 лауреата получили ее в этом году. Одна из лауреатов — профессор Мириам Адельсон. Премия вручается уже 27 лет. Ее дают за выдающийся поступок.",
-     "medium": "Центр наследия Менахема Бегина в Иерусалиме вручил премию Бегина за 2026 год 4 лауреатам: профессору Мириам Адельсон, издателю «Исраэль хайом»; Мириам Амади, генеральному директору «Форума жен резервистов»; Йораму Аридору, бывшему министру финансов; и «Форуму Такана», который борется с сексуальными домогательствами в религиозном секторе. Премия вручается вот уже 27 лет, каждый год, за выдающийся поступок на благо народа Израиля или Государства Израиль. В церемонии приняли участие, среди прочих, министр иностранных дел Гидеон Саар и мэр Иерусалима Моше Лион. Адельсон сказала, что эта премия — большая честь, одна из величайших в ее жизни.",
-     "hard": "Центр наследия Менахема Бегина в Иерусалиме вручил премию Бегина за 2026 год 4 лауреатам: профессору Мирьям Адельсон, издателю газеты «Исраэль хайом»; Мирьям Амади, генеральному директору «Форума жён резервистов»; Йораму Аридору, бывшему министру финансов; и «Форуму Такана», действующему против сексуальных домогательств в религиозном секторе. Премия вручается уже 27 лет, каждый год, за выдающийся поступок на благо народа Израиля или Государства Израиль. Вечер вёл председатель исполнительного комитета центра Герци Маков. В церемонии также приняли участие члены семьи Бегин, министр иностранных дел Гидеон Саар и мэр Иерусалима Моше Лион. Адельсон сказала, что эта премия — большая честь, одна из величайших в её жизни. Лион поздравил её с многолетней преданностью еврейскому народу и Государству Израиль, а глава центра Бегина Ариэль Коэн отметил, что каждый лауреат — это символ выдающегося вклада. 4 лауреата работают в разных сферах: журналистика, деятельность в поддержку жён резервистов, государственная служба и борьба с сексуальными домогательствами в религиозном секторе. Церемония прошла в Иерусалиме, а статья была опубликована вечером 8 декабря. К вашему сведению: статья была опубликована 8 декабря в газете «Исраэль хайом», издатель которой — одна из победительниц.",
-     "questions": [
-      "Что в ваших глазах считается выдающимся вкладом? Кто сделал что-то подобное для вас?",
-      "Знали ли вы когда-нибудь человека, получившего награду за волонтёрство? Расскажите.",
-      "Какой добрый поступок, по вашему мнению, заслуживает награды и почему?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Получили ли премию 4 лауреата?",
-       "Была ли премия вручена в центре Бегина в Иерусалиме?",
-       "Вручается ли премия уже 27 лет?"
-      ],
-      "medium": [
-       "Где была вручена премия?",
-       "Кто из лауреатов — бывший министр финансов?",
-       "За что вручается премия?"
-      ],
-      "hard": [
-       "Кто вёл вечер?",
-       "Кто из победительниц руководит «Форумом жён резервистов»?",
-       "Кто глава центра Бегина, выступавший на церемонии?"
-      ]
-     }
-    },
-    "es": {
-     "title": "El Premio Begin del año 2026 fue otorgado a 4 galardonados",
-     "easy": "El Centro Begin en Jerusalén otorgó un premio importante. Es el Premio Begin del año 2026. 4 galardonados lo recibieron este año. Una de las ganadoras es la profesora Miriam Adelson. El premio se entrega ya desde hace 27 años. Se otorga por una acción extraordinaria.",
-     "medium": "El Centro del Patrimonio Menajem Begin en Jerusalén otorgó el Premio Begin del año 2026 a 4 galardonados: la profesora Miriam Adelson, editora de Israel Hayom; Miriam Amadi, directora general del «Foro de Esposas de Reservistas»; Yoram Aridor, exministro de Finanzas; y el «Foro Takana», que actúa contra el acoso sexual en el sector religioso. El premio se entrega desde hace 27 años, cada año, por una acción extraordinaria en beneficio del pueblo de Israel o del Estado de Israel. En la ceremonia participaron, entre otros, el ministro de Relaciones Exteriores Gideon Sa'ar y el alcalde de Jerusalén Moshe Lion. Adelson dijo que el premio es un gran honor, uno de los más grandes de su vida.",
-     "hard": "El Centro del Legado de Menájem Beguin en Jerusalén otorgó el Premio Beguin para el año 2026 a cuatro ganadores: la prof. Miriam Adelson, editora de Israel Hayom; Miriam Amadi, directora general del «Foro de Mujeres de Reservistas»; Yoram Aridor, exministro de Finanzas; y el «Foro Takanah», que actúa contra el acoso sexual en el sector religioso. El premio se otorga desde hace 27 años, todos los años, por una acción excepcional en favor del pueblo de Israel o del Estado de Israel. Condujo la velada el presidente de la junta directiva del centro, Herzi Makov. En la ceremonia también participaron miembros de la familia Beguin, el ministro de Exteriores Guidón Saار y el alcalde de Jerusalén Moshe Lion. Adelson dijo que el premio es un gran honor, uno de los mayores de su vida. Lion la felicitó por su compromiso de muchos años con el pueblo judío y el Estado de Israel, y el director del Centro Beguin, Ariel Cohen, dijo que cada ganador es un símbolo de contribución excepcional. Los cuatro ganadores actúan en diversos ámbitos: periodismo, actividad en favor de las mujeres de reservistas, servicio público y lucha contra el acoso sexual en el sector religioso. La ceremonia se celebró en Jerusalén, y la noticia se publicó en las horas de la tarde del 8 de diciembre. Para su conocimiento: la noticia se publicó el 8 de diciembre en el periódico Israel Hayom, cuya editora es una de las ganadoras.",
-     "questions": [
-      "¿Qué es una contribución excepcional para ustedes? ¿Quién hizo algo así por ustedes?",
-      "¿Conocieron alguna vez a alguien que haya recibido un premio por voluntariado? Cuéntennos.",
-      "¿Qué buena acción merece en su opinión un premio, y por qué?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Cuatro ganadores recibieron el premio?",
-       "¿Se entregó el premio en el Centro Beguin en Jerusalén?",
-       "¿Se otorga el premio ya desde hace 27 años?"
-      ],
-      "medium": [
-       "¿Dónde se entregó el premio?",
-       "¿Quién de los ganadores es el exministro de Finanzas?",
-       "¿Por qué se otorga el premio?"
-      ],
-      "hard": [
-       "¿Quién condujo la velada?",
-       "¿Cuál de las ganadoras dirige el «Foro de Mujeres de Reservistas»?",
-       "¿Quién es el director del Centro Beguin que habló en la ceremonia?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-10-world-1",
-   "topic": "world",
-   "title": "חג המולד במזרח התיכון: עצים מוארים וחגיגות מצומצמות",
-   "easy": "בלבנון הדליקו עצי חג המולד. נשיא לבנון הדליק עץ בארמון הנשיאות. ילדים מדרום המדינה הצטרפו אליו. גם בדמשק שבסוריה תלו קישוטים. בירדן החליטו להסתפק בתפילות.",
-   "medium": "עונת חג המולד החלה במדינות שכנות. בלבנון הדליק הנשיא ג'וזף עאון, יחד עם רעייתו, עץ בארמון הנשיאות בבעבדא, בהשתתפות ילדים מדרום המדינה ומאזורים נוספים. בעיירה ג'בייל נערך אירוע הדלקת עץ, וראש העיירה אמר שהחגיגות נועדו להפיץ שמחה ותרבות. בעיר בתרון קרס עץ גדול בגלל סערה, ומציבים במקומו עץ חדש. בסוריה דווח על קישוטים ותאורה בדמשק, וגם על הדלקת עצים בלטקיה ובקוסייר. בירדן החליטה מועצת ראשי הכנסיות לוותר השנה על החגיגות ולהסתפק בתפילות.",
-   "hard": "עונת חג המולד החלה במדינות שכנות, והכתבה ב-ynet סוקרת אותה מלבנון, מסוריה ומירדן. בלבנון הדליקו הנשיא ג'וזף עאון ורעייתו נעמת, ב-2 בדצמבר, עץ חג מולד בארמון הנשיאות בבעבדא, יחד עם ילדים מדרום המדינה ומאזורים נוספים. הנשיא אמר שכואב לו שהחג מגיע בזמן שהפצע בדרום עדיין פתוח, ואיחל לכולם שנה טובה. בעיירה ג'בייל, צפונית לביירות, נערך אירוע הדלקת עץ, וראש העיירה ג'וזף א-שאמי אמר שהחגיגות נועדו להפיץ שמחה ותרבות; שר ההסברה פול מורקוס נכח באירוע. בעיר החוף בתרון קרס עץ גדול בגלל סערה עם רוחות חזקות וברקים, ומציבים במקומו עץ אחר. בסוריה, שמציינת שנתיים לנפילת בשאר אסד, דווח על קישוטים ותאורה בדמשק ועל הדלקת עצים בלטקיה ובקוסייר; הדיווח הגיע מערוץ הטלוויזיה אל-אחבאריה, שישה ימים אחרי הדלקת העץ בבעבדא. חלק מהנוצרים בסוריה מביעים חשש, ואילו עיתון לבנוני כתב שהחגיגות השנה פחות שנויות במחלוקת מבשנתיים האחרונות. בירדן החליטה מועצת ראשי הכנסיות, בעקבות אירוע שהתרחש באוקטובר, לבטל השנה את חגיגות חג המולד; הטקסים הדתיים והתפילות יימשכו.",
-   "questions": [
-    "איך חוגגים בבית או בקהילה שלכם חג בימי החורף? מה זכור לכם?",
-    "האם ראיתם פעם קישוטי חג המולד בארץ או בחו\"ל? איפה, ומה חשבתם?",
-    "מה עוזר לדעתכם לאנשים לחגוג בשקט ובשמחה, בכל דת?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם נשיא לבנון הדליק עץ חג מולד?",
-     "האם ילדים מהדרום הצטרפו אליו?",
-     "האם בירדן הסתפקו בתפילות?"
-    ],
-    "medium": [
-     "מי הדליק עץ בארמון הנשיאות בבעבדא?",
-     "איפה קרס עץ גדול בגלל סערה?",
-     "מה החליטו בירדן לגבי החגיגות?"
-    ],
-    "hard": [
-     "באיזה תאריך הודלק העץ בארמון הנשיאות?",
-     "מי שר ההסברה שנכח באירוע בג'בייל?",
-     "באילו שתי ערים בסוריה הודלקו עצים?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet, בלבנון מתמקדים במחאות, בסוריה הנוצרים חוששים - ובירדן ביטלו | חג המולד במזה\"ת, 8.12.2026",
-     "url": "https://www.ynet.co.il/news/article/hysqplrxxl"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-10",
-   "ts": 1796856604,
-   "tr": {
-    "en": {
-     "title": "Christmas in the Middle East: Lit trees and scaled-back celebrations",
-     "easy": "In Lebanon, they lit Christmas trees. The president of Lebanon lit a tree at the presidential palace. Children from the south of the country joined him. In Damascus, Syria, decorations were also hung. In Jordan, they decided to make do with prayers.",
-     "medium": "The Christmas season has begun in neighboring countries. In Lebanon, President Joseph Aoun, along with his wife, lit a tree at the presidential palace in Baabda, with the participation of children from the south of the country and other areas. In the town of Jbeil, a tree-lighting event was held, and the town's mayor said the celebrations were meant to spread joy and culture. In the city of Batroun, a large tree collapsed due to a storm, and a new tree is being put in its place. In Syria, decorations and lighting were reported in Damascus, as well as tree lighting in Latakia and al-Qusayr. In Jordan, the Council of Church Leaders decided to waive celebrations this year and make do with prayers.",
-     "hard": "The Christmas season has begun in neighboring countries, and the article on ynet reviews it from Lebanon, Syria, and Jordan. In Lebanon, President Joseph Aoun and his wife Nemat lit a Christmas tree on December 2 at the presidential palace in Baabda, together with children from the south of the country and other areas. The president said it pained him that the holiday arrives while the wound in the south is still open, and wished everyone a happy new year. In the town of Jbeil, north of Beirut, a tree-lighting event was held, and the town's mayor Joseph al-Chami said the celebrations were meant to spread joy and culture; Information Minister Paul Morcos attended the event. In the coastal city of Batroun, a large tree collapsed due to a storm with strong winds and lightning, and another tree is being put in its place. In Syria, which marks 2 years since the fall of Bashar Assad, decorations and lighting were reported in Damascus, as well as tree lighting in Latakia and al-Qusayr; the report came from the Al-Ikhbariya television channel, 6 days after the tree lighting in Baabda. Some Christians in Syria are expressing concern, while a Lebanese newspaper wrote that the celebrations this year are less controversial than in the past 2 years. In Jordan, the Council of Church Leaders decided, following an event that occurred in October, to cancel Christmas celebrations this year; religious ceremonies and prayers will continue.",
-     "questions": [
-      "How do you celebrate a holiday during winter days at home or in your community? What do you remember?",
-      "Have you ever seen Christmas decorations in Israel or abroad? Where, and what did you think?",
-      "What do you think helps people celebrate peacefully and joyfully, in any religion?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Did the president of Lebanon light a Christmas tree?",
-       "Did children from the south join him?",
-       "Did they make do with prayers in Jordan?"
-      ],
-      "medium": [
-       "Who lit a tree at the presidential palace in Baabda?",
-       "Where did a large tree collapse because of a storm?",
-       "What did they decide in Jordan regarding the celebrations?"
-      ],
-      "hard": [
-       "On what date was the tree lit at the presidential palace?",
-       "Who is the Minister of Information who attended the event in Jbeil?",
-       "In which 2 cities in Syria were trees lit?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Рождество на Ближнем Востоке: светящиеся ёлки и скромные празднования",
-     "easy": "В Ливане зажгли рождественские ёлки. Президент Ливана зажёг ёлку в президентском дворце. Дети с юга страны присоединились к нему. В Дамаске в Сирии тоже развесили украшения. В Иордании решили ограничиться молитвами.",
-     "medium": "Рождественский сезон начался в соседних странах. В Ливане президент Жозеф Аун вместе со своей супругой зажёг ёлку в президентском дворце в Баабде с участием детей с юга страны и из других районов. В городке Джбейль прошло мероприятие по зажжению ёлки, и мэр городка сказал, что празднества призваны распространять радость и культуру. В городе Батрун из-за бури рухнула большая ёлка, и на её месте устанавливают новую. В Сирии сообщили об украшениях и иллюминации в Дамаске, а также о зажжении ёлок в Латакии и Кусейре. В Иордании Совет глав церквей решил в этом году отказаться от празднований и ограничиться молитвами.",
-     "hard": "Рождественский сезон начался в соседних странах, и статья на ynet освещает его в Ливане, Сирии и Иордании. В Ливане президент Жозеф Аун и его супруга Немат зажгли 2 декабря рождественскую ёлку в президентском дворце в Баабде вместе с детьми с юга страны и из других районов. Президент сказал, что ему больно от того, что праздник приходит в то время, когда рана на юге всё ещё открыта, и пожелал всем счастливого Нового года. В городке Джбейль, к северу от Бейрута, состоялось зажжение ёлки, и мэр городка Жозеф аш-Шами сказал, что празднества призваны распространять радость и культуру; министр информации Поль Моркос присутствовал на мероприятии. В прибрежном городе Батрун рухнула большая ёлка из-за бури с сильным ветром и молниями, и вместо неё устанавливают другую ёлку. В Сирии, которая отмечает 2 года с момента падения Башара Асада, сообщили об украшениях и иллюминации в Дамаске и о зажжении ёлок в Латакии и Кусейре; сообщение поступило от телеканала «Аль-Ихбария», через 6 дней после зажжения ёлки в Баабде. Часть христиан в Сирии выражает опасения, в то время как ливанская газета написала, что празднества в этом году вызывают меньше споров, чем в последние 2 года. В Иордании Совет глав церквей, после происшествия, случившегося в октябре, решил отменить в этом году празднования Рождества; религиозные церемонии и молитвы продолжатся.",
-     "questions": [
-      "Как отмечают праздник зимними днями у вас дома или в вашей общине? Что вам запомнилось?",
-      "Видели ли вы когда-нибудь рождественские украшения в Израиле или за границей? Где, и что вы подумали?",
-      "Что, по вашему мнению, помогает людям праздновать спокойно и с радостью, в любой религии?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Зажёг ли президент Ливана рождественскую ёлку?",
-       "Присоединились ли к нему дети с юга?",
-       "Ограничились ли в Иордании молитвами?"
-      ],
-      "medium": [
-       "Кто зажёг ёлку в президентском дворце в Баабде?",
-       "Где рухнула большая ёлка из-за бури?",
-       "Что решили в Иордании по поводу празднований?"
-      ],
-      "hard": [
-       "Какого числа зажгли ёлку в президентском дворце?",
-       "Кто министр информации, присутствовавший на мероприятии в Джебейле?",
-       "В каких двух городах Сирии зажгли ёлки?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Navidad en Oriente Medio: árboles iluminados y celebraciones limitadas",
-     "easy": "En el Líbano encendieron árboles de Navidad. El presidente del Líbano encendió un árbol en el palacio presidencial. Niños del sur del país se sumaron a él. También en Damasco, en Siria, colgaron decoraciones. En Jordania decidieron conformarse con oraciones.",
-     "medium": "La temporada navideña comenzó en países vecinos. En el Líbano, el presidente Joseph Aoun, junto con su esposa, encendió un árbol en el palacio presidencial en Baabda, con la participación de niños del sur del país y de otras zonas. En el pueblo de Jbeil se celebró un evento de encendido de árbol, y el alcalde dijo que las celebraciones buscan difundir alegría y cultura. En la ciudad de Batroun colapsó un árbol grande debido a una tormenta, y están colocando un árbol nuevo en su lugar. En Siria se informó sobre decoraciones e iluminación en Damasco, y también sobre el encendido de árboles en Latakia y en Qusayr. En Jordania, el consejo de jefes de iglesias decidió renunciar este año a las celebraciones y conformarse con oraciones.",
-     "hard": "La temporada navideña comenzó en países vecinos, y la noticia en ynet la recorre desde el Líbano, Siria y Jordania. En el Líbano, el presidente Joseph Aoun y su esposa Neemat encendieron, el 2 de diciembre, un árbol de Navidad en el palacio presidencial en Baabda, junto con niños del sur del país y de otras zonas. El presidente dijo que le duele que la fiesta llegue mientras la herida en el sur sigue abierta, y deseó a todos un feliz año. En el pueblo de Jbeil, al norte de Beirut, se celebró un evento de encendido de árbol, y el alcalde Joseph al-Shami dijo que las celebraciones buscan difundir alegría y cultura; el ministro de Información Paul Morcos estuvo presente en el evento. En la ciudad costera de Batroun colapsó un árbol grande debido a una tormenta con vientos fuertes y rayos, y están colocando otro árbol en su lugar. En Siria, que conmemora dos años de la caída de Bashar al-Ásad, se informó sobre decoraciones e iluminación en Damasco y sobre el encendido de árboles en Latakia y en Qusayr; el reporte llegó del canal de televisión Al-Ikhbariya, seis días después del encendido del árbol en Baabda. Parte de los cristianos en Siria expresan temor, mientras que un periódico libanés escribió que las celebraciones de este año son menos controvertidas que en los últimos dos años. En Jordania, el consejo de jefes de iglesias decidió, a raíz de un evento ocurrido en octubre, cancelar este año las celebraciones navideñas; los rituales religiosos y las oraciones continuarán.",
-     "questions": [
-      "¿Cómo celebran en su casa o comunidad una festividad en los días de invierno? ¿Qué recuerdan?",
-      "¿Vieron alguna vez decoraciones navideñas en el país o en el extranjero? ¿Dónde, y qué pensaron?",
-      "¿Qué ayuda en su opinión a la gente a celebrar en silencio y con alegría, en cualquier religión?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Encendió el presidente del Líbano un árbol de Navidad?",
-       "¿Se sumaron niños del sur a él?",
-       "¿Se conformaron en Jordania con oraciones?"
-      ],
-      "medium": [
-       "¿Quién encendió un árbol en el palacio presidencial en Baabda?",
-       "¿Dónde colapsó un árbol grande debido a una tormenta?",
-       "¿Qué decidieron en Jordania sobre las celebraciones?"
-      ],
-      "hard": [
-       "¿En qué fecha se encendió el árbol en el palacio presidencial?",
-       "¿Quién es el ministro de Información que asistió al evento en Jbeil?",
-       "¿En qué dos ciudades de Siria se encendieron árboles?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-10-weather-1",
-   "topic": "weather",
-   "title": "גשם מקומי, קור ושלג בחרמון: התחזית עד שבת",
-   "easy": "הקור נשאר גם בימים הקרובים. ביום חמישי יהיו גשמים מקומיים. הגשם יהיה בעיקר בצפון ובמישור החוף. בחרמון צפוי שלג קל. ביום שישי יהיה קצת חם יותר. עדיין יהיה קר מהרגיל.",
-   "medium": "לפי כתבת תחזית ממעריב מ-9 בדצמבר, החורף ממשיך גם בסוף השבוע. ביום חמישי צפויים גשמים מקומיים מדי פעם, בעיקר בצפון ובמישור החוף, ושלג קל בחרמון. הטמפרטורות יעלו מעט, אך עדיין יהיה קר מהרגיל לעונה. ביום שישי בבוקר עדיין ייתכן גשם מקומי בצפון, והטמפרטורות ימשיכו לעלות מעט. ביום שבת לא צפוי שינוי גדול, ובבוקר יהיו רוחות מזרחיות חזקות בהרי הצפון. בחרמון נמדדו אחרי סופות השלגים כ-40 סנטימטר שלג במפלס העליון וכ-20 במפלס התחתון.",
-   "hard": "לפי כתבת תחזית ממעריב מ-9 בדצמבר, בשם \"החורף כאן כדי להישאר\", הגשם, השלג והקור ימשיכו גם בסוף השבוע. ביום חמישי צפויים גשמים מקומיים מדי פעם, בעיקר בצפון ובמישור החוף, ושלג קל בחרמון. הטמפרטורות יעלו מעט, אך עדיין יהיה קר מהרגיל לעונה. ביום שישי בבוקר עדיין ייתכן גשם מקומי בצפון, והטמפרטורות ימשיכו לעלות מעט, אך יישארו מתחת לממוצע. ביום שבת לא צפוי שינוי גדול בטמפרטורות; בבוקר יהיו רוחות מזרחיות חזקות בהרי הצפון, ובמהלך היום ייתכן טפטוף עד גשם מקומי קל. הטמפרטורות הצפויות לפי הכתבה: ירושלים 9 מעלות, צפת 7, חיפה 14, תל אביב 15, באר שבע 12, מצפה רמון 10 ואילת 18; בלוד 15 מעלות, בטבריה 12, בבית שאן 15 ובעין גדי 16. הכתבה כוללת גם עצות לשמירה על בריאות הילדים בקור, ובהן העדפת חימום מתון על פני חום גבוה שמייבש את האוויר. בחרמון נמדדו אחרי סופות השלגים כ-40 סנטימטר שלג במפלס העליון וכ-20 סנטימטר במפלס התחתון. הכתבה אינה כוללת תחזית ליום ראשון.",
-   "questions": [
-    "איך אתם מתלבשים ושומרים על עצמכם ביום קר וגשום?",
-    "איזה מאכל חם אתם הכי אוהבים בחורף?",
-    "האם יש לכם זיכרון מיוחד משלג או מגשם חזק?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם ביום חמישי צפויים גשמים מקומיים?",
-     "האם בחרמון צפוי שלג קל?",
-     "האם עדיין יהיה קר מהרגיל?"
-    ],
-    "medium": [
-     "באיזה אזורים יהיה גשם ביום חמישי?",
-     "מה צפוי בבוקר של יום שבת בהרי הצפון?",
-     "האם הטמפרטורות עולות מעט ביום שישי?"
-    ],
-    "hard": [
-     "כמה סנטימטר שלג נמדדו בחרמון במפלס העליון?",
-     "מה הטמפרטורה הצפויה בירושלים?",
-     "באיזה יום צפויות רוחות מזרחיות חזקות בהרי הצפון?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "מעריב, החורף כאן כדי להישאר: גשם, שלג וקור גם בסוף השבוע, 9.12.2026",
-     "url": "https://www.maariv.co.il/news/weather/article-1396715"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-10",
-   "ts": 1796856604,
-   "tr": {
-    "en": {
-     "title": "Local rain, cold, and snow on Mount Hermon: The forecast through Saturday",
-     "easy": "The cold remains in the coming days as well. On Thursday there will be local rains. The rain will be mainly in the north and the coastal plain. Light snow is expected on Mount Hermon. On Friday it will be a bit warmer. It will still be colder than usual.",
-     "medium": "According to a forecast article from Maariv from December 9, winter continues through the weekend as well. On Thursday, occasional local rains are expected, mainly in the north and the coastal plain, and light snow on Mount Hermon. Temperatures will rise slightly, but it will still be colder than usual for the season. On Friday morning, local rain is still possible in the north, and temperatures will continue to rise slightly. On Saturday, no major change is expected, and in the morning there will be strong easterly winds in the northern mountains. On Mount Hermon, after the snowstorms, about 40 centimeters of snow were measured on the upper level and about 20 on the lower level.",
-     "hard": "According to a forecast article from Maariv from December 9, titled \"Winter is Here to Stay\", the rain, snow, and cold will continue through the weekend as well. On Thursday, occasional local rains are expected, mainly in the north and the coastal plain, and light snow on Mount Hermon. Temperatures will rise slightly, but it will still be colder than usual for the season. On Friday morning, local rain is still possible in the north, and temperatures will continue to rise slightly, but will remain below average. On Saturday, no major change in temperatures is expected; in the morning there will be strong easterly winds in the northern mountains, and during the day there may be drizzle to light local rain. The expected temperatures according to the article: Jerusalem 9 degrees, Safed 7, Haifa 14, Tel Aviv 15, Beersheba 12, Mitzpe Ramon 10, and Eilat 18; in Lod 15 degrees, in Tiberias 12, in Beit She'an 15, and in Ein Gedi 16. The article also includes advice on protecting children's health in the cold, including preferring moderate heating over high heat that dries out the air. On Mount Hermon, after the snowstorms, about 40 centimeters of snow were measured on the upper level and about 20 centimeters on the lower level. The article does not include a forecast for Sunday.",
-     "questions": [
-      "How do you dress and take care of yourselves on a cold and rainy day?",
-      "What warm food do you like most in the winter?",
-      "Do you have a special memory of snow or heavy rain?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Are local rains expected on Thursday?",
-       "Is light snow expected on Mount Hermon?",
-       "Will it still be colder than usual?"
-      ],
-      "medium": [
-       "In which areas will there be rain on Thursday?",
-       "What is expected on Saturday morning in the northern mountains?",
-       "Do temperatures rise slightly on Friday?"
-      ],
-      "hard": [
-       "How many centimeters of snow were measured on Mount Hermon on the upper level?",
-       "What is the expected temperature in Jerusalem?",
-       "On which day are strong easterly winds expected in the northern mountains?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Местные дожди, холод и снег на Хермоне: прогноз погоды до субботы",
-     "easy": "Холод сохранится и в ближайшие дни. В четверг пройдут местные дожди. Дождь будет в основном на севере и на Прибрежной равнине. На Хермоне ожидается легкий снег. В пятницу станет немного теплее. По-прежнему будет холоднее обычного.",
-     "medium": "Согласно статье с прогнозом погоды из «Маарив» от 9 декабря, зима продолжится и в выходные дни. В четверг время от времени ожидаются местные дожди, в основном на севере и на Прибрежной равнине, а также легкий снег на Хермоне. Температура немного повысится, но все еще будет холоднее обычного для этого сезона. В пятницу утром на севере все еще возможен местный дождь, и температура продолжит немного расти. В субботу больших изменений не ожидается, а утром в горах на севере будут сильные восточные ветры. На Хермоне после метелей зафиксировано около 40 сантиметров снега на верхнем уровне и около 20 на нижнем уровне.",
-     "hard": "Согласно статье с прогнозом погоды из «Маарив» от 9 декабря под заголовком «Зима здесь, чтобы остаться», дождь, снег и холод продолжатся и в выходные дни. В четверг время от времени ожидаются местные дожди, в основном на севере и на Прибрежной равнине, а также легкий снег на Хермоне. Температура немного повысится, но все еще будет холоднее обычного для этого сезона. В пятницу утром на севере все еще возможен местный дождь, и температура продолжит немного расти, но останется ниже средней. В субботу значительных изменений температуры не ожидается; утром в горах на севере будут сильные восточные ветры, а в течение дня возможна морось или легкий местный дождь. Ожидаемая температура воздуха по данным статьи: в Иерусалиме 9 градусов, в Цфате 7, в Хайфе 14, в Тель-Авиве 15, в Беэр-Шеве 12, в Мицпе-Рамоне 10 и в Эйлате 18; в Лоде 15 градусов, в Тверии 12, в Бейт-Шеане 15 и в Эйн-Геди 16. Статья также включает советы по сохранению здоровья детей в холодное время, среди которых предпочтение умеренного обогрева высокой температуре, которая сушит воздух. На Хермоне после метелей зафиксировано около 40 сантиметров снега на верхнем уровне и около 20 сантиметров на нижнем уровне. Статья не включает прогноз на воскресенье.",
-     "questions": [
-      "Как вы одеваетесь и бережете себя в холодный и дождливый день?",
-      "Какое горячее блюдо вы больше всего любите зимой?",
-      "Есть ли у вас особенное воспоминание о снеге или о сильном дожде?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Ожидаются ли в четверг местные дожди?",
-       "Ожидается ли на Хермоне легкий снег?",
-       "Все еще будет холоднее обычного?"
-      ],
-      "medium": [
-       "В каких районах будет дождь в четверг?",
-       "Что ожидается субботним утром в горах на севере?",
-       "Повысится ли температура немного в пятницу?"
-      ],
-      "hard": [
-       "Сколько сантиметров снега зафиксировано на Хермоне на верхнем уровне?",
-       "Какая температура воздуха ожидается в Иерусалиме?",
-       "В какой день ожидаются сильные восточные ветры в горах на севере?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Lluvia local, frío y nieve en el Hermon: el pronóstico hasta el sábado",
-     "easy": "El frío se queda también en los próximos días. El jueves habrá lluvias locales. La lluvia será principalmente en el norte y en la llanura costera. En el Hermon se espera nieve ligera. El viernes estará un poco más cálido. Todavía hará más frío de lo habitual.",
-     "medium": "Según un artículo de pronóstico de Maariv del 9 de diciembre, el invierno continúa también el fin de semana. El jueves se esperan lluvias locales de vez en cuando, principalmente en el norte y en la llanura costera, y nieve ligera en el Hermon. Las temperaturas subirán un poco, pero todavía hará más frío de lo habitual para la temporada. El viernes por la mañana todavía es posible lluvia local en el norte, y las temperaturas continuarán subiendo un poco. El sábado no se espera un cambio grande, y por la mañana habrá vientos del este fuertes en los montes del norte. En el Hermon se midieron después de las tormentas de nieve unos 40 centímetros de nieve en el nivel superior y unos 20 en el nivel inferior.",
-     "hard": "Según un artículo de pronóstico de Maariv del 9 de diciembre, titulado \"El invierno está aquí para quedarse\", la lluvia, la nieve y el frío continuarán también el fin de semana. El jueves se esperan lluvias locales de vez en cuando, principalmente en el norte y en la llanura costera, y nieve ligera en el Hermon. Las temperaturas subirán un poco, pero todavía hará más frío de lo habitual para la temporada. El viernes por la mañana todavía es posible lluvia local en el norte, y las temperaturas continuarán subiendo un poco, pero se quedarán por debajo del promedio. El sábado no se espera un cambio grande en las temperaturas; por la mañana habrá vientos del este fuertes en los montes del norte, y durante el día es posible llovizna hasta lluvia local ligera. Las temperaturas previstas según el artículo: Jerusalén 9 grados, Safed 7, Haifa 14, Tel Aviv 15, Beer Sheva 12, Mitzpe Ramon 10 y Eilat 18; en Lod 15 grados, en Tiberias 12, en Beit Shean 15 y en Ein Gedi 16. El artículo incluye también consejos para cuidar la salud de los niños en el frío, entre ellos preferir calefacción moderada por encima de un calor alto que seca el aire. En el Hermon se midieron después de las tormentas de nieve unos 40 centímetros de nieve en el nivel superior y unos 20 centímetros en el nivel inferior. El artículo no incluye un pronóstico para el domingo.",
-     "questions": [
-      "¿Cómo se visten ustedes y se cuidan en un día frío y lluvioso?",
-      "¿Qué comida caliente les gusta más a ustedes en invierno?",
-      "¿Tienen ustedes algún recuerdo especial de la nieve o de la lluvia fuerte?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Se esperan lluvias locales el jueves?",
-       "¿Se espera nieve ligera en el Hermon?",
-       "¿Todavía hará más frío de lo habitual?"
-      ],
-      "medium": [
-       "¿En qué zonas habrá lluvia el jueves?",
-       "¿Qué se espera por la mañana del sábado en los montes del norte?",
-       "¿Suben un poco las temperaturas el viernes?"
-      ],
-      "hard": [
-       "¿Cuántos centímetros de nieve se midieron en el Hermon en el nivel superior?",
-       "¿Cuál es la temperatura prevista en Jerusalén?",
-       "¿En qué día se esperan vientos del este fuertes en los montes del norte?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-10-onthisday-1",
-   "topic": "onthisday",
-   "title": "10 בדצמבר: טקסי פרס נובל, מ-1901 ועד עגנון ב-1966",
-   "easy": "ב-10 בדצמבר 1901 נערך טקס נובל ראשון. הוא נערך בשטוקהולם. ב-1966 עגנון קיבל פרס נובל. הוא חלק אותו עם נלי זקס. זקס הייתה משוררת מגרמניה. הפרס ניתן לה ביום הולדתה.",
-   "medium": "ב-10 בדצמבר 1901 נערך בשטוקהולם טקס פרס נובל הראשון, ביום השנה החמישי למותו של אלפרד נובל. כעבור שנים נמשכה המסורת: ב-1909 זכתה הסופרת הראשונה בנובל לספרות, סלמה לגרלוף, וב-1953 קיבל את הפרס לספרות ווינסטון צ'רצ'יל. באותו תאריך, ב-1768, יצאה לאור המהדורה הראשונה של אנציקלופדיה בריטניקה. ב-1966 קיבל שמואל יוסף עגנון את פרס נובל לספרות, ואת הפרס חלקה איתו המשוררת נלי זקס, ילידת ברלין שחיה בשוודיה, שקיבלה אותו ביום הולדתה ה-75, ב-10 בדצמבר.",
-   "hard": "ב-10 בדצמבר 1901 נערך בשטוקהולם טקס פרס נובל הראשון, ביום השנה החמישי למותו של אלפרד נובל, שהוריש את הונו להענקת הפרסים. מאז נהוג לקיים את הטקס בתאריך הזה. ב-1909 הוענק פרס נובל לספרות לסלמה לגרלוף, הסופרת הראשונה שזכתה בו. ב-1953 קיבל את הפרס לספרות ווינסטון צ'רצ'יל. באותו תאריך, ב-1768, יצאה לאור המהדורה הראשונה של אנציקלופדיה בריטניקה, וב-1799 אימצה צרפת את המטר כיחידת האורך הרשמית. ב-1966 הוענק הפרס לספרות לשני סופרים: שמואל יוסף עגנון מישראל והמשוררת נלי זקס, יוצאת גרמניה שחיה בשוודיה. זקס קיבלה את הפרס ביום הולדתה ה-75; ב-1940 ברחה לשוודיה בעזרת סלמה לגרלוף, שזכתה בנובל ב-1909. לפניו קיבלה ב-1965 את פרס השלום של מוציאי הספרים הגרמנים. מיצירותיה: המחזה \"אלי\" על סבלו של עם ישראל, והשיר \"הו, הארובות\". לפי Britannica וויקיפדיה, כשנשאלה על ההבדל בינה לבין עגנון, אמרה שעגנון מייצג את ישראל והיא מייצגת את הטרגדיה של העם היהודי. בקריאה בטקס בחרה, לפי ויקיפדיה, את השיר \"In der Flucht\", כלומר \"בבריחה\".",
-   "questions": [
-    "זוכרים את ההכרזה על זכייתו של עגנון בנובל? איפה הייתם?",
-    "איזה ספר של עגנון קראתם או שמעתם עליו?",
-    "מה חשוב לדעתכם בפרס על יצירה ספרותית?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם טקס נובל הראשון נערך בשטוקהולם?",
-     "האם עגנון קיבל פרס נובל ב-1966?",
-     "האם עגנון חלק את הפרס עם משוררת?"
-    ],
-    "medium": [
-     "באיזו עיר נערך טקס נובל הראשון?",
-     "מי חלקה את הפרס עם עגנון ב-1966?",
-     "מי זכה בפרס לספרות ב-1953?"
-    ],
-    "hard": [
-     "ביום השנה לאיזה אירוע נערך הטקס הראשון ב-1901?",
-     "מי הסופרת הראשונה שזכתה בפרס נובל לספרות?",
-     "איזה שיר קראה נלי זקס בטקס, לפי ויקיפדיה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ויקיפדיה (באנגלית), December 10",
-     "url": "https://en.wikipedia.org/wiki/December_10"
-    },
-    {
-     "title": "בריטניקה (באנגלית), Nelly Sachs",
-     "url": "https://www.britannica.com/biography/Nelly-Sachs"
-    },
-    {
-     "title": "ויקיפדיה (באנגלית), Nelly Sachs",
-     "url": "https://en.wikipedia.org/wiki/Nelly_Sachs"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-10",
-   "ts": 1796856604,
-   "tr": {
-    "en": {
-     "title": "December 10: Nobel Prize ceremonies, from 1901 to Agnon in 1966",
-     "easy": "On December 10, 1901, the first Nobel ceremony was held. It was held in Stockholm. In 1966, Agnon received a Nobel Prize. He shared it with Nelly Sachs. Sachs was a poet from Germany. The prize was given to her on her birthday.",
-     "medium": "On December 10, 1901, the first Nobel Prize ceremony was held in Stockholm, on the 5th anniversary of the death of Alfred Nobel. Years later the tradition continued: in 1909 the first female author won the Nobel in Literature, Selma Lagerlöf, and in 1953 Winston Churchill received the Prize in Literature. On that same date, in 1768, the first edition of Encyclopædia Britannica was published. In 1966, Shmuel Yosef Agnon received the Nobel Prize in Literature, and the prize was shared with him by the poet Nelly Sachs, a Berlin native who lived in Sweden, who received it on her 75th birthday, on December 10.",
-     "hard": "On 10 December 1901, the first Nobel Prize ceremony was held in Stockholm, on the 5th anniversary of the death of Alfred Nobel, who bequeathed his fortune to award the prizes. Since then, it has been customary to hold the ceremony on this date. In 1909, the Nobel Prize in Literature was awarded to Selma Lagerlöf, the first female writer to win it. In 1953, Winston Churchill received the prize for literature. On the same date, in 1768, the first edition of Encyclopædia Britannica was published, and in 1799 France adopted the meter as the official unit of length. In 1966, the literature prize was awarded to 2 writers: Shmuel Yosef Agnon from Israel and the poet Nelly Sachs, originally from Germany, who lived in Sweden. Sachs received the prize on her 75th birthday; in 1940, she fled to Sweden with the help of Selma Lagerlöf, who won the Nobel in 1909. Before that, in 1965, she received the Peace Prize of the German Book Trade. Among her works: the play \"Eli\" about the suffering of the Jewish people, and the poem \"O the Chimneys\". According to Britannica and Wikipedia, when asked about the difference between herself and Agnon, she said that Agnon represents Israel and she represents the tragedy of the Jewish people. For her reading at the ceremony, according to Wikipedia, she chose the poem \"In der Flucht\", meaning \"In Flight\".",
-     "questions": [
-      "Do you remember the announcement of Agnon winning the Nobel? Where were you?",
-      "Which book by Agnon have you read or heard about?",
-      "What do you think is important in a prize for a literary work?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Was the first Nobel ceremony held in Stockholm?",
-       "Did Agnon receive a Nobel Prize in 1966?",
-       "Did Agnon share the prize with a female poet?"
-      ],
-      "medium": [
-       "In which city was the first Nobel ceremony held?",
-       "Who shared the prize with Agnon in 1966?",
-       "Who won the prize for literature in 1953?"
-      ],
-      "hard": [
-       "On the anniversary of which event was the first ceremony held in 1901?",
-       "Who is the first female writer to win the Nobel Prize in Literature?",
-       "Which poem did Nelly Sachs read at the ceremony, according to Wikipedia?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "10 декабря: церемонии вручения Нобелевской премии, с 1901 года и до Агнона в 1966 году",
-     "easy": "10 декабря 1901 года состоялась первая церемония вручения Нобелевской премии. Она прошла в Стокгольме. В 1966 году Агнон получил Нобелевскую премию. Он разделил ее с Нелли Закс. Закс была поэтессой из Германии. Премия была вручена ей в ее день рождения.",
-     "medium": "10 декабря 1901 года в Стокгольме состоялась первая церемония вручения Нобелевской премии, в пятую годовщину смерти Альфреда Нобеля. Спустя годы традиция продолжилась: в 1909 году премию по литературе впервые получила женщина-писательница Сельма Лагерлёф, а в 1953 году премию по литературе получил Уинстон Черчилль. В этот же день, в 1768 году, вышло в свет первое издание Британской энциклопедии. В 1966 году Шмуэль Йосеф Агнон получил Нобелевскую премию по литературе, и эту премию с ним разделила поэтесса Нелли Закс, уроженка Берлина, жившая в Швеции, которая получила ее в свой 75-й день рождения, 10 декабря.",
-     "hard": "10 декабря 1901 года в Стокгольме состоялась первая церемония вручения Нобелевской премии — в 5-ю годовщину смерти Альфреда Нобеля, завещавшего свое состояние на присуждение премий. С тех пор принято проводить церемонию в этот день. В 1909 году Нобелевская премия по литературе была присуждена Сельме Лагерлёф — первой писательнице, получившей эту награду. В 1953 году премию по литературе получил Уинстон Черчилль. В эту же дату, в 1768 году, вышло в свет первое издание энциклопедии «Британника», а в 1799 году Франция приняла метр в качестве официальной единицы длины. В 1966 году премия по литературе была присуждена двум авторам: Шмуэлю Йосефу Агнону из Израиля и поэтессе Нелли Закс, уроженке Германии, жившей в Швеции. Закс получила премию в свой 75-й день рождения; в 1940 году она бежала в Швецию с помощью Сельмы Лагерлёф, ставшей нобелевским лауреатом в 1909 году. До этого, в 1965 году, она получила Премию мира немецких книготорговцев. Среди ее произведений: пьеса «Эли» о страданиях народа Израиля и стихотворение «О вы, дымоходы». По данным Britannica и Википедии, когда ее спросили о различии между ней и Агноном, она ответила, что Агнон представляет Израиль, а она — трагедию еврейского народа. Для чтения на церемонии она выбрала, по данным Википедии, стихотворение «In der Flucht», то есть «В бегстве».",
-     "questions": [
-      "Помните ли вы объявление о присуждении Агнону Нобелевской премии? Где вы тогда были?",
-      "Какую книгу Агнона вы читали или слышали о ней?",
-      "Что, по вашему мнению, важно в награде за литературное произведение?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Проходила ли первая нобелевская церемония в Стокгольме?",
-       "Получил ли Агнон Нобелевскую премию в 1966 году?",
-       "Разделил ли Агнон премию с поэтессой?"
-      ],
-      "medium": [
-       "В каком городе состоялась первая нобелевская церемония?",
-       "Кто разделила премию с Агноном в 1966 году?",
-       "Кто получил премию по литературе в 1953 году?"
-      ],
-      "hard": [
-       "В годовщину какого события состоялась первая церемония в 1901 году?",
-       "Кто первая писательница, получившая Нобелевскую премию по литературе?",
-       "Какое стихотворение прочла Нелли Закс на церемонии, по данным Википедии?"
-      ]
-     }
-    },
-    "es": {
-     "title": "10 de diciembre: ceremonias del Premio Nobel, desde 1901 y hasta Agnon en 1966",
-     "easy": "El 10 de diciembre de 1901 se celebró la primera ceremonia del Nobel. Se celebró en Estocolmo. En 1966 Agnon recibió el Premio Nobel. Lo compartió con Nelly Sachs. Sachs fue una poetisa de Alemania. El premio le fue entregado en su cumpleaños.",
-     "medium": "El 10 de diciembre de 1901 se celebró en Estocolmo la primera ceremonia de los Premios Nobel, en el quinto aniversario de la muerte de Alfred Nobel. Años después continuó la tradición: en 1909 ganó la primera escritora el Nobel de Literatura, Selma Lagerlöf, y en 1953 recibió el premio de literatura Winston Churchill. En la misma fecha, en 1768, salió a la luz la primera edición de la Enciclopedia Británica. En 1966 recibió Shmuel Yosef Agnon el Premio Nobel de Literatura, y el premio lo compartió con él la poetisa Nelly Sachs, nacida en Berlín que vivió en Suecia, quien lo recibió en su cumpleaños número 75, el 10 de diciembre.",
-     "hard": "El 10 de diciembre de 1901 se celebró en Estocolmo la primera ceremonia de los Premios Nobel, en el quinto aniversario de la muerte de Alfred Nobel, quien legó su fortuna para la concesión de los premios. Desde entonces es costumbre celebrar la ceremonia en esa fecha. En 1909 se concedió el Premio Nobel de Literatura a Selma Lagerlöf, la primera escritora en ganarlo. En 1953 recibió el premio de literatura Winston Churchill. En la misma fecha, en 1768, se publicó la primera edición de la Enciclopedia Británica, y en 1799 Francia adoptó el metro como unidad de longitud oficial. En 1966 se concedió el premio de literatura a dos escritores: Shmuel Yosef Agnon de Israel y la poetisa Nelly Sachs, de origen alemán que vivía en Suecia. Sachs recibió el premio en su cumpleaños número 75; en 1940 huyó a Suecia con la ayuda de Selma Lagerlöf, quien ganó el Nobel en 1909. Antes de este, recibió en 1965 el Premio de la Paz de los Libreros Alemanes. Entre sus obras: la obra de teatro \"Elí\" sobre el sufrimiento del pueblo de Israel, y el poema \"Oh, las chimeneas\". Según Britannica y Wikipedia, al ser preguntada sobre la diferencia entre ella y Agnon, dijo que Agnon representa a Israel y ella representa la tragedia del pueblo judío. Al recitar en la ceremonia eligió, según Wikipedia, el poema \"In der Flucht\", es decir, \"En la huida\".",
-     "questions": [
-      "¿Recuerdan el anuncio de la victoria de Agnon en el Nobel? ¿Dónde estaban?",
-      "¿Qué libro de Agnon han leído o del que han oído hablar?",
-      "¿Qué creen que es importante en un premio por una obra literaria?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Se celebró la primera ceremonia de los Nobel en Estocolmo?",
-       "¿Recibió Agnon el Premio Nobel en 1966?",
-       "¿Compartió Agnon el premio con una poetisa?"
-      ],
-      "medium": [
-       "¿En qué ciudad se celebró la primera ceremonia de los Nobel?",
-       "¿Quién compartió el premio con Agnon en 1966?",
-       "¿Quién ganó el premio de literatura en 1953?"
-      ],
-      "hard": [
-       "¿En el aniversario de qué acontecimiento se celebró la primera ceremonia en 1901?",
-       "¿Quién es la primera escritora que ganó el Premio Nobel de Literatura?",
-       "¿Qué poema recitó Nelly Sachs en la ceremonia, según Wikipedia?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-10-birthdays-1",
-   "topic": "birthdays",
-   "title": "נולדו היום, 10 בדצמבר: נלי זקס, אוליבייה מסיאן ודורותי למור",
-   "easy": "נלי זקס נולדה בברלין. היא הייתה משוררת. ב-1940 ברחה לשוודיה עם אמה. ב-1966 זכתה בפרס נובל. את הפרס חלקה עם עגנון. עוד נולדו היום מסיאן ולמור.",
-   "medium": "נלי זקס נולדה ב-10 בדצמבר 1891 בברלין, למשפחה אמידה, והחלה לכתוב שירה בגיל 17. ב-1940 ברחה לשוודיה עם אמה המבוגרת, בעזרת הסופרת סלמה לגרלוף. ב-1966 זכתה בפרס נובל לספרות, וחלקה אותו עם עגנון. בשוודיה התגוררה עד מותה ב-1970. בילדותה חונכה בבית. היא לא נישאה מעולם, והייתה בקשר מכתבים עם סלמה לגרלוף. קובץ שיריה \"בדירות המוות\" יצא ב-1947. עוד נולדו ב-10 בדצמבר אוליבייה מסיאן, מלחין צרפתי, ב-1908, ודורותי למור, שחקנית וזמרת אמריקאית, ב-1914.",
-   "hard": "נלי זקס נולדה ב-10 בדצמבר 1891 בברלין, בירת גרמניה, בת ליצרן אמיד, והחלה לכתוב שירה בגיל 17. עם עליית הנאצים לשלטון הפכה, לפי בריטניקה, ל\"דוברת\" של האבל והשאיפות של יהודים. ב-1940 ברחה לשוודיה עם אמה המבוגרת, בעזרת הסופרת סלמה לגרלוף, ובסטוקהולם תרגמה בין גרמנית לשוודית. ב-1952 קיבלה אזרחות שוודית. נולדה בשכונת שנברג בברלין, ובילדותה חונכה בבית בגלל בריאותה השברירית. מעולם לא נישאה, והייתה בקשר מכתבים עם סלמה לגרלוף. קובצי שיריה כוללים את \"בדירות המוות\" (1947) ואת \"האפלת הכוכבים\" (1949); ב-1965 קיבלה את פרס השלום של מוציאי הספרים הגרמנים, ותרגומי שיריה לאנגלית, \"הו, הארובות\", יצאו ב-1967. ממחזותיה ידוע \"אלי\", ומשיריה \"הו, הארובות\". ב-1966 זכתה בפרס נובל לספרות, וחלקה אותו עם שמואל יוסף עגנון; לפי המקורות, אמרה שעגנון מייצג את ישראל והיא את הטרגדיה של העם היהודי. היא נפטרה בשנת 1970 בסטוקהולם, בגיל 78. עוד נולדו ב-10 בדצמבר: אוליבייה מסיאן, מלחין ואורניתולוג, כלומר חוקר ציפורים, מצרפת, ב-1908; ודורותי למור, שחקנית וזמרת אמריקאית, ב-1914.",
-   "questions": [
-    "איזה שיר או ספר של משוררים ישראלים אתם זוכרים מהצעירות?",
-    "איזו מוזיקה צרפתית או סרטים ישנים אהבתם?",
-    "מה לדעתכם נותן לאנשים כוח ליצור גם אחרי מסע קשה?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם נלי זקס נולדה בברלין?",
-     "האם נלי זקס הייתה משוררת?",
-     "האם היא חלקה את פרס נובל עם עגנון?"
-    ],
-    "medium": [
-     "באיזו שנה ברחה זקס לשוודיה?",
-     "עם מי ברחה לשוודיה?",
-     "מי עזר לה לברוח?"
-    ],
-    "hard": [
-     "באיזה גיל החלה זקס לכתוב שירה?",
-     "באיזו שנה קיבלה זקס אזרחות שוודית?",
-     "מיהו אורניתולוג, ואיזה מלחין צרפתי נולד ב-1908?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ויקיפדיה (באנגלית), December 10 (רשימת הנולדים)",
-     "url": "https://en.wikipedia.org/wiki/December_10"
-    },
-    {
-     "title": "בריטניקה (באנגלית), Nelly Sachs",
-     "url": "https://www.britannica.com/biography/Nelly-Sachs"
-    },
-    {
-     "title": "ויקיפדיה (באנגלית), Nelly Sachs",
-     "url": "https://en.wikipedia.org/wiki/Nelly_Sachs"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-10",
-   "ts": 1796856604,
-   "people": [
-    "נלי זקס",
-    "אוליבייה מסיאן",
-    "דורותי למור"
-   ],
-   "tr": {
-    "en": {
-     "title": "Born today, 10 December: Nelly Sachs, Olivier Messiaen, and Dorothy Lamour",
-     "easy": "Nelly Sachs was born in Berlin. She was a poet. In 1940, she fled to Sweden with her mother. In 1966, she won the Nobel Prize. She shared the prize with Agnon. Also born today were Messiaen and Lamour.",
-     "medium": "Nelly Sachs was born on 10 December 1891 in Berlin to a wealthy family, and began writing poetry at the age of 17. In 1940, she fled to Sweden with her elderly mother, with the help of the writer Selma Lagerlöf. In 1966, she won the Nobel Prize in Literature, and shared it with Agnon. She lived in Sweden until her death in 1970. In her childhood, she was educated at home. She never married, and was in correspondence with Selma Lagerlöf. Her poetry collection \"In the Habitations of Death\" was published in 1947. Also born on 10 December were Olivier Messiaen, a French composer, in 1908, and Dorothy Lamour, an American actress and singer, in 1914.",
-     "hard": "Nelly Sachs was born on 10 December 1891 in Berlin, the capital of Germany, daughter of a wealthy manufacturer, and began writing poetry at the age of 17. With the rise of the Nazis to power, she became, according to Britannica, a \"spokesperson\" for the grief and yearnings of Jews. In 1940, she fled to Sweden with her elderly mother, with the help of the writer Selma Lagerlöf, and in Stockholm she translated between German and Swedish. In 1952, she received Swedish citizenship. She was born in the Schöneberg neighborhood in Berlin, and in her childhood she was educated at home because of her frail health. She never married, and was in correspondence with Selma Lagerlöf. Her poetry collections include \"In the Habitations of Death\" (1947) and \"Eclipse of Stars\" (1949); in 1965, she received the Peace Prize of the German Book Trade, and English translations of her poems, \"O the Chimneys\", were published in 1967. Among her plays, \"Eli\" is well known, and among her poems, \"O the Chimneys\". In 1966, she won the Nobel Prize in Literature, and shared it with Shmuel Yosef Agnon; according to sources, she said that Agnon represents Israel and she represents the tragedy of the Jewish people. She died in 1970 in Stockholm, at the age of 78. Also born on 10 December: Olivier Messiaen, a composer and ornithologist, meaning a bird researcher, from France, in 1908; and Dorothy Lamour, an American actress and singer, in 1914.",
-     "questions": [
-      "Which poem or book by Israeli poets do you remember from your youth?",
-      "What French music or old movies did you like?",
-      "What do you think gives people the strength to create even after a difficult journey?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Was Nelly Sachs born in Berlin?",
-       "Was Nelly Sachs a poet?",
-       "Did she share the Nobel Prize with Agnon?"
-      ],
-      "medium": [
-       "In which year did Sachs flee to Sweden?",
-       "Who did she flee to Sweden with?",
-       "Who helped her escape?"
-      ],
-      "hard": [
-       "At what age did Sachs start writing poetry?",
-       "In what year did Sachs receive Swedish citizenship?",
-       "Who is an ornithologist, and which French composer was born in 1908?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Родились в этот день, 10 декабря: Нелли Закс, Оливье Мессиан и Дороти Ламур",
-     "easy": "Нелли Закс родилась в Берлине. Она была поэтессой. В 1940 году она бежала в Швецию вместе с матерью. В 1966 году получила Нобелевскую премию. Эту премию она разделила с Агноном. Также в этот день родились Мессиан и Ламур.",
-     "medium": "Нелли Закс родилась 10 декабря 1891 года в Берлине в состоятельной семье и начала писать стихи в возрасте 17 лет. В 1940 году она бежала в Швецию со своей пожилой матерью с помощью писательницы Сельмы Лагерлёф. В 1966 году она получила Нобелевскую премию по литературе, разделив ее с Агноном. В Швеции она прожила до самой смерти в 1970 году. В детстве она училась дома. Она никогда не была замужем и переписывалась с Сельмой Лагерлёф. Ее поэтический сборник «В жилищах смерти» вышел в 1947 году. Также 10 декабря родились французский композитор Оливье Мессиан в 1908 году и американская актриса и певица Дороти Ламур в 1914 году.",
-     "hard": "Нелли Закс родилась 10 декабря 1891 года в Берлине, столице Германии, в семье зажиточного фабриканта, и начала писать стихи в возрасте 17 лет. С приходом нацистов к власти она стала, по данным «Британники», выразительницей скорби и надежд еврейского народа. В 1940 году она бежала в Швецию со своей пожилой матерью благодаря помощи писательницы Сельмы Лагерлёф, а в Стокгольме занималась переводами с немецкого и шведского. В 1952 году она получила шведское гражданство. Она родилась в берлинском районе Шёнеберг, и в детстве из-за слабого здоровья получала домашнее образование. Она никогда не выходила замуж и состояла в переписке с Сельмой Лагерлёф. Среди ее поэтических сборников — «В жилищах смерти» (1947) и «Затмение звезд» (1949); в 1965 году она была удостоена Премии мира немецких книготорговцев, а переводы ее стихов на английский язык, «О вы, дымоходы», вышли в 1967 году. Среди ее пьес известна «Эли», а среди стихов — «О вы, дымоходы». В 1966 году она получила Нобелевскую премию по литературе, разделив ее со Шмуэлем Йосефом Агноном; согласно источникам, она сказала, что Агнон представляет Израиль, а она — трагедию еврейского народа. Она умерла в 1970 году в Стокгольме в возрасте 78 лет. Также 10 декабря родились: Оливье Мессиан, французский композитор и орнитолог, то есть исследователь птиц, в 1908 году; и Дороти Ламур, американская актриса и певица, в 1914 году.",
-     "questions": [
-      "Какое стихотворение или книгу израильских поэтов вы помните с молодости?",
-      "Какую французскую музыку или старые фильмы вы любили?",
-      "Что, по вашему мнению, дает людям силы творить даже после тяжелых испытаний?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Родилась ли Нелли Закс в Берлине?",
-       "Была ли Нелли Закс поэтессой?",
-       "Разделила ли она Нобелевскую премию с Агноном?"
-      ],
-      "medium": [
-       "В каком году Закс бежала в Швецию?",
-       "С кем она бежала в Швецию?",
-       "Кто помог ей бежать?"
-      ],
-      "hard": [
-       "В каком возрасте Закс начала писать стихи?",
-       "В каком году Закс получила шведское гражданство?",
-       "Кто такой орнитолог, и какой французский композитор родился в 1908 году?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Nacidos hoy, 10 de diciembre: Nelly Sachs, Olivier Messiaen y Dorothy Lamour",
-     "easy": "Nelly Sachs nació en Berlín. Fue poetisa. En 1940 huyó a Suecia con su madre. En 1966 ganó el Premio Nobel. Compartió el premio con Agnon. Hoy también nacieron Messiaen y Lamour.",
-     "medium": "Nelly Sachs nació el 10 de diciembre de 1891 en Berlín, en el seno de una familia acomodada, y comenzó a escribir poesía a la edad de 17 años. En 1940 huyó a Suecia con su madre anciana, con la ayuda de la escritora Selma Lagerlöf. En 1966 ganó el Premio Nobel de Literatura, y lo compartió con Agnon. Vivió en Suecia hasta su muerte en 1970. En su infancia recibió educación en el hogar. Nunca se casó, y mantuvo una relación epistolar con Selma Lagerlöf. Su poemario \"En las moradas de la muerte\" se publicó en 1947. También nacieron el 10 de diciembre Olivier Messiaen, compositor francés, en 1908, y Dorothy Lamour, actriz y cantante estadounidense, en 1914.",
-     "hard": "Nelly Sachs nació el 10 de diciembre de 1891 en Berlín, capital de Alemania, hija de un fabricante adinerado, y comenzó a escribir poesía a la edad de 17 años. Con el ascenso de los nazis al poder se convirtió, según Britannica, en la \"portavoz\" del duelo y las aspiraciones de los judíos. En 1940 huyó a Suecia con su madre anciana, con la ayuda de la escritora Selma Lagerlöf, y en Estocolmo tradujo entre el alemán y el sueco. En 1952 recibió la ciudadanía sueca. Nació en el barrio de Schöneberg en Berlín, y en su infancia recibió educación en el hogar debido a su salud frágil. Nunca se casó, y mantuvo una relación epistolar con Selma Lagerlöf. Sus poemarios incluyen \"En las moradas de la muerte\" (1947) y \"Y los astros aniegan la nada\" (1949); en 1965 recibió el Premio de la Paz de los Libreros Alemanes, y las traducciones de sus poemas al inglés, \"Oh, las chimeneas\", se publicaron en 1967. De sus obras de teatro es conocida \"Elí\", y de sus poemas \"Oh, las chimeneas\". En 1966 ganó el Premio Nobel de Literatura, y lo compartió con Shmuel Yosef Agnon; según las fuentes, dijo que Agnon representa a Israel y ella a la tragedia del pueblo judío. Falleció en el año 1970 en Estocolmo, a la edad de 78 años. También nacieron el 10 de diciembre: Olivier Messiaen, compositor y ornitólogo, es decir, investigador de aves, de Francia, en 1908; y Dorothy Lamour, actriz y cantante estadounidense, en 1914.",
-     "questions": [
-      "¿Qué poema o libro de poetas israelíes recuerdan de su juventud?",
-      "¿Qué música francesa o películas antiguas les gustaban?",
-      "¿Qué creen que le da a la gente la fuerza para crear incluso después de un viaje difícil?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Nació Nelly Sachs en Berlín?",
-       "¿Fue Nelly Sachs poetisa?",
-       "¿Compartió ella el Premio Nobel con Agnon?"
-      ],
-      "medium": [
-       "¿En qué año huyó Sachs a Suecia?",
-       "¿Con quién huyó a Suecia?",
-       "¿Quién la ayudó a huir?"
-      ],
-      "hard": [
-       "¿A qué edad empezó Sachs a escribir poesía?",
-       "¿En qué año recibió Sachs la ciudadanía sueca?",
-       "¿Qué es un ornitólogo y qué compositor francés nació en 1908?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-10-health-1",
-   "topic": "health",
-   "title": "מידע מעניין: הזיכרון של הדורות החדשים מחזיק מעמד טוב יותר",
-   "easy": "מחקר בדק את הזיכרון של אנשים. הוא כלל כ-219 אלף אנשים. נמצא שדורות חדשים זוכרים טוב יותר. הם מאבדים זיכרון לאט יותר. החוקרים לא יודעים את כל הסיבות. הכתבה היא מ-29 בנובמבר.",
-   "medium": "לפי כתבה מ-29 בנובמבר, מחקר שפורסם ב-17 בנובמבר בכתב העת Nature Medicine מצא שדורות שנולדו מאוחר יותר מגיעים לגיל מבוגר עם זיכרון טוב יותר, ומאבדים אותו לאט יותר. המחקר בדק כ-783 אלף הערכות זיכרון של כ-219 אלף אנשים, בחמישה מחקרי מעקב שנמשכו עד 30 שנה. לפי ההערכה, היתרון הזה יכול להסביר ירידה של כ-13% בכל עשור בשיעור המקרים החדשים של דמנציה באירופה ובארה\"ב. החוקרים מזכירים הסברים אפשריים, כמו תזונה, השכלה ובריאות בילדות, אך לא קבעו מה הסיבה.",
-   "hard": "זהו מידע מעניין, לא חדשות מהיום, והוא מבוסס על כתבה בעיתון ynet מ-29 בנובמבר. מחקר שפורסם ב-17 בנובמבר בכתב העת Nature Medicine מצא שדורות שנולדו מאוחר יותר מגיעים לגיל מבוגר עם זיכרון טוב יותר ומאבדים אותו לאט יותר. המחקר בדק כ-783 אלף הערכות זיכרון של כ-219 אלף אנשים, בחמישה מחקרי מעקב שנמשכו עד 30 שנה. לפי ההערכה, היתרון הזה יכול להסביר ירידה של כ-13% בכל עשור בשיעור המקרים החדשים של דמנציה באירופה ובארה\"ב. עוד נמצא שההיפוקמפוס, אזור במוח הקשור לזיכרון, מתכווץ לאט יותר בדורות החדשים. פרופ' אנדרס פייל מאוניברסיטת אוסלו, שהוביל את המחקר, הזהיר שאין הבטחה שהמגמה תימשך, ושהמחקר אינו מוכיח האטה ביולוגית במוח עצמו. לדבריו, המגמות בפעילות גופנית ובעודף משקל אינן בהכרח חיוביות. ד\"ר ניזאר חוראני, מנהל המחלקה לנוירולוגיה ושבץ במרכז הרפואי צפון, כינה את המחקר משמעותי ומעודד מאוד. ההסברים האפשריים כוללים בריאות האם בהריון, תזונה, השכלה, תנאי ילדות, שירותי בריאות וטיפול במחלות לב וכלי דם, אך הסיבה לא נקבעה בוודאות.",
-   "questions": [
-    "מה אתם עושים כדי לשמור על הזיכרון בכל יום?",
-    "האם אתם מרגישים שהזיכרון שלכם השתנה עם השנים? במה?",
-    "איזה זיכרון מהילדות אתם הכי אוהבים לספר?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם המחקר פורסם ב-Nature Medicine?",
-     "האם הדורות החדשים מאבדים זיכרון לאט יותר?",
-     "האם החוקרים קבעו בוודאות מה הסיבה?"
-    ],
-    "medium": [
-     "כמה אנשים השתתפו במחקר?",
-     "עד כמה שנים נמשכו מחקרי המעקב?",
-     "איזה אזור במוח מתכווץ לאט יותר?"
-    ],
-    "hard": [
-     "כמה הערכות זיכרון נבדקו במחקר?",
-     "איזו ירידה בכל עשור בשיעור הדמנציה מסבירה ההערכה?",
-     "מי הוביל את המחקר ובאיזו אוניברסיטה?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet, הזיכרון שלנו מחזיק מעמד טוב יותר משל סבא וסבתא. מה השתנה? 29.11.2026",
-     "url": "https://www.ynet.co.il/health/article/ry11r5xv17e"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-10",
-   "ts": 1796856604,
-   "tr": {
-    "en": {
-     "title": "Interesting information: The memory of newer generations lasts better",
-     "easy": "A study examined people's memory. It included about 219 thousand people. It was found that newer generations remember better. They lose memory more slowly. The researchers do not know all the reasons. The article is from November 29.",
-     "medium": "According to an article from November 29, a study published on November 17 in the journal Nature Medicine found that generations born later reach older age with better memory, and lose it more slowly. The study examined about 783 thousand memory assessments of about 219 thousand people, in 5 follow-up studies that lasted up to 30 years. According to the estimate, this advantage could explain a decrease of about 13% each decade in the rate of new dementia cases in Europe and the US. The researchers mention possible explanations, such as nutrition, education, and childhood health, but have not determined what the reason is.",
-     "hard": "This is interesting information, not today's news, and it is based on an article in the ynet newspaper from November 29. A study published on November 17 in the journal Nature Medicine found that generations born later reach older age with better memory and lose it more slowly. The study examined about 783 thousand memory assessments of about 219 thousand people, in 5 follow-up studies that lasted up to 30 years. According to the estimate, this advantage could explain a decrease of about 13% each decade in the rate of new dementia cases in Europe and the US. It was also found that the hippocampus, an area of the brain related to memory, shrinks more slowly in newer generations. Prof. Anders Fjell from the University of Oslo, who led the study, warned that there is no guarantee the trend will continue, and that the study does not prove a biological slowing in the brain itself. According to him, the trends in physical activity and excess weight are not necessarily positive. Dr. Nizar Hourani, director of the Department of Neurology and Stroke at North Medical Center, called the study significant and very encouraging. The possible explanations include maternal health during pregnancy, nutrition, education, childhood conditions, health services, and treatment of cardiovascular diseases, but the reason has not been determined with certainty.",
-     "questions": [
-      "What do you do to maintain your memory every day?",
-      "Do you feel that your memory has changed over the years? In what way?",
-      "Which childhood memory do you like telling the most?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Was the study published in Nature Medicine?",
-       "Do newer generations lose memory more slowly?",
-       "Did the researchers determine with certainty what the reason is?"
-      ],
-      "medium": [
-       "How many people participated in the study?",
-       "Up to how many years did the follow-up studies last?",
-       "Which area in the brain shrinks more slowly?"
-      ],
-      "hard": [
-       "How many memory assessments were examined in the study?",
-       "What decrease each decade in the rate of dementia does the estimate explain?",
-       "Who led the study and at which university?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Интересная информация: память у новых поколений сохраняется лучше",
-     "easy": "Исследование проверило память людей. В него вошли около 219 тысяч человек. Выяснилось, что новые поколения помнят лучше. Они теряют память медленнее. Исследователи не знают всех причин. Статья от 29 ноября.",
-     "medium": "Согласно статье от 29 ноября, исследование, опубликованное 17 ноября в журнале Nature Medicine, показало, что поколения, родившиеся позже, достигают пожилого возраста с лучшей памятью и теряют её медленнее. Исследование проверило около 783 тысяч оценок памяти примерно 219 тысяч человек в 5 исследованиях наблюдения, длившихся до 30 лет. По оценке, это преимущество может объяснить снижение примерно на 13% каждое десятилетие доли новых случаев деменции в Европе и США. Исследователи упоминают возможные объяснения, такие как питание, образование и здоровье в детстве, но не установили причину.",
-     "hard": "Это интересная информация, а не сегодняшние новости, и она основана на статье в газете ynet от 29 ноября. Исследование, опубликованное 17 ноября в журнале Nature Medicine, показало, что поколения, родившиеся позже, достигают пожилого возраста с лучшей памятью и теряют её медленнее. Исследование проверило около 783 тысяч оценок памяти примерно 219 тысяч человек в 5 исследованиях наблюдения, длившихся до 30 лет. По оценке, это преимущество может объяснить снижение примерно на 13% каждое десятилетие доли новых случаев деменции в Европе и США. Также было обнаружено, что гиппокамп — область мозга, связанная с памятью, — у новых поколений уменьшается медленнее. Профессор Андерс Фьелль из Университета Осло, возглавлявший исследование, предупредил, что нет гарантии сохранения этой тенденции, и что исследование не доказывает биологического замедления в самом мозге. По его словам, тенденции в сфере физической активности и избыточного веса не обязательно положительные. Доктор Низар Хурани, заведующий отделением неврологии и инсульта в медицинском центре «Цафон», назвал исследование значимым и очень обнадеживающим. Возможные объяснения включают здоровье матери во время беременности, питание, образование, условия жизни в детстве, медицинские услуги и лечение сердечно-сосудистых заболеваний, но причина точно не установлена.",
-     "questions": [
-      "Что вы делаете каждый день, чтобы сохранять память?",
-      "Чувствуете ли вы, что ваша память изменилась с годами? В чём?",
-      "О каком воспоминании из детства вы больше всего любите рассказывать?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Было ли исследование опубликовано в Nature Medicine?",
-       "Теряют ли новые поколения память медленнее?",
-       "Установили ли исследователи наверняка, в чём причина?"
-      ],
-      "medium": [
-       "Сколько человек участвовало в исследовании?",
-       "До скольких лет длились исследования наблюдения?",
-       "Какая область мозга уменьшается медленнее?"
-      ],
-      "hard": [
-       "Сколько оценок памяти было проверено в исследовании?",
-       "Какое снижение доли случаев деменции за каждое десятилетие объясняет эта оценка?",
-       "Кто возглавлял исследование и в каком университете?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Información interesante: la memoria de las nuevas generaciones aguanta mejor",
-     "easy": "Un estudio analizó la memoria de las personas. Incluyó a unas 219 mil personas. Se encontró que las nuevas generaciones recuerdan mejor. Pierden la memoria más lentamente. Los investigadores no saben todas las razones. El artículo es del 29 de noviembre.",
-     "medium": "Según un artículo del 29 de noviembre, un estudio publicado el 17 de noviembre en la revista Nature Medicine descubrió que las generaciones nacidas más tarde llegan a la vejez con mejor memoria y la pierden más lentamente. El estudio analizó unas 783 mil evaluaciones de memoria de unas 219 mil personas en cinco estudios de seguimiento que duraron hasta 30 años. Según la estimación, esta ventaja puede explicar una disminución de cerca de 13% en cada década en la tasa de nuevos casos de demencia en Europa y EE. UU. Los investigadores mencionan posibles explicaciones, como la nutrición, la educación y la salud en la infancia, pero no determinaron cuál es la causa.",
-     "hard": "Esta es información interesante, no noticias de hoy, y se basa en un artículo del periódico ynet del 29 de noviembre. Un estudio publicado el 17 de noviembre en la revista Nature Medicine descubrió que las generaciones nacidas más tarde llegan a la vejez con mejor memoria y la pierden más lentamente. El estudio analizó unas 783 mil evaluaciones de memoria de unas 219 mil personas en cinco estudios de seguimiento que duraron hasta 30 años. Según la estimación, esta ventaja puede explicar una disminución de cerca de 13% en cada década en la tasa de nuevos casos de demencia en Europa y EE. UU. También se descubrió que el hipocampo, una zona del cerebro relacionada con la memoria, se encoge más lentamente en las nuevas generaciones. El prof. Anders Fjell de la Universidad de Oslo, quien dirigió el estudio, advirtió que no hay garantía de que la tendencia continúe y que el estudio no demuestra una desaceleración biológica en el propio cerebro. Según dijo, las tendencias en la actividad física y el sobrepeso no son necesariamente positivas. El dr. Nizar Hourani, director del departamento de neurología y accidentes cerebrovasculares en el Centro Médico Tzafon, calificó el estudio como significativo y muy alentador. Las posibles explicaciones incluyen la salud de la madre durante el embarazo, la nutrición, la educación, las condiciones de la infancia, los servicios de salud y el tratamiento de enfermedades cardíacas y de los vasos sanguíneos, pero la causa no se determinó con certeza.",
-     "questions": [
-      "¿Qué hacen ustedes para cuidar la memoria todos los días?",
-      "¿Sienten ustedes que su memoria ha cambiado con los años? ¿En qué?",
-      "¿Qué recuerdo de la infancia les gusta más contar?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Se publicó el estudio en Nature Medicine?",
-       "¿Pierden las nuevas generaciones la memoria más lentamente?",
-       "¿Determinaron los investigadores con certeza cuál es la causa?"
-      ],
-      "medium": [
-       "¿Cuántas personas participaron en el estudio?",
-       "¿Hasta cuántos años duraron los estudios de seguimiento?",
-       "¿Qué zona del cerebro se encoge más lentamente?"
-      ],
-      "hard": [
-       "¿Cuántas evaluaciones de memoria se analizaron en el estudio?",
-       "¿Qué disminución en cada década en la tasa de demencia explica la estimación?",
-       "¿Quién dirigió el estudio y en qué universidad?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-10-sport-1",
-   "topic": "sport",
-   "title": "הפועל באר שבע מול יובנטוס: משחק הערב בליגה האירופית",
-   "easy": "הערב הפועל באר שבע פוגשת את יובנטוס. המשחק יתחיל ב-19:45. יובנטוס נמצאת במקום גבוה. באר שבע במקום נמוך בטבלה. המאמן רן קוז'וך דיבר על הקבוצה.",
-   "medium": "הערב, יום חמישי, ב-19:45, הפועל באר שבע פוגשת את יובנטוס האיטלקית בליגה האירופית, בשידור בספורט1. אחרי חמישה מחזורים באר שבע נמצאת במקום הלפני אחרון עם נקודה אחת, שני שערי זכות ו-10 שערי חובה, ויובנטוס במקום השני עם 13 נקודות מתוך 15 אפשריות. מאמן באר שבע, רן קוז'וך, אמר שלדעתו, חוץ ממחצית אחת, הקמפיין טוב מאוד מבחינת כדורגל, אבל התוצאות לא טובות. בכתבה מזכירים שמכבי חיפה ניצחה את יובנטוס לפני ארבע שנים.",
-   "hard": "הערב, יום חמישי, ב-19:45, הפועל באר שבע פוגשת את יובנטוס האיטלקית במסגרת הליגה האירופית, בשידור בספורט1. אחרי חמישה מחזורים באר שבע נמצאת במקום הלפני אחרון בטבלה עם נקודה אחת, שני שערי זכות ו-10 שערי חובה. יובנטוס נמצאת במקום השני עם 13 נקודות מתוך 15 אפשריות. לפי הכתבה, ביובנטוס זוכרים את ההפסד למכבי חיפה במפגש האחרון מול קבוצה ישראלית. מאמן באר שבע, רן קוז'וך, אמר שלדעתו, חוץ ממחצית אחת, הקמפיין טוב מאוד מבחינת כדורגל, אבל התוצאות לא טובות; הוא התייחס גם לטיסות הרבות ולפילוסופיה של המאמן לוצ'יאנו ספאלטי. שחקן הקבוצה מיגל ויטור התייחס לאוהדים, לניצחון של מכבי חיפה על יובנטוס בליגת האלופות לפני ארבע שנים ולקשר עם רובן אמורים, מאמן מילאן. 13 נקודות מתוך 15 אצל יובנטוס פירושן ארבעה ניצחונות ותיקו, ואילו באר שבע צברה נקודה אחת בלבד, כלומר תיקו אחד. הכתבה פורסמה ב-9 בדצמבר בשעה 19:55, ורן קוז'וך הוא מאמן הפועל באר שבע. הכתבה פורסמה ביום רביעי בערב, ולכן אין בה תוצאה.",
-   "questions": [
-    "האם אתם אוהבים לצפות במשחקי כדורגל? באיזו קבוצה אתם תומכים?",
-    "זוכרים משחק של קבוצה ישראלית מול קבוצה גדולה מחו\"ל?",
-    "מה חשוב לדעתכם למאמן שקבוצתו בתקופה קשה?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם הפועל באר שבע פוגשת הערב את יובנטוס?",
-     "האם המשחק מתחיל ב-19:45?",
-     "האם יובנטוס במקום השני בטבלה?"
-    ],
-    "medium": [
-     "נגד איזו קבוצה משחקת הפועל באר שבע?",
-     "באיזו שעה מתחיל המשחק?",
-     "מי מאמן הפועל באר שבע?"
-    ],
-    "hard": [
-     "כמה נקודות יש לבאר שבע אחרי חמישה מחזורים?",
-     "כמה שערי חובה ספגה באר שבע?",
-     "איזו קבוצה ישראלית ניצחה את יובנטוס לפני ארבע שנים?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ספורט1 מעריב, לפני יובנטוס: רן קוז'וך באמירה מפתיעה, 9.12.2026",
-     "url": "https://sport1.maariv.co.il/israeli-soccer/article/2018631/"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-10",
-   "ts": 1796856604,
-   "tr": {
-    "en": {
-     "title": "Hapoel Be'er Sheva vs. Juventus: A match this evening in the Europa League",
-     "easy": "This evening Hapoel Be'er Sheva meets Juventus. The match will start at 19:45. Juventus is in a high place. Be'er Sheva is in a low place in the table. Coach Ran Kozuch spoke about the team.",
-     "medium": "This evening, Thursday, at 19:45, Hapoel Be'er Sheva meets Italy's Juventus in the Europa League, broadcast on Sport1. After 5 rounds, Be'er Sheva is in second-to-last place with 1 point, 2 goals scored and 10 goals conceded, and Juventus is in 2nd place with 13 points out of a possible 15. Be'er Sheva coach, Ran Kozuch, said that in his opinion, except for 1 half, the campaign is very good in terms of soccer, but the results are not good. The article mentions that Maccabi Haifa defeated Juventus 4 years ago.",
-     "hard": "Tonight, Thursday, at 19:45, Hapoel Be'er Sheva meets Italy's Juventus in the Europa League, broadcast on Sport1. After 5 rounds, Be'er Sheva is in second-to-last place in the table with 1 point, 2 goals scored, and 10 goals conceded. Juventus is in 2nd place with 13 points out of a possible 15. According to the article, at Juventus they remember the loss to Maccabi Haifa in their last meeting against an Israeli team. Be'er Sheva's coach, Ran Kozuch, said that in his opinion, except for 1 half, the campaign is very good in terms of soccer, but the results are not good; he also mentioned the many flights and the philosophy of coach Luciano Spalletti. Team player Miguel Vítor addressed the fans, Maccabi Haifa's victory over Juventus in the Champions League 4 years ago, and his connection with Ruben Amorim, Milan's coach. Juventus's 13 points out of 15 mean 4 wins and a draw, while Be'er Sheva has gained only 1 point, meaning 1 draw. The article was published on December 9 at 19:55, and Ran Kozuch is the coach of Hapoel Be'er Sheva. The article was published on Wednesday evening, so it does not contain a score.",
-     "questions": [
-      "Do you like watching soccer games? Which team do you support?",
-      "Do you remember a match of an Israeli team against a big team from abroad?",
-      "In your opinion, what is important for a coach whose team is going through a difficult period?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Is Hapoel Be'er Sheva playing Juventus tonight?",
-       "Does the match start at 19:45?",
-       "Is Juventus in 2nd place in the table?"
-      ],
-      "medium": [
-       "Which team is Hapoel Be'er Sheva playing against?",
-       "What time does the match start?",
-       "Who is the coach of Hapoel Be'er Sheva?"
-      ],
-      "hard": [
-       "How many points does Be'er Sheva have after 5 rounds?",
-       "How many goals has Be'er Sheva conceded?",
-       "Which Israeli team beat Juventus 4 years ago?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "«Хапоэль» (Беэр-Шева) против «Ювентуса»: матч сегодня вечером в Лиге Европы",
-     "easy": "Сегодня вечером «Хапоэль» (Беэр-Шева) встречается с «Ювентусом». Матч начнется в 19:45. «Ювентус» находится на высоком месте. «Беэр-Шева» — на низком месте в таблице. Тренер Ран Кожох говорил о команде.",
-     "medium": "Сегодня вечером, в четверг, в 19:45, «Хапоэль» (Беэр-Шева) встречается с итальянским «Ювентусом» в Лиге Европы, в трансляции на «Спорт 1». После 5 туров «Беэр-Шева» находится на предпоследнем месте с 1 очком, 2 забитыми и 10 пропущенными мячами, а «Ювентус» — на 2-м месте с 13 очками из 15 возможных. Тренер «Беэр-Шевы» Ран Кожох сказал, что, по его мнению, за исключением одного тайма, кампания очень хорошая с точки зрения футбола, но результаты нехорошие. В статье упоминается, что «Маккаби» (Хайфа) победил «Ювентус» 4 года назад.",
-     "hard": "Сегодня вечером, в четверг, в 19:45, «Хапоэль» (Беэр-Шева) встречается с итальянским «Ювентусом» в рамках Лиги Европы, трансляция на «Спорт1». После 5 туров Беэр-Шева находится на предпоследнем месте в таблице с 1 очком, 2 забитыми голами и 10 пропущенными. «Ювентус» находится на 2 месте с 13 очками из 15 возможных. Согласно статье, в «Ювентусе» помнят поражение от «Маккаби» (Хайфа) в последней встрече с израильской командой. Тренер Беэр-Шевы Ран Кожох сказал, что, по его мнению, кроме 1 тайма, турнир проходит очень хорошо с точки зрения футбола, но результаты нехорошие; он также упомянул многочисленные перелёты и философию тренера Лучано Спаллетти. Игрок команды Мигел Витор высказался о болельщиках, о победе «Маккаби» (Хайфа) над «Ювентусом» в Лиге чемпионов 4 года назад и о связи с Рубеном Аморимом, тренером «Милана». 13 очков из 15 у «Ювентуса» означают 4 победы и ничью, в то время как Беэр-Шева набрала всего 1 очко, то есть 1 ничью. Статья была опубликована 9 декабря в 19:55, и Ран Кожох — тренер «Хапоэля» (Беэр-Шева). Статья была опубликована в среду вечером, поэтому в ней нет результата.",
-     "questions": [
-      "Любите ли вы смотреть футбольные матчи? За какую команду вы болеете?",
-      "Помните ли вы матч израильской команды против сильного зарубежного клуба?",
-      "Что, по вашему мнению, важно для тренера, когда у его команды трудный период?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Встречается ли «Хапоэль» (Беэр-Шева) сегодня вечером с «Ювентусом»?",
-       "Начинается ли матч в 19:45?",
-       "Находится ли «Ювентус» на 2 месте в таблице?"
-      ],
-      "medium": [
-       "Против какой команды играет «Хапоэль» (Беэр-Шева)?",
-       "В котором часу начинается матч?",
-       "Кто тренер «Хапоэля» (Беэр-Шева)?"
-      ],
-      "hard": [
-       "Сколько очков у Беэр-Шевы после 5 туров?",
-       "Сколько голов пропустила Беэр-Шева?",
-       "Какая израильская команда победила «Ювентус» 4 года назад?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Hapoel Be'er Sheva contra Juventus: el partido de esta noche en la Liga Europa",
-     "easy": "Esta noche Hapoel Be'er Sheva se encuentra con la Juventus. El partido empezará a las 19:45. La Juventus está en un lugar alto. Be'er Sheva está en un lugar bajo en la tabla. El entrenador Ran Kozuch habló sobre el equipo.",
-     "medium": "Esta noche, el jueves, a las 19:45, Hapoel Be'er Sheva se encuentra con la Juventus italiana en la Liga Europa, en transmisión por Sport1. Después de cinco jornadas, Be'er Sheva está en el penúltimo lugar con un punto, dos goles a favor y 10 goles en contra, y la Juventus está en el segundo lugar con 13 puntos de 15 posibles. El entrenador de Be'er Sheva, Ran Kozuch, dijo que, en su opinión, salvo por una mitad, la campaña es muy buena en cuanto a fútbol, pero los resultados no son buenos. En el artículo mencionan que Maccabi Haifa le ganó a la Juventus hace cuatro años.",
-     "hard": "Esta tarde, el jueves, a las 19:45, el Hapoel Be'er Sheva se enfrenta a la Juventus de Italia en el marco de la Liga Europa, con transmisión en Sport1. Tras cinco jornadas, el Be'er Sheva se encuentra en el penúltimo puesto de la tabla con 1 punto, 2 goles a favor y 10 goles en contra. La Juventus se encuentra en el segundo puesto con 13 puntos de 15 posibles. Según el artículo, en la Juventus recuerdan la derrota ante el Maccabi Haifa en el último enfrentamiento contra un equipo israelí. El entrenador del Be'er Sheva, Ran Kozuch, dijo que, en su opinión, aparte de una mitad, la campaña es muy buena en cuanto a fútbol, pero los resultados no son buenos; también se refirió a los numerosos vuelos y a la filosofía del entrenador Luciano Spalletti. El jugador del equipo Miguel Vitor se refirió a los aficionados, a la victoria del Maccabi Haifa sobre la Juventus en la Liga de Campeones hace cuatro años y a la relación con Rúben Amorim, el entrenador del Milan. 13 puntos de 15 en el caso de la Juventus significan cuatro victorias y un empate, mientras que el Be'er Sheva sumó solo 1 punto, es decir, un empate. El artículo fue publicado el 9 de diciembre a las 19:55, y Ran Kozuch es el entrenador del Hapoel Be'er Sheva. El artículo fue publicado el miércoles por la tarde, por lo que no contiene un resultado.",
-     "questions": [
-      "¿Les gusta ver partidos de fútbol? ¿A qué equipo apoyan?",
-      "¿Recuerdan algún partido de un equipo israelí contra un gran equipo del extranjero?",
-      "¿Qué creen que es importante para un entrenador cuyo equipo atraviesa un período difícil?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Se enfrenta el Hapoel Be'er Sheva esta tarde a la Juventus?",
-       "¿Comienza el partido a las 19:45?",
-       "¿Está la Juventus en el segundo puesto de la tabla?"
-      ],
-      "medium": [
-       "¿Contra qué equipo juega el Hapoel Be'er Sheva?",
-       "¿A qué hora comienza el partido?",
-       "¿Quién es el entrenador del Hapoel Be'er Sheva?"
-      ],
-      "hard": [
-       "¿Cuántos puntos tiene el Be'er Sheva después de cinco jornadas?",
-       "¿Cuántos goles en contra recibió el Be'er Sheva?",
-       "¿Qué equipo israelí le ganó a la Juventus hace cuatro años?"
       ]
      }
     }
