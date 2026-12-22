@@ -16,6 +16,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
+#readAllBar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#1e3a5f;color:#fff;padding:10px 12px;display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;box-shadow:0 -2px 10px rgba(0,0,0,.3);font-size:1.05em}
+#readAllBar[hidden]{display:none}
+#readAllBar #raInfo{font-weight:700;flex:1 1 100%;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+article.item.reading{outline:4px solid #f5b301;outline-offset:4px;border-radius:10px}
+@media print{#readAllBar{display:none!important}}
 .oldnote{background:#fff4d6;border:1px solid #f5b301;color:#5b4300;border-radius:10px;padding:8px 12px;margin:6px 0 10px;font-weight:700;font-size:.95em}
 
 :root{
@@ -221,6 +226,9 @@ font{background:transparent!important;box-shadow:none!important}
       <span class="count" id="prefsNote"></span>
     </div>
     <div class="row">
+      <button class="btn primary" id="readAll" style="font-size:1.1em">🔊 הקראת כל הידיעות שנבחרו ברצף</button>
+    </div>
+    <div class="row">
       <button class="btn primary" id="lock">🔒 נעילה — רק הידיעות שנבחרו</button>
       <button class="btn primary" id="present">📺 מצב הצגה לקבוצה</button>
       <button class="btn primary" id="pdf">📄 הורדת PDF להדפסה (A4)</button>
@@ -264,6 +272,13 @@ font{background:transparent!important;box-shadow:none!important}
   <div class="foot" translate="no">הקטעים נכתבים מדי בוקר על סמך ידיעות שאומתו מול מקורות מוכרים. ידיעה שלא ניתן היה לאמת במלואה מסומנת.</div>
 </div>
 
+<div id="readAllBar" class="no-print" hidden translate="no">
+  <span id="raInfo"></span>
+  <button class="btn" id="raPrev" title="הידיעה הקודמת">⏮ קודמת</button>
+  <button class="btn" id="raPause" title="השהיה / המשך">⏸ השהה</button>
+  <button class="btn" id="raNext" title="הידיעה הבאה">הבאה ⏭</button>
+  <button class="btn" id="raStop" title="עצור">⏹ עצור</button>
+</div>
 <script>
 const TOPICS = [
   ["israel","חדשות מהארץ","🇮🇱"],
@@ -328,7 +343,7 @@ function esc(s){ return String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&l
 // ---- levels / bold
 $("#lvl").addEventListener("click",e=>{
   const b=e.target.closest("button[data-l]"); if(!b) return;
-  state.level=b.dataset.l; persist(); renderLevel(); renderList();
+  paStop(); state.level=b.dataset.l; persist(); renderLevel(); renderList();
 });
 function renderLevel(){ document.querySelectorAll("#lvl button").forEach(b=>b.classList.toggle("on",b.dataset.l===state.level)); }
 
@@ -521,7 +536,7 @@ function pickVoice(lang){
   const vs=voicesFor(lang); if(!vs.length) return null;
   return vs.find(v=>/premium|enhanced|neural|natural|משופר/i.test(v.name)) || vs.find(v=>v.lang.replace("_","-").toLowerCase()===lang.toLowerCase()) || vs[0];
 }
-function stopSpeak(){ try{ speechSynthesis.cancel(); }catch(e){} speakingId=null; if(typeof player!=="undefined"&&player&&playingId){ try{ player.pause(); }catch(e){} playingId=null; } document.querySelectorAll(".speak.on,#showSpeak.on").forEach(b=>b.classList.remove("on")); }
+function stopSpeak(){ if(typeof pa!=="undefined"&&pa.on) paStop(); try{ speechSynthesis.cancel(); }catch(e){} speakingId=null; if(typeof player!=="undefined"&&player&&playingId){ try{ player.pause(); }catch(e){} playingId=null; } document.querySelectorAll(".speak.on,#showSpeak.on").forEach(b=>b.classList.remove("on")); }
 function speakText(text,id,btn,lang){
   if(!("speechSynthesis" in window)){ alert("הדפדפן הזה לא תומך בהקראה."); return; }
   if(speakingId===id){ stopSpeak(); return; }
@@ -557,6 +572,63 @@ listEl.addEventListener("click",e=>{
   const b=e.target.closest("button[data-play]"); if(!b) return;
   playAudio(b.dataset.src, b.dataset.play, b);
 });
+// ---- הקראה רציפה של כל הידיעות שנבחרו (קובץ שמע מוכן אם יש; אחרת הקראת הדפדפן)
+var pa={on:false,q:[],i:0,paused:false,tok:0,audio:null,mode:"",fb:-1};
+function paHalt(){ pa.tok++; if(pa.audio){ try{ pa.audio.pause(); }catch(e){} } try{ speechSynthesis.cancel(); }catch(e){} }
+function paUI(){
+  const bar=$("#readAllBar"); if(!bar) return;
+  bar.hidden=!pa.on;
+  document.querySelectorAll("article.item.reading").forEach(a=>a.classList.remove("reading"));
+  document.body.style.paddingBottom = pa.on? "120px" : "";
+  if(!pa.on) return;
+  const it=state.items.find(x=>x.id===pa.q[pa.i]); if(!it) return;
+  const art=document.querySelector(`article.item[data-id="${CSS.escape(it.id)}"]`);
+  if(art){ art.classList.add("reading"); art.scrollIntoView({behavior:"smooth",block:"start"}); }
+  $("#raInfo").textContent=`קורא ידיעה ${pa.i+1} מתוך ${pa.q.length}: ${it.title}`;
+  $("#raPause").textContent = pa.paused? "▶ המשך" : "⏸ השהה";
+}
+function paStop(){ if(!pa.on) return; pa.on=false; pa.paused=false; paHalt(); paUI(); }
+function paSpeak(it,tok){
+  if(!("speechSynthesis" in window)){ paStop(); alert("הדפדפן הזה לא תומך בהקראה."); return; }
+  const sp=itemSpeech(it); pa.mode="speech";
+  const u=new SpeechSynthesisUtterance(sp.text); u.lang=sp.lang; const v=pickVoice(sp.lang); if(v) u.voice=v; u.rate=Number($("#rate").value)||0.9;
+  const next=()=>{ if(pa.on && pa.tok===tok){ pa.i++; paPlay(); } };
+  u.onend=next; u.onerror=next;
+  speechSynthesis.speak(u);
+}
+function paFallback(it,tok){ if(pa.tok!==tok||pa.fb===tok) return; pa.fb=tok; paSpeak(it,tok); }
+function paPlay(){
+  if(!pa.on) return;
+  if(pa.i>=pa.q.length||pa.i<0){ paStop(); return; }
+  const tok=++pa.tok;
+  const it=state.items.find(x=>x.id===pa.q[pa.i]);
+  if(!it){ pa.i++; paPlay(); return; }
+  paUI();
+  const src=audioSrcFor(it);
+  if(src){
+    if(!pa.audio) pa.audio=new Audio();
+    const a=pa.audio; pa.mode="audio";
+    a.onended=()=>{ if(pa.on && pa.tok===tok){ pa.i++; paPlay(); } };
+    a.onerror=()=>paFallback(it,tok);
+    a.src=src; a.playbackRate=Number($("#rate").value)||1;
+    a.play().catch(()=>paFallback(it,tok));
+  } else paSpeak(it,tok);
+}
+function paStart(){
+  const items=visibleItems();
+  if(!items.length){ alert("קודם בחר נושאים כדי שיהיו ידיעות להקראה."); return; }
+  stopSpeak(); stopPlay(); paStop();
+  pa.q=items.map(it=>it.id); pa.i=0; pa.paused=false; pa.on=true; paPlay();
+}
+function paGo(d){ if(!pa.on) return; paHalt(); pa.i+=d; pa.paused=false; if(pa.i<0) pa.i=0; paPlay(); }
+function paTogglePause(){
+  if(!pa.on) return;
+  if(pa.paused){ pa.paused=false; if(pa.mode==="audio"&&pa.audio) pa.audio.play().catch(()=>{}); else { try{ speechSynthesis.resume(); }catch(e){} } }
+  else { pa.paused=true; if(pa.mode==="audio"&&pa.audio) pa.audio.pause(); else { try{ speechSynthesis.pause(); }catch(e){} } }
+  paUI();
+}
+$("#readAll").onclick=paStart;
+$("#raStop").onclick=paStop; $("#raNext").onclick=()=>paGo(1); $("#raPrev").onclick=()=>paGo(-1); $("#raPause").onclick=paTogglePause;
 function renderVoice(){ if(state.rate) $("#rate").value=state.rate; }
 $("#rate").addEventListener("change",()=>{ state.rate=$("#rate").value; if(player) player.playbackRate=Number(state.rate)||1; stopSpeak(); const sp=state.lang? null : "שלום, זאת המהירות שבחרת."; if(sp) speakText(sp,"__test",null,"he-IL"); });
 window.addEventListener("pagehide",stopSpeak);
