@@ -594,7 +594,7 @@ function paSpeak(it,tok){
   const u=new SpeechSynthesisUtterance(sp.text); u.lang=sp.lang; const v=pickVoice(sp.lang); if(v) u.voice=v; u.rate=Number($("#rate").value)||0.9;
   const next=()=>{ if(pa.on && pa.tok===tok){ pa.i++; paPlay(); } };
   u.onend=next; u.onerror=next;
-  speechSynthesis.speak(u);
+  try{ speechSynthesis.speak(u); }catch(e){ next(); }
 }
 function paFallback(it,tok){ if(pa.tok!==tok||pa.fb===tok) return; pa.fb=tok; paSpeak(it,tok); }
 function paPlay(){
