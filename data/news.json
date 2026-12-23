@@ -42,7 +42,115 @@
    ],
    "verified": true,
    "date": "2026-12-24",
-   "ts": 1798066147
+   "ts": 1798066147,
+   "tr": {
+    "en": {
+     "title": "The Ministry of Finance is formulating the Arrangements Law: What proposals are coming up",
+     "easy": "The Ministry of Finance is preparing a new law.\nIts name is the Arrangements Law.\nIt has 32 chapters.\nAmong the proposals: A tax on rent.\nAnother proposal: A tax on streaming services from abroad.\nThis is still the preparation stage.",
+     "medium": "The Ministry of Finance is currently formulating the Arrangements Law. According to an article published on December 23, the law has 32 main chapters. In the past two days, two meetings were held with senior ministry officials and Minister Liran Avishar Ben-Chorin. Among the proposals being raised: Taxation of rental income and reporting on it, VAT and taxes on foreign streaming and content companies operating in Israel without a physical presence in the country, and cancellation of the VAT exemption on orders from abroad up to 75 dollars. The article describes the law at the formulation stage only. The news item was published on ynet and in the \"Mamon\" section.",
+     "hard": "The Ministry of Finance is currently formulating the Arrangements Law, and an article by ynet and the \"Mamon\" section, by Gad Lior, published on December 23 a breakdown of the proposals. According to the article, the law has 32 main chapters. In the past two days, two meetings were held with senior ministry officials and Minister Liran Avishar Ben-Chorin. Among the proposals being raised: Taxation of rental income and reporting on it, VAT and taxes on foreign technology, streaming and content companies that provide digital services in Israel without a physical presence in the country (\"Netflix tax\"), and cancellation of the VAT exemption in the tourism and agriculture sectors, in Eilat, and on orders from abroad up to 75 dollars. The list also includes the cancellation of the capital gains tax exemption on advanced training funds after six years, a mileage tax for electric vehicles, cancellation or reduction of income tax credit points, property tax on vacant land, and a tax on commercial flights. The article describes the law at the formulation stage only, and it did not include the response of the Ministry of Finance or the positions of other parties. The article did not detail the amounts, the dates of applicability, and who initiated each proposal.",
+     "questions": [
+      "What do you think about the proposal to tax rental income, and why?",
+      "Do you remember a period when you paid or received rent?",
+      "Which proposal from the list would you like to understand in depth?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is the Ministry of Finance preparing a new law?",
+       "Does the law have 32 chapters?",
+       "Is one of the proposals a tax on rent?"
+      ],
+      "medium": [
+       "Who is preparing the Arrangements Law?",
+       "How many main chapters are there in the law?",
+       "What amount does the proposal to cancel the exemption on orders from abroad refer to?"
+      ],
+      "hard": [
+       "How many meetings were held in the past two days, and with whom?",
+       "What is called the \"Netflix tax\"?",
+       "What was proposed regarding advanced training funds after six years?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Министерство финансов разрабатывает закон о хозяйственном регулировании: какие предложения выдвигаются",
+     "easy": "Министерство финансов готовит новый закон.\nОн называется законом о хозяйственном регулировании.\nВ нем 32 главы.\nСреди предложений: налог на арендную плату.\nЕще одно предложение: налог на услуги стриминга из-за границы.\nЭто пока этап подготовки.",
+     "medium": "Министерство финансов в эти дни разрабатывает закон о хозяйственном регулировании. Согласно статье, опубликованной 23 декабря, в законе насчитывается 32 основные главы. В последние два дня прошли две встречи с руководством министерства и министром Лиран Авишар Бен-Хорин. Среди выдвигаемых предложений: налогообложение доходов от арендной платы и отчетность по ним, НДС и налоги на зарубежные компании стриминга и контента, действующие в Израиле без физического присутствия в стране, а также отмена освобождения от НДС на заказы из-за границы на сумму до 75 долларов. В статье закон описывается исключительно на стадии разработки. Информация была опубликована на ynet и в рубрике «Мамон».",
+     "hard": "Министерство финансов в эти дни разрабатывает закон о хозяйственном регулировании, и в статье ynet и рубрики «Мамон», написанной Гадом Лиором, 23 декабря были опубликованы подробности предложений. Согласно статье, в законе 32 основные главы. В последние два дня прошли две встречи с руководством министерства и министром Лиран Авишар Бен-Хорин. Среди выдвигаемых предложений: налогообложение доходов от арендной платы и отчетность по ним, НДС и налоги на технологические, стриминговые и зарубежные контент-компании, предоставляющие цифровые услуги в Израиле без физического присутствия в стране («налог на Netflix»), а также отмена освобождения от НДС в сферах туризма и сельского хозяйства, в Эйлате и на заказы из-за границы на сумму до 75 долларов. В списке также значится отмена освобождения от налога на прирост капитала в фондах повышения квалификации («קרנות השתלמות») через шесть лет, налог на пробег для электромобилей, отмена или сокращение налоговых кредитных точек в подоходном налоге, налог на имущество на незастроенные земли и налог на коммерческие авиарейсы. В статье закон описывается только на этапе разработки, и в ней не приводились реакция Министерства финансов или позиции других ведомств. В статье не детализировались объемы сумм, сроки вступления в силу и то, кто инициировал каждое предложение.",
+     "questions": [
+      "Что вы думаете о предложении облагать налогом доход от арендной платы, и почему?",
+      "Помните ли вы период, когда вы платили или получали арендную плату?",
+      "Какое предложение из списка вы хотели бы понять досконально?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Готовит ли Министерство финансов новый закон?",
+       "Есть ли в законе 32 главы?",
+       "Является ли одно из предложений налогом на арендную плату?"
+      ],
+      "medium": [
+       "Кто готовит закон о хозяйственном регулировании?",
+       "Сколько основных глав в законе?",
+       "На какую сумму рассчитано предложение об отмене освобождения для заказов из-за границы?"
+      ],
+      "hard": [
+       "Сколько встреч прошло за последние два дня и с кем?",
+       "Что называют «налогом на Netflix»?",
+       "Что было предложено в отношении фондов повышения квалификации («קרנות השתלמות») по истечении шести лет?"
+      ]
+     }
+    },
+    "es": {
+     "title": "El Ministerio de Hacienda está elaborando la Ley de Arreglos: qué propuestas surgen",
+     "easy": "El Ministerio de Hacienda está preparando una nueva ley.\nSu nombre es la Ley de Arreglos.\nTiene 32 capítulos.\nEntre las propuestas: un impuesto sobre el alquiler.\nOtra propuesta: un impuesto sobre servicios de streaming del extranjero.\nEsta es todavía la etapa de preparación.",
+     "medium": "El Ministerio de Hacienda está elaborando en estos días la Ley de Arreglos. Según un artículo publicado el 23 de diciembre, la ley tiene 32 capítulos principales. En los últimos dos días se celebraron dos reuniones con altos funcionarios del ministerio y la ministra Liran Avisar Ben-Horin. Entre las propuestas que surgen: imposición y declaración de ingresos por alquiler, IVA e impuestos sobre empresas de streaming y contenido extranjeras que operan en Israel sin presencia física en el país, y la cancelación de la exención de IVA en pedidos del extranjero de hasta 75 dólares. El artículo describe la ley únicamente en la etapa de elaboración. La noticia fue publicada en ynet y en la sección \"Mamón\".",
+     "hard": "El Ministerio de Hacienda está elaborando en estos días la Ley de Arreglos, y un artículo de ynet y de la sección \"Mamón\", escrito por Gad Lior, publicó el 23 de diciembre un detalle de las propuestas. Según el artículo, la ley tiene 32 capítulos principales. En los últimos dos días se celebraron dos reuniones con altos funcionarios del ministerio y la ministra Liran Avisar Ben-Horin. Entre las propuestas que surgen: imposición y declaración de ingresos por alquiler, IVA e impuestos sobre empresas de tecnología, streaming y contenido extranjeras que prestan servicios digitales en Israel sin presencia física en el país (\"impuesto Netflix\"), y la cancelación de la exención de IVA en los sectores de turismo y agricultura, en Eilat y sobre pedidos del extranjero de hasta 75 dólares. En la lista también figuran la cancelación de la exención del impuesto a las ganancias de capital en fondos de capacitación (keren hishtalmut) después de seis años, un impuesto al kilometraje para vehículos eléctricos, la cancelación o reducción de puntos de crédito en el impuesto sobre la renta, un impuesto a la propiedad sobre terrenos sin construir y un impuesto sobre vuelos comerciales. El artículo describe la ley únicamente en la etapa de elaboración, y en él no se incluyeron la respuesta del Ministerio de Hacienda ni las posturas de otros factores. En el artículo no se detallaron los volúmenes de las sumas, las fechas de entrada en vigor ni quién inició cada propuesta.",
+     "questions": [
+      "¿Qué opinan ustedes sobre la propuesta de gravar los ingresos por alquiler, y por qué?",
+      "¿Recuerdan ustedes una época en la que pagaron o recibieron alquiler?",
+      "¿Qué propuesta de la lista les gustaría entender a fondo?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Está preparando el Ministerio de Hacienda una nueva ley?",
+       "¿Tiene la ley 32 capítulos?",
+       "¿Es una de las propuestas un impuesto sobre el alquiler?"
+      ],
+      "medium": [
+       "¿Quién está preparando la Ley de Arreglos?",
+       "¿Cuántos capítulos principales tiene la ley?",
+       "¿A qué suma se refiere la propuesta de cancelar la exención sobre pedidos del extranjero?"
+      ],
+      "hard": [
+       "¿Cuántas reuniones se celebraron en los últimos dos días, y con quién?",
+       "¿Qué se denomina \"impuesto Netflix\"?",
+       "¿Qué se propuso respecto a los fondos de capacitación (keren hishtalmut) después de seis años?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-24-israel-2",
@@ -85,7 +193,115 @@
    ],
    "verified": true,
    "date": "2026-12-24",
-   "ts": 1798066146
+   "ts": 1798066146,
+   "tr": {
+    "en": {
+     "title": "Special Education Conference: The President and the Minister on the challenges",
+     "easy": "A conference on special education was held.\nPresident Herzog opened it.\nAlso the Minister of Education sent a blessing.\nShe spoke about a shortage of manpower.\nThe President said: We must believe in every child.",
+     "medium": "On December 23, the Special Education Conference of ynet and \"Yedioth Ahronoth\" was held, in cooperation with \"Perach Israel\". President Isaac Herzog opened it and said: \"A child cannot say 'for me the world was created' alone. Someone needs to believe in him.\" He addressed education and care professionals and parents, and called on them to be that believing person. Minister of Education Adi Altshuler sent a filmed blessing and said: \"The challenges of special education only grow with the years.\" She mentioned the shortage of manpower and the challenges of ages 21 and above. The location of the conference and its time were not detailed in the articles.",
+     "hard": "On December 23, the special education conference of ynet and Yedioth Ahronoth was held, in collaboration with Perach Israel. President Isaac Herzog opened it and said: \"A child cannot say 'For me the world was created' alone. Someone needs to believe in them\". According to him, in the world of special education there is never a single template: every child has their own pace and their own language, and each of them is a full world. He described this world as wondrous and also very fragile, and turned to the educators, therapists and parents, calling on them to be the believing person. Education Minister Adi Altshuler sent a filmed greeting and said: \"The challenges of special education are only growing over the years\". She listed the shortage of personnel, the difficulty of truly integrating within communities and the challenges of ages 21 and above. She also said she is committed to doing everything she can so that there will be no need to hold more conferences on the subject, and that there will be a place for every boy and girl. The location and time of the conference were not specified in the reports. The minister added that she wants special education to be the norm.",
+     "questions": [
+      "What would you say to a child who needs someone to believe in them?",
+      "Have you ever known someone who believed in you, and what did it give you?",
+      "What do you think is important so that every child has a place?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did President Herzog open the conference?",
+       "Did the Education Minister send a greeting?",
+       "Did she talk about a shortage of personnel?"
+      ],
+      "medium": [
+       "Who opened the conference?",
+       "Who sent a filmed greeting?",
+       "Which two media outlets held the conference?"
+      ],
+      "hard": [
+       "What did the president say about a child who says \"For me the world was created\"?",
+       "Which three challenges did Minister Altshuler list?",
+       "What did the minister say she is committed to doing?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Конференция по специальному образованию: президент и министр об актуальных проблемах",
+     "easy": "Состоялась конференция по специальному образованию.\nПрезидент Герцог открыл ее.\nМинистр образования также направила приветствие.\nОна рассказала о нехватке кадров.\nПрезидент сказал: нужно верить в каждого ребенка.",
+     "medium": "23 декабря состоялась конференция по специальному образованию от ynet и «Едиот ахронот» при сотрудничестве с «Перх Исраэль». Президент Ицхак Герцог открыл ее и сказал: «Ребенок не может сказать „Ради меня создан мир“ в одиночку. Кто-то должен в него верить». Он обратился к работникам сферы образования, коррекционной работы и родителям, призвав их быть этим верящим человеком. Министр образования Ади Альтшулер направила видеообращение и сказала: «Проблемы специального образования с годами только нарастают». Она упомянула нехватку кадров и трудности людей в возрасте 21 года и старше. Место и время проведения конференции в статьях не уточнялись.",
+     "hard": "23 декабря состоялась конференция по специальному образованию ynet и «Йедиот ахронот» при участии организации «Перх Исраэль». Президент Ицхак Герцог открыл ее и сказал: «Ребенок не может сказать в одиночку: \"Ради меня создан мир\". Кто-то должен верить в него». По его словам, в мире специального образования никогда не бывает одного шаблона: у каждого ребенка свой темп и свой язык, и каждый из них — целый мир. Он охарактеризовал этот мир как чудесный и в то же время очень хрупкий, обратился к работникам сферы образования, коррекционной работы и к родителям и призвал их быть тем человеком, который верит. Министр образования Эди Альтшулер прислала видеообращение и сказала: «Проблемы специального образования с годами только растут». Она перечислила нехватку кадров, трудность по-настоящему влиться в общины и проблемы людей в возрасте 21 года и старше. Она также сказала, что полна решимости сделать все от нее зависящее, чтобы больше не было необходимости проводить конференции на эту тему и чтобы нашлось место для каждого мальчика и каждой девочки. Место и время проведения конференции в статьях не уточнялись. Министр добавила, что хочет, чтобы специальное образование стало нормой.",
+     "questions": [
+      "Что бы вы сказали ребенку, которому нужен кто-то, кто в него поверит?",
+      "Знавали ли вы когда-нибудь кого-то, кто верил в вас, и что вам это дало?",
+      "Что, по вашему мнению, важно для того, чтобы у каждого ребенка было место?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Открыл ли президент Герцог конференцию?",
+       "Отправила ли министр образования приветствие?",
+       "Говорила ли она о нехватке кадров?"
+      ],
+      "medium": [
+       "Кто открыл конференцию?",
+       "Кто прислал видеообращение?",
+       "Какие два средства массовой информации провели конференцию?"
+      ],
+      "hard": [
+       "Что сказал президент о ребенке, который говорит: «Ради меня создан мир»?",
+       "Какие три проблемы перечислила министр Альтшулер?",
+       "Что, по словам министра, она обязана сделать?"
+      ]
+     }
+    },
+    "es": {
+     "title": "La conferencia de educación especial: el presidente y la ministra sobre los desafíos",
+     "easy": "Se celebró una conferencia sobre educación especial.\nEl presidente Herzog la inauguró.\nTambién la ministra de educación envió un saludo.\nElla habló sobre la escasez de mano de obra.\nEl presidente dijo: hay que creer en cada niño.",
+     "medium": "El 23 de diciembre se celebró la conferencia de educación especial de ynet y de \"Yedioth Ahronoth\", en colaboración con \"Perach Israel\". El presidente Isaac Herzog la inauguró y dijo: \"Un niño no puede decir 'por mí fue creado el mundo' solo. Alguien tiene que creer en él\". Se dirigió a los profesionales de la educación, el cuidado y a los padres, y los llamó a ser esa persona creyente. La ministra de educación Adi Altshuler envió un saludo grabado y dijo: \"Los desafíos de la educación especial no hacen más que crecer con los años\". Ella mencionó la escasez de mano de obra y los desafíos de los jóvenes de 21 años en adelante. El lugar de la conferencia y su hora no fueron detallados en los artículos.",
+     "hard": "El 23 de diciembre se celebró la conferencia de educación especial de ynet y de \"Yedioth Ahronoth\", en colaboración con \"Perach Israel\". El presidente Isaac Herzog la inauguró y dijo: \"Un niño no puede decir 'el mundo fue creado para mí' solo. Alguien necesita creer en él\". Según dijo, en el mundo de la educación especial nunca hay un solo molde: cada niño tiene su propio ritmo y su propio idioma, y cada uno de ellos es un mundo entero. Describió este mundo como maravilloso y también muy frágil, y se dirigió al personal educativo, terapéutico y a los padres, y los llamó a ser la persona creyente. La ministra de Educación, Adi Altshuler, envió un saludo en video y dijo: \"Los desafíos de la educación especial no hacen más que crecer con los años\". Enumeró la escasez de personal, la dificultad de integrarse verdaderamente dentro de las comunidades y los desafíos de los jóvenes de 21 años en adelante. Dijo además que está comprometida a hacer todo lo posible para que ya no sea necesario realizar más conferencias sobre el tema, y que haya un lugar para cada niño y cada niña. El lugar y la hora de la conferencia no se detallaron en los artículos. La ministra agregó que quiere que la educación especial sea la norma.",
+     "questions": [
+      "¿Qué les dirían ustedes a un niño que necesita que alguien crea en él?",
+      "¿Conocieron alguna vez a alguien que creyera en ustedes, y qué les aportó eso?",
+      "¿Qué consideran ustedes que es importante para que cada niño tenga un lugar?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿El presidente Herzog inauguró la conferencia?",
+       "¿La ministra de Educación envió un saludo?",
+       "¿Habló ella sobre la escasez de personal?"
+      ],
+      "medium": [
+       "¿Quién inauguró la conferencia?",
+       "¿Quién envió un saludo en video?",
+       "¿Qué dos medios de comunicación organizaron la conferencia?"
+      ],
+      "hard": [
+       "¿Qué dijo el presidente sobre un niño que dice \"el mundo fue creado para mí\"?",
+       "¿Qué tres desafíos enumeró la ministra Altshuler?",
+       "¿Qué dijo la ministra que está comprometida a hacer?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-24-world-1",
@@ -124,7 +340,115 @@
    ],
    "verified": true,
    "date": "2026-12-24",
-   "ts": 1798066145
+   "ts": 1798066145,
+   "tr": {
+    "en": {
+     "title": "The NBA is expanding: a new team will be established in Las Vegas",
+     "easy": "The NBA is an American basketball league.\nThe team owners voted unanimously.\nA new team will be established in Las Vegas.\nThis is the first expansion since 2004.\nThe team will play starting from the 2029/30 season.",
+     "medium": "The owners of the teams in the American basketball league NBA voted unanimously in favor of establishing a new team in Las Vegas. This is the first expansion of the league since 2004. The franchise will be granted to an investor group led by Nancy Walton Laurie and her husband Bill Laurie. Nancy is one of the heirs to the Walmart empire. The team will be the 31st in the league and it is expected to join in the 2029/30 season. The scope of the deal is estimated at 13 billion dollars: 10.5 billion for the franchise, and the rest for establishing a new arena. The article was written in New York by Daniel Edelson, and it was published on December 23.",
+     "hard": "The owners of the teams in the American basketball league NBA voted unanimously in favor of granting a franchise to establish a new team in Las Vegas. The news item was published on December 23, and it is the first expansion of the league since 2004. The franchise will be granted to an investor group led by Nancy Walton Laurie and her husband Bill Laurie, Nancy is one of the heirs to the Walmart empire. The new team will be the 31st team in the league, and it is expected to join in the 2029/30 season. The scope of the deal is estimated at 13 billion dollars, and out of that 10.5 billion dollars for the franchise itself. The rest will be invested in establishing a new arena. According to the article, a final decision has not yet been made regarding an additional team in Seattle, which may return the SuperSonics to the city, the team that left it in 2008. The article was written in New York by Daniel Edelson. The team owners voted unanimously, and the franchise will be granted to the investor group.",
+     "questions": [
+      "Do you like basketball, and from which team?",
+      "What do you remember from a basketball game you saw?",
+      "What do you think about the fact that a new arena is being built for the team?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is the NBA a basketball league?",
+       "Will the new team be established in Las Vegas?",
+       "Is this the first expansion since 2004?"
+      ],
+      "medium": [
+       "Where will the new team be established?",
+       "Who voted in favor of its establishment?",
+       "In which season is it expected to start playing?"
+      ],
+      "hard": [
+       "How many billion dollars is the scope of the deal estimated at, and how many of them are for the franchise?",
+       "Who is heading the investor group?",
+       "Which team left Seattle in 2008?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "НБА расширяется: новая команда появится в Лас-Вегасе",
+     "easy": "НБА — это американская баскетбольная лига.\nВладельцы команд проголосовали единогласно.\nПоявится новая команда в Лас-Вегасе.\nЭто первое расширение с 2004 года.\nКоманда будет играть начиная с сезона 2029/30.",
+     "medium": "Владельцы команд американской баскетбольной лиги НБА единогласно проголосовали за создание новой команды в Лас-Вегасе. Это первое расширение лиги с 2004 года. Франшиза будет предоставлена группе инвесторов во главе с Нэнси Уолтон Лори и ее мужем Биллом Лори. Нэнси — одна из наследниц империи Walmart. Команда станет 31-й в лиге и, как ожидается, присоединится в сезоне 2029/30. Объем сделки оценивается в 13 миллиардов долларов: 10,5 миллиарда за франшизу и остальное на строительство нового зала. Статья была написана в Нью-Йорке Даниэлем Аддельсоном и опубликована 23 декабря.",
+     "hard": "Владельцы команд американской баскетбольной лиги НБА единогласно проголосовали за предоставление франшизы на создание новой команды в Лас-Вегасе. Новость была опубликована 23 декабря, и это первое расширение лиги с 2004 года. Франшиза будет предоставлена группе инвесторов во главе с Нэнси Уолтон Лори и ее мужем Биллом Лори, Нэнси — одна из наследниц империи Walmart. Новая команда станет 31-й командой в лиге, и ожидается, что она присоединится в сезоне 2029/30. Объем сделки оценивается в 13 миллиардов долларов, из них 10,5 миллиарда долларов за саму франшизу. Остальное будет вложено в строительство нового зала. Согласно статье, окончательное решение по поводу еще одной команды в Сиэтле пока не принято, что может вернуть в город «Суперсоникс» — команду, которая покинула его в 2008 году. Статья была написана в Нью-Йорке Даниэлем Аддельсоном. Владельцы команд проголосовали единогласно, и франшиза будет предоставлена группе инвесторов.",
+     "questions": [
+      "Любите ли вы баскетбол и за какую команду?",
+      "Что вы помните из баскетбольного матча, который вы видели?",
+      "Что вы думаете о том, что для команды строят новый зал?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Является ли НБА баскетбольной лигой?",
+       "Появится ли новая команда в Лас-Вегасе?",
+       "Является ли это первым расширением с 2004 года?"
+      ],
+      "medium": [
+       "Где появится новая команда?",
+       "Кто проголосовал за ее создание?",
+       "В каком сезоне она предположительно начнет играть?"
+      ],
+      "hard": [
+       "В сколько миллиардов долларов оценивается объем сделки и сколько из них приходится на франшизу?",
+       "Кто стоит во главе группы инвесторов?",
+       "Какая команда покинула Сиэтл в 2008 году?"
+      ]
+     }
+    },
+    "es": {
+     "title": "La NBA se expande: se creará un nuevo equipo en Las Vegas",
+     "easy": "La NBA es una liga de baloncesto estadounidense.\nLos propietarios de los equipos votaron por unanimidad.\nSe creará un nuevo equipo en Las Vegas.\nEsta es la primera expansión desde 2004.\nEl equipo jugará a partir de la temporada 2029/30.",
+     "medium": "Los propietarios de los equipos de la liga de baloncesto estadounidense NBA votaron por unanimidad a favor de la creación de un nuevo equipo en Las Vegas. Esta es la primera expansión de la liga desde 2004. La franquicia se otorgará a un grupo de inversores liderado por Nancy Walton Laurie y su esposo Bill Laurie. Nancy es una de las herederas del imperio Walmart. El equipo será el número 31 en la liga y se espera que se incorpore en la temporada 2029/30. El volumen de la operación se estima en 13 mil millones de dólares: 10.5 mil millones para la franquicia, y el resto para la construcción de un nuevo pabellón. El artículo fue escrito en Nueva York por Daniel Edelson, y fue publicado el 23 de diciembre.",
+     "hard": "Los propietarios de los equipos de la liga de baloncesto estadounidense NBA votaron por unanimidad a favor de la concesión de una franquicia para la creación de un nuevo equipo en Las Vegas. La noticia fue publicada el 23 de diciembre, y es la primera expansión de la liga desde 2004. La franquicia se otorgará a un grupo de inversores liderado por Nancy Walton Laurie y su esposo Bill Laurie; Nancy es una de las herederas del imperio Walmart. El nuevo equipo será el equipo número 31 en la liga, y se espera que se incorpore en la temporada 2029/30. El volumen de la operación se estima en 13 mil millones de dólares, de los cuales 10.5 mil millones de dólares son para la franquicia en sí. El resto lo invertirán en la construcción de un nuevo pabellón. Según el artículo, aún no se ha tomado una decisión definitiva sobre un equipo adicional en Seattle, que podría devolver a la ciudad a los SuperSonics, el equipo que la abandonó en 2008. El artículo fue escrito en Nueva York por Daniel Edelson. Los propietarios de los equipos votaron por unanimidad, y la franquicia se le otorgará al grupo de inversores.",
+     "questions": [
+      "¿Les gusta a ustedes el baloncesto, y de qué equipo son?",
+      "¿Qué recuerdan ustedes de un partido de baloncesto que hayan visto?",
+      "¿Qué opinan ustedes sobre el hecho de que se construya un nuevo pabellón para el equipo?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Es la NBA una liga de baloncesto?",
+       "¿El nuevo equipo se creará en Las Vegas?",
+       "¿Es esta la primera expansión desde 2004?"
+      ],
+      "medium": [
+       "¿Dónde se creará el nuevo equipo?",
+       "¿Quién votó a favor de su creación?",
+       "¿En qué temporada se espera que comience a jugar?"
+      ],
+      "hard": [
+       "¿A cuántos miles de millones de dólares se estima el volumen de la operación, y cuántos de ellos son para la franquicia?",
+       "¿Quiénes están al frente del grupo de inversores?",
+       "¿Qué equipo dejó Seattle en 2008?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-24-weather-1",
@@ -163,7 +487,115 @@
    ],
    "verified": true,
    "date": "2026-12-24",
-   "ts": 1798066144
+   "ts": 1798066144,
+   "tr": {
+    "en": {
+     "title": "Weather: peak heat today, and the rain returns at the beginning of the week",
+     "easy": "Today is hotter than usual for the season.\nIn the Shfela, heat of almost 30 degrees is expected.\nThe winds are strong in the north and in the mountains.\nTomorrow the heat drops a bit.\nOn Saturday it cools down.\nAt the beginning of next week the rain returns.",
+     "medium": "Today, Thursday, the peak of the dry heat wave is expected. According to an article published on 23 December, temperatures will approach 30 degrees in the Shephelah, Sharon and northern Negev. The eastern winds are strong in the north and in the mountains, and the risk of fires is rising. On Friday there will be a slight drop in temperatures, but they will remain above the seasonal average, and haze is expected. On Saturday there will be a gradual cooling, with local rain in the north and along the coast. At the beginning of next week the rain is expected to return: from Sunday night in the north, with thunderstorms, and in the center on Monday. Dr. Amir Givati, director of the Meteorological Service, said that the dry heat wave will reach its peak on Thursday.",
+     "hard": "Today, Thursday, the peak of the dry heat wave is expected. According to an article published in Israel Hayom on 23 December, temperatures will approach 30 degrees in the Shephelah, Sharon and northern Negev. The Meteorological Service estimates that historical records might be broken. Dr. Amir Givati, director of the service, said that the dry heat wave will reach its peak on Thursday. The measured peak for the last ten days of December in the Shephelah stands at 28 degrees. In Kfar Aza 30.5 degrees were measured on 22 December 2017. The eastern winds are strong in the north and in the mountains, and the conditions significantly increase the risk of fires. On Friday there will be a slight drop in temperatures, but they will remain above the seasonal average, and haze will develop. On Saturday there will be a gradual cooling, with local rain in the north and along the coast. At the beginning of next week the rain is expected to return: from Sunday night in the north, with thunderstorms, and in the center on Monday. According to some scenarios, this is a significant rain system.",
+     "questions": [
+      "How do you feel when it is hot in the winter?",
+      "What do you like to do on a rainy day?",
+      "What weather reminds you of your childhood?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is it hotter today than usual for the season?",
+       "Are the winds strong in the north and in the mountains?",
+       "Is the rain returning at the beginning of next week?"
+      ],
+      "medium": [
+       "In which areas will temperatures approach 30 degrees?",
+       "What will happen with the weather on Saturday?",
+       "When is the rain expected to return in the north?"
+      ],
+      "hard": [
+       "Who is Dr. Amir Givati and what did he say?",
+       "How many degrees is the peak measured in the Shephelah in the last ten days of December?",
+       "What is expected on Friday?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Погода: пик жары сегодня, и дожди возвращаются в начале недели",
+     "easy": "Сегодня теплее обычного для этого сезона.\nВ районе Шфела ожидается жара почти до 30 градусов.\nВетры сильные на севере и в горах.\nЗавтра жара немного спадет.\nВ субботу становится прохладнее.\nВ начале следующей недели возвращается дождь.",
+     "medium": "Сегодня, в четверг, ожидается пик сухой волны тепла. Согласно статье, опубликованной 23 декабря, температура приблизятся к 30 градусам в районе Шфела, в Шароне и на севере Негева. Восточные ветра сильны на севере и в горах, и риск пожаров возрастает. В пятницу будет небольшое понижение температуры, но она останется выше сезонной нормы, и ожидается мгла. В субботу произойдет постепенное похолодание с местными дождями на севере и в прибрежной зоне. В начале следующей недели дождь, как ожидается, вернется: с ночи воскресенья на севере, с грозами, и в центре в понедельник. Доктор Амир Гивати, директор Метеорологической службы, сказал, что сухая волна тепла достигнет своего пика в четверг.",
+     "hard": "Сегодня, в четверг, ожидается пик сухой волны тепла. Согласно статье, опубликованной в газете «Исраэль ха-йом» 23 декабря, температура приблизятся к 30 градусам в районе Шфела, в Шароне и на севере Негева. В Метеорологической службе оценивают, что возможно будут побиты исторические рекорды. Доктор Амир Гивати, директор службы, сказал, что сухая волна тепла достигнет своего пика в четверг. Измеренный рекорд для последней десятидневки декабря в районе Шфела составляет 28 градусов. В Кфар-Азе были зафиксированы 30.5 градусов 22 декабря 2017 года. Восточные ветра сильны на севере и в горах, и эти условия значительно увеличивают риск пожаров. В пятницу будет небольшое понижение температуры, но она останется выше сезонной нормы, и разовьется мгла. В субботу произойдет постепенное похолодание с местными дождями на севере и в прибрежной зоне. В начале следующей недели дождь, как ожидается, вернется: с ночи воскресенья на севере, с грозами, и в центре в понедельник. Согласно некоторым сценариям, это значительная дождевая система.",
+     "questions": [
+      "Что вы чувствуете, когда зимой тепло?",
+      "Что вы любите делать в дождливый день?",
+      "Какая погода напоминает вам ваше детство?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Теплее ли сегодня, чем обычно в этот сезон?",
+       "Сильны ли ветра на севере и в горах?",
+       "Возвращается ли дождь в начале следующей недели?"
+      ],
+      "medium": [
+       "В каких районах температура приблизится к 30 градусам?",
+       "Что произойдет с погодой в субботу?",
+       "Когда ожидается возвращение дождя на севере?"
+      ],
+      "hard": [
+       "Кто такой доктор Амир Гивати и что он сказал?",
+       "Сколько градусов составляет рекорд, измеренный в районе Шфела в последние десять дней декабря?",
+       "Что ожидается в пятницу?"
+      ]
+     }
+    },
+    "es": {
+     "title": "El tiempo: récord de calor hoy, y la lluvia regresa a principios de semana",
+     "easy": "Hoy hace más calor de lo habitual para la temporada.\nEn la Sefela se espera un calor de casi 30 grados.\nLos vientos son fuertes en el norte y en las montañas.\nMañana el calor baja un poco.\nEl sábado se refresca.\nA principios de la próxima semana regresa la lluvia.",
+     "medium": "Hoy, jueves, se espera el pico de la ola de calor seca. Según un artículo publicado el 23 de diciembre, las temperaturas se acercarán a los 30 grados en la Shefela, en el Sharón y en el norte del Néguev. Los vientos del este son fuertes en el norte y en las zonas montañosas, y el riesgo de incendios aumenta. El viernes habrá un ligero descenso en las temperaturas, pero se mantendrán por encima del promedio para la temporada, y se espera bruma. El sábado habrá un enfriamiento gradual, con lluvia local en el norte y en la costa. A principios de la próxima semana se espera que la lluvia regrese: a partir de la noche del domingo en el norte, con tormentas eléctricas, y en el centro el lunes. El Dr. Amir Givati, director del Servicio Meteorológico, dijo que la ola de calor seca llegará a su punto máximo el jueves.",
+     "hard": "Hoy, jueves, se espera el pico de la ola de calor seca. Según un artículo publicado en Israel Hayom el 23 de diciembre, las temperaturas se acercarán a los 30 grados en la Shefela, en el Sharón y en el norte del Néguev. En el Servicio Meteorológico estiman que es posible que se batan récords históricos. El Dr. Amir Givati, director del servicio, dijo que la ola de calor seca llegará a su punto máximo el jueves. El récord medido para los últimos diez días de diciembre en la Shefela se sitúa en 28 grados. En Kfar Aza se midieron 30.5 grados el 22 de diciembre de 2017. Los vientos del este son fuertes en el norte y en las zonas montañosas, y las condiciones aumentan significativamente el riesgo de incendios. El viernes habrá un ligero descenso en las temperaturas, pero se mantendrán por encima del promedio para la temporada, y se desarrollará bruma. El sábado habrá un enfriamiento gradual, con lluvia local en el norte y en la costa. A principios de la próxima semana se espera que la lluvia regrese: a partir de la noche del domingo en el norte, con tormentas eléctricas, y en el centro el lunes. Según algunos de los escenarios, este es un sistema de lluvias significativo.",
+     "questions": [
+      "¿Cómo se sienten ustedes cuando hace calor en invierno?",
+      "¿Qué les gusta hacer a ustedes en un día lluvioso?",
+      "¿Qué clima les recuerda a ustedes la infancia?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Hace hoy más calor de lo habitual para la temporada?",
+       "¿Son fuertes los vientos en el norte y en las zonas montañosas?",
+       "¿Regresa la lluvia a principios de la próxima semana?"
+      ],
+      "medium": [
+       "¿En qué regiones las temperaturas se acercarán a los 30 grados?",
+       "¿Qué pasará con el clima el sábado?",
+       "¿Cuándo se espera que regrese la lluvia en el norte?"
+      ],
+      "hard": [
+       "¿Quién es el Dr. Amir Givati y qué dijo?",
+       "¿Cuántos grados es el récord medido en la Shefela en los últimos diez días de diciembre?",
+       "¿Qué se espera para el viernes?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-24-onthisday-1",
@@ -202,7 +634,115 @@
    ],
    "verified": true,
    "date": "2026-12-24",
-   "ts": 1798066143
+   "ts": 1798066143,
+   "tr": {
+    "en": {
+     "title": "Today in History: 24 December",
+     "easy": "Today is 24 December.\nIn 1968 astronauts orbited the moon.\nThey were the first to do so.\nThey read a verse from Genesis.\nIn 1951 Libya gained independence.",
+     "medium": "On 24 December 1968 the crew of the Apollo 8 spacecraft entered orbit around the moon, and was the first to do so. They read the first ten verses in the Book of Genesis. In 1951 Libya gained independence, and Idris I was proclaimed king. In 1924 Albania became a republic. In 1906 Reginald Fessenden broadcast the first radio broadcast, which included a poetry reading, a violin solo and a speech. In 1973 the District of Columbia Home Rule Act was passed, and the residents of Washington could choose their own local government. In 1979 the Ariane 1 rocket was launched for the first time from the Guiana Space Centre.",
+     "hard": "On 24 December several interesting events happened over the years. In 1906, 120 years ago, Reginald Fessenden broadcast the first radio broadcast, which included a poetry reading, a violin solo and a speech. In 1924 Albania became a republic. In 1951 Libya gained independence, and Idris I was proclaimed king. In 1968, 58 years ago, the crew of the Apollo 8 spacecraft entered orbit around the moon, and was the first to do so. They read the first ten verses in the Book of Genesis. In 1973 the District of Columbia Home Rule Act was passed, and the residents of Washington could choose their own local government. In 1979 the Ariane 1 rocket was launched for the first time from the Guiana Space Centre. On this day were also born the director and actor Michael Curtiz in 1886, the Hungarian-American; the actress Ava Gardner in 1922, the American; and the businessman, engineer and aviator Howard Hughes in 1905, the American.",
+     "questions": [
+      "Do you remember the first time you heard a radio?",
+      "What would you feel if you saw the moon up close?",
+      "Which year among these would you want to see up close, and why?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did astronauts orbit the moon in 1968?",
+       "Did Libya gain independence in 1951?",
+       "Was a passage from the Book of Genesis read in the spacecraft?"
+      ],
+      "medium": [
+       "Which spacecraft orbited the moon in 1968?",
+       "Who was proclaimed king of Libya in 1951?",
+       "What did the first radio broadcast in 1906 include?"
+      ],
+      "hard": [
+       "Who broadcast the first radio broadcast, and in what year?",
+       "How many verses from the Book of Genesis were read from the spaceship?",
+       "What happened to Albania in 1924?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "День в истории: 24 декабря",
+     "easy": "Сегодня 24 декабря.\nВ 1968 астронавты облетели вокруг Луны.\nОни были первыми, кто сделал это.\nОни прочитали отрывок из Книги Бытия.\nВ 1951 Ливия получила независимость.",
+     "medium": "24 декабря 1968 года экипаж космического корабля «Аполлон-8» вышел на орбиту вокруг Луны и стал первым, кто сделал это. Они прочитали первые десять стихов Книги Бытия. В 1951 году Ливия получила независимость, и Идрис I был провозглашен королем. В 1924 году Албания стала республикой. В 1906 году Реджинальд Фессенден провел первую радиопередачу, включавшую чтение стихов, соло на скрипке и речь. В 1973 году был принят Закон о местном самоуправлении округа Колумбия, и жители Вашингтона смогли выбрать собственное местное самоуправление. В 1979 году впервые была запущена ракета Ariane 1 из Гвианского космического центра.",
+     "hard": "24 декабря за прошедшие годы произошло несколько интересных событий. В 1906 году, 120 лет назад, Реджинальд Фессенден провел первую радиопередачу, включавшую чтение стихов, соло на скрипке и речь. В 1924 году Албания стала республикой. В 1951 году Ливия получила независимость, и Идрис I был провозглашен королем. В 1968 году, 58 лет назад, экипаж космического корабля «Аполлон-8» вышел на орбиту вокруг Луны и стал первым, кто сделал это. Они прочитали первые десять стихов Книги Бытия. В 1973 году был принят Закон о местном самоуправлении округа Колумбия, и жители Вашингтона смогли выбрать собственное местное самоуправление. В 1979 году впервые была запущена ракета Ariane 1 из Гвианского космического центра. В этот день также родились: режиссер и актер Михаэль Кертис в 1886 году, венгеро-американский; актриса Ава Гарднер в 1922 году, американская; и предприниматель, инженер и летчик Говард Хьюз в 1905 году, американский.",
+     "questions": [
+      "Помните ли вы тот самый первый раз, когда вы услышали радио?",
+      "Что бы вы чувствовали, если бы увидели Луну вблизи?",
+      "Какой из этих годов вы хотели бы увидеть вблизи и почему?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Облетели ли астронавты Луну в 1968 году?",
+       "Получила ли Ливия независимость в 1951 году?",
+       "Читали ли в космическом корабле отрывок из Книги Бытия?"
+      ],
+      "medium": [
+       "Какой космический корабль облетел Луну в 1968 году?",
+       "Кто был провозглашен королем Ливии в 1951 году?",
+       "Что включала в себя первая радиопередача в 1906 году?"
+      ],
+      "hard": [
+       "Кто вел первую радиопередачу и в каком году?",
+       "Сколько стихов из Книги Бытия было прочитано с космического корабля?",
+       "Что произошло с Албанией в 1924 году?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Hoy en la historia: 24 de diciembre",
+     "easy": "Hoy es 24 de diciembre.\nEn 1968 unos astronautas orbitaron la Luna.\nFueron los primeros en hacerlo.\nLeyeron el libro del Génesis.\nEn 1951 Libia obtuvo la independencia.",
+     "medium": "El 24 de diciembre de 1968, la tripulación de la nave espacial Apolo 8 entró en órbita alrededor de la Luna, y fue la primera en hacerlo. Leyeron los primeros diez versículos del libro del Génesis. En 1951 Libia obtuvo la independencia, e Idrís I fue proclamado rey. En 1924 Albania se convirtió en república. En 1906 Reginald Fessenden transmitió la primera emisión de radio, que incluyó la lectura de poesía, un solo de violín y un discurso. En 1973 se aprobó la Ley de Gobierno Local del Distrito de Columbia, y los residentes de Washington pudieron elegir su propio gobierno local. En 1979 el cohete Ariane 1 fue lanzado por primera vez desde el Centro Espacial Guayanés.",
+     "hard": "El 24 de diciembre ocurrieron varios eventos interesantes a lo largo de los años. En 1906, hace 120 años, Reginald Fessenden transmitió la primera emisión de radio, que incluyó la lectura de poesía, un solo de violín y un discurso. En 1924 Albania se convirtió en república. En 1951 Libia obtuvo la independencia, e Idrís I fue proclamado rey. En 1968, hace 58 años, la tripulación de la nave espacial Apolo 8 entró en órbita alrededor de la Luna, y fue la primera en hacerlo. Leyeron los primeros diez versículos del libro del Génesis. En 1973 se aprobó la Ley de Gobierno Local del Distrito de Columbia, y los residentes de Washington pudieron elegir su propio gobierno local. En 1979 el cohete Ariane 1 fue lanzado por primera vez desde el Centro Espacial Guayanés. En este día también nacieron el director y actor Michael Curtiz en 1886, el húngaro-estadounidense; la actriz Ava Gardner en 1922, la estadounidense; y el empresario, ingeniero y aviador Howard Hughes en 1905, el estadounidense.",
+     "questions": [
+      "¿Recuerdan ustedes la primera vez que escucharon la radio?",
+      "¿Qué sentirían ustedes si vieran la Luna de cerca?",
+      "¿Qué año de estos les gustaría ver de cerca a ustedes, y por qué?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Orbitaron los astronautas la Luna en 1968?",
+       "¿Obtuvo Libia la independencia en 1951?",
+       "¿Se leyó un fragmento del libro del Génesis en la nave espacial?"
+      ],
+      "medium": [
+       "¿Qué nave espacial orbitó la Luna en 1968?",
+       "¿Quién fue proclamado rey de Libia en 1951?",
+       "¿Qué incluyó la primera transmisión de radio en 1906?"
+      ],
+      "hard": [
+       "¿Quién transmitió la primera emisión de radio, y en qué año?",
+       "¿Cuántos versículos del libro de Génesis se leayeron desde la nave espacial?",
+       "¿Qué le pasó a Albania en 1924?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-24-health-1",
@@ -241,7 +781,115 @@
    ],
    "verified": true,
    "date": "2026-12-24",
-   "ts": 1798066142
+   "ts": 1798066142,
+   "tr": {
+    "en": {
+     "title": "Interesting information: a tablespoon of tomato paste a day and a study on attention and memory",
+     "easy": "Researchers tested middle-aged people.\nThey ate a tablespoon of tomato paste a day.\nThe study lasted three months.\nThey tested attention and memory.\nThis is a small, preliminary study.",
+     "medium": "This is an interesting information report, according to an article from September 14, 2026. Researchers from the University of Barcelona tested 42 healthy people aged 40 to 55. For three months they included in their diet one tablespoon of tomato paste a day, about 35 grams. Attention, concentration, memory, and data processing speed were tested. According to the article, the level of lycopene in the blood increased, as well as a protein called BDNF. The researchers emphasize that this is a preliminary and small experiment, and that tomato paste is not a substitute for medical treatment. The article was published in Israel Hayom and its source is a news agency.",
+     "hard": "This is an interesting information type report: it is based on an article in Israel Hayom from September 14, 2026, and not on today's news. According to the article, researchers from the University of Barcelona tested 42 healthy people aged 40 to 55. For three months, the participants included in their daily diet one tablespoon of tomato paste, about 35 grams. The study was published in the scientific journal Antioxidants. Attention, concentration, memory, and data processing speed were tested, as well as brain changes in functional MRI scans. According to the article, the level of lycopene in the blood increased, as well as a protein called BDNF. An improvement was found in selective attention, data processing speed, and associative memory, meaning matching faces to names. The researchers claim that cooking and chopping break down cell walls and release lycopene which is absorbed better, and therefore a fresh tomato will not do the same job. They qualify that this is a preliminary and limited experiment, and that tomato paste is not a substitute for medical treatment. Broader studies are required.",
+     "questions": [
+      "How do you like to eat tomatoes?",
+      "What tomato dish was made in your home in your childhood?",
+      "What do you do to maintain your memory?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did the study last three months?",
+       "Did the participants eat a tablespoon of tomato paste a day?",
+       "Is this a small and preliminary study?"
+      ],
+      "medium": [
+       "How many people participated in the study?",
+       "How old were the participants?",
+       "Which university were the researchers from?"
+      ],
+      "hard": [
+       "Which protein increased in the blood, according to the article?",
+       "In which journal was the study published?",
+       "What qualification do the researchers bring?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Интересная информация: столовая ложка томатной пасты в день и исследование внимания и памяти",
+     "easy": "Исследователи обследовали людей среднего возраста.\nОни ели по столовой ложке томатной пасты в день.\nИсследование длилось три месяца.\nОни проверяли внимание и память.\nЭто небольшое и предварительное исследование.",
+     "medium": "Это новость с интересной информацией, согласно статье от 14 сентября 2026 года. Исследователи из Барселонского университета обследовали 42 здоровых людей в возрасте от 40 до 55 лет. В течение трех месяцев они включали в свой рацион одну столовую ложку томатной пасты в день, около 35 граммов. Проверялись внимание, концентрация, память и скорость обработки данных. Согласно статье, уровень ликопина в крови повысился, а также повысился уровень белка под названием BDNF. Исследователи подчеркивают, что речь идет о предварительном и небольшом эксперименте, и что томатная паста не заменяет медицинское лечение. Статья была опубликована в газете Исраэль ха-йом, а ее источником является новостное агентство.",
+     "hard": "Эта новость из рубрики интересной информации: она основана на статье в газете Исраэль ха-йом от 14 сентября 2026 года, а не на сегодняшних новостях. Согласно статье, исследователи из Барселонского университета обследовали 42 здоровых людей в возрасте от 40 до 55 лет. В течение трех месяцев участники включали в свой ежедневный рацион одну столовую ложку томатной пасты, около 35 граммов. Исследование было опубликовано в научном журнале Antioxidants. Проверялись внимание, концентрация, память и скорость обработки данных, а также изменения в мозге с помощью функциональной МРТ. Согласно статье, уровень ликопина в крови повысился, а также повысился уровень белка под названием BDNF. Было обнаружено улучшение избирательного внимания, скорости обработки данных и ассоциативной памяти, то есть сопоставления лиц с именами. Исследователи утверждают, что варка и измельчение разрушают клеточные стенки и высвобождают ликопин, который лучше усваивается, поэтому свежий помидор не сделает ту же работу. Они оговаривают, что речь идет о предварительном и ограниченном эксперименте, и что томатная паста не заменяет медицинское лечение. Требуются более масштабные исследования.",
+     "questions": [
+      "Как вы любите есть помидоры?",
+      "Какое блюдо с помидорами готовили в вашем доме в вашем детстве?",
+      "Что вы делаете, чтобы сохранить память?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Длилось ли исследование три месяца?",
+       "Ели ли участники по столовой ложке томатной пасты в день?",
+       "Является ли это исследование небольшим и предварительным?"
+      ],
+      "medium": [
+       "Сколько людей участвовало в исследовании?",
+       "Сколько лет было участникам?",
+       "Из какого университета были исследователи?"
+      ],
+      "hard": [
+       "Какой белок повысился в крови, согласно статье?",
+       "В каком научном журнале было опубликовано исследование?",
+       "Какую оговорку приводят исследователи?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Información interesante: una cucharada de pasta de tomate al día y un estudio sobre la atención y la memoria",
+     "easy": "Los investigadores examinaron a personas de mediana edad.\nComieron una cucharada de pasta de tomate al día.\nEl estudio duró tres meses.\nExaminaron la atención y la memoria.\nEste es un estudio pequeño y preliminar.",
+     "medium": "Esta es una noticia de información interesante, según un artículo del 14 de septiembre de 2026. Investigadores de la Universidad de Barcelona examinaron a 42 personas sanas de 40 a 55 años. Durante tres meses incorporaron a su dieta una cucharada de pasta de tomate al día, unos 35 gramos. Se examinaron la atención, la concentración, la memoria y la velocidad de procesamiento de datos. Según el artículo, aumentó el nivel de licopeno en la sangre, y también aumentó una proteína llamada BDNF. Los investigadores enfatizan que se trata de un experimento preliminar y pequeño, y que la pasta de tomate no es un sustituto del tratamiento médico. El artículo fue publicado en Israel Hayom y su origen es una agencia de noticias.",
+     "hard": "Esta es una noticia del tipo información interesante: se basa en un artículo en Israel Hayom del 14 de septiembre de 2026, y no en noticias de hoy. Según el artículo, investigadores de la Universidad de Barcelona examinaron a 42 personas sanas de 40 a 55 años. Durante tres meses los participantes incorporaron en su dieta diaria una cucharada de pasta de tomate, unos 35 gramos. El estudio fue publicado en la revista científica Antioxidants. Se examinaron la atención, la concentración, la memoria y la velocidad de procesamiento de datos, y también cambios en el cerebro en resonancias magnéticas funcionales. Según el artículo, aumentó el nivel de licopeno en la sangre, y también aumentó una proteína llamada BDNF. Se encontró una mejora en la atención selectiva, en la velocidad de procesamiento de datos y en la memoria asociativa, es decir, asociar caras con nombres. Los investigadores afirman que la cocción y el picado descomponen las paredes celulares y liberan licopeno que se absorbe mejor, por lo que un tomate fresco no hará el mismo trabajo. Advierten que se trata de un experimento preliminar y limitado, y que la pasta de tomate no es un sustituto del tratamiento médico. Se requieren estudios más amplios.",
+     "questions": [
+      "¿Cómo les gusta comer tomates a ustedes?",
+      "¿Qué plato con tomate preparaban en su casa en su infancia?",
+      "¿Qué hacen ustedes para cuidar la memoria?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿El estudio duró tres meses?",
+       "¿Los participantes comieron una cucharada de pasta de tomate al día?",
+       "¿Es este un estudio pequeño y preliminar?"
+      ],
+      "medium": [
+       "¿Cuántas personas participaron en el estudio?",
+       "¿Qué edad tenían los participantes?",
+       "¿De qué universidad eran los investigadores?"
+      ],
+      "hard": [
+       "¿Qué proteína aumentó en la sangre, según el artículo?",
+       "¿En qué revista científica se publicó el estudio?",
+       "¿Qué salvedad aportan los investigadores?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-24-science-1",
@@ -280,7 +928,114 @@
    ],
    "verified": true,
    "date": "2026-12-24",
-   "ts": 1798066141
+   "ts": 1798066141,
+   "tr": {
+    "en": {
+     "title": "SpaceX caught the Starship booster with the tower arms",
+     "easy": "SpaceX launched a giant spaceship.\nThe booster returned to earth.\nThe tower arms caught it in the air.\nThis happened about six minutes after the launch.\nThe goal: to use it again.",
+     "medium": "SpaceX launched Starship test number 16 from Starbase base in southern Texas. About six and a half minutes after the launch, the booster was caught by the launch tower arms. In the previous test, the ship itself was caught by the tower arms for the first time. This time 24 Starlink satellites were released into orbit. Elon Musk wrote on network X: \"We caught the booster!!\". According to the article, reuse of the booster is essential for a fast launch rate and low cost. According to the article, Musk achieved his goal in this experiment. The article was published on December 22. The booster stands about 40 stories high.",
+     "hard": "SpaceX launched Starship test number 16 from Starbase base in southern Texas, and the article was published on December 22. About six and a half minutes after the launch, the booster, whose height is about 40 stories, was caught by the launch tower arms. In the previous test, in which the booster exploded in the sea, the ship itself was caught by the tower arms for the first time. This time 24 Starlink satellites were released in orbit around the earth. Elon Musk wrote on network X: \"We caught the booster!!\". According to the article, Musk achieved his goal in this experiment, meaning reuse of the booster. This is essential for a fast launch rate and low cost, which will be required for NASA's moon base and the establishment of a settlement on Mars. The article, whose source is the AP agency, also brings a report on the previous test.",
+     "questions": [
+      "What do you think about journeys into space?",
+      "Do you remember the first landing on the moon?",
+      "Where would you like to fly, if you could?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was the booster caught by the tower arms?",
+       "Did this happen about six minutes after the launch?",
+       "Is the goal to use the launcher again?"
+      ],
+      "medium": [
+       "Where is the base from which the spacecraft was launched?",
+       "How many Starlink satellites were released?",
+       "What did Elon Musk write?"
+      ],
+      "hard": [
+       "Which test was this, according to its number?",
+       "What was new in the previous test?",
+       "Why is reuse of the launcher important, according to the article?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "SpaceX поймала руками башни ускоритель Starship",
+     "easy": "Компания SpaceX запустила гигантский космический корабль.\nУскоритель вернулся на землю.\nРуки башни поймали его в воздухе.\nЭто произошло примерно через шесть минут после запуска.\nЦель: использовать его снова.",
+     "medium": "Компания SpaceX осуществила запуск 16-го испытания Starship с базы Старбейс на юге Техаса. Примерно через шесть с половиной минут после запуска ускоритель был пойман руками пусковой башни. В предыдущем испытании сам корабль был пойман руками башни впервые. На этот раз на орбиту были выпущены 24 спутника Starlink. Илон Маск написал в сети X: «Мы поймали ускоритель!!». Согласно статье, повторное использование ускорителя жизненно важно для быстрого темпа запусков и низкой стоимости. Согласно статье, Маск достиг своей цели в этом эксперименте. Статья была опубликована 22 декабря. Ускоритель возвышается на высоту около 40 этажей.",
+     "hard": "Компания SpaceX осуществила запуск 16-го испытания Starship с базы Старбейс на юге Техаса, и статья была опубликована 22 декабря. Примерно через шесть с половиной минут после запуска ускоритель, высота которого составляет около 40 этажей, был пойман руками пусковой башни. В предыдущем испытании, в котором ускоритель взорвался в море, сам корабль был пойман руками башни впервые. На этот раз на орбиту вокруг Земли были выпущены 24 спутника Starlink. Илон Маск написал в сети X: «Мы поймали ускоритель!!». Согласно статье, Маск достиг своей цели в этом эксперименте, то есть повторного использования ускорителя. Это жизненно важно для быстрого темпа запусков и низкой стоимости, которые потребуются для лунной базы НАСА и создания поселения на Марсе. Статья, источником которой является агентство AP, также приводит сообщение о предыдущем испытании.",
+     "questions": [
+      "Что вы думаете о космических путешествиях?",
+      "Помните ли вы первую посадку на Луну?",
+      "Куда бы вы хотели полететь, если бы могли?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Был ли ускоритель пойман руками башни?",
+       "Произошло ли это примерно через шесть минут после запуска?",
+       "Цель состоит в том, чтобы снова использовать ускоритель?"
+      ],
+      "medium": [
+       "Где находится база, с которой был запущен космический корабль?",
+       "Сколько спутников Starlink было выпущено?",
+       "Что написал Илон Маск?"
+      ],
+      "hard": [
+       "Каким по счету был этот эксперимент?",
+       "Что было новым в предыдущем эксперименте?",
+       "Почему повторное использование ускорителя важно, согласно статье?"
+      ]
+     }
+    },
+    "es": {
+     "title": "SpaceX atrapó con los brazos de la torre el propulsor de Starship",
+     "easy": "La empresa SpaceX lanzó una nave espacial gigante.\nEl propulsor regresó a la tierra.\nLos brazos de la torre lo atraparon en el aire.\nEsto sucedió unos seis minutos después del lanzamiento.\nEl objetivo: usarlo de nuevo.",
+     "medium": "La empresa SpaceX lanzó la prueba número 16 de Starship desde la base Starbase en el sur de Texas. Unos seis minutos y medio después del lanzamiento, el propulsor fue atrapado por los brazos de la torre de lanzamiento. En la prueba anterior, la nave misma fue atrapada por los brazos de la torre por primera vez. Esta vez se liberaron en órbita 24 satélites Starlink. Elon Musk escribió en la red X: \"¡¡Atrapamos el propulsor!!\". Según el artículo, el uso repetido del propulsor es vital para un ritmo de lanzamientos rápido y un costo bajo. Según el artículo, Musk logró su objetivo en esta prueba. El artículo fue publicado el 22 de diciembre. El propulsor se eleva a una altura de unos 40 pisos.",
+     "hard": "La empresa SpaceX lanzó la prueba número 16 de Starship desde la base Starbase en el sur de Texas, y el artículo fue publicado el 22 de diciembre. Unos seis minutos y medio después del lanzamiento, el propulsor, cuya altura es de unos 40 pisos, fue atrapado por los brazos de la torre de lanzamiento. En la prueba anterior, en la que el propulsor explotó en el mar, la nave misma fue atrapada por los brazos de la torre por primera vez. Esta vez se liberaron en órbita alrededor de la Tierra 24 satélites Starlink. Elon Musk escribió en la red X: \"¡¡Atrapamos el propulsor!!\". Según el artículo, Musk logró su objetivo en esta prueba, es decir, el uso repetido del propulsor. Esto es vital para un ritmo de lanzamientos rápido y un costo bajo, que serán requeridos para la base lunar de la NASA y para el establecimiento de un asentamiento en Marte. El artículo, cuyo origen es la agencia AP, también trae un informe sobre la prueba anterior.",
+     "questions": [
+      "¿Qué opinan ustedes sobre los viajes al espacio?",
+      "¿Recuerdan ustedes el primer aterrizaje en la luna?",
+      "¿A dónde les gustaría volar, si pudieran?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Fue atrapado el propulsor en los brazos de la torre?",
+       "¿Sucedió esto unos seis minutos después del lanzamiento?",
+       "¿El objetivo es utilizar de nuevo el lanzador?"
+      ],
+      "medium": [
+       "¿Dónde está situada la base desde la que se lanzó la nave espacial?",
+       "¿Cuántos satélites Starlink fueron liberados?",
+       "¿Qué escribió Elon Musk?"
+      ],
+      "hard": [
+       "¿Qué número de experimento era este, según su número?",
+       "¿Qué hubo de nuevo en el experimento anterior?",
+       "¿Por qué es importante el uso repetido de un lanzador, según el artículo?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-24-tech-1",
@@ -319,7 +1074,115 @@
    ],
    "verified": true,
    "date": "2026-12-24",
-   "ts": 1798066140
+   "ts": 1798066140,
+   "tr": {
+    "en": {
+     "title": "Interesting information: A survey on online scams - more than half of consumers were a target",
+     "easy": "A security company conducted a survey.\nConsumers in the United States were asked.\nMore than half were a target of a scam.\nMany fear scams with artificial intelligence.\nFake voice calls are hard to identify.",
+     "medium": "This is an interesting information type news item, according to an article from December 13, 2026. The Israeli cyber company BrandShield asked 1,029 consumers in the United States. 52.4% of them were a victim or target of a scam in the past year. Among these, 27.5% lost money and 23% reported theft of personal information. 87.1% of the respondents fear scams using artificial intelligence. Fake websites, impersonating voice calls, and deepfake videos were rated as especially hard to identify. The survey was conducted in the United States and not in Israel, and therefore the data refers to American consumers. 30.2% will stop buying online from a brand that was impersonated.",
+     "hard": "This is an interesting information type news item: it is based on an article in Israel Hayom from December 13, 2026, about a survey conducted in the United States. The Israeli cyber company BrandShield asked 1,029 consumers. 52.4% of the respondents were a victim or target of a scam in the past year. Among these, 27.5% lost money, 23% reported theft of personal information, and 16.9% reported identity theft or impersonation. 87.1% fear scams using artificial intelligence, and 82.1% are more worried than last year. Fake websites, impersonating voice calls, and deepfake videos were rated as the types hardest to identify. Following the exposure, 28.6% buy only from trusted sellers or official websites, and 27.6% check the seller's reliability before a purchase. The article does not present a structured list of tips for protection.",
+     "questions": [
+      "Have you ever received a suspicious message or call?",
+      "What do you do when someone asks you for details on the phone?",
+      "Who do you consult with before you pay for something?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Were consumers in the United States asked?",
+       "Were more than half a target of a scam?",
+       "Are fake voice calls hard to identify?"
+      ],
+      "medium": [
+       "Which company conducted the survey?",
+       "How many consumers were asked?",
+       "What percentage of the respondents were a target of a scam?"
+      ],
+      "hard": [
+       "What percentage of those exposed lost money?",
+       "What percentage fear scams using artificial intelligence?",
+       "Which three types of scams were rated as hard to identify?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Интересная информация: опрос о сетевом мошенничестве — более половины потребителей стали мишенью",
+     "easy": "Компания по обеспечению безопасности провела опрос.\nБыли опрошены потребители в Соединенных Штатах.\nБолее половины стали мишенью мошенничества.\nМногие опасаются мошенничества с использованием искусственного интеллекта.\nПоддельные голосовые звонки трудно распознать.",
+     "medium": "Это новость типа интересной информации, согласно статье от 13 декабря 2026. Израильская кибернетическая компания BrandShield опросила 1,029 потребителей в Соединенных Штатах. 52.4% из них стали жертвами или мишенью мошенничества за последний год. Среди них 27.5% потеряли деньги и 23% сообщили о краже личной информации. 87.1% опрошенных опасаются мошенничества с помощью искусственного интеллекта. Фальшивые сайты, поддельные голосовые звонки и видеодипфейки были оценены как особенно трудные для распознавания. Опрос проводился в Соединенных Штатах, а не в Израиле, и поэтому данные относятся к американским потребителям. 30.2% перестанут покупать в интернете у бренда, под который замаскировались мошенники.",
+     "hard": "Это новость типа интересной информации: она основана на статье в газете «Исраэль ха-йом» от 13 декабря 2026 об опросе, проведенном в Соединенных Штатах. Израильская кибернетическая компания BrandShield опросила 1,029 потребителей. 52.4% опрошенных были жертвой или мишенью мошенничества за последний год. Среди них 27.5% потеряли деньги, 23% сообщили о краже личной информации и 16.9% о краже личных данных или выдаче себя за другого человека. 87.1% опасаются мошенничества с помощью искусственного интеллекта, и 82.1% обеспокоены больше, чем в прошлом году. Фальшивые сайты, поддельные голосовые звонки и видеодипфейки были оценены как самые трудные для распознавания виды. После разоблачения 28.6% покупают только у надежных продавцов или на официальных сайтах, и 27.6% проверяют надежность продавца перед покупкой. Статья не приводит упорядоченного списка советов по защите.",
+     "questions": [
+      "Получали ли вы когда-нибудь подозрительное сообщение или звонок?",
+      "Что вы делаете, когда кто-то просит у вас данные по телефону?",
+      "с кем вы советуетесь перед тем, как что-то оплатить?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Опрашивались ли потребители в Соединенных Штатах?",
+       "Оказалась ли более чем половина мишенью мошенничества?",
+       "Трудно ли распознать фальшивые голосовые звонки?"
+      ],
+      "medium": [
+       "Какая компания провела опрос?",
+       "Сколько потребителей было опрошено?",
+       "Какой процент опрошенных стал мишенью мошенничества?"
+      ],
+      "hard": [
+       "Сколько процентов столкнувшихся с этим потеряли деньги?",
+       "Какой процент опасается мошенничества с помощью искусственного интеллекта?",
+       "Какие три вида мошенничества были оценены как трудные для распознавания?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Información interesante: encuesta sobre estafas en la red: más de la mitad de los consumidores fueron un blanco",
+     "easy": "Una empresa de seguridad realizó una encuesta.\nSe encuestó a consumidores en Estados Unidos.\nMás de la mitad fueron blanco de una estafa.\nMuchos temen las estafas con inteligencia artificial.\nLas llamadas de voz falsificadas son difíciles de identificar.",
+     "medium": "Esta es una noticia del tipo información interesante, según un artículo del 13 de diciembre de 2026. La empresa cibernética israelí BrandShield preguntó a 1,029 consumidores en Estados Unidos. El 52.4% de ellos fueron víctimas o blanco de una estafa en el último año. Entre ellos, el 27.5% perdió dinero y el 23% informó sobre el robo de información personal. El 87.1% de los encuestados teme las estafas mediante inteligencia artificial. Los sitios web falsos, las llamadas de voz impersonadoras y los videos de deepfake fueron calificados como especialmente difíciles de identificar. La encuesta se realizó en Estados Unidos y no en Israel, por lo que los datos se refieren a consumidores estadounidenses. El 30.2% dejará de comprar en internet a una marca que se hizo pasar por ella.",
+     "hard": "Esta es una noticia del tipo información interesante: se basa en un artículo en Israel Hayom del 13 de diciembre de 2026, sobre una encuesta realizada en Estados Unidos. La empresa cibernética israelí BrandShield preguntó a 1,029 consumidores. El 52.4% de los encuestados fueron víctimas o blanco de una estafa en el último año. Entre ellos, el 27.5% perdió dinero, el 23% informó sobre el robo de información personal y el 16.9% sobre robo de identidad o suplantación. El 87.1% teme las estafas mediante inteligencia artificial, y el 82.1% está más preocupado que el año pasado. Los sitios web falsos, las llamadas de voz impersonadoras y los videos de deepfake fueron calificados como los tipos más difíciles de identificar. Tras la exposición, el 28.6% compra solo a vendedores de confianza o en sitios web oficiales, y el 27.6% verifica la fiabilidad del vendedor antes de comprar. El artículo no presenta una lista ordenada de consejos para la protección.",
+     "questions": [
+      "¿Alguna vez han recibido ustedes un mensaje o una llamada sospechosa?",
+      "¿Qué hacen ustedes cuando alguien les pide datos por teléfono?",
+      "¿Con quién consultan ustedes antes de pagar algo?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se encuestó a consumidores en Estados Unidos?",
+       "¿Más de la mitad fueron blanco de una estafa?",
+       "¿Son las llamadas de voz falsificadas difíciles de identificar?"
+      ],
+      "medium": [
+       "¿Qué empresa realizó la encuesta?",
+       "¿Cuántos consumidores fueron encuestados?",
+       "¿Qué porcentaje de los encuestados fue blanco de una estafa?"
+      ],
+      "hard": [
+       "¿Qué porcentaje de los expuestos perdió dinero?",
+       "¿Qué porcentaje teme las estafas mediante inteligencia artificial?",
+       "¿Qué tres tipos de estafa fueron calificados como difíciles de identificar?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-24-sport-1",
@@ -358,7 +1221,115 @@
    ],
    "verified": true,
    "date": "2026-12-24",
-   "ts": 1798066139
+   "ts": 1798066139,
+   "tr": {
+    "en": {
+     "title": "The most-viewed teams in Israel in 2026: Beitar Jerusalem in first place",
+     "easy": "The most-viewed teams in Israel were checked.\nIn first place Beitar Jerusalem.\nSecond Maccabi Tel Aviv in soccer.\nMaccabi Tel Aviv in basketball in sixth place.\nThe data comes from Wikipedia.",
+     "medium": "Israel Hayom published on December 23 a ranking of the most-viewed teams in Israel in 2026, according to the number of views on the teams' Wikipedia entries. In first place Beitar Jerusalem with 102,810 views, higher by 22.4% than Maccabi Tel Aviv in soccer in second place. In third place Maccabi Haifa, and in fourth place Hapoel Tel Aviv in soccer. Hapoel Be'er Sheva is fifth, and Maccabi Tel Aviv in basketball is sixth. The article notes that in a viewing report by yes and Pelephone, Maccabi Tel Aviv was actually first. The ranking includes nine teams, and the last one in it is Hapoel Tel Aviv in basketball with 24,889 views.",
+     "hard": "Israel Hayom published on December 23 a ranking of the most-viewed teams in Israel in 2026, according to the number of views on the teams' Wikipedia entries. In first place Beitar Jerusalem with 102,810 views, higher by 22.4% than Maccabi Tel Aviv in soccer in second place with 83,964. In third place Maccabi Haifa with 83,019, only 945 views fewer. After them Hapoel Tel Aviv in soccer with 64,432, Hapoel Be'er Sheva with 62,049 and Maccabi Tel Aviv in basketball with 47,996 in sixth place. In places 7 to 9: Bnei Yehuda with 34,402, Maccabi Netanya with 28,611 and Hapoel Tel Aviv in basketball with 24,889. The article notes that in a viewing report by yes and Pelephone, Maccabi Tel Aviv in soccer was actually first, ahead of Beitar Jerusalem, and on Wikipedia the order of places is reversed.",
+     "questions": [
+      "Which team do you support?",
+      "Which game do you remember especially?",
+      "Do you prefer football or basketball?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is Beitar Jerusalem in first place?",
+       "Is Maccabi Tel Aviv in football in second place?",
+       "Do the data come from Wikipedia?"
+      ],
+      "medium": [
+       "Which team is in first place?",
+       "In what place is Maccabi Tel Aviv in basketball?",
+       "Who is in third place?"
+      ],
+      "hard": [
+       "How many views does Beitar Jerusalem have?",
+       "By what percentage is it higher than Maccabi Tel Aviv in football?",
+       "What is the gap in views between Maccabi Tel Aviv in football and Maccabi Haifa?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Самые просматриваемые команды в Израиле в 2026 году: «Бейтар» (Иерусалим) на первом месте",
+     "easy": "Были проверены самые просматриваемые команды в Израиле.\nНа первом месте «Бейтар» (Иерусалим).\nВторая — «Маккаби» (Тель-Авив) по футболу.\n«Маккаби» (Тель-Авив) по баскетболу на шестом месте.\nДанные поступают из Википедии.",
+     "medium": "«Исраэль ха-йом» опубликовала 23 декабря рейтинг самых просматриваемых команд в Израиле в 2026 году по количеству просмотров страниц команд в Википедии. На первом месте «Бейтар» (Иерусалим) с 102,810 просмотрами, что на 22.4% больше, чем у «Маккаби» (Тель-Авив) по футболу, находящейся на втором месте. На третьем месте «Маккаби» (Хайфа), а на четвертом — «Хапоэль» (Тель-Авив) по футболу. «Хапоэль» (Беэр-Шева) — пятая, а «Маккаби» (Тель-Авив) по баскетболу — шестая. В статье отмечается, что в отчете просмотров компаний yes и «Пелефон» на первом месте была как раз «Маккаби» (Тель-Авив). Рейтинг включает девять команд, и последней в нем является «Хапоэль» (Тель-Авив) по баскетболу с 24,889 просмотрами.",
+     "hard": "«Исраэль ха-йом» опубликовала 23 декабря рейтинг самых просматриваемых команд в Израиле в 2026 году по количеству просмотров страниц команд в Википедии. На первом месте «Бейтар» (Иерусалим) с 102,810 просмотрами, что на 22.4% выше, чем у «Маккаби» (Тель-Авив) по футболу, занимающей второе место с 83,964. На третьем месте «Маккаби» (Хайфа) с 83,019, всего на 945 просмотров меньше. За ними следуют «Хапоэль» (Тель-Авив) по футболу с 64,432, «Хапоэль» (Беэр-Шева) с 62,049 и «Маккаби» (Тель-Авив) по баскетболу с 47,996 на шестом месте. на местах с 7 по 9: «Бней Иегуда» с 34,402, «Маккаби» (Нетания) с 28,611 и «Хапоэль» (Тель-Авив) по баскетболу с 24,889. В статье отмечается, что в отчете просмотров yes и «Пелефон» «Маккаби» (Тель-Авив) по футболу была как раз первой, перед «Бейтаром» (Иерусалим), а в Википедии порядок мест обратный.",
+     "questions": [
+      "За какую команду вы болеет?",
+      "Какая игра запомнилась вам особенно?",
+      "Вы предпочитаете футбол или баскетбол?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Находится ли «Бейтар» (Иерусалим) на первом месте?",
+       "Находится ли «Маккаби» (Тель-Авив) по футболу на втором месте?",
+       "Данные поступают из Википедии?"
+      ],
+      "medium": [
+       "Какая команда находится на первом месте?",
+       "На каком месте «Маккаби» (Тель-Авив) по баскетболу?",
+       "Кто находится на третьем месте?"
+      ],
+      "hard": [
+       "Сколько просмотров у «Бейтара» (Иерусалим)?",
+       "На сколько процентов он выше, чем у «Маккаби» (Тель-Авив) по футболу?",
+       "Каков разрыв в просмотрах между «Маккаби» (Тель-Авив) по футболу и «Маккаби» (Хайфа)?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Los equipos más vistos en Israel en 2026: Beitar Jerusalén en el primer lugar",
+     "easy": "Se examinaron los equipos más vistos en Israel.\nEn el primer lugar Beitar Jerusalén.\nSegundo Maccabi Tel Aviv de fútbol.\nMaccabi Tel Aviv de baloncesto en el sexto lugar.\nLos datos provienen de Wikipedia.",
+     "medium": "Israel Hayom publicó el 23 de diciembre una clasificación de los equipos más vistos en Israel en 2026, según el número de visualizaciones en las entradas de los equipos en Wikipedia. En el primer lugar Beitar Jerusalén con 102,810 visualizaciones, un 22.4% más alto que el Maccabi Tel Aviv de fútbol que está en el segundo lugar. En el tercer lugar Maccabi Haifa, y en el cuarto lugar Hapoel Tel Aviv de fútbol. Hapoel Be'er Sheva es quinto, y Maccabi Tel Aviv de baloncesto sexto. El artículo señala que en un informe de visualización de yes y Pelephone, precisamente Maccabi Tel Aviv fue el primero. La clasificación incluye nueve equipos, y el último en ella es el Hapoel Tel Aviv de baloncesto con 24,889 visualizaciones.",
+     "hard": "Israel Hayom publicó el 23 de diciembre una clasificación de los equipos más vistos en Israel en 2026, según el número de visualizaciones en las entradas de los equipos en Wikipedia. En el primer lugar Beitar Jerusalén con 102,810 visualizaciones, un 22.4% más alto que el Maccabi Tel Aviv de fútbol que está en el segundo lugar con 83,964. En el tercer lugar Maccabi Haifa con 83,019, solo 945 visualizaciones menos. Tras ellos el Hapoel Tel Aviv de fútbol con 64,432, Hapoel Be'er Sheva con 62,049 y el Maccabi Tel Aviv de baloncesto con 47,996 en el sexto lugar. En los puestos del 7 al 9: Bnei Yehuda con 34,402, Maccabi Netanya con 28,611 y Hapoel Tel Aviv de baloncesto con 24,889. El artículo señala que en un informe de visualización de yes y Pelephone el Maccabi Tel Aviv de fútbol precisamente fue primero, antes que el Beitar Jerusalén, y que en Wikipedia el orden de los puestos es inverso.",
+     "questions": [
+      "¿A qué equipo apoyan ustedes?",
+      "¿Qué partido recuerdan especialmente?",
+      "¿Prefieren ustedes el fútbol o el baloncesto?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Está el Beitar Jerusalén en el primer puesto?",
+       "¿Está el Maccabi Tel Aviv de fútbol en el segundo puesto?",
+       "¿Provienen los datos de Wikipedia?"
+      ],
+      "medium": [
+       "¿Qué equipo está en el primer puesto?",
+       "¿En qué puesto está el Maccabi Tel Aviv de baloncesto?",
+       "¿Quién está en el tercer puesto?"
+      ],
+      "hard": [
+       "¿Cuántas visualizaciones tiene el Beitar Jerusalén?",
+       "¿En qué porcentaje es más alta que la del Maccabi Tel Aviv de fútbol?",
+       "¿Cuál es la brecha en visualizaciones entre el Maccabi Tel Aviv de fútbol y el Maccabi Haifa?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-23-israel-1",
