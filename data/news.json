@@ -145,7 +145,9 @@
      "hard"
     ],
     "ru": [
-     "medium"
+     "easy",
+     "medium",
+     "hard"
     ],
     "es": [
      "easy",
@@ -365,7 +367,8 @@
        "When was the previous time an interim Secretary-General was appointed, and after what?",
        "Why will Pollard not be able to run for the permanent term?"
       ]
-     }
+     },
+     "hard": "According to ynet, the 5 permanent members of the UN Security Council agreed on Monday to appoint Catherine Pollard as interim UN Secretary-General. The appointment is still subject to approval by the General Assembly. The reason: the powers failed to agree on a successor to Secretary-General António Guterres, who is retiring after 10 years, even after 11 rounds of secret ballots since July. This is the first time in 65 years that an interim Secretary-General is appointed. The previous time was in 1961, following the death of Dag Hammarskjöld. Pollard was born in 1960 in Georgetown, Guyana, studied accounting and joined the UN in 1989. In the 90s she managed budgets for peacekeeping missions in the former Yugoslavia, and in 2019 she was appointed Under-Secretary-General for Management Strategy, Policy and Compliance. She has never held a political position. The appointment is expected to take effect on January 1, 2027 and last for 59 days, until the end of February, and may be extended if the deadlock continues. Pollard will not be able to run for the permanent term, her powers during this period have not yet been fully defined, and she is expected to focus on routine management and avoid senior appointments and significant policy initiatives. Her father, Brynmore Pollard, was a senior constitutional jurist who participated in drafting Namibia's constitution."
     },
     "ru": {
      "title": "Кэтрин Поллард станет временным генеральным секретарем ООН",
@@ -432,7 +435,8 @@
    "audioTr": {
     "en": [
      "easy",
-     "medium"
+     "medium",
+     "hard"
     ],
     "ru": [
      "easy",
@@ -891,7 +895,9 @@
      "hard"
     ],
     "ru": [
-     "easy"
+     "easy",
+     "medium",
+     "hard"
     ],
     "es": [
      "easy",
@@ -964,7 +970,7 @@
      "questions": [
       "What do you know about the role of the National Security Council?",
       "In your opinion, what qualities are important for a person who advises the Prime Minister? Explain.",
-      "Do you remember a time when a new government took office?"
+      "Do you remember a period when a new government took office?"
      ]
     },
     "ru": {
@@ -991,7 +997,7 @@
      },
      "questions": [
       "Что вы знаете о роли Совета национальной безопасности?",
-      "Как по вашему мнению, какие качества важны для человека, который консультирует премьер-министра? Объясните.",
+      "Как по вашему мнению, какие качества важны для человека, который консультирует премьер-министра? Обоснуйте.",
       "Помните ли вы период, когда к исполнению своих обязанностей приступило новое правительство?"
      ]
     },
@@ -1114,8 +1120,8 @@
      },
      "questions": [
       "Have you ever visited Palmachim Beach or one of the nature gardens on the list?",
-      "Which place in the country do you like to travel in the most, and why?",
-      "In your opinion, what causes people to choose to travel specifically to a certain site? Explain."
+      "Which place in the country do you like to travel to the most, and why?",
+      "In your opinion, what makes people choose to travel specifically to a certain site? Explain."
      ]
     },
     "ru": {
@@ -1142,8 +1148,8 @@
      },
      "questions": [
       "Бывали ли вы когда-нибудь на пляже Пальмахим или в одном из природных заповедников из списка?",
-      "Какое место в стране вы больше всего любите для путешествий и почему?",
-      "Как вы думаете, что заставляет людей выбирать для поездок именно определенное место? Объясните."
+      "В каком месте в стране вы больше всего любите путешествовать и почему?",
+      "Как вы думаете, что заставляет людей выбирать для поездок именно определенное место? Обоснуйте."
      ]
     },
     "es": {
@@ -1169,9 +1175,9 @@
       ]
      },
      "questions": [
-      "¿Han visitado alguna vez la playa de Palmachim o uno de los parques naturales de la lista?",
-      "¿Qué lugar del país les gusta más para pasear y por qué?",
-      "En opinión de ustedes, ¿qué hace que la gente elija pasear precisamente por un determinado sitio? Expliquen su respuesta."
+      "¿Han visitado ustedes alguna vez la playa de Palmajim o uno de los parques naturales de la lista?",
+      "¿Qué lugar del país les gusta más a ustedes para pasear, y por qué?",
+      "En opinión de ustedes, ¿qué hace que la gente elija pasear precisamente por un sitio determinado? Expliquen su respuesta."
      ]
     }
    },
@@ -1260,9 +1266,9 @@
       ]
      },
      "questions": [
-      "Have you happened to see King Charles or the British royal family? What do you remember?",
+      "Have you ever happened to see King Charles or the British royal family? What do you remember?",
       "In your opinion, what are the advantages and disadvantages of an elected house compared to a non-elected house? Explain.",
-      "Which event in Britain do you remember in particular?"
+      "Which event in Britain do you remember particularly well?"
      ]
     },
     "ru": {
@@ -1289,7 +1295,7 @@
      },
      "questions": [
       "Доводилось ли вам видеть короля Чарльза или британскую королевскую семью? Что вам запомнилось?",
-      "Как по вашему мнению, каковы преимущества и недостатки выборной палаты парламента по сравнению с невыборной? Объясните.",
+      "Каковы, по вашему мнению, преимущества и недостатки выборной палаты парламента по сравнению с невыборной? Обоснуйте.",
       "Какое событие в Великобритании запомнилось вам особенно?"
      ]
     },
@@ -1316,9 +1322,9 @@
       ]
      },
      "questions": [
-      "¿Han tenido la oportunidad de ver al rey Carlos o a la familia real británica? ¿Qué recuerdan?",
-      "En opinión de ustedes, ¿cuáles son las ventajas y desventajas de una cámara elegida en comparación con una cámara no elegida? Expliquen su respuesta.",
-      "¿Qué acontecimiento en Gran Bretaña recuerdan especialmente?"
+      "¿Han tenido ustedes la oportunidad de ver al rey Carlos o a la familia real británica? ¿Qué recuerdan ustedes?",
+      "En opinión de ustedes, ¿cuáles son las ventajas y desventajas de una cámara legislativa en comparación con una cámara que no es elegida? Expliquen su respuesta.",
+      "¿Qué acontecimiento en Gran Bretaña recuerdan ustedes especialmente?"
      ]
     }
    },
@@ -1746,8 +1752,8 @@
      },
      "questions": [
       "Какую оперу или классическое произведение вы помните или любите?",
-      "Были ли вы у кого-то, кто обладал большим талантом в математике или музыке? Расскажите.",
-      "Как вы считаете, почему важно, чтобы талантливые люди получали возможность? Объясните."
+      "Бывали ли вы у кого-то, кто был очень талантлив в математике или музыке? Расскажите.",
+      "Как вы считаете, почему важно, чтобы талантливые люди получали возможность проявить себя? Обоснуйте."
      ]
     },
     "es": {
@@ -1773,9 +1779,9 @@
       ]
      },
      "questions": [
-      "¿Qué ópera o obra clásica recuerdan o les gusta?",
-      "¿Han estado con alguien que tuviera mucho talento para las matemáticas o la música? Cuéntennos.",
-      "En opinión de ustedes, ¿por qué es importante que las personas con talento reciban una oportunidad? Expliquen su respuesta."
+      "¿Qué ópera o obra clásica recuerdan o les gusta a ustedes?",
+      "¿Han estado ustedes con alguien que fuera muy talentoso en matemáticas o música? Cuéntennos.",
+      "En opinión de ustedes, ¿por qué es importante que las personas talentosas reciban una oportunidad? Expliquen su respuesta."
      ]
     }
    },
@@ -1864,9 +1870,9 @@
       ]
      },
      "questions": [
-      "Have you happened to volunteer or receive help from teenagers? Tell about it.",
-      "In your opinion, what do teenagers get from getting to know seniors? Explain.",
-      "Which good deed by a neighbor or friend do you remember?"
+      "Have you ever happened to volunteer or receive help from teenagers? Tell about it.",
+      "In your opinion, what do teenagers gain from getting to know elderly people? Explain.",
+      "What good deed by a neighbor or friend do you remember?"
      ]
     },
     "ru": {
@@ -1893,7 +1899,7 @@
      },
      "questions": [
       "Доводилось ли вам волонтерить или получать помощь от молодежи? Расскажите.",
-      "Как вы думаете, что молодежь получает от знакомства с пожилыми людьми? Объясните.",
+      "Как вы думаете, что получают подростки от общения с пожилыми людьми? Обоснуйте.",
       "Какой добрый поступок соседа или друга вам запомнился?"
      ]
     },
@@ -1920,9 +1926,9 @@
       ]
      },
      "questions": [
-      "¿Han tenido la oportunidad de ser voluntarios o de recibir ayuda de jóvenes? Cuéntennos.",
+      "¿Han tenido ustedes la oportunidad de hacer voluntariado o recibir ayuda de jóvenes? Cuéntennos.",
       "En opinión de ustedes, ¿qué obtienen los jóvenes al conocer a personas mayores? Expliquen su respuesta.",
-      "¿Qué buena acción de un vecino o amigo recuerdan?"
+      "¿Qué buena acción de un vecino o amigo recuerdan ustedes?"
      ]
     }
    },
@@ -2012,8 +2018,8 @@
      },
      "questions": [
       "Do you remember who the Knesset members you knew in your youth were?",
-      "In your opinion, why is it important that representatives of several parties sit on every committee? Explain.",
-      "Which topics would you want a Knesset committee to deal with?"
+      "In your opinion, why is it important that every committee has representatives from several parties? Explain.",
+      "What subjects would you want a Knesset committee to deal with?"
      ]
     },
     "ru": {
@@ -2039,8 +2045,8 @@
       ]
      },
      "questions": [
-      "Помните ли вы, кто были депутатами Кнессета, которых вы знали в молодости?",
-      "Как вы считаете, почему важно, чтобы в любой комиссии заседали представители нескольких партий? Объясните.",
+      "Помните ли вы, кто были членами Кнессета, которых вы знали в молодости?",
+      "Как вы считаете, почему важно, чтобы в каждой комиссии заседали представители нескольких партий? Обоснуйте.",
       "Какими темами вы хотели бы, чтобы занималась комиссия Кнессета?"
      ]
     },
@@ -2067,9 +2073,9 @@
       ]
      },
      "questions": [
-      "¿Recuerdan quiénes eran los miembros de la Knéset que conocían en su juventud?",
+      "¿Recuerdan ustedes quiénes eran los miembros de la Knéset que conocían en su juventud?",
       "En opinión de ustedes, ¿por qué es importante que en cada comisión se sienten representantes de varios partidos? Expliquen su respuesta.",
-      "¿De qué temas les gustaría que se ocupara una comisión de la Knéset?"
+      "¿Qué temas les gustaría a ustedes que una comisión de la Knéset abordara?"
      ]
     }
    },
@@ -2158,9 +2164,9 @@
       ]
      },
      "questions": [
-      "Do you remember who the Minister of Finance or the Director-General of the Ministry of Finance was during the years you worked?",
-      "In your opinion, what is important for a person who is responsible for the state budget to have? Explain.",
-      "On what would you want them to save money or invest more in the state budget?"
+      "Do you remember who the Minister of Finance or the Director General of the Ministry of Finance was during the years you worked?",
+      "In your opinion, what is important for a person in charge of the state budget to have? Explain.",
+      "On what would you want them to save or invest more in the state budget?"
      ]
     },
     "ru": {
@@ -2187,8 +2193,8 @@
      },
      "questions": [
       "Помните ли вы, кто был министром финансов или генеральным директором министерства финансов в годы, когда вы работали?",
-      "Как по вашему мнению, что важно иметь человеку, который отвечает за государственный бюджет? Объясните.",
-      "На чем вы хотели бы, чтобы сэкономили, или во что инвестировали больше в государственном бюджете?"
+      "Как вы думаете, что важно иметь человеку, который отвечает за государственный бюджет? Обоснуйте.",
+      "На чем вы хотели бы, чтобы сэкономили или куда инвестировали больше средств в государственном бюджете?"
      ]
     },
     "es": {
@@ -2214,9 +2220,9 @@
       ]
      },
      "questions": [
-      "¿Recuerdan quién era el ministro de Hacienda o el director general de Hacienda durante los años en que trabajaron?",
-      "En opinión de ustedes, ¿qué es importante que posea una persona responsable del presupuesto del Estado? Expliquen su respuesta.",
-      "¿En qué les gustaría que se ahorrara o se invirtiera más en el presupuesto del Estado?"
+      "¿Recuerdan ustedes quién era el ministro de Hacienda o el director general de Hacienda durante los años en que trabajaron?",
+      "En opinión de ustedes, ¿qué es importante que posea la persona responsable del presupuesto del Estado? Expliquen su respuesta.",
+      "¿En qué les gustaría a ustedes que se ahorrara o se invirtiera más en el presupuesto del Estado?"
      ]
     }
    },
@@ -2306,7 +2312,7 @@
      },
      "questions": [
       "Do you remember which of your family members or acquaintances immigrated to the United States?",
-      "In your opinion, what is important for every country so that it has a balanced population in terms of ages? Explain.",
+      "In your opinion, what is important for every country to have a balanced population in terms of ages? Explain.",
       "What would you ask someone who moved to live in another country?"
      ]
     },
@@ -2333,8 +2339,8 @@
       ]
      },
      "questions": [
-      "Помните ли вы, кто из ваших родственников или знакомых эмигрировал в Соединенные Штаты?",
-      "Как вы считаете, что необходимо каждой стране, чтобы ее население имело сбалансированный возраст? Объясните.",
+      "Помните ли вы, кто из членов вашей семьи или знакомых эмигрировал в Соединенные Штаты?",
+      "Как вы считаете, что важно для каждой страны, чтобы у нее было сбалансированное по возрасту население? Обоснуйте.",
       "О чем вы бы спросили человека, который переехал жить в другую страну?"
      ]
     },
@@ -2361,9 +2367,9 @@
       ]
      },
      "questions": [
-      "¿Recuerdan cuál de sus familiares o conocidos emigró a Estados Unidos?",
-      "En opinión de ustedes, ¿qué es importante para cualquier país para tener una población equilibrada en edades? Expliquen su respuesta.",
-      "¿Qué le preguntarían a alguien que se fue a vivir a otro país?"
+      "¿Recuerdan ustedes cuál de sus familiares o conocidos emigró a Estados Unidos?",
+      "En opinión de ustedes, ¿qué es importante para cualquier país para que tenga una población equilibrada en cuanto a edades? Expliquen su respuesta.",
+      "¿Qué le preguntarían ustedes a alguien que se fue a vivir a otro país?"
      ]
     }
    },
@@ -2601,7 +2607,7 @@
      "questions": [
       "Do you remember the first time you heard about a flight to the moon?",
       "In your opinion, why do people like to cooperate in a cooperative? Explain.",
-      "Which play or musical work do you remember in particular?"
+      "Which play or musical work do you remember particularly well?"
      ]
     },
     "ru": {
@@ -2627,8 +2633,8 @@
       ]
      },
      "questions": [
-      "Помните ли вы тот самый первый раз, когда услышали о полете на Луну?",
-      "Как по вашему мнению, почему люди любят сотрудничать в кооперативе? Объясните.",
+      "Помните ли вы тот раз, когда впервые услышали о полете на Луну?",
+      "Как вы думаете, почему люди любят сотрудничать в кооперативе? Обоснуйте.",
       "Какой спектакль или музыкальное произведение вам особенно запомнились?"
      ]
     },
@@ -2655,9 +2661,9 @@
       ]
      },
      "questions": [
-      "¿Recuerdan la primera vez que oyeron hablar de un vuelo a la Luna?",
+      "¿Recuerdan ustedes la primera vez que oyeron hablar de un vuelo a la Luna?",
       "En opinión de ustedes, ¿por qué a la gente le gusta cooperar en una cooperativa? Expliquen su respuesta.",
-      "¿Qué obra de teatro o musical recuerdan especialmente?"
+      "¿Qué obra de teatro o pieza musical recuerdan ustedes especialmente?"
      ]
     }
    },
@@ -2746,9 +2752,9 @@
       ]
      },
      "questions": [
-      "What do you do to keep your memory sharp?",
+      "What do you do to maintain your memory?",
       "Do you prefer walking or climbing stairs? Explain.",
-      "Which dish with olive oil do you remember from home?"
+      "What dish with olive oil do you remember from home?"
      ]
     },
     "ru": {
@@ -2775,7 +2781,7 @@
      },
      "questions": [
       "Что вы делаете для того, чтобы беречь память?",
-      "Что вы предпочитаете: ходьбу или подъем по лестнице? Объясните.",
+      "Предпочитаете ли вы ходьбу или подъем по лестнице? Обоснуйте.",
       "Какое блюдо с оливковым маслом вы помните из дома?"
      ]
     },
@@ -2803,8 +2809,8 @@
      },
      "questions": [
       "¿Qué hacen ustedes para cuidar la memoria?",
-      "¿Prefieren caminar o subir por las escaleras? Expliquen su respuesta.",
-      "¿Qué plato con aceite de oliva recuerdan de su casa?"
+      "¿Prefieren ustedes caminar o subir por las escaleras? Expliquen su respuesta.",
+      "¿Qué plato con aceite de oliva recuerdan ustedes de su casa?"
      ]
     }
    },
@@ -2893,8 +2899,8 @@
       ]
      },
      "questions": [
-      "Have you ever received a suspicious message on your phone? How did you react?",
-      "What in your opinion is most important to do when you receive a message from an unknown number? Explain.",
+      "Have you ever received a suspicious message on the phone? How did you react?",
+      "What in your opinion is most important to do when receiving a message from an unknown number? Explain.",
       "Who in your surroundings would you tell about these recommendations?"
      ]
     },
@@ -2921,8 +2927,8 @@
       ]
      },
      "questions": [
-      "Получали ли вы когда-нибудь подозрительное сообщение по телефону? Как вы отреагировали?",
-      "Что, по вашему мнению, важнее всего делать при получении сообщения с незнакомого номера? Объясните.",
+      "Получали ли вы когда-нибудь подозрительное сообщение на телефон? Как вы отреагировали?",
+      "Что, по вашему мнению, важнее всего делать при получении сообщения с незнакомого номера? Обоснуйте.",
       "Кому из вашего окружения вы бы рассказали об этих рекомендациях?"
      ]
     },
@@ -2949,9 +2955,9 @@
       ]
      },
      "questions": [
-      "¿Han recibido alguna vez un mensaje sospechoso en el teléfono? ¿Cómo reaccionaron?",
-      "¿Qué creen que es lo más importante que hay que hacer cuando se recibe un mensaje de un número desconocido? Expliquen su respuesta.",
-      "¿A quién de su entorno le contarían sobre estas recomendaciones?"
+      "¿Han recibido ustedes alguna vez un mensaje sospechoso por teléfono? ¿Cómo reaccionaron?",
+      "Qué creen ustedes que es lo más importante que hay que hacer cuando se recibe un mensaje de un número desconocido? Expliquen su respuesta.",
+      "¿A quién de su entorno le contarían ustedes sobre estas recomendaciones?"
      ]
     }
    },
@@ -3041,8 +3047,8 @@
      },
      "questions": [
       "Do you support a team? Which one, and why?",
-      "Which sports game do you especially remember?",
-      "What do you think makes a team undefeated? Explain."
+      "Which sports game do you remember particularly well?",
+      "What in your opinion makes a team unbeatable? Explain."
      ]
     },
     "ru": {
@@ -3068,8 +3074,8 @@
       ]
      },
      "questions": [
-      "Болельщики ли вы какой-нибудь команды? Какой и почему?",
-      "Какой спортивный матч вам особенно запомнился?",
+      "Болельщиком какой команды вы являетесь? Какой и почему?",
+      "Какая спортивная игра запомнилась вам особенно?",
       "Что, по вашему мнению, делает команду непобедимой? Обоснуйте."
      ]
     },
@@ -3096,9 +3102,9 @@
       ]
      },
      "questions": [
-      "¿Son aficionado a algún equipo? ¿Cuál y por qué?",
-      "¿Qué partido de deporte recuerdan especialmente?",
-      "¿Qué creen que hace que un equipo sea invencible? Expliquen su respuesta."
+      "¿Son ustedes aficionados a algún equipo? ¿A cuál, y por qué?",
+      "¿Qué partido deportivo recuerdan ustedes especialmente?",
+      "En opinión de ustedes, ¿qué hace que un equipo sea invencible? Expliquen su respuesta."
      ]
     }
    },
@@ -3115,7 +3121,8 @@
     ],
     "ru": [
      "easy",
-     "medium"
+     "medium",
+     "hard"
     ],
     "es": [
      "easy",
@@ -3628,9 +3635,9 @@
       ]
      },
      "questions": [
-      "Which roles at work and in public life once belonged only to men, and what has changed since then?",
+      "What roles in work and public life once belonged only to men, and what has changed since then?",
       "What do you think is important to check before appointing a person to a senior position? Explain.",
-      "Do you remember another historic appointment that stayed in your memory?"
+      "Do you remember another historical appointment that remains in your memory?"
      ]
     },
     "ru": {
@@ -3657,8 +3664,8 @@
      },
      "questions": [
       "Какие роли на работе и в общественной жизни раньше принадлежали только мужчинам, и что изменилось с тех пор?",
-      "Что, по вашему мнению, важно проверить перед назначением человека на высокую должность? Обоснуйте.",
-      "Помните ли вы какое-то другое историческое назначение, которое осталось в вашей памяти?"
+      "Как вы считаете, что важно проверить перед назначением человека на высокую должность? Обоснуйте.",
+      "Помните ли вы другое историческое назначение, которое осталось в вашей памяти?"
      ]
     },
     "es": {
@@ -3684,9 +3691,9 @@
       ]
      },
      "questions": [
-      "¿Qué puestos en el trabajo y en la vida pública pertenecían antes solo a los hombres y qué ha cambiado desde entonces?",
-      "¿Qué consideran importante comprobar antes de nombrar a una persona para un puesto directivo? Expliquen su respuesta.",
-      "¿Recuerdan algún otro nombramiento histórico que haya quedado grabado en su memoria?"
+      "¿Qué puestos en el trabajo y en la vida pública pertenecían antes solo a los hombres, y qué ha cambiado desde entonces?",
+      "¿Qué creen ustedes que es importante comprobar antes de nombrar a una persona para un cargo alto? Expliquen su respuesta.",
+      "¿Recuerdan ustedes algún otro nombramiento histórico que haya permanecido en su memoria?"
      ]
     }
    },
@@ -3779,9 +3786,9 @@
       ]
      },
      "questions": [
-      "Do you remember a visit of a prime minister abroad that stayed in your memory?",
-      "What do you think is important to have in a first meeting between two leaders? Explain.",
-      "What would you ask a leader heading out to such a meeting?"
+      "Do you remember a prime minister's visit abroad that stayed in your memory?",
+      "What do you think is important for a first meeting between two leaders? Explain.",
+      "What would you ask a leader heading to such a meeting?"
      ]
     },
     "ru": {
@@ -3808,7 +3815,7 @@
      },
      "questions": [
       "Помните ли вы визит премьер-министра за границу, который остался в вашей памяти?",
-      "Что, по вашему мнению, должно быть на первой встрече между двумя лидерами? Обоснуйте.",
+      "Что, по вашему мнению, важно иметь на первой встрече между двумя лидерами? Обоснуйте.",
       "Что бы вы спросили у лидера, который отправляется на такую встречу?"
      ]
     },
@@ -3835,8 +3842,8 @@
       ]
      },
      "questions": [
-      "¿Recuerdan alguna visita de un primer ministro al extranjero que haya quedado grabada en su memoria?",
-      "¿Qué consideran importante que haya en una primera reunión entre dos líderes? Expliquen su respuesta.",
+      "¿Recuerdan ustedes la visita de un primer ministro al extranjero que haya permanecido en su memoria?",
+      "¿Qué creen que es importante que haya en una primera reunión entre dos líderes? Expliquen su respuesta.",
       "¿Qué le preguntarían a un líder que va a una reunión así?"
      ]
     }
@@ -3926,7 +3933,7 @@
       ]
      },
      "questions": [
-      "Have you ever bought something cheap that looked expensive? Tell us.",
+      "Did you ever buy something cheap that looked expensive? Tell us about it.",
       "Do you think it matters how much what leaders wear costs? Explain.",
       "Where do you like to buy small, pretty things?"
      ]
@@ -3955,7 +3962,7 @@
      },
      "questions": [
       "Покупали ли вы когда-нибудь что-то дешевое, что выглядело дорогим? Расскажите.",
-      "Важно ли, по вашему мнению, сколько стоит то, что носят лидеры? Обоснуйте.",
+      "Как вы думаете, важно ли, сколько стоит то, что носят лидеры? Обоснуйте.",
       "Где вы любите покупать мелкие и красивые вещи?"
      ]
     },
@@ -4077,9 +4084,9 @@
       ]
      },
      "questions": [
-      "How do you like to spend time on a cold winter day?",
+      "How do you like to spend a cold winter day?",
       "What do you make at home when it is cold outside? Explain.",
-      "What memory do you have from a rainy day?"
+      "What memory do you have of a rainy day?"
      ]
     },
     "ru": {
@@ -4107,7 +4114,7 @@
      "questions": [
       "Как вы любите проводить время в холодный зимний день?",
       "Что вы готовите дома, когда на улице холодно? Обоснуйте.",
-      "Какие воспоминания связаны у вас с дождливым днем?"
+      "Какое воспоминание у вас связано с дождливым днем?"
      ]
     },
     "es": {
@@ -4133,7 +4140,7 @@
       ]
      },
      "questions": [
-      "¿Cómo les gusta pasar el tiempo en un día frío de invierno?",
+      "¿Cómo les gusta pasar el tiempo en un día de invierno frío?",
       "¿Qué preparan en casa cuando hace frío afuera? Expliquen su respuesta.",
       "¿Qué recuerdo tienen de un día lluvioso?"
      ]
@@ -4228,8 +4235,8 @@
       ]
      },
      "questions": [
-      "Have you ever seen a ballet or listened to the music of Tchaikovsky? Tell us.",
-      "What music reminds you of the holiday season? Explain.",
+      "Have you ever seen a ballet or listened to Tchaikovsky's music? Tell us about it.",
+      "Which music reminds you of the holiday season? Explain.",
       "Which winter custom do you especially like?"
      ]
     },
@@ -4286,7 +4293,7 @@
      "questions": [
       "¿Alguna vez vieron ballet o escucharon la música de Chaikovski? Cuéntennos.",
       "¿Qué música les recuerda la época de las fiestas? Expliquen su respuesta.",
-      "¿Qué costumbre del invierno les gusta especialmente?"
+      "¿Qué costumbre de invierno les gusta especialmente?"
      ]
     }
    },
@@ -4388,8 +4395,8 @@
      },
      "questions": [
       "Which Spielberg movie do you remember, and what did you like about it?",
-      "What French dish do you like? Explain.",
-      "What profession would seem suitable to you to start already at age 13?"
+      "What is the French food you like? Explain.",
+      "Which profession would have seemed suitable for you to start already at age 13?"
      ]
     },
     "ru": {
@@ -4417,7 +4424,7 @@
      "questions": [
       "Какой фильм Спилберга вы помните и что вам в нем понравилось?",
       "Какое французское блюдо вы любите? Обоснуйте.",
-      "Какая профессия показалась бы вам подходящей для начала уже в возрасте 13 лет?"
+      "Какая профессия показалась бы вам подходящей для того, чтобы начать уже в возрасте 13 лет?"
      ]
     },
     "es": {
@@ -4538,7 +4545,7 @@
       ]
      },
      "questions": [
-      "Is there a place you returned to after many years? Tell us.",
+      "Is there a place you returned to after many years? Tell us about it.",
       "Why do you think it is important to check what is written in the law before deciding? Explain.",
       "What story about Jews in the Diaspora do you remember from home?"
      ]
@@ -4594,8 +4601,8 @@
       ]
      },
      "questions": [
-      "¿Hay algún lugar al que hayan regresado después de muchos años? Cuéntennos.",
-      "¿Por qué creen que es importante comprobar lo que dice la ley antes de tomar una decisión? Expliquen su respuesta.",
+      "¿Hay algún lugar al que hayan vuelto después de muchos años? Cuéntennos.",
+      "¿Por qué creen que es importante revisar lo que dice la ley antes de decidir? Expliquen su respuesta.",
       "¿Qué historia sobre los judíos en la diáspora recuerdan de su casa?"
      ]
     }
@@ -4689,7 +4696,7 @@
       ]
      },
      "questions": [
-      "Do you know someone who worked in two roles at once? What was it like?",
+      "Do you know someone who worked in two positions at once? How was it?",
       "What do you think is the advantage and what is the disadvantage of a minister continuing to also be a Knesset member? Explain.",
       "How do you think it is best to decide how much money is appropriate to spend on such a change in the Knesset?"
      ]
@@ -4718,7 +4725,7 @@
      },
      "questions": [
       "Знаете ли вы кого-то, кто работал на двух должностях одновременно? Как это было?",
-      "Каковы, по вашему мнению, достоинства и недостатки того, что министр продолжает оставаться и членом Кнессета? Обоснуйте.",
+      "В чем, по вашему мнению, преимущество и в чем недостаток того, что министр продолжает оставаться также членом Кнессета? Обоснуйте.",
       "Как, по вашему мнению, стоит решать, сколько денег целесообразно потратить на такое изменение в Кнессете?"
      ]
     },
@@ -4836,8 +4843,8 @@
       ]
      },
      "questions": [
-      "Do you remember a special birthday you celebrated? What did you do on it?",
-      "What do you think makes strangers mobilize to help like this? Explain.",
+      "Do you remember a special birthday you celebrated? What did you do in it?",
+      "What do you think causes strangers to mobilize to help like this? Explain.",
       "What can be done so that a child or an adult does not feel alone on their celebration day?"
      ]
     },
@@ -4864,9 +4871,9 @@
       ]
      },
      "questions": [
-      "Запомнился ли вам какой-то особенный день рождения, который вы праздновали? Что вы на нем делали?",
-      "Что, по вашему мнению, заставляет незнакомых людей мобилизоваться на такую помощь? Обоснуйте.",
-      "Что можно сделать, чтобы ребенок или взрослый не чувствовал себя одиноким в день своего праздника?"
+      "Помните ли вы какой-то особенный день рождения, который вы отмечали? Что вы делали в этот день?",
+      "Что, по вашему мнению, заставляет незнакомых людей объединяться, чтобы так помогать? Обоснуйте.",
+      "Что можно сделать, чтобы ребёнок или взрослый не чувствовал себя одиноко в день своего праздника?"
      ]
     },
     "es": {
@@ -4894,7 +4901,7 @@
      "questions": [
       "¿Recuerdan algún cumpleaños especial que hayan celebrado? ¿Qué hicieron en él?",
       "¿Qué creen que hace que personas extrañas se movilicen para ayudar así? Expliquen su respuesta.",
-      "¿Qué se puede hacer para que un niño o una persona mayor no se sienta sola en el día de su celebración?"
+      "¿Qué se puede hacer para que un niño o un adulto no se sienta solo en su día de celebración?"
      ]
     }
    },
@@ -5486,1055 +5493,6 @@
        "¿Cuánto tiempo la acompaña el público según el reportaje?",
        "¿Quién la invitó a una entrevista después del concurso de talentos?",
        "¿En qué año volvió a actuar en Israel y qué se planeó entonces?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-16-israel-1",
-   "topic": "israel",
-   "title": "לראשונה: מרוקו מינתה שגרירה רשמית בישראל",
-   "easy": "מלך מרוקו מינה שגרירה לישראל.\nקוראים לה זיינב בנתהילה.\nזו הפעם הראשונה שיש שגרירה.\nעד עכשיו היה בישראל רק משרד קישור.\nראש הממשלה איזנקוט הודה למלך.",
-   "medium": "מלך מרוקו, מוחמד השישי, הודיע על מינוי שגרירה רשמית לישראל, לראשונה. שמה זיינב בנתהילה, והיא משרתת כיום בשגרירות מרוקו בוושינגטון. המינוי אושר ביום שני, 14 בדצמבר, בישיבת מועצת השרים ברבאט, כחלק מ-17 מינויי שגרירים חדשים של הממלכה בעולם. מאז הסכמי אברהם ב-2020 פעל בישראל משרד קישור של מרוקו, ועכשיו היחסים משודרגים לשגרירות מלאה. ראש הממשלה גדי איזנקוט הודה למלך ואמר שזה אירוע מרגש, בעיקר עבור ישראלים ממוצא מרוקאי. שר החוץ יאיר לפיד אמר שתהיה לשגרירה קבלת פנים חמה.",
-   "hard": "מלך מרוקו, מוחמד השישי, הודיע על מינוי שגרירה רשמית לישראל, לראשונה. שמה זיינב בנתהילה, והיא משרתת כיום בשגרירות מרוקו בוושינגטון. המינוי אושר ביום שני, 14 בדצמבר, בישיבת מועצת השרים בארמון המלוכה ברבאט, בראשות המלך, כחלק מסבב של 17 מינויי שגרירים חדשים של הממלכה בעולם. מאז חתימת הסכמי אברהם ב-2020 פעל בישראל משרד קישור של מרוקו ולא שגרירות מלאה, ולישראל יש שגריר במרוקו. עכשיו היחסים משודרגים לדרג של שגרירות. ראש הממשלה גדי איזנקוט הודה למלך על ההחלטה ההיסטורית, ואמר שזה אירוע מרגש, בעיקר עבור ישראלים ממוצא מרוקאי. שר החוץ יאיר לפיד אמר שיש הזדמנות להעמיק את היחסים ושתהיה לשגרירה קבלת פנים חמה בישראל. לפיד שוחח אחרי השבעת הממשלה עם שר החוץ המרוקאי נאסר בוריטה. הכתבה מתארת את המינוי כהבעת אמון בממשלה החדשה בראשות איזנקוט. ג'ארד קושנר, שליחו של הנשיא טראמפ, בירך על המינוי ואמר שיש בהסכמי אברהם פוטנציאל שלא מומש. סטיב וויטקוף, שליחו של טראמפ למזרח התיכון, כתב שהצעד לא היה קורה בלי מנהיגותו של טראמפ בנושא הסכמי אברהם.",
-   "questions": [
-    "האם יש לכם זיכרון אישי מקשר עם יהודים ממרוקו או עם מרוקו?",
-    "מה לדעתכם משתנה כשמדינה מעלה את היחסים עם מדינה אחרת מ\"משרד קישור\" לשגרירות? הסבירו.",
-    "מה הייתם רוצים להראות לשגרירה חדשה שמגיעה לישראל?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם מרוקו מינתה שגרירה לישראל?",
-     "האם שם השגרירה הוא זיינב בנתהילה?",
-     "עד עכשיו היה בישראל משרד קישור או שגרירות?"
-    ],
-    "medium": [
-     "מי הודיע על מינוי השגרירה?",
-     "מה שמה של השגרירה?",
-     "איזה משרד פעל בישראל מאז 2020?"
-    ],
-    "hard": [
-     "כמה מינויי שגרירים אושרו באותה ישיבה?",
-     "באיזו עיר משרתת השגרירה כיום?",
-     "מי אמר שיש בהסכמי אברהם פוטנציאל שלא מומש?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet — לראשונה: מלך מרוקו הודיע על מינוי שגרירה רשמית לישראל (14.12.2026)",
-     "url": "https://www.ynet.co.il/news/article/ry3out6gmx"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-16",
-   "ts": 1797375600,
-   "tr": {
-    "en": {
-     "title": "For the first time: Morocco has appointed an official female ambassador to Israel",
-     "easy": "The King of Morocco has appointed a female ambassador to Israel.\nHer name is Zineb Benhila.\nThis is the first time there is a female ambassador.\nUntil now there was only a liaison office in Israel.\nPrime Minister Eisenkot thanked the King.",
-     "medium": "The King of Morocco, Mohammed VI, announced the appointment of an official female ambassador to Israel, for the first time. Her name is Zineb Benhila, and she currently serves at the Moroccan embassy in Washington. The appointment was approved on Monday, December 14, at the meeting of the Council of Ministers in Rabat, as part of 17 new ambassador appointments by the kingdom around the world. Since the Abraham Accords in 2020, a Moroccan liaison office operated in Israel, and now relations are being upgraded to a full embassy. Prime Minister Gadi Eisenkot thanked the King and said it is an exciting event, especially for Israelis of Moroccan origin. Foreign Minister Yair Lapid said the ambassador will receive a warm welcome.",
-     "hard": "The King of Morocco, Mohammed VI, announced the appointment of an official female ambassador to Israel, for the first time. Her name is Zineb Benhila, and she currently serves at the Moroccan embassy in Washington. The appointment was approved on Monday, December 14, at the Council of Ministers meeting in the royal palace in Rabat, headed by the King, as part of a round of 17 new ambassador appointments by the kingdom around the world. Since the signing of the Abraham Accords in 2020, a Moroccan liaison office operated in Israel and not a full embassy, and Israel has an ambassador in Morocco. Now relations are being upgraded to the rank of an embassy. Prime Minister Gadi Eisenkot thanked the King for the historic decision, and said it is an exciting event, especially for Israelis of Moroccan origin. Foreign Minister Yair Lapid said there is an opportunity to deepen relations and that the ambassador will receive a warm welcome in Israel. Lapid spoke after the swearing-in of the government with Moroccan Foreign Minister Nasser Bourita. The article describes the appointment as an expression of trust in the new government led by Eisenkot. Jared Kushner, President Trump's envoy, congratulated on the appointment and said there is unrealized potential in the Abraham Accords. Steve Witkoff, Trump's Middle East envoy, wrote that the step would not have happened without Trump's leadership on the issue of the Abraham Accords.",
-     "questions": [
-      "Do you have a personal memory of a connection with Jews from Morocco or with Morocco?",
-      "What in your opinion changes when a country upgrades relations with another country from a \"liaison office\" to an embassy? Explain.",
-      "What would you want to show a new ambassador arriving in Israel?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Did Morocco appoint a female ambassador to Israel?",
-       "Is the ambassador's name Zineb Benhila?",
-       "Until now was there a liaison office or an embassy in Israel?"
-      ],
-      "medium": [
-       "Who announced the appointment of the ambassador?",
-       "What is the name of the ambassador?",
-       "Which office operated in Israel since 2020?"
-      ],
-      "hard": [
-       "How many ambassador appointments were approved in that meeting?",
-       "In which city does the ambassador currently serve?",
-       "Who said that there is unrealized potential in the Abraham Accords?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Вперше: Марокко назначило официального посла в Израиле",
-     "easy": "Король Марокко назначил посла в Израиль.\nЕе зовут Зайнаб Бентехила.\nЭто первый раз, когда есть женщина-посол.\nДо сих пор в Израиле было только бюро связи.\nПремьер-министр Гади Айзенкот поблагодарил короля.",
-     "medium": "Король Марокко Мухаммед VI впервые объявил о назначении официального посла в Израиль. Ее зовут Зайнаб Бентехила, и в настоящее время она служит в посольстве Марокко в Вашингтоне. Назначение было утверждено в понедельник, 14 декабря, на заседании Совета министров в Рабате в рамках 17 новых назначений послов королевства в мире. Со времени подписания Соглашений Авраама в 2020 году в Израиле действовало бюро связи Марокко, а теперь отношения повышены до уровня полноценного посольства. Премьер-министр Гади Айзенкот поблагодарил короля и сказал, что это волнующее событие, особенно для израильтян марокканского происхождения. Министр иностранных дел Яир Лапид сказал, что у посла будет теплый прием.",
-     "hard": "Король Марокко Мухаммед VI впервые объявил о назначении официального посла в Израиль. Ее зовут Зайнаб Бентехила, и в настоящее время она служит в посольстве Марокко в Вашингтоне. Назначение было утверждено в понедельник, 14 декабря, на заседании Совета министров во дворце монарха в Рабате под председательством короля в рамках серии из 17 новых назначений послов королевства в мире. Со времени подписания Соглашений Авраама в 2020 году в Израиле действовало бюро связи Марокко, а не полноценное посольство, и у Израиля есть посол в Марокко. Теперь отношения повышены до ранга посольства. Премьер-министр Гади Айзенкот поблагодарил короля за историческое решение и сказал, что это волнующее событие, особенно для израильтян марокканского происхождения. Министр иностранных дел Яир Лапид сказал, что есть возможность углубить отношения и что у посла будет теплый прием в Израиле. После приведения правительства к присяге Лапид побеседовал с министром иностранных дел Марокко Насером Буритой. В статье описывается назначение как выражение доверия новому правительству во главе с Гади Айзенкотом. Джаред Кушнер, посланник президента Трампа, приветствовал назначение и сказал, что в Соглашениях Авраама есть нереализованный потенциал. Стив Уиткофф, посланник Трампа на Ближнем Востоке, написал, что этот шаг не произошел бы без лидерства Трампа в вопросе Соглашений Авраама.",
-     "questions": [
-      "Есть ли у вас личное воспоминание о связи с евреями из Марокко или с Марокко?",
-      "Что, по вашему мнению, меняется, когда страна повышает уровень отношений с другой страной с «бюро связи» до посольства? Объясните.",
-      "Что вы хотели бы показать новому послу, который приезжает в Израиль?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Назначило ли Марокко посла в Израиль?",
-       "Зовут ли посла Зайнаб Бентехила?",
-       "До сих пор в Израиле было бюро связи или посольство?"
-      ],
-      "medium": [
-       "Кто объявил о назначении посла?",
-       "Как зовут посла?",
-       "Какое ведомство действовало в Израиле с 2020 года?"
-      ],
-      "hard": [
-       "Сколько назначений послов были утверждены на том же заседании?",
-       "В каком городе в настоящее время служит посол?",
-       "Кто сказал, что в Соглашениях Авраама есть нереализованный потенциал?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Por primera vez: Marruecos nombró una embajadora oficial en Israel",
-     "easy": "El rey de Marruecos nombró una embajadora en Israel.\nSe llama Zeineb Benhila.\nEsta es la primera vez que hay una embajadora.\nHasta ahora hubo en Israel solo una oficina de enlace.\nEl primer ministro Gadi Eisenkot le agradeció al rey.",
-     "medium": "El rey de Marruecos, Mohamed VI, anunció el nombramiento de una embajadora oficial en Israel, por primera vez. Su nombre es Zeineb Benhila, y actualmente sirve en la embajada de Marruecos en Washington. El nombramiento fue aprobado el lunes, 14 de diciembre, en la reunión del consejo de ministros en Rabat, como parte de 17 nuevos nombramientos de embajadores del reino en el mundo. Desde los Acuerdos de Abraham en 2020 operó en Israel una oficina de enlace de Marruecos, y ahora las relaciones se actualizan a una embajada completa. El primer ministro Gadi Eisenkot le agradeció al rey y dijo que es un evento emocionante, principalmente para los israelíes de origen marroquí. El ministro de Relaciones Exteriores Yair Lapid dijo que la embajadora tendrá una cálida bienvenida.",
-     "hard": "El rey de Marruecos, Mohamed VI, anunció el nombramiento de una embajadora oficial en Israel, por primera vez. Su nombre es Zeineb Benhila, y actualmente sirve en la embajada de Marruecos en Washington. El nombramiento fue aprobado el lunes, 14 de diciembre, en la reunión del consejo de ministros en el palacio real en Rabat, bajo la presidencia del rey, como parte de una ronda de 17 nuevos nombramientos de embajadores del reino en el mundo. Desde la firma de los Acuerdos de Abraham en 2020 operó en Israel una oficina de enlace de Marruecos y no una embajada completa, y Israel tiene un embajador en Marruecos. Ahora las relaciones se actualizan al rango de embajada. El primer ministro Gadi Eisenkot le agradeció al rey por la decisión histórica, y dijo que es un evento emocionante, principalmente para los israelíes de origen marroquí. El ministro de Relaciones Exteriores Yair Lapid dijo que hay una oportunidad de profundizar las relaciones y que la embajadora tendrá una cálida bienvenida en Israel. Lapid conversó después de la juramentación del gobierno con el ministro de Relaciones Exteriores marroquí Nasser Bourita. La nota describe el nombramiento como una expresión de confianza en el nuevo gobierno encabezado por Gadi Eisenkot. Jared Kushner, el enviado del presidente Trump, felicitó el nombramiento y dijo que en los Acuerdos de Abraham hay un potencial que no se realizó. Steve Witkoff, el enviado de Trump para el Medio Oriente, escribió que el paso no habría sucedido sin el liderazgo de Trump en el tema de los Acuerdos de Abraham.",
-     "questions": [
-      "¿Tienen ustedes un recuerdo personal de una conexión con judíos de Marruecos o con Marruecos?",
-      "¿Qué creen ustedes que cambia cuando un país eleva las relaciones con otro país de \"oficina de enlace\" a embajada? Expliquen.",
-      "¿Qué les gustaría mostrarle a una nueva embajadora que llega a Israel?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Nombró Marruecos una embajadora en Israel?",
-       "¿Es el nombre de la embajadora Zeineb Benhila?",
-       "¿Hasta ahora hubo en Israel una oficina de enlace o una embajada?"
-      ],
-      "medium": [
-       "¿Quién anunció el nombramiento de la embajadora?",
-       "¿Cuál es el nombre de la embajadora?",
-       "¿Qué oficina operó en Israel desde 2020?"
-      ],
-      "hard": [
-       "¿Cuántos nombramientos de embajadores fueron aprobados en esa misma reunión?",
-       "¿En qué ciudad sirve la embajadora actualmente?",
-       "¿Quién dijo que en los Acuerdos de Abraham hay un potencial que no se realizó?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-16-israel-2",
-   "topic": "israel",
-   "title": "שף ישראלי זכה בכוכב מישלן ראשון בניו יורק",
-   "easy": "שף ישראלי זכה בכוכב מישלן.\nקוראים לו נדב גרינברג.\nהמסעדה שלו בניו יורק.\nהיא נפתחה לפני פחות מעשרה חודשים.\nהמסעדה נקראת אור אש.",
-   "medium": "השף הישראלי נדב גרינברג זכה בכוכב מישלן הראשון למסעדתו \"אור אש\" בסוהו שבמנהטן, ניו יורק. המסעדה נפתחה בפברואר האחרון, כלומר הכוכב הגיע פחות מעשרה חודשים אחרי הפתיחה. המטבח ים־תיכוני, עם בישול על אש חיה בהשראת הלבנט, על גריל פחמים שנבנה במיוחד למסעדה. גרינברג נולד בירושלים. מבקרי מישלן תיארו את התפריט כנגיש, יצירתי ומוקפד. אור אש היא אחת משש מסעדות בעיר שקיבלו השנה כוכב ראשון. הידיעה פורסמה ב-15 בדצמבר בעיתונים ynet וישראל היום.",
-   "hard": "השף הישראלי נדב גרינברג זכה בכוכב מישלן הראשון למסעדתו \"אור אש\" (Or'esh), בטקס מדריך מישלן במנהטן. המסעדה נמצאת ברחוב ווסט ברודוויי בשכונת סוהו, ונפתחה בפברואר האחרון בשותפות עם קבוצת Catch Hospitality Group של המסעדן יוג'ין רם. הכוכב הגיע פחות מעשרה חודשים אחרי הפתיחה. המטבח ים־תיכוני, עם בישול על אש חיה בהשראת הלבנט, על גריל פחמים שנבנה במיוחד למסעדה ועל המורשת המרוקאית של גרינברג. שמה של המסעדה מחבר בין המילים אור ואש. גרינברג נולד בירושלים, ובשנת 2019 התחיל לעבוד עם השף אייל שני בפתיחת \"נורת' מזנון\" במנהטן. ב-2022 קיבל את ניהול המטבח של \"שמונה\", והמסעדה זכתה בכוכב מישלן ב-2023 בהובלתו. מבקרי מישלן תיארו את התפריט כנגיש, יצירתי ומוקפד. יום לפני ההכרה דורגה המסעדה במקום הראשון בקטגוריית המסעדות החדשות לשנת 2026 באפליקציית Beli, עם ציון ממוצע של 9.5 מתוך 10. באותו ערב עלתה מסעדת Blue Hill at Stone Barns של השף דן ברבר בטריטאון לשלושה כוכבים. בכתבות מוזכרים גם שפים ישראלים נוספים שזכו להכרה מהמדריך: אסף גרניט, מושיק רוט וגלעד פלד.",
-   "questions": [
-    "האם אתם אוהבים אוכל שמבושל על אש? מה הכי אהבתם לאכול כך?",
-    "מה גורם לדעתכם להצלחה של מסעדה חדשה?",
-    "איזה מאכל מהמטבח הישראלי הייתם מגישים לאורחים מחו\"ל?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם נדב גרינברג הוא שף ישראלי?",
-     "האם המסעדה שלו בניו יורק?",
-     "האם הוא זכה בכוכב מישלן?"
-    ],
-    "medium": [
-     "איך קוראים לשף?",
-     "איך נקראת המסעדה?",
-     "באיזו שכונה בניו יורק היא נמצאת?"
-    ],
-    "hard": [
-     "בכמה זמן אחרי הפתיחה הגיע הכוכב?",
-     "באיזו עיר נולד גרינברג?",
-     "איזה ציון קיבלה המסעדה באפליקציית Beli?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet — השף נדב גרינברג זכה בכוכב מישלן ראשון למסעדתו בניו יורק (15.12.2026)",
-     "url": "https://www.ynet.co.il/news/article/hjkl6gcxml"
-    },
-    {
-     "title": "ישראל היום — אחרי 10 חודשים בלבד: השף ישראלי קוטף כוכב מישלן בניו יורק (15.12.2026)",
-     "url": "https://www.israelhayom.co.il/food/food-news/article/22068287"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-16",
-   "ts": 1797375600,
-   "tr": {
-    "en": {
-     "title": "An Israeli chef won a first Michelin star in New York",
-     "easy": "An Israeli chef won a Michelin star.\nHis name is Nadav Greenberg.\nHis restaurant is in New York.\nIt opened less than ten months ago.\nThe restaurant is called Or Ash.",
-     "medium": "Israeli chef Nadav Greenberg won the first Michelin star for his restaurant \"Or Ash\" in Soho in Manhattan, New York. The restaurant opened last February, meaning the star arrived less than ten months after the opening. The cuisine is Mediterranean, with live-fire cooking inspired by the Levant, on a charcoal grill built especially for the restaurant. Greenberg was born in Jerusalem. Michelin inspectors described the menu as accessible, creative and meticulous. Or Ash is one of six restaurants in the city that received a first star this year. The news was published on December 15 in the newspapers ynet and Israel Hayom.",
-     "hard": "Israeli chef Nadav Greenberg won his first Michelin star for his restaurant \"Or'esh\", at the Michelin Guide ceremony in Manhattan. The restaurant is located on West Broadway street in the Soho neighborhood, and opened last February in partnership with the Catch Hospitality Group of restaurateur Eugene Rem. The star came less than ten months after the opening. The cuisine is Mediterranean, with cooking over an open fire inspired by the Levant, on a charcoal grill built especially for the restaurant and on Greenberg's Moroccan heritage. The name of the restaurant connects the words light and fire. Greenberg was born in Jerusalem, and in 2019 began working with chef Eyal Shani on opening \"North Miznon\" in Manhattan. In 2022 he took over the management of the kitchen of \"Shmone\", and the restaurant won a Michelin star in 2023 under his leadership. Michelin reviewers described the menu as accessible, creative and meticulous. The day before the recognition, the restaurant was ranked first in the new restaurants category for 2026 on the Beli app, with an average score of 9.5 out of 10. That same evening, chef Dan Barber's restaurant Blue Hill at Stone Barns in Tarrytown was awarded three stars. The articles also mention other Israeli chefs who received recognition from the guide: Assaf Granit, Moshik Roth and Gilad Peled.",
-     "questions": [
-      "Do you like food cooked over a fire? What did you like best to eat prepared this way?",
-      "In your opinion, what causes the success of a new restaurant?",
-      "Which dish from Israeli cuisine would you serve to guests from abroad?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Is Nadav Greenberg an Israeli chef?",
-       "Is his restaurant in New York?",
-       "Did he win a Michelin star?"
-      ],
-      "medium": [
-       "What is the chef's name?",
-       "What is the restaurant called?",
-       "In which New York neighborhood is it located?"
-      ],
-      "hard": [
-       "How long after the opening did the star arrive?",
-       "In which city was Greenberg born?",
-       "What score did the restaurant receive on the Beli app?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Израильский шеф-повар получил первую звезду Мишлен в Нью-Йорке",
-     "easy": "Израильский шеф-повар получил звезду Мишлен.\nЕго зовут Надав Гринберг.\nЕго ресторан находится в Нью-Йорке.\nОн открылся менее десяти месяцев назад.\nРесторан называется Ор Эш.",
-     "medium": "Израильский шеф-повар Надав Гринберг получил первую звезду Мишлен для своего ресторана «Ор Эш» в Сохо на Манхэттене, в Нью-Йорке. Ресторан открылся в феврале прошлого года, то есть звезда появилась менее чем через десять месяцев после открытия. Кухня средиземноморская, с приготовлением пищи на живом огне по мотивам Леванта, на угольном гриле, построенном специально для ресторана. Гринберг родился в Иерусалиме. Ресторанные критики Мишлен охарактеризовали меню как доступное, творческое и тщательное. «Ор Эш» — один из шести ресторанов в городе, получивших в этом году первую звезду. Новость была опубликована 15 декабря в газетах ynet и «Исраэль ха-йом».",
-     "hard": "Израильский шеф-повар Надав Гринберг получил первую звезду Мишлен для своего ресторана «Ор эш» (Or'esh) на церемонии гида Мишлен на Манхэттене. Ресторан находится на улице Уэст-Бродвей в районе Сохо и открылся в феврале прошлого года в партнерстве с группой Catch Hospitality Group ресторатора Юджина Рама. Звезда появилась меньше чем через 10 месяцев после открытия. Кухня средиземноморская, с приготовлением на живом огне в левантийском стиле, на угольном гриле, созданном специально для ресторана, и с опорой на марокканское наследие Гринберга. Название ресторана объединяет слова «ор» (свет) и «эш» (огонь). Гринберг родился в Иерусалиме, а в 2019 году начал работать с шеф-поваром Эялем Шани на открытии «Норт Мазнон» на Манхэттене. В 2022 году он возглавил кухню ресторана «Шмона», и под его руководством в 2023 году ресторан получил звезду Мишлен. Ресторанные критики Мишлен охарактеризовали меню как доступное, творческое и тщательно проработанное. За день до признания ресторан занял первое место в категории новых ресторанов 2026 года в приложении Beli со средней оценкой 9.5 из 10. В тот же вечер ресторан Blue Hill at Stone Barns шеф-повара Дэна Барбера в Тритауне поднялся до трех звезд. В статьях также упоминаются другие израильские шеф-повара, получившие признание гида: Асаф Гранит, Мошик Рот и Гилад Пелед.",
-     "questions": [
-      "Любите ли вы еду, приготовленную на огне? Что вам больше всего нравилось есть в таком виде?",
-      "Что, по вашему мнению, приносит успех новому ресторану?",
-      "Какое блюдо из израильской кухни вы бы подали гостям из-за границы?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Надав Гринберг — израильский шеф-повар?",
-       "Его ресторан находится в Нью-Йорке?",
-       "Он получил звезду Мишлен?"
-      ],
-      "medium": [
-       "Как зовут шеф-повара?",
-       "Как называется ресторан?",
-       "В каком районе Нью-Йорка он находится?"
-      ],
-      "hard": [
-       "Через какое время после открытия появилась звезда?",
-       "В каком городе родился Гринберг?",
-       "Какой балл получила ресторан в приложении Beli?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Un chef israelí ganó su primera estrella Michelin en Nueva York",
-     "easy": "Un chef israelí ganó una estrella Michelin.\nSe llama Nadav Greenberg.\nSu restaurante está en Nueva York.\nAbrió hace menos de diez meses.\nEl restaurante se llama Or Ash.",
-     "medium": "El chef israelí Nadav Greenberg ganó la primera estrella Michelin para su restaurante \"Or Ash\" en Soho, en Manhattan, Nueva York. El restaurante abrió el pasado febrero, es decir, la estrella llegó menos de diez meses después de la apertura. La cocina es mediterránea, con cocción a fuego vivo inspirada en el Levante, en una parrilla de carbón construida especialmente para el restaurante. Greenberg nació en Jerusalén. Los críticos de Michelin describieron el menú como accesible, creativo y meticuloso. Or Ash es uno de los seis restaurantes en la ciudad que recibieron este año una primera estrella. La noticia fue publicada el 15 de diciembre en los periódicos ynet y Israel Hayom.",
-     "hard": "El chef israelí Nadav Greenberg ganó su primera estrella Michelin para su restaurante \"Or'esh\" (Or'esh), en la ceremonia de la guía Michelin en Manhattan. El restaurante está ubicado en la calle West Broadway en el barrio de Soho, y abrió en febrero pasado en asociación con el grupo Catch Hospitality Group del restaurador Eugene Rem. La estrella llegó menos de diez meses después de la apertura. La cocina es mediterránea, con cocción a fuego vivo inspirada en el Levante, en una parrilla de carbón construida especialmente para el restaurante y basada en la herencia marroquí de Greenberg. El nombre del restaurante une las palabras luz y fuego. Greenberg nació en Jerusalén, y en 2019 comenzó a trabajar con el chef Eyal Shani en la apertura de \"North Miznon\" en Manhattan. En 2022 asumió la dirección de la cocina de \"Shmone\", y el restaurante ganó una estrella Michelin en 2023 bajo su liderazgo. Los críticos de Michelin describieron el menú como accesible, creativo y cuidado. Un día antes del reconocimiento, el restaurante fue clasificado en el primer lugar en la categoría de restaurantes nuevos para 2026 en la aplicación Beli, con una puntuación media de 9.5 sobre 10. Esa misma noche, el restaurante Blue Hill at Stone Barns del chef Dan Barber en Tarrytown subió a tres estrellas. En los artículos también se menciona a otros chefs israelíes que obtuvieron reconocimiento de la guía: Assaf Granit, Moshik Roth y Gilad Peled.",
-     "questions": [
-      "¿Les gusta la comida cocinada a fuego? ¿Qué es lo que más les ha gustado comer así?",
-      "¿Qué creen que hace que un nuevo restaurante tenga éxito?",
-      "¿Qué plato de la cocina israelí le servirían a invitados del extranjero?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Es Nadav Greenberg un chef israelí?",
-       "¿Está su restaurante en Nueva York?",
-       "¿Ganó una estrella Michelin?"
-      ],
-      "medium": [
-       "¿Cómo se llama el chef?",
-       "¿Cómo se llama el restaurante?",
-       "¿En qué barrio de Nueva York se encuentra?"
-      ],
-      "hard": [
-       "¿Cuánto tiempo después de la apertura llegó la estrella?",
-       "¿En qué ciudad nació Greenberg?",
-       "¿Qué puntuación recibió el restaurante en la aplicación Beli?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-16-world-1",
-   "topic": "world",
-   "title": "\"שמלת הנקמה\" של הנסיכה דיאנה נמכרה ב-7.2 מיליון דולר",
-   "easy": "שמלה של הנסיכה דיאנה נמכרה.\nהיא נמכרה במכירה פומבית בניו יורק.\nהמחיר היה 7.2 מיליון דולר.\nהקונה הוא איש עסקים מצ'ילה.\nהשמלה תוצג בתערוכה בפריז.",
-   "medium": "שמלה ידועה של הנסיכה דיאנה, שנקראת \"שמלת הנקמה\", נמכרה במכירה פומבית בניו יורק ב-7.2 מיליון דולר, סכום שיא, במכירה בסותביס ביום רביעי, 9 בדצמבר. עכשיו נחשף שם הקונה: חורחה יארור, בן 65, איש עסקים צ'יליאני ממוצא פלסטיני. יארור אמר שהיה מוכן לשלם אפילו יותר. דיאנה לבשה את השמלה ב-1994. יארור מחזיק כ-40 פריטים מהמלתחה של הנסיכה, והשמלה תוצג בתערוכה בפריז. הוא נכדו של מהגר פלסטיני מבית לחם, שהיה ממייסדי אחד הבנקים הגדולים בצ'ילה.",
-   "hard": "השמלה שנקראת \"שמלת הנקמה\" של הנסיכה דיאנה נמכרה בסותביס בניו יורק, ב-9 בדצמבר, ב-7.2 מיליון דולר, סכום שיא, ובו מחיר הפטיש 5.8 מיליון דולר. המכירה נערכה בסותביס ביום רביעי, 9 בדצמבר. הקונה, שנחשף עכשיו, הוא חורחה יארור, בן 65, איש עסקים צ'יליאני ממוצא פלסטיני. לדבריו, הוא היה מוכן לשלם אפילו יותר. דיאנה לבשה את השמלה ב-29 ביוני 1994, באירוע התרמה בגלריית סרפנטיין בלונדון. באותו ערב שודר ריאיון טלוויזיוני עם בעלה דאז, הנסיך צ'ארלס, שבו הודה שלא היה נאמן בנישואיו. השמלה שחורה, משי וחשופת כתפיים, והתקשורת קראה לה \"שמלת הנקמה\". המעצבת היא היוונייה כריסטינה סטמבוליאן, שעיצבה אותה ב-1991, ולדבריה דיאנה חשבה בהתחלה שהעיצוב נועז מדי. ב-1997 מכרה דיאנה את השמלה, לצד שמלות נוספות מארונה, בכריסטיס ניו יורק, בכ-39,000 לירות שטרלינג, והכסף הועבר לארגוני צדקה. ההערכה לפני המכירה הנוכחית הייתה 150 עד 300 אלף דולר. יארור מחזיק כ-40 פריטים מהמלתחה של הנסיכה, והשמלה תוצג בתערוכה בפריז. הוא נכדו של מהגר פלסטיני מבית לחם, שהיה ממייסדי אחד הבנקים הגדולים בצ'ילה.",
-   "questions": [
-    "האם אתם זוכרים את הנסיכה דיאנה? מה זכרתם ממנה?",
-    "מה לדעתכם גורם לאנשים לשלם סכומים גדולים על חפצים של אנשים מפורסמים?",
-    "אילו חפצים מהעבר הייתם שומרים כמזכרת?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם השמלה נמכרה ב-7.2 מיליון דולר?",
-     "האם הקונה הוא איש עסקים?",
-     "השמלה תוצג בפריז או בלונדון?"
-    ],
-    "medium": [
-     "מי הקונה של השמלה?",
-     "בכמה נמכרה השמלה?",
-     "איפה תוצג השמלה?"
-    ],
-    "hard": [
-     "באיזו שנה לבשה דיאנה את השמלה?",
-     "כמה פריטים מהמלתחה של דיאנה יש ליארור?",
-     "מאיזו עיר היה המהגר, סבו של יארור?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet — איש עסקים צ'יליאני-פלסטיני נחשף כרוכש \"שמלת הנקמה\" של הנסיכה דיאנה (15.12.2026)",
-     "url": "https://www.ynet.co.il/news/article/hyov3zrxxx"
-    },
-    {
-     "title": "ישראל היום — נקמה יקרה: השמלה של דיאנה נמכרה במיליוני דולרים (10.12.2026)",
-     "url": "https://www.israelhayom.co.il/forreal/global/article/22035037"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-16",
-   "ts": 1797375600,
-   "tr": {
-    "en": {
-     "title": "Princess Diana's \"revenge dress\" sold for 7.2 million dollars",
-     "easy": "A dress belonging to Princess Diana was sold.\nIt was sold at an auction in New York.\nThe price was 7.2 million dollars.\nThe buyer is a businessman from Chile.\nThe dress will be exhibited in an exhibition in Paris.",
-     "medium": "A well-known dress of Princess Diana, called the \"revenge dress\", was sold at an auction in New York for 7.2 million dollars, a record sum, at a Sotheby's auction on Wednesday, December 9. Now the buyer's name has been revealed: Jorge Yarur, 65, a Chilean businessman of Palestinian descent. Yarur said he was willing to pay even more. Diana wore the dress in 1994. Yarur owns about 40 items from the princess's wardrobe, and the dress will be exhibited in Paris. He is the grandson of a Palestinian immigrant from Bethlehem, who was one of the founders of one of the largest banks in Chile.",
-     "hard": "The dress called Princess Diana's \"revenge dress\" was sold at Sotheby's in New York, on December 9, for 7.2 million dollars, a record sum, which includes a hammer price of 5.8 million dollars. The sale took place at Sotheby's on Wednesday, December 9. The buyer, who is now revealed, is Jorge Yarur, 65, a Chilean businessman of Palestinian descent. According to him, he was willing to pay even more. Diana wore the dress on June 29, 1994, at a fundraising event at the Serpentine Gallery in London. That same evening, a television interview was broadcast with her then-husband, Prince Charles, in which he admitted he was not faithful in his marriage. The dress is black, made of silk and off-the-shoulder, and the media called it the \"revenge dress\". The designer is the Greek Christina Stambolian, who designed it in 1991, and according to her, Diana initially thought the design was too daring. In 1997 Diana sold the dress, alongside other dresses from her closet, at Christie's New York, for about 39,000 British pounds, and the money was transferred to charities. The pre-sale estimate for the current auction was 150 to 300 thousand dollars. Yarur owns about 40 items from the princess's wardrobe, and the dress will be exhibited in Paris. He is the grandson of a Palestinian immigrant from Bethlehem, who was one of the founders of one of the largest banks in Chile.",
-     "questions": [
-      "Do you remember Princess Diana? What do you remember about her?",
-      "In your opinion, what makes people pay large sums for items belonging to famous people?",
-      "Which items from the past would you keep as a memento?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Was the dress sold for 7.2 million dollars?",
-       "Is the buyer a businessman?",
-       "Will the dress be exhibited in Paris or in London?"
-      ],
-      "medium": [
-       "Who is the buyer of the dress?",
-       "For how much was the dress sold?",
-       "Where will the dress be displayed?"
-      ],
-      "hard": [
-       "In what year did Diana wear the dress?",
-       "How many items from Diana's wardrobe does Jarrar have?",
-       "From which city was the immigrant, Jarrar's grandfather?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "«Платье мести» принцессы Дианы было продано за 7.2 миллиона долларов",
-     "easy": "Платье принцессы Дианы было продано.\nОно было продано на аукционе в Нью-Йорке.\nЦена составила 7.2 миллиона долларов.\nПокупатель — бизнесмен из Чили.\nПлатье будет выставлено на выставке в Париже.",
-     "medium": "Известное платье принцессы Дианы, которое называют «платьем мести», было продано на аукционе в Нью-Йорке за 7.2 миллиона долларов, что стало рекордной суммой, на торгах Sotheby's в среду, 9 декабря. Теперь раскрыто имя покупателя: Хорхе Ярур, 65 лет, чилийский бизнесмен палестинского происхождения. Ярур заявил, что был готов заплатить еще больше. Диана надевала это платье в 1994 году. Ярур владеет примерно 40 предметами из гардероба принцессы, и платье будет выставлено на выставке в Париже. Он внук палестинского иммигранта из Вифлеема, который был одним из основателей одного из крупнейших банков Чили.",
-     "hard": "Платье принцессы Дианы, известное как «платье мести», было продано на аукционе Sotheby's в Нью-Йорке 9 декабря за 7.2 миллиона долларов, что является рекордной суммой, причем цена молотка составила 5.8 миллиона долларов. Торги прошли на аукционе Sotheby's в среду, 9 декабря. Покупателем, чье имя теперь раскрыто, является Хорхе Ярур, 65 лет, чилийский бизнесмен палестинского происхождения. По его словам, он был готов заплатить даже больше. Диана надевала это платье 29 июня 1994 года на благотворительный вечер в галерее Серпентайн в Лондоне. В тот вечер вышло в эфир телевизионное интервью с ее тогдашним мужем, принцем Чарльзом, в котором он признался, что был не верен в браке. Платье черное, из шелка и с открытыми плечами, и пресса назвала его «платьем мести». Дизайнером является гречанка Кристина Стамболян, которая создала его в 1991 году, и, по ее словам, Диана сначала посчитала дизайн слишком смелым. В 1997 году Диана продала это платье вместе с другими нарядами из своего гардероба на аукционе Christie's в Нью-Йорке примерно за 39,000 фунтов стерлингов, и вырученные деньги были переданы благотворительным организациям. Оценка перед нынешним аукционом составляла от 150 до 300 тысяч долларов. Ярур владеет примерно 40 предметами из гардероба принцессы, и платье будет выставлено на выставке в Париже. Он внук палестинского иммигранта из Вифлеема, который был одним из основателей одного из крупнейших банков Чили.",
-     "questions": [
-      "Помните ли вы принцессу Диану? Что вам запомнилось из того, что с ней связано?",
-      "Как вы думаете, что заставляет людей платить огромные суммы за вещи известных людей?",
-      "Какие вещи из прошлого вы бы сохранили на память?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Платье было продано за 7.2 миллиона долларов?",
-       "Покупатель — бизнесмен?",
-       "Платье будет выставлено в Париже или в Лондоне?"
-      ],
-      "medium": [
-       "Кто является покупателем платья?",
-       "За сколько было продано платье?",
-       "Где будет выставлено платье?"
-      ],
-      "hard": [
-       "В каком году Диана надевала это платье?",
-       "Сколько вещей из гардероба Дианы есть у Ярура?",
-       "Из какого города был эмигрант, дедушка Ярура?"
-      ]
-     }
-    },
-    "es": {
-     "title": "El \"vestido de la venganza\" de la princesa Diana se vendió por 7.2 millones de dólares",
-     "easy": "Un vestido de la princesa Diana fue vendido.\nFue vendido en una subasta en Nueva York.\nEl precio fue de 7.2 millones de dólares.\nEl comprador es un empresario de Chile.\nEl vestido será expuesto en una exposición en París.",
-     "medium": "Un vestido conocido de la princesa Diana, llamado el \"vestido de la venganza\", fue vendido en una subasta en Nueva York por 7.2 millones de dólares, una cifra récord, en una subasta en Sotheby's el miércoles 9 de diciembre. Ahora se ha revelado el nombre del comprador: Jorge Yarur, de 65 años, un empresario chileno de origen palestino. Yarur dijo que estaba dispuesto a pagar aún más. Diana usó el vestido en 1994. Yarur posee unos 40 artículos del guardarropa de la princesa, y el vestido será expuesto en una exposición en París. Es nieto de un inmigrante palestino de Belén, que fue uno de los fundadores de uno de los bancos más grandes de Chile.",
-     "hard": "El vestido llamado el \"vestido de la venganza\" de la princesa Diana fue vendido en Sotheby's en Nueva York, el 9 de diciembre, por 7.2 millones de dólares, una cifra récord, que incluye un precio de martillo de 5.8 millones de dólares. La venta se llevó a cabo en Sotheby's el miércoles 9 de diciembre. El comprador, que ahora ha sido revelado, es Jorge Yarur, de 65 años, un empresario chileno de origen palestino. Según dijo, estaba dispuesto a pagar aún más. Diana usó el vestido el 29 de junio de 1994, en un evento benéfico en la Serpentine Gallery en Londres. Esa misma noche se transmitió una entrevista televisiva con su entonces esposo, el príncipe Carlos, en la que admitió que no había sido fiel en su matrimonio. El vestido es negro, de seda y de hombros descubiertos, y la prensa lo llamó el \"vestido de la venganza\". La diseñadora es la griega Christina Stambolian, quien lo diseñó en 1991, y según ella, Diana pensó al principio que el diseño era demasiado atrevido. En 1997, Diana vendió el vestido, junto con otros vestidos de su armario, en Christie's Nueva York, por unas 39,000 libras esterlinas, y el dinero fue donado a organizaciones benéficas. La estimación antes de la venta actual era de 150 a 300 mil dólares. Yarur posee unos 40 artículos del guardarropa de la princesa, y el vestido será expuesto en una exposición en París. Es nieto de un inmigrante palestino de Belén, que fue uno de los fundadores de uno de los bancos más grandes de Chile.",
-     "questions": [
-      "¿Recuerdan a la princesa Diana? ¿Qué recuerdan de ella?",
-      "¿Qué creen que hace que la gente pague grandes sumas por objetos de personas famosas?",
-      "¿Qué objetos del pasado guardarían como recuerdo?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Se vendió el vestido por 7.2 millones de dólares?",
-       "¿Es el comprador un empresario?",
-       "¿El vestido será expuesto en París o en Londres?"
-      ],
-      "medium": [
-       "¿Quién es el comprador del vestido?",
-       "¿Por cuánto se vendió el vestido?",
-       "¿Dónde se exhibirá el vestido?"
-      ],
-      "hard": [
-       "¿En qué año usó Diana el vestido?",
-       "¿Cuántos artículos del guardarropa de Diana tiene Julien?",
-       "¿De qué ciudad era el inmigrante, el abuelo de Julien?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-16-weather-1",
-   "topic": "weather",
-   "title": "קר מהרגיל: גשם וסופות רעמים עד יום חמישי",
-   "easy": "היום, רביעי, קר מהרגיל.\nבצפון ובחוף יורד גשם.\nיש גם סופות רעמים.\nבלילה הגשם מתחזק.\nביום חמישי הגשם נחלש.\nביום שישי יתחמם קצת.",
-   "medium": "היום, רביעי, קר מהרגיל. בצפון ובמישור החוף יורד גשם עם סופות רעמים, ואחר הצהריים צפוי גשם קל מקומי גם בדרום. הטמפרטורות יורדות ונשארות נמוכות מהרגיל. בלילה שבין רביעי לחמישי הגשם מתחזק, וצפויות הצפות לאורך החוף ושיטפונות בנחלי מדבר יהודה ובים המלח. ביום חמישי יורד גשם לסירוגין מהצפון ועד מרכז הנגב, עם סופות רעמים, והוא נחלש בהדרגה במהלך היום. נושבות רוחות ברוב האזורים. ביום שישי יתחמם קצת, אבל עדיין יהיה קר מהרגיל לעונה.",
-   "hard": "לפי תחזית ynet שפורסמה בבוקר יום שלישי, 15 בדצמבר, בשעה 05:56, בימים הקרובים יהיה קר מהרגיל, עם גשם וסופות רעמים. ביום שלישי היה גשם מקומי קל בצפון ולאורך החוף. היום, רביעי, הגשם בצפון ובמישור החוף ממשיך עם סופות רעמים, ואחר הצהריים צפוי גשם מקומי קל גם בדרום. הטמפרטורות יורדות ונשארות נמוכות מהרגיל. בלילה שבין רביעי לחמישי הגשמים מתחזקים, וצפויות הצפות לאורך החוף ושיטפונות בנחלי מדבר יהודה ובים המלח. יש גם חשש להצפות במישור החוף הדרומי והמרכזי, ובנחלי הערבה וצפון מערב הנגב. ביום חמישי יורד גשם לפרקים מהצפון ועד מרכז הנגב, עם סופות רעמים, והגשם נחלש ופוחת בהדרגה במהלך היום, כשרוחות נושבות ברוב האזורים. ביום שישי יתחמם, אך עדיין יהיה קר מהרגיל. בתחזית ליום שלישי נרשמו טווחי טמפרטורות: ירושלים 6 עד 12 מעלות, תל אביב 12 עד 17, חיפה 13 עד 17, באר שבע 6 עד 15 ואילת 12 עד 21. התחזית אינה מציינת אזהרה רשמית, ואינה מתייחסת למצב הים או לשלג.",
-   "questions": [
-    "איך אתם אוהבים את החורף? מה אתם עושים כשיורד גשם?",
-    "מה זכרתם מחורף גשום בילדותכם?",
-    "איך אפשר להתכונן ליום גשום וקר?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם היום קר מהרגיל?",
-     "האם יורד גשם בצפון?",
-     "ביום חמישי הגשם מתחזק או נחלש?"
-    ],
-    "medium": [
-     "איפה יורד היום גשם עם סופות רעמים?",
-     "מתי הגשם מתחזק?",
-     "איזה יום צפוי להתחמם?"
-    ],
-    "hard": [
-     "איפה צפויים שיטפונות בלילה שבין רביעי לחמישי?",
-     "עד איזה אזור יורד גשם ביום חמישי?",
-     "מה הטמפרטורות שנרשמו בירושלים בתחזית ליום שלישי?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet — התחזית: קר מהרגיל, לקראת ימים גשומים שילוו בסופות רעמים וחשש מהצפות (15.12.2026)",
-     "url": "https://www.ynet.co.il/news/article/6677mueo6"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-16",
-   "ts": 1797375600,
-   "tr": {
-    "en": {
-     "title": "Colder than usual: rain and thunderstorms until Thursday",
-     "easy": "Today, Wednesday, it is colder than usual.\nIn the north and along the coast, it is raining.\nThere are also thunderstorms.\nAt night the rain intensifies.\nOn Thursday the rain weakens.\nOn Friday it will get a bit warmer.",
-     "medium": "Today, Wednesday, it is colder than usual. In the north and the coastal plain, there is rain with thunderstorms, and in the afternoon, light local rain is also expected in the south. Temperatures are dropping and remaining lower than usual. During the night between Wednesday and Thursday, the rain intensifies, and flooding is expected along the coast as well as flash floods in the streams of the Judean Desert and the Dead Sea. On Thursday, intermittent rain falls from the north to the center of the Negev, with thunderstorms, and it gradually weakens during the day. Winds are blowing in most areas. On Friday it will get a bit warmer, but it will still be colder than usual for the season.",
-     "hard": "According to the ynet forecast published on Tuesday morning, December 15, at 05:56, in the coming days it will be colder than usual, with rain and thunderstorms. On Tuesday there was light local rain in the north and along the coast. Today, Wednesday, the rain in the north and the coastal plain continues with thunderstorms, and in the afternoon light local rain is also expected in the south. Temperatures are dropping and remaining lower than usual. During the night between Wednesday and Thursday, the rains intensify, and flooding is expected along the coast and flash floods in the streams of the Judean Desert and the Dead Sea. There is also a concern of flooding in the southern and central coastal plain, and in the streams of the Arava and the northwest Negev. On Thursday, sporadic rain falls from the north to the center of the Negev, with thunderstorms, and the rain weakens and gradually decreases during the day, as winds blow in most areas. On Friday it will warm up, but it will still be colder than usual. In the forecast for Tuesday, temperature ranges were recorded: Jerusalem 6 to 12 degrees, Tel Aviv 12 to 17, Haifa 13 to 17, Beersheba 6 to 15, and Eilat 12 to 21. The forecast does not mention an official warning, and does not refer to the state of the sea or snow.",
-     "questions": [
-      "How do you like the winter? What do you do when it rains?",
-      "What did you remember from a rainy winter in your childhood?",
-      "How can one prepare for a rainy and cold day?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Is it colder than usual today?",
-       "Is it raining in the north?",
-       "On Thursday, does the rain intensify or weaken?"
-      ],
-      "medium": [
-       "Where is it raining today with thunderstorms?",
-       "When does the rain intensify?",
-       "Which day is expected to warm up?"
-      ],
-      "hard": [
-       "Where are flash floods expected during the night between Wednesday and Thursday?",
-       "Up to which area does rain fall on Thursday?",
-       "What were the temperatures recorded in Jerusalem in the Tuesday forecast?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Холоднее обычного: дождь и грозы до четверга",
-     "easy": "Сегодня, в среду, холоднее обычного.\nНа севере и побережье идет дождь.\nБывают и грозы.\nНочью дождь усиливается.\nВ четверг дождь ослабевает.\nВ пятницу немного потеплеет.",
-     "medium": "Сегодня, в среду, холоднее обычного. На севере и в прибрежной равнине идет дождь с грозами, а во второй половине дня ожидается слабый местный дождь и на юге. Температура падает и остается ниже обычного. В ночь со среды на четверг дождь усиливается, и ожидаются затопления вдоль побережья и наводнения в руслах рек Иудейской пустыни и Мертвого моря. В четверг идет дождь временами от севера и до центра Негева, с грозами, и он постепенно ослабевает в течение дня. В большинстве районов дуют ветра. В пятницу немного потеплеет, но все равно будет холоднее обычного для этого сезона.",
-     "hard": "Согласно прогнозу ynet, опубликованному утром во вторник, 15 декабря, в 05:56, в ближайшие дни будет холоднее обычного, с дождем и грозами. Во вторник шел слабый местный дождь на севере и вдоль побережья. Сегодня, в среду, дождь на севере и в прибрежной равнине продолжается с грозами, а во второй половине дня ожидается слабый местный дождь и на юге. Температура падает и остается ниже обычного. В ночь со среды на четверг дожди усиливаются, и ожидаются затопления вдоль побережья и наводнения в руслах рек Иудейской пустыни и Мертвого моря. Существует также опасение затоплений в южной и центральной прибрежной равнине, а также в руслах рек Арава и северо-западного Негева. В четверг идет дождь временами от севера и до центра Негева, с грозами, и дождь постепенно ослабевает и уменьшается в течение дня, в то время как в большинстве районов дуют ветра. В пятницу потеплеет, но все равно будет холоднее обычного. В прогнозе на вторник были указаны диапазоны температур: Иерусалим от 6 до 12 градусов, Тель-Авив от 12 до 17, Хайфа от 13 до 17, Беэр-Шева от 6 до 15 и Эйлат от 12 до 21. Прогноз не указывает официального предупреждения и не касается состояния моря или снега.",
-     "questions": [
-      "Как вы любите зиму? Что вы делаете, когда идет дождь?",
-      "Что вы запомнили из дождливой зимы в своем детстве?",
-      "Как можно подготовиться к дождливому и холодному дню?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Сегодня холоднее обычного?",
-       "На севере идет дождь?",
-       "В четверг дождь усиливается или ослабевает?"
-      ],
-      "medium": [
-       "Где сегодня идет дождь с грозами?",
-       "Когда дождь усиливается?",
-       "Какой день, как ожидается, будет теплее?"
-      ],
-      "hard": [
-       "Где ожидаются наводнения в ночь со среды на четверг?",
-       "До какого района идет дождь в четверг?",
-       "Какие температуры были зарегистрированы в Иерусалиме в прогнозе на вторник?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Más frío de lo habitual: lluvia y tormentas eléctricas hasta el jueves",
-     "easy": "Hoy, miércoles, hace más frío de lo habitual.\nEn el norte y en la costa llueve.\nTambién hay tormentas eléctricas.\nPor la noche la lluvia se intensifica.\nEl jueves la lluvia se debilita.\nEl viernes hará un poco más de calor.",
-     "medium": "Hoy, miércoles, hace más frío de lo habitual. En el norte y en la llanura costera llueve con tormentas eléctricas, y por la tarde se espera lluvia ligera local también en el sur. Las temperaturas bajan y se mantienen más bajas de lo habitual. En la noche entre el miércoles y el jueves la lluvia se intensifica, y se esperan inundaciones a lo largo de la costa y riadas en los arroyos del desierto de Judea y del mar Muerto. El jueves llueve de forma intermitente desde el norte hasta el centro del Néguev, con tormentas eléctricas, y se debilita gradualmente durante el día. Soplan vientos en la mayoría de las zonas. El viernes hará un poco más de calor, pero todavía hará más frío de lo habitual para la temporada.",
-     "hard": "Según el pronóstico de ynet publicado por la mañana del martes, 15 de diciembre, a las 05:56, en los próximos días hará más frío de lo habitual, con lluvia y tormentas eléctricas. El martes hubo lluvia local ligera en el norte y a lo largo de la costa. Hoy, miércoles, la lluvia en el norte y en la llanura costera continúa con tormentas eléctricas, y por la tarde se espera lluvia local ligera también en el sur. Las temperaturas bajan y se mantienen más bajas de lo habitual. En la noche entre el miércoles y el jueves las lluvias se intensifican, y se esperan inundaciones a lo largo de la costa y riadas en los arroyos del desierto de Judea y del mar Muerto. También hay temor de inundaciones en la llanura costera del sur y del centro, y en los arroyos de la Aravá y del noroeste del Néguev. El jueves llueve a intervalos desde el norte hasta el centro del Néguev, con tormentas eléctricas, y la lluvia se debilita y disminuye gradualmente durante el día, mientras soplan vientos en la mayoría de las zonas. El viernes hará calor, pero todavía hará más frío de lo habitual. En el pronóstico para el martes se registraron rangos de temperatura: Jerusalén 6 a 12 grados, Tel Aviv 12 a 17, Haifa 13 a 17, Beerseba 6 a 15 y Eilat 12 a 21. El pronóstico no indica una advertencia oficial, y no se refiere al estado del mar ni a la nieve.",
-     "questions": [
-      "¿Cómo les gusta el invierno? ¿Qué hacen cuando llueve?",
-      "¿Qué recuerdan de un invierno lluvioso en su infancia?",
-      "¿Cómo se puede preparar uno para un día lluvioso y frío?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Hace hoy más frío de lo habitual?",
-       "¿Llueve en el norte?",
-       "¿El jueves la lluvia se intensifica o se debilita?"
-      ],
-      "medium": [
-       "¿Dónde llueve hoy con tormentas eléctricas?",
-       "¿Cuándo se intensifica la lluvia?",
-       "¿Qué día se espera que haga más calor?"
-      ],
-      "hard": [
-       "¿Dónde se esperan riadas en la noche entre el miércoles y el jueves?",
-       "¿Hasta qué zona llueve el jueves?",
-       "¿Cuáles son las temperaturas que se registraron en Jerusalén en el pronóstico para el martes?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-16-onthisday-1",
-   "topic": "onthisday",
-   "title": "16 בדצמבר 1968: ספרד ביטלה את צו הגירוש של יהודי ספרד",
-   "easy": "בשנת 1492 גורשו יהודים מספרד.\nהמלכים איזבלה ופרדיננד חתמו על הצו.\nב-16 בדצמבר 1968 הצו בוטל.\nזה היה ביטול סמלי.\nבשנת 2015 ספרד נתנה אזרחות לצאצאים.",
-   "medium": "ב-31 במרץ 1492 חתמו המלכים איזבלה ופרדיננד על צו שגירש מספרד את היהודים שלא התנצרו. הצו נקרא צו אלהמברה. ב-16 בדצמבר 1968, לפני 58 שנה, הצו בוטל רשמית, בביטול סמלי, בימי שלטונו של פרנסיסקו פרנקו. ב-1992, בטקס לציון 500 שנה לצו, התפלל מלך ספרד חואן קרלוס עם נשיא ישראל חיים הרצוג בבית הכנסת \"בית יעקב\" במדריד. ב-2015 העבירה ספרד חוק שאפשר אזרחות ספרדית לצאצאי המגורשים. עד נובמבר 2015 קיבלו אזרחות כ-4,300 איש.",
-   "hard": "ב-31 במרץ 1492 חתמו המלכים הקתוליים איזבלה הראשונה מקסטיליה ופרדיננד השני מארגון על צו אלהמברה, שגירש מספרד את היהודים שלא התנצרו, עד 31 ביולי 1492. לפי ויקיפדיה, אין מספר מוסכם של המגורשים, ומטרת הצו הייתה להפחית את השפעת היהודים על האנוסים, יהודים שהתנצרו, ולמנוע מהם לקיים בסתר את דתם הקודמת.  והמספר כנראה נמוך מ-100,000, ואולי אפילו כ-40,000 איש. בנוסף, כ-200,000 יהודים התנצרו כדי להישאר בספרד. ב-16 בדצמבר 1968, לפני 58 שנה, הצו בוטל רשמית, ביטול סמלי שבא מאה שנים אחרי שיהודים החלו לקיים בפומבי את דתם בספרד, על ידי משטרו של פרנסיסקו פרנקו, בעקבות המועצה הוותיקנית השנייה. ב-1992, בטקס לציון 500 שנה לצו, התפלל מלך ספרד חואן קרלוס, עם כיפה, יחד עם נשיא ישראל חיים הרצוג וחברי הקהילה היהודית בבית הכנסת \"בית יעקב\" במדריד. ב-2015 העבירה ממשלת ספרד חוק שאפשר אזרחות כפולה לצאצאי יהודים ספרדים, שיוכיחו שהם צאצאי המגורשים. עד נובמבר 2015 קיבלו אזרחות כ-4,300 איש. החוק פג ב-2019. צאצאי המגורשים מחצי האי האיברי יכולים עדיין לבקש אזרחות פורטוגלית.",
-   "questions": [
-    "האם יש במשפחתכם שורשים ספרדיים או מסורת של יהודי ספרד? מה אתם יודעים עליהם?",
-    "מה לדעתכם משמעות ביטול סמלי של החלטה ישנה?",
-    "אילו מנהגים או מאכלים של יהודי ספרד אתם מכירים?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם הצו בוטל ב-1968?",
-     "האם איזבלה ופרדיננד חתמו על הצו?",
-     "הצו בוטל לפני או אחרי 2015?"
-    ],
-    "medium": [
-     "מי חתם על הצו ב-1492?",
-     "מתי הצו בוטל?",
-     "איזה חוק העבירה ספרד ב-2015?"
-    ],
-    "hard": [
-     "כמה אנשים קיבלו אזרחות ספרדית עד נובמבר 2015?",
-     "איפה התפלל חואן קרלוס עם הנשיא הרצוג ב-1992?",
-     "מי שלט בספרד כשהצו בוטל ב-1968?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ויקיפדיה (באנגלית) — Alhambra Decree (נקרא 15.12.2026)",
-     "url": "https://en.wikipedia.org/wiki/Alhambra_Decree"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-16",
-   "ts": 1797375600,
-   "tr": {
-    "en": {
-     "title": "December 16, 1968: Spain cancelled the expulsion decree of the Jews of Spain",
-     "easy": "In 1492 Jews were expelled from Spain.\nKings Isabella and Ferdinand signed the decree.\nOn December 16, 1968 the decree was cancelled.\nThis was a symbolic cancellation.\nIn 2015 Spain granted citizenship to descendants.",
-     "medium": "On March 31, 1492, Kings Isabella and Ferdinand signed a decree that expelled from Spain the Jews who did not convert. The decree was called the Alhambra Decree. On December 16, 1968, 58 years ago, the decree was officially cancelled, in a symbolic cancellation, during the rule of Francisco Franco. In 1992, at a ceremony marking 500 years since the decree, King Juan Carlos of Spain prayed with Israel's President Chaim Herzog at the \"Beth Yaacov\" Synagogue in Madrid. In 2015 Spain passed a law that allowed Spanish citizenship to the descendants of the expellees. By November 2015 about 4,300 people received citizenship.",
-     "hard": "On March 31, 1492, the Catholic Monarchs Isabella I of Castile and Ferdinand II of Aragon signed the Alhambra Decree, which expelled from Spain the Jews who did not convert to Christianity, by July 31, 1492. According to Wikipedia, there is no agreed-upon number of expellees, and the purpose of the decree was to reduce the influence of Jews on the conversos, Jews who converted, and to prevent them from secretly practicing their previous religion. And the number is probably lower than 100,000, and perhaps even about 40,000 people. In addition, about 200,000 Jews converted in order to remain in Spain. On December 16, 1968, 58 years ago, the decree was officially revoked, a symbolic revocation that came a hundred years after Jews began to publicly practice their religion in Spain, by the regime of Francisco Franco, following the Second Vatican Council. In 1992, at a ceremony marking 500 years since the decree, the King of Spain Juan Carlos, wearing a kippah, prayed together with the President of Israel Chaim Herzog and members of the Jewish community at the \"Beth Yaacov\" Synagogue in Madrid. In 2015, the Spanish government passed a law that allowed dual citizenship for descendants of Sephardic Jews, who prove they are descendants of the expellees. By November 2015, about 4,300 people received citizenship. The law expired in 2019. Descendants of the expellees from the Iberian Peninsula can still apply for Portuguese citizenship.",
-     "questions": [
-      "Do you have Spanish roots or a Sephardic Jewish tradition in your family? What do you know about them?",
-      "What in your opinion is the meaning of a symbolic revocation of an old decision?",
-      "Which customs or dishes of Sephardic Jews do you know?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Was the decree revoked in 1968?",
-       "Did Isabella and Ferdinand sign the decree?",
-       "Was the decree revoked before or after 2015?"
-      ],
-      "medium": [
-       "Who signed the decree in 1492?",
-       "When was the decree revoked?",
-       "What law did Spain pass in 2015?"
-      ],
-      "hard": [
-       "How many people received Spanish citizenship by November 2015?",
-       "Where did Juan Carlos pray with President Herzog in 1992?",
-       "Who ruled Spain when the decree was revoked in 1968?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "16 декабря 1968 года: Испания отменила указ об изгнании испанских евреев",
-     "easy": "В 1492 году евреи были изгнаны из Испании.\nКороли Изабелла и Фердинанд подписали указ.\n16 декабря 1968 года указ был отменен.\nЭто была символическая отмена.\nВ 2015 году Испания предоставила гражданство потомкам.",
-     "medium": "31 марта 1492 года короли Изабелла и Фердинанд подписали указ, изгонявший из Испании тех евреев, которые не приняли христианство. Указ назывался Альгамбрским декретом. 16 декабря 1968 года, 58 лет назад, указ был официально отменен в ходе символической отмены во времена правления Франсиско Франко. В 1992 году на церемонии в честь 500-летия издания указа король Испании Хуан Карлос молился вместе с президентом Израиля Хаимом Герцогом в синагоге «Бейт Яаков» в Мадриде. В 2015 году Испания приняла закон, разрешивший испанское гражданство потомкам изгнанников. До ноября 2015 года гражданство получили около 4300 человек.",
-     "hard": "31 марта 1492 года католические короли Изабелла I Кастильская и Фердинанд II Арагонский подписали Альгамбрский декрет, изгнавший из Испании евреев, которые не приняли христианство, до 31 июля 1492 года. Согласно Википедии, общепринятого числа изгнанных нет, и целью декрета было уменьшить влияние евреев на марранов, евреев, принявших христианство, и помешать им тайно исповедовать свою прежнюю религию. И число, по-видимому, ниже 100,000, а возможно, даже около 40,000 человек. Кроме того, около 200,000 евреев приняли христианство, чтобы остаться в Испании. 16 декабря 1968 года, 58 лет назад, декрет был официально отменен — символическая отмена, последовавшая спустя сто лет после того, как евреи начали открыто исповедовать свою религию в Испании, режимом Франсиско Франко в результате Второго Ватиканского собора. В 1992 году на церемонии в память 500-летия декрета король Испании Хуан Карлос в кипе молился вместе с президентом Израиля Хаимом Герцогом и членами еврейской общины в синагоге «Бейт-Яаков» в Мадриде. В 2015 году правительство Испании приняло закон, разрешающий двойное гражданство потомкам сефардских евреев, которые докажут, что они являются потомками изгнанных. К ноябрю 2015 года гражданство получили около 4,300 человек. Действие закона истекло в 2019 году. Потомки изгнанных с Пиренейского полуострова до сих пор могут запросить португальское гражданство.",
-     "questions": [
-      "Есть ли в вашей семье сефардские корни или традиция испанских евреев? Что вы о них знаете?",
-      "Каково, по вашему мнению, значение символической отмены старого решения?",
-      "Какие обычаи или блюда испанских евреев вы знаете?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Был ли декрет отменен в 1968 году?",
-       "Подписали ли Изабелла и Фердинанд указ?",
-       "Был ли указ отменен до или после 2015 года?"
-      ],
-      "medium": [
-       "Кто подписал указ в 1492 году?",
-       "Когда указ был отменен?",
-       "Какой закон Испания приняла в 2015 году?"
-      ],
-      "hard": [
-       "Сколько людей получили испанское гражданство до ноября 2015 года?",
-       "Где молился Хуан Карлос с президентом Герцогом в 1992 году?",
-       "Кто правил в Испании, когда указ был отменен в 1968 году?"
-      ]
-     }
-    },
-    "es": {
-     "title": "16 de diciembre de 1968: España anuló el decreto de expulsión de los judíos de España",
-     "easy": "En el año 1492 los judíos fueron expulsados de España.\nLos reyes Isabel y Fernando firmaron el decreto.\nEl 16 de diciembre de 1968 el decreto fue anulado.\nEsta fue una anulación simbólica.\nEn el año 2015 España otorgó ciudadanía a los descendientes.",
-     "medium": "El 31 de marzo de 1492 los reyes Isabel y Fernando firmaron un decreto que expulsó de España a los judíos que no se convirtieron. El decreto se llamó el decreto de la Alhambra. El 16 de diciembre de 1968, hace 58 años, el decreto fue anulado oficialmente, en una anulación simbólica, en los días del gobierno de Francisco Franco. En 1992, en una ceremonia para conmemorar 500 años del decreto, el rey de España Juan Carlos rezó con el presidente de Israel Chaim Herzog en la sinagoga \"Bet Yaakov\" en Madrid. En 2015 España aprobó una ley que permitió la ciudadanía española a los descendientes de los expulsados. Hasta noviembre de 2015 recibieron la ciudadanía unas 4,300 personas.",
-     "hard": "El 31 de marzo de 1492, los Reyes Católicos, Isabel I de Castilla y Fernando II de Aragón, firmaron el Edicto de Granada, que expulsó de España a los judíos que no se convirtieron al cristianismo antes del 31 de julio de 1492. Según Wikipedia, no hay una cifra acordada de expulsados, y el objetivo del edicto era reducir la influencia de los judíos sobre los conversos, judíos que se convirtieron, y evitar que siguieran practicando en secreto su religión anterior. Y el número probablemente sea inferior a 100,000, y quizás incluso alrededor de 40,000 personas. Además, unos 200,000 judíos se convirtieron para quedarse en España. El 16 de diciembre de 1968, hace 58 años, el edicto fue anulado oficialmente, una anulación simbólica que llegó cien años después de que los judíos comenzaran a practicar públicamente su religión en España, por el régimen de Francisco Franco, a raíz del Concilio Vaticano II. En 1992, en una ceremonia para conmemorar los 500 años del edicto, el rey de España Juan Carlos, con kipá, rezó junto con el presidente de Israel Chaim Herzog y miembros de la comunidad judía en la sinagoga Bet Yaakov de Madrid. En 2015, el gobierno español aprobó una ley que permitía la doble nacionalidad a los descendientes de judíos sefardíes que demostraran ser descendientes de los expulsados. Hasta noviembre de 2015, unas 4,300 personas obtuvieron la nacionalidad. La ley expiró en 2019. Los descendientes de los expulsados de la península ibérica todavía pueden solicitar la nacionalidad portuguesa.",
-     "questions": [
-      "¿Tienen ustedes raíces sefardíes o alguna tradición de los judíos de España en su familia? ¿Qué saben acerca de ellos?",
-      "¿Cuál consideran ustedes que es el significado de la anulación simbólica de una decisión antigua?",
-      "¿Qué costumbres o platos de los judíos de España conocen ustedes?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Fue anulado el edicto en 1968?",
-       "¿Firmaron Isabel y Fernando el edicto?",
-       "¿Fue anulado el edicto antes o después de 2015?"
-      ],
-      "medium": [
-       "¿Quién firmó el edicto en 1492?",
-       "¿Cuándo se anuló el edicto?",
-       "¿Qué ley aprobó España en 2015?"
-      ],
-      "hard": [
-       "¿Cuántas personas obtuvieron la nacionalidad española hasta noviembre de 2015?",
-       "¿Dónde rezó Juan Carlos con el presidente Herzog en 1992?",
-       "¿Quién gobernaba en España cuando el edicto fue anulado en 1968?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-16-birthdays-1",
-   "topic": "birthdays",
-   "title": "נולדו היום: מנחם פרסלר ווסילי קנדינסקי",
-   "easy": "היום חוגגים שני אנשים מפורסמים יום הולדת.\nמנחם פרסלר היה פסנתרן.\nהוא נולד בגרמניה והגיע לחיפה.\nווסילי קנדינסקי היה צייר.\nהוא נולד ברוסיה, במוסקבה.\nהוא צייר ציורים מופשטים.",
-   "medium": "מנחם פרסלר, פסנתרן, נולד ב-16 בדצמבר 1923 במגדבורג שבגרמניה. ב-1939 נמלטה משפחתו מגרמניה, דרך איטליה, לחיפה. ב-1946 זכה בתחרות הפסנתר הבינלאומית על שם דביסי בסן פרנסיסקו, ופתח קריירה בארה\"ב. ב-1955 נוסד \"טריו בו-זאר\", שבו ניגן עד שהתפרק ב-2008. ווסילי קנדינסקי, צייר, נולד באותו תאריך ב-1866 במוסקבה. הוא למד משפטים וכלכלה, ובגיל 30 עזב קריירה בהוראת משפטים כדי ללמוד ציור במינכן. הוא נחשב לאחד מחלוצי האמנות המופשטת. פרסלר נפטר ב-2023 וקנדינסקי ב-1944.",
-   "hard": "מנחם פרסלר, פסנתרן, נולד ב-16 בדצמבר 1923 במגדבורג שבגרמניה, בשם מקס יעקב פרסלר. ב-1939 נמלטה משפחתו מגרמניה הנאצית, קודם לאיטליה ואחר כך לחיפה, והוא החל להשתמש בשם מנחם. ב-1946 זכה בתחרות הפסנתר הבינלאומית על שם דביסי בסן פרנסיסקו, וב-1947 ניגן בקרנגי הול עם תזמורת פילדלפיה בניצוחו של יוג'ין אורמנדי. ב-1955 נוסד \"טריו בו-זאר\", ופרסלר היה החבר היחיד שניגן בו לאורך כל קיומו, עד שהתפרק ב-2008. מ-1955 לימד באוניברסיטת אינדיאנה. בדצמבר 2013, בגיל 90, הופיע לראשונה עם הפילהרמונית של ברלין, בקונצרט ליל השנה החדשה. הוא קיבל תואר דוקטור לשם כבוד גם מאוניברסיטת בן-גוריון, ונפטר ב-2023. ווסילי קנדינסקי נולד ב-16 בדצמבר 1866 במוסקבה (4 בדצמבר לפי הלוח היוליאני). הוא למד משפטים וכלכלה, ולימד משפטים באוניברסיטת מוסקבה. ב-1896, בגיל 30, עזב את הקריירה הזאת ולמד ציור במינכן. אחרי 1911 הקים עם אמנים נוספים את קבוצת \"הפרש הכחול\". ב-1922 החל ללמד בבאוהאוס, אחרי שהוזמן על ידי מייסדו וולטר גרופיוס, ולימד שם עד שנסגר ב-1933. בציוריו היו קשורים צבע ומוזיקה: לפי ויקיפדיה, שמע צלילים בזמן הציור. ספרו \"על הרוחני באמנות\" ראה אור ב-1911. הוא נפטר ב-1944.",
-   "questions": [
-    "האם אתם אוהבים מוזיקה קלאסית? מה אתם זוכרים לשמוע?",
-    "איזה ציור או צייר אהוב עליכם, ולמה?",
-    "האם יש מוזיקה שגורמת לכם לראות צבעים או תמונות? ספרו."
-   ],
-   "qlevels": {
-    "easy": [
-     "האם מנחם פרסלר היה פסנתרן?",
-     "האם קנדינסקי היה צייר?",
-     "פרסלר הגיע לחיפה או לפריז?"
-    ],
-    "medium": [
-     "באיזו עיר נולד קנדינסקי?",
-     "מה למד קנדינסקי לפני שהחל לצייר?",
-     "באיזו עיר בישראל התיישבה משפחת פרסלר?"
-    ],
-    "hard": [
-     "באיזו שנה זכה פרסלר בתחרות על שם דביסי?",
-     "באיזה גיל החליט קנדינסקי ללמוד ציור?",
-     "עד איזו שנה ניגן פרסלר בטריו בו-זאר?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ויקיפדיה (באנגלית) — Menahem Pressler (נקרא 15.12.2026)",
-     "url": "https://en.wikipedia.org/wiki/Menahem_Pressler"
-    },
-    {
-     "title": "ויקיפדיה (באנגלית) — Wassily Kandinsky (נקרא 15.12.2026)",
-     "url": "https://en.wikipedia.org/wiki/Wassily_Kandinsky"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-16",
-   "ts": 1797375600,
-   "people": [
-    "מנחם פרסלר",
-    "וסילי קנדינסקי"
-   ],
-   "tr": {
-    "en": {
-     "title": "Born today: Menahem Pressler and Wassily Kandinsky",
-     "easy": "Today two famous people are celebrating a birthday.\nMenahem Pressler was a pianist.\nHe was born in Germany and arrived in Haifa.\nWassily Kandinsky was a painter.\nHe was born in Russia, in Moscow.\nHe painted abstract paintings.",
-     "medium": "Menahem Pressler, pianist, was born on December 16, 1923 in Magdeburg, Germany. In 1939 his family fled Germany, via Italy, to Haifa. In 1946 he won the international piano competition named after Debussy in San Francisco, and launched a career in the USA. In 1955 the \"Beaux Arts Trio\" was founded, in which he played until it broke up in 2008. Wassily Kandinsky, painter, was born on the same date in 1866 in Moscow. He studied law and economics, and at the age of 30 left a career in law teaching to study painting in Munich. He is considered one of the pioneers of abstract art. Pressler passed away in 2023 and Kandinsky in 1944.",
-     "hard": "Menahem Pressler, pianist, was born on December 16, 1923 in Magdeburg, Germany, named Max Jacob Pressler. In 1939 his family fled Nazi Germany, first to Italy and afterwards to Haifa, and he began using the name Menahem. In 1946 he won the international piano competition named after Debussy in San Francisco, and in 1947 played at Carnegie Hall with the Philadelphia Orchestra conducted by Eugene Ormandy. In 1955 the \"Beaux Arts Trio\" was founded, and Pressler was the only member who played in it throughout its entire existence, until it broke up in 2008. From 1955 he taught at Indiana University. In December 2013, at the age of 90, he performed for the first time with the Berlin Philharmonic, at the New Year's Eve concert. He also received an honorary doctorate degree from Ben-Gurion University, and passed away in 2023. Wassily Kandinsky was born on December 16, 1866 in Moscow (December 4 according to the Julian calendar). He studied law and economics, and taught law at Moscow University. In 1896, at the age of 30, he left this career and studied painting in Munich. After 1911 he established with other artists the \"Blue Rider\" group. In 1922 he began teaching at the Bauhaus, after being invited by its founder Walter Gropius, and taught there until it closed in 1933. In his paintings color and music were connected: according to Wikipedia, he heard sounds while painting. His book \"Concerning the Spiritual in Art\" was published in 1911. He passed away in 1944.",
-     "questions": [
-      "Do you like classical music? What do you remember listening to?",
-      "Which painting or painter is your favorite, and why?",
-      "Is there music that makes you see colors or images? Tell about it."
-     ],
-     "qlevels": {
-      "easy": [
-       "Was Menahem Pressler a pianist?",
-       "Was Kandinsky a painter?",
-       "Did Pressler go to Haifa or to Paris?"
-      ],
-      "medium": [
-       "In which city was Kandinsky born?",
-       "What did Kandinsky study before he started painting?",
-       "In which city in Israel did the Pressler family settle?"
-      ],
-      "hard": [
-       "In what year did Pressler win the Debussy competition?",
-       "At what age did Kandinsky decide to study painting?",
-       "Until what year did Pressler play in the Beaux Arts Trio?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Родились сегодня: Менахем Преслер и Василий Кандинский",
-     "easy": "Сегодня два известных человека празднуют день рождения.\nМенахем Преслер был пианистом.\nОн родился в Германии и приехал в Хайфу.\nВасилий Кандинский был художником.\nОн родился в России, в Москве.\nОн писал абстрактные картины.",
-     "medium": "Менахем Преслер, пианист, родился 16 декабря 1923 года в Магдебурге в Германии. В 1939 году его семья бежала из Германии через Италию в Хайфу. В 1946 году он победил на Международном конкурсе пианистов имени Дебюсси в Сан-Франциско и начал карьеру в США. В 1955 году было создано «Трио Боз-Ар», в котором он играл до его распада в 2008 году. Василий Кандинский, художник, родился в ту же дату в 1866 году в Москве. Он изучал юриспруденцию и экономику, а в возрасте 30 лет оставил карьеру преподавателя права, чтобы изучать живопись в Мюнхене. Он считается одним из основоположников абстрактного искусства. Преслер скончался в 2023 году, а Кандинский в 1944 году.",
-     "hard": "Менахем Преслер, пианист, родился 16 декабря 1923 года в Магдебурге в Германии под именем Макс Якоб Преслер. В 1939 году его семья бежала из нацистской Германии сначала в Италию, а затем в Хайфу, и он начал использовать имя Менахем. В 1946 году он победил на Международном конкурсе пианистов имени Дебюсси в Сан-Франциско, а в 1947 году играл в Карнеги-холле с Филадельфийским оркестром под управлением Юджина Орманди. В 1955 году было создано «Трио Боз-Ар», и Преслер был единственным участником, который играл в нем на протяжении всего его существования, вплоть до распада в 2008 году. С 1955 года он преподавал в Индианском университете. В декабре 2013 года в возрасте 90 лет он впервые выступил с Берлинским филармоническим оркестром на Новогоднем концерте. Он также получил звание почетного доктора Университета имени Бен-Гуриона и скончался в 2023 году. Василий Кандинский родился 16 декабря 1866 года в Москве (4 декабря по юлианскому календарю). Он изучал юриспруденцию и экономику и преподавал право в Московском университете. В 1896 году в возрасте 30 лет он оставил эту карьеру и изучал живопись в Мюнхене. После 1911 года он вместе с другими художниками создал группу «Синий всадник». В 1922 году он начал преподавать в Баухаусе после приглашения его основателя Вальтера Гропиуса и преподавал там до его закрытия в 1933 году. В его картинах были связаны цвет и музыка: согласно Википедии, во время рисования он слышал звуки. Его книга «О духовном в искусстве» вышла в свет в 1911 году. Он скончался в 1944 году.",
-     "questions": [
-      "Любите ли вы классическую музыку? Что вам запомнилось из того, что вы слышали?",
-      "Какая картина или какой художник ваши любимые, и почему?",
-      "Есть ли музыка, которая заставляет вас видеть цвета или образы? Расскажите."
-     ],
-     "qlevels": {
-      "easy": [
-       "Был ли Менахем Преслер пианистом?",
-       "Был ли Кандинский художником?",
-       "Приехал ли Преслер в Хайфу или в Париж?"
-      ],
-      "medium": [
-       "В каком городе родился Кандинский?",
-       "Что изучал Кандинский до того, как начал рисовать?",
-       "В каком городе в Израиле поселилась семья Преслер?"
-      ],
-      "hard": [
-       "В каком году Преслер выиграл конкурс имени Дебюсси?",
-       "В каком возрасте Кандинский решил заняться живописью?",
-       "До какого года Преслер играл в Трио Бозар?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Nacidos hoy: Menahem Pressler y Vasili Kandinsky",
-     "easy": "Hoy dos personas famosas celebran su cumpleaños.\nMenahem Pressler fue pianista.\nNació en Alemania y llegó a Haifa.\nVasili Kandinsky fue pintor.\nNació en Rusia, en Moscú.\nPintaba cuadros abstractos.",
-     "medium": "Menahem Pressler, pianista, nació el 16 de diciembre de 1923 en Magdeburgo, Alemania. En 1939 su familia huyó de Alemania, a través de Italia, hacia Haifa. En 1946 ganó el Concurso Internacional de Piano Claude Debussy en San Francisco y comenzó una carrera en EE. UU. En 1955 se fundó el Trío Beaux Arts, en el que tocó hasta su disolución en 2008. Vasili Kandinsky, pintor, nació en la misma fecha en 1866 en Moscú. Estudió derecho y economía, y a los 30 años dejó una carrera en la enseñanza del derecho para estudiar pintura en Múnich. Es considerado uno de los pioneros del arte abstracto. Pressler falleció en 2023 y Kandinsky en 1944.",
-     "hard": "Menahem Pressler, pianista, nació el 16 de diciembre de 1923 en Magdeburgo, Alemania, con el nombre de Max Jacob Pressler. En 1939 su familia huyó de la Alemania nazi, primero a Italia y luego a Haifa, y él comenzó a usar el nombre Menahem. En 1946 ganó el Concurso Internacional de Piano Claude Debussy en San Francisco, y en 1947 tocó en el Carnegie Hall con la Orquesta de Filadelfia bajo la dirección de Eugene Ormandy. En 1955 se fundó el Trío Beaux Arts, y Pressler fue el único miembro que tocó en él durante toda su existencia, hasta que se disolvió en 2008. Desde 1955 enseñó en la Universidad de Indiana. En diciembre de 2013, a los 90 años, actuó por primera vez con la Filarmónica de Berlín en el concierto de Nochevieja. También recibió un doctorado honoris causa de la Universidad Ben-Gurión, y falleció en 2023. Vasili Kandinsky nació el 16 de diciembre de 1866 en Moscú (4 de diciembre según el calendario juliano). Estudió derecho y economía, y enseñó derecho en la Universidad de Moscú. En 1896, a los 30 años, dejó esa carrera y estudió pintura en Múnich. Después de 1911 fundó junto con otros artistas el grupo El Jinete Azul. En 1922 comenzó a enseñar en la Bauhaus, tras ser invitado por su fundador Walter Gropius, y enseñó allí hasta su cierre en 1933. En sus pinturas, el color y la música estaban conectados: según Wikipedia, escuchaba sonidos mientras pintaba. Su libro De lo espiritual en el arte se publicó en 1911. Falleció en 1944.",
-     "questions": [
-      "¿Les gusta la música clásica a ustedes? ¿Qué recuerdan haber escuchado?",
-      "¿Cuál es su cuadro o pintor favorito, y por qué?",
-      "¿Hay alguna música que les haga ver colores o imágenes a ustedes? Cuéntennos."
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Fue Menahem Pressler pianista?",
-       "¿Fue Kandinsky un pintor?",
-       "¿Llegó Pressler a Haifa o a París?"
-      ],
-      "medium": [
-       "¿En qué ciudad nació Kandinsky?",
-       "¿Qué estudió Kandinsky antes de empezar a pintar?",
-       "¿En qué ciudad de Israel se instaló la familia Pressler?"
-      ],
-      "hard": [
-       "¿En qué año ganó Pressler el concurso Debussy?",
-       "¿A qué edad decidió Kandinsky estudiar pintura?",
-       "¿Hasta qué año tocó Pressler en el Trío Beaux Arts?"
-      ]
-     }
-    }
-   },
-   "audio": [
-    "easy",
-    "medium",
-    "hard"
-   ],
-   "audioTr": {
-    "en": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "ru": [
-     "easy",
-     "medium",
-     "hard"
-    ],
-    "es": [
-     "easy",
-     "medium",
-     "hard"
-    ]
-   }
-  },
-  {
-   "id": "2026-12-16-transport-1",
-   "topic": "transport",
-   "title": "יותר רכבות בשעות השיא: מ-26 בדצמבר",
-   "easy": "הרכבות יגיעו בתדירות גבוהה יותר.\nהשינוי מתחיל ב-26 בדצמבר.\nזה בקו באר שבע-לוד.\nזה גם בקו מודיעין-ירושלים.\nהשינוי הוא בשעות העומס.",
-   "medium": "משרד התחבורה ורכבת ישראל הודיעו על תגבור הרכבות, החל ממוצאי שבת, 26 בדצמבר. בקו באר שבע-לוד יהיו בתחנות באר שבע חמש רכבות בשעה בכל כיוון, ברוב שעות השיא. גם בתחנות להבים-רהט, קריית גת, קריית מלאכי-יואב, מזכרת בתיה, רמלה ולוד תגבר התדירות ברוב שעות השיא. בקו מודיעין-ירושלים יפעלו שתי רכבות בשעה בכל כיוון בשעות השיא. שרת התחבורה קרן טרנר אמרה שאלה צעדים משמעותיים בשיפור השירות לציבור. הקו הישיר החדש יחבר את התחנות בדרך לחיפה, ברכבת אחת בשעה, בלי החלפה.",
-   "hard": "משרד התחבורה ורכבת ישראל הודיעו ב-15 בדצמבר על הגדלת התדירות של הרכבות בקו הדרום ובקו שבין מודיעין לירושלים, החל ממוצאי שבת, 26 בדצמבר. בקו באר שבע-לוד תגבר התדירות בתחנות באר שבע ל\"חמש רכבות מדי שעה לכל כיוון במרבית שעות השיא\". תגבור בתדירות במרבית שעות השיא יהיה גם בתחנות להבים-רהט, קריית גת, קריית מלאכי-יואב, מזכרת בתיה, רמלה ולוד. בקו מודיעין-ירושלים יפעלו שתי רכבות מדי שעה לכל כיוון בשעות השיא. עוד הוכרז על קו ישיר חדש: מסלול הרכבות בקו ראש העין צפון-חדרה מזרח יוארך עד תחנת חיפה חוף הכרמל, ברכבת אחת בשעה, כדי לאפשר נסיעה ישירה, בלי החלפה, בין התחנות ראש העין צפון, טירה-כוכב יאיר, שומרון-טייבה וחדרה מזרח לבין חיפה. בקו מודיעין-ירושלים עלתה התדירות כבר בחודש שעבר ל-3 רכבות בשעה בשעות השיא. במסילה המזרחית התדירות תעודכן לשתי רכבות בשעה בשעות השיא ולרכבת אחת בשעה בשעות השפל. המהלך מתאפשר בזכות מערכת האיתות והבטיחות ETCS רמה 2, שמאפשרת להגדיל תדירות על המסילה הקיימת. שרת התחבורה קרן טרנר אמרה: \"אלו צעדים משמעותיים בשיפור השירות לציבור ובהפיכת התחבורה הציבורית לחלופה יעילה ואטרקטיבית לרכב הפרטי\". הכתבות אינן מציינות את שעות השיא המדויקות.",
-   "questions": [
-    "באילו רכבות נסעתם בעבר? מה זכרתם מהנסיעה?",
-    "מה לדעתכם הכי חשוב בתחבורה ציבורית טובה?",
-    "לאן הייתם נוסעים ברכבת אם היו יותר רכבות?"
-   ],
-   "qlevels": {
-    "easy": [
-     "האם יהיו יותר רכבות בשעות העומס?",
-     "האם השינוי מתחיל ב-26 בדצמבר?",
-     "האם השינוי גם בקו מודיעין-ירושלים?"
-    ],
-    "medium": [
-     "איזו שרה אמרה שאלה צעדים משמעותיים?",
-     "כמה רכבות בשעה יהיו בקו מודיעין-ירושלים בשעות השיא?",
-     "מאיזה תאריך מתחיל התגבור?"
-    ],
-    "hard": [
-     "כמה רכבות מדי שעה לכל כיוון יהיו בבאר שבע ברוב שעות השיא?",
-     "אילו תחנות נוספות זוכות לתגבור בקו באר שבע-לוד?",
-     "לאן יוביל הקו הישיר החדש שהוכרז מהמסילה המזרחית וחדרה מזרח?"
-    ]
-   },
-   "sources": [
-    {
-     "title": "ynet — החל מסוף החודש: יתוגברו הרכבות בקו באר שבע-לוד בשעות השיא (15.12.2026)",
-     "url": "https://www.ynet.co.il/news/article/hkb4qwae7x"
-    },
-    {
-     "title": "ישראל היום — מחיפה ועד באר שבע: השדרוג ברכבת ישראל - כבר משבוע הבא (15.12.2026)",
-     "url": "https://www.israelhayom.co.il/news/transportation/article/22068553"
-    }
-   ],
-   "verified": true,
-   "date": "2026-12-16",
-   "ts": 1797375600,
-   "tr": {
-    "en": {
-     "title": "More trains during peak hours: From 26 December",
-     "easy": "The trains will arrive at a higher frequency.\nThe change starts on 26 December.\nThis is on the Be'er Sheva-Lod line.\nThis is also on the Modi'in-Jerusalem line.\nThe change is during rush hours.",
-     "medium": "The Ministry of Transport and Israel Railways announced the reinforcement of trains, starting from Saturday night, 26 December. On the Be'er Sheva-Lod line, there will be five trains an hour in each direction at Be'er Sheva stations during most peak hours. At the Lahavim-Rahat, Kiryat Gat, Kiryat Mal'achi-Yo'av, Mazkeret Batya, Ramla and Lod stations, the frequency will also be reinforced during most peak hours. On the Modi'in-Jerusalem line, two trains an hour will operate in each direction during peak hours. Minister of Transport Keren Turner said that these are significant steps in improving the service to the public. The new direct line will connect the stations on the way to Haifa, with one train an hour, without transferring.",
-     "hard": "The Ministry of Transport and Israel Railways announced on 15 December an increase in the frequency of trains on the southern line and on the line between Modi'in and Jerusalem, starting from Saturday night, 26 December. On the Be'er Sheva-Lod line, the frequency at Be'er Sheva stations will be reinforced to \"five trains per hour in each direction during most peak hours.\" Reinforcement of frequency during most peak hours will also be at the Lahavim-Rahat, Kiryat Gat, Kiryat Mal'achi-Yo'av, Mazkeret Batya, Ramla and Lod stations. On the Modi'in-Jerusalem line, two trains per hour will operate in each direction during peak hours. It was further announced about a new direct line: the route of the trains on the Rosh HaAyin North-Hadera East line will be extended to the Haifa Hof HaCarmel station, with one train an hour, to enable a direct journey, without transferring, between the Rosh HaAyin North, Tira-Kochav Ya'ir, Shomron-Tayibe and Hadera East stations and Haifa. On the Modi'in-Jerusalem line, the frequency already rose last month to 3 trains an hour during peak hours. On the Eastern Railway, the frequency will be updated to two trains an hour during peak hours and one train an hour during off-peak hours. The move is made possible thanks to the ETCS level 2 signaling and safety system, which makes it possible to increase frequency on the existing track. Minister of Transport Keren Turner said: \"These are significant steps in improving the service to the public and in making public transport an efficient and attractive alternative to the private car.\" The articles do not state the exact peak hours.",
-     "questions": [
-      "What trains did you travel on in the past? What do you remember from the journey?",
-      "What in your opinion is most important in good public transport?",
-      "Where would you travel by train if there were more trains?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Will there be more trains during rush hours?",
-       "Does the change start on 26 December?",
-       "Is the change also on the Modi'in-Jerusalem line?"
-      ],
-      "medium": [
-       "Which minister said these are significant steps?",
-       "How many trains an hour will there be on the Modi'in-Jerusalem line during peak hours?",
-       "From what date does the reinforcement start?"
-      ],
-      "hard": [
-       "How many trains per hour in each direction will there be in Be'er Sheva during most peak hours?",
-       "Which additional stations are getting reinforcement on the Be'er Sheva-Lod line?",
-       "Where will the new direct line announced from the Eastern Railway and Hadera East lead?"
-      ]
-     }
-    },
-    "ru": {
-     "title": "Больше поездов в часы пик: с 26 декабря",
-     "easy": "Поезда будут ходить чаще.\nИзменение вступает в силу 26 декабря.\nЭто на линии Беэр-Шева — Лод.\nЭто также на линии Модиин — Иерусалим.\nИзменение касается часов пик.",
-     "medium": "Министерство транспорта и компания «Израильские железные дороги» сообщили об увеличении числа поездов, начиная с исхода субботы, 26 декабря. На линии Беэр-Шева — Лод на станциях Беэр-Шевы будет ходить пять поездов в час в каждом направлении в большинство часов пик. Также на станциях Лахавим-Рахат, Кирьят-Гат, Кирьят-Малахи — Йоав, Мазкерет-Батья, Рамла и Лод частота движения увеличится в большинство часов пик. На линии Модиин — Иерусалим поезда будут ходить два раза в час в каждом направлении в часы пик. Министр транспорта Мири Регев (здесь имя из текста: Керен Тернер) отметила, что это значительные шаги по улучшению обслуживания населения. Новая прямая линия соединит станции на пути в Хайфу — по одному поезду в час без пересадок.",
-     "hard": "Министерство транспорта и компания «Израильские железные дороги» объявили 15 декабря об увеличении частоты движения поездов на южной линии и на линии между Модиином и Иерусалимом, начиная с исхода субботы, 26 декабря. На линии Беэр-Шева — Лод частота движения на станциях Беэр-Шевы увеличится до «пяти поездов каждый час в каждом направлении в большинство часов пик». Увеличение частоты в большинство часов пик произойдет также на станциях Лахавим-Рахат, Кирьят-Гат, Кирьят-Малахи — Йоав, Мазкерет-Батья, Рамла и Лод. На линии Модиин — Иерусалим будут ходить два поезда каждый час в каждом направлении в часы пик. Было также объявлено о новой прямой линии: маршрут поездов на линии Рош ха-Аин Цафон — Хадера Мизрах будет продлен до станции Хайфа Хоф ха-Кармель — по одному поезду в час, чтобы обеспечить прямую поездку без пересадок между станциями Рош ха-Аин Цафон, Тира — Кохав Яир, Шомрон — Тайбе и Хадера Мизрах и Хайфой. На линии Модиин — Иерусалим частота уже в прошлом месяце выросла до 3 поездов в час в часы пик. На Восточной железнодорожной ветке частота будет скорректирована до двух поездов в час в часы пик и одного поезда в час в часы затишья. Этот шаг стал возможным благодаря системе сигнализации и безопасности ETCS уровня 2, которая позволяет увеличить частоту движения на существующей колее. Министр транспорта Керен Тернер сказала: «Это значительные шаги по улучшению обслуживания населения и превращению общественного транспорта в эффективную и привлекательную альтернативу личному автомобилю». В статьях не указаны точные часы пик.",
-     "questions": [
-      "На каких поездах вы ездили в прошлом? Что вам запомнилось из поездки?",
-      "Что, по вашему мнению, самое главное в хорошем общественном транспорте?",
-      "Куда бы вы поехали на поезде, если бы поездов стало больше?"
-     ],
-     "qlevels": {
-      "easy": [
-       "Станет ли больше поездов в часы пик?",
-       "Начинается ли изменение 26 декабря?",
-       "Касается ли изменение также линии Модиин — Иерусалим?"
-      ],
-      "medium": [
-       "Какой министр сказала, что это значительные шаги?",
-       "Сколько поездов в час будет ходить на линии Модиин — Иерусалим в часы пик?",
-       "С какой даты начинается усиление движения?"
-      ],
-      "hard": [
-       "Сколько поездов каждый час в каждом направлении будет в Беэр-Шеве в большинство часов пик?",
-       "Какие дополнительные станции получают усиление движения на линии Беэр-Шева — Лод?",
-       "Куда будет вести новая прямая линия, объявленная с Восточной ветки и Хадеры Мизрах?"
-      ]
-     }
-    },
-    "es": {
-     "title": "Más trenes en las horas punta: a partir del 26 de diciembre",
-     "easy": "Los trenes llegarán con mayor frecuencia.\nEl cambio empieza el 26 de diciembre.\nEs en la línea Beersheva-Lod.\nTambién es en la línea Modiín-Jerusalén.\nEl cambio es en las horas punta.",
-     "medium": "El Ministerio de Transporte y Ferrocarriles de Israel anunciaron el reforzamiento de los trenes, a partir de la salida del sábado, 26 de diciembre. En la línea Beersheva-Lod habrá en las estaciones de Beersheva cinco trenes por hora en cada dirección, en la mayoría de las horas punta. También en las estaciones de Lahavim-Rahat, Kiryat Gat, Kiryat Malaji-Yoav, Mefaseret Tziyon, Ramla y Lod se reforzará la frecuencia en la mayoría de las horas punta. En la línea Modiín-Jerusalén funcionarán dos trenes por hora en cada dirección en las horas punta. La ministra de Transporte, Miri Regev, dijo que estos son pasos significativos para mejorar el servicio al público. La nueva línea directa conectará las estaciones en el camino a Haifa, en un tren por hora, sin transbordo.",
-     "hard": "El Ministerio de Transporte y Ferrocarriles de Israel anunciaron el 15 de diciembre el aumento de la frecuencia de los trenes en la línea del sur y en la línea entre Modiín y Jerusalén, a partir de la salida del sábado, 26 de diciembre. En la línea Beersheva-Lod se reforzará la frecuencia en las estaciones de Beersheva a \"cinco trenes por hora en cada dirección en la mayoría de las horas punta\". Habrá un reforzamiento en la frecuencia en la mayoría de las horas punta también en las estaciones de Lahavim-Rahat, Kiryat Gat, Kiryat Malaji-Yoav, Mefaseret Tziyon, Ramla y Lod. En la línea Modiín-Jerusalén funcionarán dos trenes por hora en cada dirección en las horas punta. Además se anunció una nueva línea directa: el recorrido de los trenes en la línea Rosh HaAyin Norte-Hadera Este se prolongará hasta la estación de Haifa Hof HaCarmel, en un tren por hora, para permitir un viaje directo, sin transbordo, entre las estaciones de Rosh HaAyin Norte, Tira-Kochav Yair, Shomron-Tayibe y Hadera Este y Haifa. En la línea Modiín-Jerusalén la frecuencia ya aumentó el mes pasado a 3 trenes por hora en las horas punta. En la vía férrea oriental la frecuencia se actualizará a dos trenes por hora en las horas punta y a un tren por hora en las horas valle. La medida es posible gracias al sistema de señalización y seguridad ETCS nivel 2, que permite aumentar la frecuencia en la vía existente. La ministra de Transporte, Miri Regev, dijo: \"Estos son pasos significativos para mejorar el servicio al público y para convertir el transporte público en una alternativa eficiente y atractiva al vehículo privado\". Las notas no señalan las horas punta exactas.",
-     "questions": [
-      "¿En qué trenes viajaron en el pasado? ¿Qué recuerdan del viaje?",
-      "¿Qué creen que es lo más importante en un buen transporte público?",
-      "¿A dónde viajarían en tren si hubiera más trenes?"
-     ],
-     "qlevels": {
-      "easy": [
-       "¿Habrá más trenes en las horas punta?",
-       "¿Empieza el cambio el 26 de diciembre?",
-       "¿Es el cambio también en la línea Modiín-Jerusalén?"
-      ],
-      "medium": [
-       "¿Qué ministra dijo que estos son pasos significativos?",
-       "¿Cuántos trenes por hora habrá en la línea Modiín-Jerusalén en las horas punta?",
-       "¿Desde qué fecha empieza el reforzamiento?"
-      ],
-      "hard": [
-       "¿Cuántos trenes por hora en cada dirección habrá en Beersheva en la mayoría de las horas punta?",
-       "¿Qué estaciones adicionales reciben un reforzamiento en la línea Beersheva-Lod?",
-       "¿A dónde conducirá la nueva línea directa anunciada desde la vía férrea oriental y Hadera Este?"
       ]
      }
     }
