@@ -173,9 +173,24 @@ def gem_request(model, prompt):
         raise GemFatal(f"{MAX_FAILS} בקשות רצופות נכשלו (עומס/מכסה) — מפסיק להשתמש ב-Gemini בריצה הזו")
     raise last
 
-NUM_RE = re.compile(r"\d[\d,.]*")
+NUM_RE = re.compile(r"\d+(?:[\u00a0\u202f ,.]\d{3})*(?:[,.]\d+)?|\d+")
 def nums(text):
-    return [re.sub(r"[,.]", "", n) for n in NUM_RE.findall(text)]
+    """מספרים מנורמלים: בלי מפרידי אלפים/עשרוניים/רווחים ובלי אפסים מובילים ("1 000", "1,000", "1.000" -> 1000; "05" -> 5)."""
+    out = []
+    for n in NUM_RE.findall(text):
+        d = re.sub(r"[\u00a0\u202f ,.]", "", n).lstrip("0") or "0"
+        out.append(d)
+    return out
+
+def nums_missing(src, out):
+    """מספרים שבמקור ואינם בתרגום (כולל מקרה שבו המקור מפוצל לספרות והתרגום מאחד, או להיפך)."""
+    o = nums(out); joined = "".join(o)
+    miss = []
+    for n in nums(src):
+        if n in o: o.remove(n)
+        elif len(n) > 1 and n in joined: continue
+        else: miss.append(n)
+    return miss
 
 def gem_validate(raw, segs):
     """מחזיר {id: תרגום} או None אם משהו לא תקין."""
@@ -191,9 +206,9 @@ def gem_validate(raw, segs):
             print(f"  Gemini: חסר תרגום לקטע {i} — מפצל"); return None
         if heb_leak(t, out):
             print(f"  Gemini: קטע {i} חזר בעברית — מפצל"); return None
-        out_nums = nums(out)
-        if any(n not in out_nums for n in nums(t)):
-            print(f"  Gemini: מספר מהמקור חסר בקטע {i} — מפצל"); return None
+        miss = nums_missing(t, out)
+        if miss:
+            print(f"  Gemini: מספר מהמקור חסר בקטע {i}: {miss} (מקור: {t[:60]!r} | תרגום: {out[:60]!r}) — מפצל"); return None
         res[i] = out.strip()
     return res
 
