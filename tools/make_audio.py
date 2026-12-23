@@ -125,21 +125,33 @@ async def main():
 
     deadline = time.time() + a.budget_min * 60
     sem = asyncio.Semaphore(a.concurrency)
-    ok = fail = skipped = 0
-    async def one(it, lv, lang, path, text):
-        nonlocal ok, fail, skipped
+    ok = skipped = 0
+    failed = []
+    async def one(it, lv, lang, path, text, sem=sem, retries=3):
+        nonlocal ok, skipped
         async with sem:
             if time.time() > deadline: skipped += 1; return
             err = None
-            for attempt in range(3):
+            for attempt in range(retries):
                 try:
                     await synth(text, path, proxy, VOICES[lang]); ok += 1
                     if ok % 50 == 0: print(f"  הופקו {ok} קבצים...", flush=True)
                     return
                 except Exception as e:
-                    err = e; await asyncio.sleep(2 + attempt * 3)
-            fail += 1; print(f"נכשל: {os.path.basename(path)} — {type(err).__name__}: {err}")
+                    err = e; await asyncio.sleep(3 + attempt * 6)     # גיבוי גדל: ConnectionClosedBeforeAudio הוא בדרך כלל עומס רגעי
+            failed.append((it, lv, lang, path, text, err))
     await asyncio.gather(*(one(*t) for t in todo))
+    # סבב אחרון לקבצים שנכשלו: אחרי המתנה, אחד-אחד
+    if failed and time.time() < deadline:
+        retry, failed[:] = list(failed), []
+        print(f"  {len(retry)} קבצים נכשלו — ממתין חצי דקה וממשיך לסבב אחרון", flush=True)
+        await asyncio.sleep(30)
+        sem1 = asyncio.Semaphore(1)
+        for it, lv, lang, path, text, _ in retry:
+            await one(it, lv, lang, path, text, sem=sem1, retries=2)
+    fail = len(failed)
+    for it, lv, lang, path, text, err in failed:
+        print(f"נכשל: {os.path.basename(path)} — {type(err).__name__}: {err}")
     if skipped:
         print(f"::warning::נגמרה תקרת הזמן ({a.budget_min:g} דקות): {skipped} קבצים נשארו — יופקו בריצה הבאה (הכי חדשים כבר הופקו)")
 

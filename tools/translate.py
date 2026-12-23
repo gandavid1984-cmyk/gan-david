@@ -108,8 +108,8 @@ def google_batch(segs, lang):
 KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 MODELS = [m.strip() for m in os.environ.get("GEMINI_MODELS", "gemini-3.8-flash,gemini-3.5-flash-lite").split(",") if m.strip()]
 GURL = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
-GPAUSE = 6.0                 # המתנה בין בקשות (הרמה החינמית מוגבלת בקצב)
-GWAITS = [20, 60, 120]       # המתנה בין ניסיונות חוזרים בשגיאת עומס (429/5xx)
+GPAUSE = 8.0                 # המתנה בין בקשות (הרמה החינמית מוגבלת בקצב)
+GWAITS = [30, 90, 180]       # המתנה בין ניסיונות חוזרים בשגיאת עומס (429/5xx)
 LANGN = {"en": "English", "ru": "Russian", "es": "Spanish"}
 STYLE = {
     "en": "",
@@ -367,65 +367,85 @@ def main():
             print("מנוע ראשי: Gemini, מודלים:", ", ".join(MODELS))
 
     failed_total = 0
+    total_segs = 0
+    fail_newest = 0
+    newest = max((it.get("date", "") for it in d["items"]), default="")
     deadline = time.time() + a.budget_min * 60
     DEADLINE[0] = deadline
     stopped = False
     for lang in langs:
         if stopped: break
-        # אוספים את כל מה שחסר בשפה הזו
-        segs, where, nid = [], {}, 0
-        for it in d["items"]:
-            if it.get("date", "") < keep_from:
-                it.pop("tr", None); continue
-            cur = it.setdefault("tr", {}).setdefault(lang, {})
-            # תיקון תרגומים שנשמרו בעבר ולא תורגמו באמת (נשארו בעברית) או שהכילו "Nemko"
-            for k in ["title", *levels]:
-                if cur.get(k) and heb_leak(it.get(k, ""), cur[k]): cur.pop(k)
-            if cur.get("questions") and any("נמקו" in q for q in it.get("questions", [])): cur.pop("questions")
-            for k in ["title", *levels]:
-                if it.get(k) and not cur.get(k):
-                    segs.append((nid, it[k])); where[nid] = (it, k, None); nid += 1
-            if it.get("questions") and not cur.get("questions"):
-                for qi, q in enumerate(it["questions"]):
-                    segs.append((nid, q)); where[nid] = (it, "questions", qi); nid += 1
-            ql = it.get("qlevels") or {}
-            for lv in levels:
-                if ql.get(lv) and not (cur.get("qlevels") or {}).get(lv):
-                    for qi, q in enumerate(ql[lv]):
-                        segs.append((nid, q)); where[nid] = (it, "qlevels:" + lv, qi); nid += 1
-        print(f"[{lang}] קטעים לתרגום: {len(segs)}")
-        qtmp = {}
-        batches = make_batches(segs)
-        for bn, batch in enumerate(batches, 1):
-            if time.time() > deadline:
-                stopped = True
-                failed_total += sum(len(b) for b in batches[bn - 1:])
-                print(f"  ::warning::נגמרה תקרת הזמן ({a.budget_min:g} דקות) — עוצר ושומר מה שתורגם; השאר ייתורגם בריצה הבאה")
-                break
-            print(f"  [{lang}] קבוצה {bn}/{len(batches)} ({len(batch)} קטעים) · {int(time.time() - deadline + a.budget_min * 60)} שנ' מתחילת הריצה", flush=True)
-            try:
-                res = translate_batch(batch, lang)
-            except Exception as e:
-                failed_total += len(batch); print(f"  נכשלה קבוצה: {type(e).__name__}: {e}"); continue
-            failed_total += len(batch) - len(res)
-            for i, txt in res.items():
-                it, k, qi = where[i]
-                if k == "questions" or k.startswith("qlevels:"):
-                    qtmp.setdefault((id(it), k), {})[qi] = txt
-                else:
-                    it["tr"][lang][k] = txt
+        for attempt in (1, 2):
+            # אוספים את כל מה שחסר בשפה הזו — הידיעות החדשות ביותר קודם (כדי שאם נגמר הזמן, של היום כבר מוכנות)
+            segs, where, nid = [], {}, 0
+            for it in sorted(d["items"], key=lambda x: (x.get("date", ""), x.get("ts", 0)), reverse=True):
+                if it.get("date", "") < keep_from:
+                    it.pop("tr", None); continue
+                cur = it.setdefault("tr", {}).setdefault(lang, {})
+                # תיקון תרגומים שנשמרו בעבר ולא תורגמו באמת (נשארו בעברית) או שהכילו "Nemko"
+                for k in ["title", *levels]:
+                    if cur.get(k) and heb_leak(it.get(k, ""), cur[k]): cur.pop(k)
+                if cur.get("questions") and any("נמקו" in q for q in it.get("questions", [])): cur.pop("questions")
+                for k in ["title", *levels]:
+                    if it.get(k) and not cur.get(k):
+                        segs.append((nid, it[k])); where[nid] = (it, k, None); nid += 1
+                if it.get("questions") and not cur.get("questions"):
+                    for qi, q in enumerate(it["questions"]):
+                        segs.append((nid, q)); where[nid] = (it, "questions", qi); nid += 1
+                ql = it.get("qlevels") or {}
+                for lv in levels:
+                    if ql.get(lv) and not (cur.get("qlevels") or {}).get(lv):
+                        for qi, q in enumerate(ql[lv]):
+                            segs.append((nid, q)); where[nid] = (it, "qlevels:" + lv, qi); nid += 1
+            if attempt == 1: total_segs += len(segs)
+            if attempt == 2 and not segs: break
+            print(f"[{lang}] סבב {attempt}: קטעים לתרגום: {len(segs)}")
+            qtmp = {}
+            fails = 0; fails_newest = 0
+            batches = make_batches(segs)
+            def count_fail(ids):
+                nonlocal fails, fails_newest
+                for i in ids:
+                    fails += 1
+                    if where[i][0].get("date", "") == newest: fails_newest += 1
+            for bn, batch in enumerate(batches, 1):
+                if time.time() > deadline:
+                    stopped = True
+                    for bb in batches[bn - 1:]: count_fail([i for i, _ in bb])
+                    print(f"  ::warning::נגמרה תקרת הזמן ({a.budget_min:g} דקות) — עוצר ושומר מה שתורגם; השאר ייתורגם בריצה הבאה")
+                    break
+                print(f"  [{lang}] קבוצה {bn}/{len(batches)} ({len(batch)} קטעים) · {int(time.time() - deadline + a.budget_min * 60)} שנ' מתחילת הריצה", flush=True)
+                try:
+                    res = translate_batch(batch, lang)
+                except Exception as e:
+                    count_fail([i for i, _ in batch]); print(f"  נכשלה קבוצה: {type(e).__name__}: {e}"); continue
+                count_fail([i for i, _ in batch if i not in res])
+                for i, txt in res.items():
+                    it, k, qi = where[i]
+                    if k == "questions" or k.startswith("qlevels:"):
+                        qtmp.setdefault((id(it), k), {})[qi] = txt
+                    else:
+                        it["tr"][lang][k] = txt
+                json.dump(d, open(NEWS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            for it in d["items"]:
+                for k in ["questions"] + ["qlevels:" + lv for lv in levels]:
+                    q = qtmp.get((id(it), k))
+                    if not q: continue
+                    src = it.get("questions") if k == "questions" else (it.get("qlevels") or {}).get(k.split(":")[1])
+                    if src and len(q) == len(src):
+                        lst = [q[i] for i in range(len(src))]
+                        if k == "questions": it["tr"][lang]["questions"] = lst
+                        else: it["tr"][lang].setdefault("qlevels", {})[k.split(":")[1]] = lst
+                    else:
+                        fails += 1
+                        if it.get("date", "") == newest: fails_newest += 1
             json.dump(d, open(NEWS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        for it in d["items"]:
-            for k in ["questions"] + ["qlevels:" + lv for lv in levels]:
-                q = qtmp.get((id(it), k))
-                if not q: continue
-                src = it.get("questions") if k == "questions" else (it.get("qlevels") or {}).get(k.split(":")[1])
-                if src and len(q) == len(src):
-                    lst = [q[i] for i in range(len(src))]
-                    if k == "questions": it["tr"][lang]["questions"] = lst
-                    else: it["tr"][lang].setdefault("qlevels", {})[k.split(":")[1]] = lst
-                else:
-                    failed_total += 1
+            # סבב אחרון לקטעים שנכשלו, אחרי המתנה (הכשלים בדרך כלל עומס רגעי של השירות)
+            if attempt == 1 and fails and not stopped and deadline - time.time() > 600:
+                print(f"  [{lang}] {fails} קטעים נכשלו — ממתין 3 דקות וממשיך לסבב אחרון", flush=True)
+                time.sleep(180); continue
+            failed_total += fails; fail_newest += fails_newest
+            break
         # ניקוי שפות שאינן ברשימה ותרגומים ריקים
         for it in d["items"]:
             tr = it.get("tr")
@@ -437,8 +457,14 @@ def main():
     print(f"תורגמו עם Gemini: {STATS['gemini']} קטעים · עם Google (גיבוי): {STATS['google']} קטעים")
     if KEY and STATS["google"]:
         print("::warning::חלק מהקטעים תורגמו עם Google כגיבוי — כדאי לבדוק את הלוג של Gemini")
-    print(f"נכשלו: {failed_total}")
-    return 0 if failed_total == 0 else 1
+    print(f"נכשלו: {failed_total} מתוך {total_segs} קטעים שהיו חסרים (מהם בידיעות של {newest or '—'}: {fail_newest})")
+    if failed_total == 0:
+        return 0
+    # כשל חלקי: מעט קטעים והידיעות החדשות ביותר שלמות — אזהרה בלבד, וההשלמה תיעשה בריצה הבאה. אדום רק כשזה אות אמיתי.
+    if fail_newest == 0 and failed_total <= 0.05 * max(total_segs, 1):
+        print(f"::warning::{failed_total} קטעים לא תורגמו (פחות מ-5%, והידיעות החדשות שלמות) — יושלמו בריצה הבאה")
+        return 0
+    return 1
 
 if __name__ == "__main__":
     sys.exit(main())
