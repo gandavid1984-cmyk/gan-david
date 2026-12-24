@@ -42,7 +42,115 @@
    ],
    "verified": true,
    "date": "2026-12-25",
-   "ts": 1798152528
+   "ts": 1798152528,
+   "tr": {
+    "en": {
+     "title": "Eisenkot examines expanding coalition, Shas denies contacts",
+     "easy": "There is a new government in Israel. The prime minister is Gadi Eisenkot. The government was approved on December 10. In the Knesset 58 voted in favor and 50 against. There is talk about expanding the coalition. Shas says there are no contacts at all.",
+     "medium": "The Gadi Eisenkot government was approved in the Knesset on December 10, with 58 votes in favor versus 50 against. Since then, there has been talk in the change bloc about expanding the coalition, so that it will have a more stable majority. According to reports, the possibility of adding the Shas party, which has six mandates, is also being examined. Shas denies: the party spokesperson said there are no contacts at all, neither direct nor indirect. Earlier, on December 15, Rabbi Yitzhak Yosef ruled that they are not entering the government. The Ra'am party, which has eight Knesset members, supported the establishment of the government, but has not yet signed a coalition agreement. Its people are waiting for an answer on when the party chairman, Mansour Abbas, will be appointed minister.",
+     "hard": "The Gadi Eisenkot government was approved in the Knesset on December 10, with 58 votes in favor versus 50 against. In the United Torah Judaism faction there was a split: five Knesset members supported, and two opposed. Since then, there has been talk in the change bloc about expanding the coalition, to achieve a more stable majority. According to reports, the possibility of adding Shas, which has six mandates, or Ra'am, which has eight, is being examined. Shas denies any contact: the party spokesperson said there are no contacts, neither direct nor indirect. On December 15 Rabbi Yitzhak Yosef ruled that they are not entering the government under any circumstances, and the next day the Council of Torah Sages approved this. A senior source in Shas said that as long as there is no draft law, joining is not on the agenda. According to the agreement with United Torah Judaism, the draft law bill is supposed to come up for a first reading within 120 days of the swearing-in of the government. Ra'am supported the establishment of the government but did not sign an agreement. The legal advisor of the Knesset explained that without an agreement Ra'am is not part of the coalition, but it is possible to view it as part of it in the distribution of committees. On the street side, protests continue against the government relying on Arab parties.",
+     "questions": [
+      "How do you think it is preferable for a government to be run: with a broad or narrow coalition, and why?",
+      "Which government establishments do you remember from past years?",
+      "Which subjects would you want the government to handle first?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is Gadi Eisenkot the prime minister?",
+       "Does Shas say there are no contacts at all?",
+       "Was the government approved on December 10 or December 15?"
+      ],
+      "medium": [
+       "Who is the prime minister?",
+       "When was the government approved in the Knesset?",
+       "How many mandates does Shas have?"
+      ],
+      "hard": [
+       "How many Knesset members voted in favor and how many against the government?",
+       "What did Rabbi Yitzhak Yosef rule on December 15?",
+       "Within how many days from the swearing-in of the government is the draft law bill supposed to come up for a first reading?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Гади Айзенкот изучает вопрос расширения коалиции, ШАС отрицает контакты",
+     "easy": "В Израиле есть новое правительство. Премьер-министр — Гади Айзенкот. Правительство было утверждено 10 декабря. В Кнессете 58 проголосовали за и 50 против. Говорят о расширении коалиции. ШАС заявляет, что никаких контактов нет.",
+     "medium": "Правительство Гади Айзенкота было утверждено в Кнессете 10 декабря, при 58 голосах за и 50 против. С тех пор в блоке перемен говорят о расширении коалиции, чтобы у нее было более стабильное большинство. Согласно сообщениям, также изучается возможность присоединения партии ШАС, у которой шесть мандатов. ШАС отрицает: пресс-секретарь партии заявил, что никаких контактов нет, ни прямых, ни косвенных. Еще раньше, 15 декабря, раввин Ицхак Йосеф постановил, что в правительство не входят. Партия РААМ, у которой восемь депутатов Кнессета, поддержала создание правительства, но еще не подписала коалиционное соглашение. Ее представители ждут ответа на вопрос о том, когда председатель партии Мансур Аббас будет назначен министром.",
+     "hard": "Правительство Гади Айзенкота было утверждено в Кнессете 10 декабря, при 58 голосах за и 50 против. Во фракции Яадут ха-Тора был раскол: пять депутатов Кнессета поддержали, а двое возражали. С тех пор в блоке перемен говорят о расширении коалиции, чтобы добиться более стабильного большинства. Согласно сообщениям, изучается возможность присоединить ШАС, у которой шесть мандатов, или РААМ, у которой восемь. ШАС отрицает любые контакты: пресс-секретарь партии заявил, что контактов нет, ни прямых, ни косвенных. 15 декабря раввин Ицхак Йосеф постановил, что в правительство не входят ни в коем случае, а на следующий день это утвердил Совет мудрецов Торы. Высокопоставленный источник в ШАС заявил, что пока нет закона о призыве, присоединение не стоит на повестке дня. Согласно соглашению с Яадут ха-Тора, законопроект о призыве должен быть вынесен на первое чтение в течение 120 дней с момента приведения правительства к присяге. РААМ поддержала создание правительства, но не подписала соглашение. Юридический советник Кнессета пояснила, что без соглашения РААМ не является частью коалиции, но ее можно рассматривать как таковую при распределении комиссий. На улице продолжаются демонстрации против опирания правительства на арабские партии.",
+     "questions": [
+      "Как по вашему мнению предпочтительнее управлять правительству: с широкой коалицией или с узкой, и почему?",
+      "Какие формирования правительств вы помните из прошлых лет?",
+      "Какими темами вы хотели бы, чтобы правительство занялось в первую очередь?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Является ли Гади Айзенкот премьер-министром?",
+       "Говорит ли ШАС, что никаких контактов нет?",
+       "Правительство было утверждено 10 декабря или 15 декабря?"
+      ],
+      "medium": [
+       "Кто является премьер-министром?",
+       "Когда правительство было утверждено в Кнессете?",
+       "Сколько мандатов у ШАС?"
+      ],
+      "hard": [
+       "Сколько депутатов Кнессета проголосовали за и сколько против правительства?",
+       "Что постановил раввин Ицхак Йосеф 15 декабря?",
+       "В течение скольких дней с момента приведения правительства к присяге законопроект о призыве должен быть вынесен на первое чтение?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Gadi Eisenkot examina la ampliación de la coalición, Shas niega los contactos",
+     "easy": "En Israel hay un nuevo gobierno. El primer ministro es Gadi Eisenkot. El gobierno fue aprobado el 10 de diciembre. En la Knéset votaron 58 a favor y 50 en contra. Se habla de ampliar la coalición. Shas dice que no hay ningún contacto.",
+     "medium": "El gobierno de Gadi Eisenkot fue aprobado en la Knéset el 10 de diciembre, con 58 votos a favor frente a 50 en contra. Desde entonces se habla en el bloque del cambio sobre la ampliación de la coalición, para que tenga una mayoría más estable. Según los informes, también se está examinando la posibilidad de sumar al partido Shas, que tiene seis escaños. Shas lo niega: el portavoz del partido dijo que no hay ningún contacto, ni directo ni indirecto. Antes todavía, el 15 de diciembre, el rabino Yitzhak Yosef determinó que no se entra en el gobierno. El partido Ra'am, que tiene ocho diputados en la Knéset, apoyó el establecimiento del gobierno, pero todavía no ha firmado un acuerdo de coalición. Su gente espera una respuesta sobre cuándo será nombrado ministro el presidente del partido, Mansour Abbas.",
+     "hard": "El gobierno de Gadi Eisenkot fue aprobado en la Knéset el 10 de diciembre, con 58 votos a favor frente a 50 en contra. En la facción Judaísmo Unificado de la Torá hubo una división: cinco miembros de la Knéset apoyaron, y dos se opusieron. Desde entonces se habla en el bloque del cambio sobre la ampliación de la coalición, para lograr una mayoría más estable. Según los informes, se examina la posibilidad de sumar a Shas, que tiene seis escaños, o a Ra'am, que tiene ocho. Shas niega cualquier contacto: el portavoz del partido dijo que no hay contactos, ni directos ni indirectos. El 15 de diciembre el rabino Yitzhak Yosef determinó que no se entra en el gobierno de ninguna manera, y al día siguiente el Consejo de Sabios de la Torá lo aprobó. Un alto cargo de Shas dijo que mientras no haya una ley de reclutamiento, la incorporación no está sobre la mesa. Según el acuerdo con Judaísmo Unificado de la Torá, la propuesta de ley de reclutamiento debe presentarse para su primera lectura en un plazo de 120 días desde la investidura del gobierno. Ra'am apoyó el establecimiento del gobierno pero no firmó un acuerdo. La asesora jurídica de la Knéset explicó que sin acuerdo Ra'am no forma parte de la coalición, pero se le puede considerar parte de ella en el reparto de las comisiones. En el lado de la calle continúan las protestas contra la dependencia del gobierno de los partidos árabes.",
+     "questions": [
+      "¿Cómo prefieren ustedes que se gestione un gobierno: con una coalición amplia o estrecha, y por qué?",
+      "¿Qué formaciones de gobierno recuerdan ustedes de los años pasados?",
+      "¿Qué temas les gustaría a ustedes que el gobierno tratara primero?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Es Gadi Eisenkot el primer ministro?",
+       "¿Dice Shas que no hay ningún contacto?",
+       "¿Fue aprobado el gobierno el 10 de diciembre o el 15 de diciembre?"
+      ],
+      "medium": [
+       "¿Quién es el primer ministro?",
+       "¿Cuándo fue aprobado el gobierno en la Knéset?",
+       "¿Cuántos escaños tiene Shas?"
+      ],
+      "hard": [
+       "¿Cuántos miembros de la Knéset votaron a favor y cuántos en contra del gobierno?",
+       "¿Qué determinó el rabino Yitzhak Yosef el 15 de diciembre?",
+       "¿En cuántos días desde la investidura del gobierno debe presentarse la propuesta de ley de reclutamiento para su primera lectura?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-25-israel-2",
@@ -81,7 +189,115 @@
    ],
    "verified": true,
    "date": "2026-12-25",
-   "ts": 1798152528
+   "ts": 1798152528,
+   "tr": {
+    "en": {
+     "title": "Minister of Tourism: The goal – to double the number of tourists by 2030",
+     "easy": "There is a new minister of tourism in Israel. Her name is Merav Ben-Ari. According to her, in 2019 four million tourists arrived. She wants to double the number. The goal is the year 2030. She is examining aid for flights to Eilat.",
+     "medium": "Merav Ben-Ari, the minister of tourism, gives a first interview since joining the government after four years in the opposition. According to her, in 2019 four million tourists arrived in Israel, and she wants to double the number until the year 2030. She defines her ministry as almost the most important one in the country. In Eilat she describes the airport as a \"white elephant\", and is examining returning subsidies for international flights to the city. She also proposes opening the Airbnb market and establishing cheap hotels and hostels. In the interview she also said that coalition crises must be solved immediately, and not leave open issues.",
+     "hard": "Merav Ben-Ari, Minister of Tourism and the Minister connecting the government to the Knesset, is giving a first interview since joining the government after four years in the opposition. According to her, in 2019 four million tourists arrived in Israel, and she wants to double the number by the year 2030, meaning to eight million tourists. She defines her ministry as almost the most important in the country. Regarding Eilat, she describes the airport in the city as a \"white elephant\", and is examining returning subsidies for international flights to the city. She notes that the city of Aqaba in Jordan is cheaper than Eilat, but more conservative. In order to expand the variety of accommodation, she proposes opening the Airbnb market and establishing cheap hotels and hostels. Regarding the idea of establishing a casino in Eilat, she said she is in favor, but noted that there are also representatives of the Haredi parties in the government. In the interview she also said that the crises in the coalition need to be solved immediately, and not leave open issues over time. She noted that she always maintained contact with Knesset members from United Torah Judaism, and that on civil issues one must cooperate. The interview also dealt with additional topics, such as the coalition, the draft law and the relations between the parties in the government. The data she provided are according to her, and were not checked against the Ministry of Tourism's data.",
+     "questions": [
+      "Do you remember a trip in the country that you particularly loved? Where was it?",
+      "To which place in the country would you recommend a tourist arriving for the first time, and why?",
+      "What in your opinion is needed so that tourists will want to return to Israel?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is Merav Ben-Ari the Minister of Tourism?",
+       "Does she want to double the number of tourists?",
+       "Is the target the year 2030 or the year 2040?"
+      ],
+      "medium": [
+       "How many tourists arrived in 2019, according to her?",
+       "Until which year does she want to double the number?",
+       "Which airport does she describe as a \"white elephant\"?"
+      ],
+      "hard": [
+       "How many years was Ben-Ari in the opposition before joining the government?",
+       "What subsidy is she examining to return, and to which city?",
+       "Which city in Jordan is mentioned as cheaper than Eilat but more conservative?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Министр туризма: цель — удвоить число туристов к 2030 году",
+     "easy": "В Израиле есть новый министр туризма. Ее зовут Мрав Бен-Ари. По ее словам, в 2019 году прибыли четыре миллиона туристов. Она хочет удвоить это число. Цель — 2030 год. Она изучает вопрос помощи полетам в Эйлат.",
+     "medium": "Мрав Бен-Ари, министр туризма, дает первое интервью с тех пор, как присоединилась к правительству после четырех лет в оппозиции. По ее словам, в 2019 году в Израиль прибыли четыре миллиона туристов, и она хочет удвоить это число до 2030 года. Она определяет свое министерство как едва ли не самое важное в стране. В Эйлате она описывает аэропорт как «белого слона» и рассматривает возможность вернуть субсидии на международные рейсы в город. Кроме того, она предлагает открыть рынок Airbnb и создать дешевые гостиницы и хостелы. В интервью она также сказала, что кризисы в коалиции нужно решать немедленно, а не оставлять вопросы открытыми.",
+     "hard": "Мейрав Бен-Ари, министр туризма и министр по связи между правительством и Кнессетом, дает первое интервью с момента присоединения к правительству после четырех лет в оппозиции. По ее словам, в 2019 году в Израиль прибыли четыре миллиона туристов, и она хочет удвоить это число к 2030 году, то есть до восьми миллионов туристов. Она определяет свое министерство как едва ли не самое важное в стране. Что касается Эйлата, она описывает аэропорт в городе как «белого слона» и рассматривает возможность вернуть субсидии на международные авиарейсы в город. Она отмечает, что город Акаба в Иордании дешевле Эйлата, но более консервативен. Чтобы расширить ассортимент жилья, она предлагает открыть рынок Airbnb и построить дешевые гостиницы и хостелы. На идею построить казино в Эйлате она ответила, что поддерживает ее, но отметила, что в правительстве также есть представители ультраортодоксальных партий. В интервью она также сказала, что кризисы в коалиции нужно решать немедленно, а не оставлять открытые вопросы на долгое время. Она отметила, что всегда поддерживала связь с депутатами Кнессета от партии «Яадут ха-Тора» и что по гражданским вопросам нужно сотрудничать. Интервью также касалось других тем, таких как коалиция, закон о призыве и отношения между партиями в правительстве. Приведенные ею данные, по ее словам, являются ее собственными и не проверялись по данным Министерства туризма.",
+     "questions": [
+      "Вы помните поездку по стране, которая вам особенно понравилась? Куда она была?",
+      "Какое место в стране вы бы порекомендовали туристу, который приезжает впервые, и почему?",
+      "Что, по вашему мнению, нужно для того, чтобы туристы захотели вернуться в Израиль?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Мейрав Бен-Ари — министр туризма?",
+       "Хочет ли она удвоить количество туристов?",
+       "Цель — 2030 год или 2040 год?"
+      ],
+      "medium": [
+       "Сколько туристов прибыло в 2019 году, по ее словам?",
+       "До какого года она хочет удвоить это число?",
+       "Какой аэропорт она описывает как «белого слона»?"
+      ],
+      "hard": [
+       "Сколько лет Бен-Ари была в оппозиции перед тем, как присоединиться к правительству?",
+       "Какую субсидию она рассматривает возможность вернуть и в какой город?",
+       "Какой город в Иордании упоминается как более дешевый, чем Эйлат, но более консервативный?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Ministra de Turismo: El objetivo – duplicar el número de turistas hasta 2030",
+     "easy": "Hay en Israel una nueva ministra de Turismo. Se llama Merav Ben-Ari. Según sus palabras, en 2019 llegaron cuatro millones de turistas. Ella quiere duplicar el número. El objetivo es el año 2030. Está examinando ayudas para los vuelos a Eilat.",
+     "medium": "Merav Ben-Ari, ministra de Turismo, concede una primera entrevista desde que se unió al gobierno tras cuatro años en la oposición. Según sus palabras, en 2019 llegaron a Israel cuatro millones de turistas, y ella quiere duplicar el número hasta el año 2030. Ella define su ministerio como casi el más importante del país. En Eilat describe el aeropuerto como un \"elefante blanco\", y examina devolver los subsidios a los vuelos internacionales a la ciudad. Además propone abrir el mercado de Airbnb y establecer hoteles baratos y hostales. En la entrevista también dijo que hay que resolver las crisis en la coalición inmediatamente, y no dejar los asuntos abiertos.",
+     "hard": "Merav Ben-Ari, ministra de Turismo y ministra de Enlace entre el Gobierno y la Knéset, concede su primera entrevista desde que se unió al Gobierno tras cuatro años en la oposición. Según sus palabras, en 2019 llegaron a Israel cuatro millones de turistas, y ella quiere duplicar el número hasta el año 2030, es decir, a ocho millones de turistas. Ella define su ministerio como casi el más importante del país. Respecto a Eilat, describe el aeropuerto de la ciudad como un «elefante blanco», y está evaluando devolver los subsidios a los vuelos internacionales a la ciudad. Señala que la ciudad de Áqaba en Jordania es más barata que Eilat, pero más conservadora. Para ampliar la variedad de alojamientos, propone abrir el mercado de Airbnb y construir hoteles baratos y hostales. Sobre la idea de abrir un casino en Eilat, dijo que está a favor, pero señaló que en el Gobierno también hay representantes de los partidos ultraortodoxos. En la entrevista también dijo que las crisis en la coalición hay que resolverlas de inmediato, y no dejar asuntos abiertos durante mucho tiempo. Señala que siempre mantuvo contacto con miembros de la Knéset de Judaísmo Unificado de la Torá, y que en asuntos civiles hay que cooperar. La entrevista también abordó otros temas, como la coalición, la ley de reclutamiento y las relaciones entre los partidos en el Gobierno. Los datos que proporcionó son según ella, y no fueron verificados frente a los datos del Ministerio de Turismo.",
+     "questions": [
+      "¿Ustedes recuerdan un viaje por el país que les haya gustado especialmente? ¿A dónde fue?",
+      "¿A qué lugar del país le recomendarían ir a un turista que llega por primera vez, y por qué?",
+      "¿Qué creen ustedes que hace falta para que los turistas quieran volver a Israel?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Es Merav Ben-Ari la ministra de Turismo?",
+       "¿Quiere ella duplicar el número de turistas?",
+       "¿El objetivo es el año 2030 o el año 2040?"
+      ],
+      "medium": [
+       "¿Cuántos turistas llegaron en 2019, según sus palabras?",
+       "¿Hasta qué año quiere ella duplicar el número?",
+       "¿Qué aeropuerto describe como un «elefante blanco»?"
+      ],
+      "hard": [
+       "¿Cuántos años estuvo Ben Ari en la oposición antes de unirse al gobierno?",
+       "¿Qué subsidio está evaluando devolver y a qué ciudad?",
+       "¿Qué ciudad de Jordania se menciona como más barata que Eilat pero más conservadora?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-25-world-1",
@@ -120,7 +336,114 @@
    ],
    "verified": true,
    "date": "2026-12-25",
-   "ts": 1798152528
+   "ts": 1798152528,
+   "tr": {
+    "en": {
+     "title": "The world is celebrating Christmas: thousands in Bethlehem, singing in a stadium in Berlin and snow in the US",
+     "easy": "On the eve of the holiday, thousands of people gathered in Bethlehem. About two billion Christians are celebrating around the world. In Berlin 28 thousand people sang in a stadium. In the United States there are snowstorms. Many flights were delayed.",
+     "medium": "About two billion Christians around the world are marking Christmas. In Bethlehem, thousands gathered on Christmas Eve in Manger Square and around the Church of the Nativity, and watched a procession of youth bands. The Latin Patriarch led a procession from Jerusalem to Bethlehem, and about 80 percent of the city's residents depend on businesses related to tourism. In Berlin, about 28 thousand people filled the Union stadium for a sing-along, for the 24th time. In the United States, snowstorms and rain disrupted roads and airports: on Wednesday more than 10,000 flights were delayed, and in central Iowa more than 30 centimeters of snow piled up in some places.",
+     "hard": "About two billion Christians around the world are marking Christmas. In the East, midnight masses have already begun, and in Western and Central Europe preparations have reached their peak. In Bethlehem, thousands gathered on Christmas Eve in Manger Square and around the Church of the Nativity, and watched a procession of youth bands. The Latin Patriarch Pierbattista Pizzaballa led a procession from Jerusalem to Bethlehem, stopped to pray near the separation barrier, and in the evening a midnight mass was held for him. According to the report, the locals feel renewed hope: in the first two years of the war the holiday was canceled altogether, and last year it was held in a limited format. About 80 percent of the city's residents depend on businesses related to tourism, and foreign tourists are returning, but in much smaller numbers than in previous years. In Berlin, about 28 thousand people filled the Union stadium for a sing-along, for the 24th time. In the United States, more than 121 million people were expected to travel around the holiday, but snowstorms and rain disrupted roads and airports. On Wednesday more than 10,000 flights were delayed, and about 400 were canceled. On Thursday, more than 3,000 delays and about 500 cancellations were reported, mainly in New York and Boston. In central Iowa, more than 30 centimeters of snow piled up in some places.",
+     "questions": [
+      "How did you celebrate or how did you see Christmas celebrations in your childhood?",
+      "Do you like to sing in a group? Which song is your favorite?",
+      "What do you remember from a trip that was delayed because of the weather?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was Christmas celebrated in Bethlehem?",
+       "Did they sing in a stadium in Berlin?",
+       "Are there snowstorms in the United States?"
+      ],
+      "medium": [
+       "How many Christians around the world mark Christmas?",
+       "How many people sang in the stadium in Berlin?",
+       "What disrupted the roads and airports in the United States?"
+      ],
+      "hard": [
+       "Who led the procession from Jerusalem to Bethlehem?",
+       "What percentage of Bethlehem residents depend on tourism-related businesses?",
+       "How many flights were delayed on Wednesday in the United States?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Мир празднует Рождество: тысячи людей в Вифлееме, пение на стадионе в Берлине и снег в США",
+     "easy": "В канун праздника тысячи людей собрались в Вифлееме. Около двух миллиардов христиан празднуют по всему миру. В Берлине 28 тысяч человек пели на стадионе. В Соединенных Штатах идут снежные бури. Многие рейсы задерживались.",
+     "medium": "Около двух миллиардов христиан по всему миру отмечают Рождество. В Вифлееме в канун праздника тысячи людей собрались на площади Рождества и вокруг церкви Рождества и наблюдали за шествием молодежных оркестров. Латинский патриарх возглавил шествие из Иерусалима в Вифлеем, и около 80 процентов жителей города зависят от бизнеса, связанного с туризмом. В Берлине около 28 тысяч человек заполнили стадион «Унион» для общего пения в 24-й раз. В Соединенных Штатах снежные бури и дождь нарушили движение на дорогах и работу аэропортов: в среду было задержано более 10 000 рейсов, а в центре штата Айова в некоторых местах выпало более 30 сантиметров снега.",
+     "hard": "Около двух миллиардов христиан по всему миру отмечают Рождество. На Востоке уже начались полуночные мессы, а на Западе и в Центральной Европе приготовления достигли пика. В Вифлееме в канун праздника тысячи людей собрались на площади Рождества и вокруг церкви Рождества и наблюдали за шествием молодежных оркестров. Латинский патриарх Пьербаттиста Пиццабалла возглавил шествие из Иерусалима в Вифлеем, остановился помолиться у разделительного забора, и вечером для него была отслужена полуночная месса. Согласно сообщениям, местные жители испытывают возобновляющуюся надежду: в первые два года войны праздник был полностью отменен, а в прошлом году проводился в ограниченном формате. Около 80 процентов жителей города зависят от бизнеса, связанного с туризмом, и иностранные туристы возвращаются, но в гораздо меньших количествах, чем в предыдущие годы. В Берлине около 28 тысяч человек заполнили стадион «Унион» для общего пения в 24-й раз. В Соединенных Штатах более 121 миллиона человек должны были путешествовать в период праздников, но снежные бури и дождь нарушили движение на дорогах и работу аэропортов. В среду было задержано более 10 000 рейсов и около 400 отменено. В четверг сообщалось о более чем 3 000 задержках и примерно 500 отмене рейсов, в основном в Нью-Йорке и Бостоне. В центре штата Айова в некоторых местах выпало более 30 сантиметров снега.",
+     "questions": [
+      "Как вы праздновали или как вы видели празднование Рождества в вашем детстве?",
+      "Вы любите петь в кругу других? Какая песня ваша самая любимая?",
+      "Что вы помните из поездки, которая задержалась из-за погоды?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Праздновали ли Рождество в Вифлееме?",
+       "Пели ли в Берлине на стадионе?",
+       "Бывают ли в Соединенных Штатах снежные бури?"
+      ],
+      "medium": [
+       "Сколько христиан в мире отмечают Рождество?",
+       "Сколько людей пело на стадионе в Берлине?",
+       "Что нарушило работу дорог и аэропортов в Соединенных Штатах?"
+      ],
+      "hard": [
+       "Кто возглавил шествие из Иерусалима в Вифлеем?",
+       "Какой процент жителей Вифлеема зависит от бизнеса, связанного с туризмом?",
+       "Сколько рейсов было задержано в среду в Соединенных Штатах?"
+      ]
+     }
+    },
+    "es": {
+     "title": "El mundo celebra la Navidad: miles en Belén, cantos en un estadio en Berlín y nieve en EE. UU.",
+     "easy": "En la víspera de la fiesta se congregaron miles de personas en Belén. Unos dos mil millones de cristianos celebran en todo el mundo. En Berlín cantaron 28 mil personas en un estadio. En Estados Unidos hay tormentas de nieve. Muchos vuelos se retrasaron.",
+     "medium": "Unos dos mil millones de cristianos en todo el mundo celebran la Navidad. En Belén se congregaron en la víspera de la fiesta miles de personas en la Plaza del Pesebre y en los alrededores de la Iglesia de la Natividad, y presenciaron un desfile de orquestas juveniles. El patriarca latino encabezó una procesión desde Jerusalén hasta Belén, y cerca del 80 por ciento de los habitantes de la ciudad dependen de negocios relacionados con el turismo. En Berlín, unas 28 mil personas llenaron el estadio de Union para cantar juntos, por vez número 24. En Estados Unidos, tormentas de nieve y lluvia perturbaron carreteras y aeropuertos: el miércoles se retrasaron más de 10.000 vuelos, y en el centro del estado de Iowa se acumularon en algunos lugares más de 30 centímetros de nieve.",
+     "hard": "Unos dos mil millones de cristianos en todo el mundo celebran la Navidad. En Oriente ya comenzaron las misas de gallo, y en Europa occidental y central los preparativos llegaron a su punto máximo. En Belén se congregaron en la víspera de la fiesta miles de personas en la Plaza del Pesebre y en los alrededores de la Iglesia de la Natividad, y presenciaron un desfile de orquestas juveniles. El patriarca latino Pierbattista Pizzaballa encabezó una procesión desde Jerusalén hasta Belén, se detuvo a rezar junto al muro de separación, y por la noche se celebró su misa de gallo. Según el reporte, los locales sienten una esperanza renovada: en los primeros dos años de la guerra la festividad se canceló por completo, y el año pasado se celebró en un formato reducido. Cerca del 80 por ciento de los habitantes de la ciudad dependen de negocios relacionados con el turismo, y los turistas extranjeros están regresando, pero en números mucho menores que en años anteriores. En Berlín, unas 28 mil personas llenaron el estadio de Union para cantar juntos, por vez número 24. En Estados Unidos se esperaba que más de 121 millones de personas viajaran alrededor de las fiestas, pero tormentas de nieve y lluvia perturbaron carreteras y aeropuertos. El miércoles se retrasaron más de 10.000 vuelos y unos 400 fueron cancelados. El jueves se informó de más de 3.000 retrasos y unos 500 cancelaciones, principalmente en Nueva York y Boston. En el centro del estado de Iowa se acumularon en algunos lugares más de 30 centímetros de nieve.",
+     "questions": [
+      "¿Cómo celebraron ustedes o cómo vieron las celebraciones de Navidad en su infancia?",
+      "¿Les gusta cantar en grupo? ¿Cuál es su canción más querida?",
+      "¿Qué recuerdan de un viaje que se retrasó debido al clima?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se celebró la Navidad en Belén?",
+       "¿Cantaron en el estadio en Berlín?",
+       "¿Hay tormentas de nieve en Estados Unidos?"
+      ],
+      "medium": [
+       "¿Cuántos cristianos en el mundo celebran la Navidad?",
+       "¿Cuántas personas cantaron en el estadio en Berlín?",
+       "¿Qué alteró las carreteras y los aeropuertos en Estados Unidos?"
+      ],
+      "hard": [
+       "¿Quién encabezó la procesión desde Jerusalén hasta Belén?",
+       "¿Qué porcentaje de los habitantes de Belén depende de negocios relacionados con el turismo?",
+       "¿Cuántos vuelos se retrasaron el miércoles en Estados Unidos?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-25-weather-1",
@@ -163,7 +486,115 @@
    ],
    "verified": true,
    "date": "2026-12-25",
-   "ts": 1798152528
+   "ts": 1798152528,
+   "tr": {
+    "en": {
+     "title": "After days of unusual heat: A turnaround on Saturday and strengthening rain on Sunday and Monday",
+     "easy": "Today is warmer and drier than usual. Saturday will be colder. On Saturday evening, light rain is possible. On Sunday more rain will fall. Monday will be the coldest day. On Monday there will also be strong winds.",
+     "medium": "After days that are warmer than usual for the season, a weather turnaround is expected. Today, on Friday, it is still warm and dry, with a slight drop in temperatures. On Saturday there will be a significant drop in temperatures and an increase in humidity, and toward evening there may be drizzles and light rain, mainly in the north and the coastal plain. On Sunday the rains will intensify starting from the afternoon, and at night they will spread to most areas of the country. Monday is expected to be the winteriest day, with strong winds. On Tuesday the system will gradually weaken, and on Wednesday the end of the rain spell is expected. There is a fear of local flooding and flash floods.",
+     "hard": "After days that are warmer than usual for the season, a weather turnaround is expected. Today, on Friday, it is still warmer and drier than usual, with a slight drop in temperatures, and until noon strong easterly winds will continue to blow in the north and the mountains. On Saturday there will be a significant drop in temperatures and an increase in humidity, but in the mountains and inland it may still be warmer than usual. Toward evening there may be drizzles and light local rain, mainly in the north and the coastal plain. On Sunday the cooling will continue, and in the morning there will be drizzles. Starting from the afternoon the rains will intensify, starting in the north, and at night they will spread to most areas of the country, and in the north there may be thunderstorms. Monday is expected to be the winteriest day in the system: colder than usual, with intermittent rains in the north and center, local rain in the northern Negev, and strong westerly to south-westerly winds. The strong winds in the north and the mountains will gradually weaken on Friday. On Tuesday the system will gradually weaken, with intermittent local rains from the north to the northern Negev, and on Wednesday the end of the rain spell is expected. There is a fear of local flooding in coastal plain cities and flash floods in streams in the east of the country, the Judean Desert, the Dead Sea area, and the south. There is still uncertainty regarding precipitation amounts, and the forecast may change.",
+     "questions": [
+      "How do you feel when winter arrives? What do you like about the rain?",
+      "What do you remember from a rainy winter in the past?",
+      "What do you like to eat or drink on cold and rainy days?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is today warmer and drier than usual?",
+       "Will Saturday be colder?",
+       "Will Monday be warm or cold?"
+      ],
+      "medium": [
+       "Where is light rain possible on Saturday evening?",
+       "On which day will the rains intensify starting from the afternoon?",
+       "Which day is expected to be the winteriest?"
+      ],
+      "hard": [
+       "What is expected to happen to the temperatures and humidity level on Saturday?",
+       "In which areas is there a fear of flash floods in streams?",
+       "On which day is the end of the rain spell expected?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "После дней аномальной жары: перелом в субботу и усиливающийся дождь в воскресенье и понедельник",
+     "easy": "Сегодня тепло и сухо, чем обычно. В субботу будет холоднее. В субботу вечером возможен небольшой дождь. В воскресенье выпадет больше осадков. Понедельник будет самым холодным днем. В понедельник также будут дуть сильные ветры.",
+     "medium": "После дней, более теплых, чем обычно для этого сезона, ожидается резкая смена погоды. Сегодня, в пятницу, все еще тепло и сухо, с небольшим понижением температуры. В субботу произойдет заметное понижение температуры и повышение влажности, а к вечеру возможны морось и небольшой дождь, в основном на севере и в прибрежной равнине. В воскресенье дожди усилятся во второй половине дня, а ночью они распространятся на большинство регионов страны. Понедельник, как ожидается, будет самым зимним днем, с сильными ветрами. Во вторник система постепенно ослабнет, а в среду ожидается окончание периода дождей. Существует опасение локальных затоплений и наводнений.",
+     "hard": "После дней, более теплых, чем обычно для этого сезона, ожидается резкая смена погоды. Сегодня, в пятницу, все еще тепло и сухо, чем обычно, с небольшим понижением температуры, и до полудня на севере и в горах продолжат дуть сильные восточные ветры. В субботу будет заметное понижение температуры и повышение влажности, но в горах и во внутренних районах страны все еще может быть теплее, чем обычно. К вечеру возможны морось и небольшой локальный дождь, в основном на севере и в прибрежной равнине. В воскресенье похолодание продолжится, а утром пройдут дожди с моросью. Во второй половине дня дожди усилятся, начиная с севера, а ночью они распространятся на большинство регионов страны, и на севере возможны грозы. Понедельник, как ожидается, будет самым зимним днем в рамках этой системы: холоднее обычного, с кратковременными дождями на севере и в центре, локальным дождем на севере Негева и сильными западными и юго-западными ветрами. Сильные ветры на севере и в горах в пятницу постепенно ослабнут. во вторник система постепенно ослабнет, с кратковременными локальными дождями от севера до севера Негева, а в среду ожидается окончание периода дождей. Существует опасение локальных затоплений в городах прибрежной равнины и наводнений в ручьях на востоке страны, в Иудейской пустыне, в районе Мертвого моря и на юге. По поводу количества осадков все еще сохраняется неопределенность, и прогноз может измениться.",
+     "questions": [
+      "Что вы чувствуете, когда приходит зима? Что вы любите в дожде?",
+      "Что вы помните из дождливой зимы в прошлом?",
+      "Что вы любите есть или пить в холодные и дождливые дни?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Сегодня тепло и сухо, чем обычно?",
+       "Будет ли в субботу холоднее?",
+       "Понедельник будет теплым или холодным?"
+      ],
+      "medium": [
+       "Где возможен небольшой дождь в субботу вечером?",
+       "В какой день дожди усилятся во второй половине дня?",
+       "Какой день ожидается самым зимним?"
+      ],
+      "hard": [
+       "Что ожидается с температурами и уровнем влажности в субботу?",
+       "В каких районах есть опасение наводнений в ручьях?",
+       "В какой день ожидается окончание периода дождей?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Después de días de calor inusual: un giro el sábado y lluvia que se intensifica el domingo y el lunes",
+     "easy": "Hoy hace calor y está más seco de lo habitual. El sábado hará más frío. La víspera del sábado es posible que haya lluvia ligera. El domingo lloverá más. El lunes será el día más frío. El lunes también habrá vientos fuertes.",
+     "medium": "Después de días más cálidos de lo habitual para la temporada, se espera un giro en el clima. Hoy, viernes, todavía hace calor y está seco, con un ligero descenso en las temperaturas. El sábado habrá un descenso notable en las temperaturas y un aumento en la humedad, y hacia la noche podría haber lloviznas y lluvia ligera, principalmente en el norte y en la llanura costera. El domingo las lluvias se intensificarán a partir de la tarde, y por la noche se extenderán a la mayoría de las zonas del país. Se espera que el lunes sea el día más invernal, con vientos fuertes. El martes el sistema se debilitará gradualmente, y el miércoles se espera el final del episodio de lluvias. Hay temor de inundaciones locales y crecidas.",
+     "hard": "Después de días más cálidos de lo habitual para la temporada, se espera un giro en el clima. Hoy, viernes, todavía hace calor y está más seco de lo habitual, con un ligero descenso en las temperaturas, y hasta el mediodía seguirán soplando vientos del este fuertes en el norte y en las zonas montañosas. El sábado habrá un descenso notable en las temperaturas y un aumento en la humedad, pero en las zonas montañosas y en el interior del país todavía podría hacer más calor de lo habitual. Hacia la noche podría haber lloviznas y lluvia local ligera, principalmente en el norte y en la llanura costera. El domingo continuará el enfriamiento, y por la mañana habrá lloviznas. A partir de la tarde se intensificarán las lluvias, comenzando por el norte, y por la noche se extenderán a la mayoría de las zonas del país, y en el norte podría haber tormentas eléctricas. Se espera que el lunes sea el día más invernal del sistema: más frío de lo habitual, con lluvias intermitentes en el norte y el centro, lluvia local en el norte del Néguev y vientos del oeste a suroeste fuertes. Los vientos fuertes en el norte y en las zonas montañosas se debilitarán gradualmente el viernes. El martes el sistema se debilitará gradualmente, con lluvias locales intermitentes desde el norte hasta el norte del Néguev, y el miércoles se espera el final del episodio de lluvias. Hay temor de inundaciones locales en las ciudades de la llanura costera y de crecidas en los arroyos en el este del país, en el desierto de Judea, en la zona del mar Muerto y en el sur. Todavía hay incertidumbre sobre las cantidades de precipitación, y el pronóstico podría cambiar.",
+     "questions": [
+      "¿Cómo se sienten ustedes cuando llega el invierno? ¿Qué les gusta de la lluvia?",
+      "¿Qué recuerdan ustedes de un invierno lluvioso del pasado?",
+      "¿Qué les gusta comer o beber a ustedes en los días fríos y lluviosos?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Hace hoy calor y está más seco de lo habitual?",
+       "¿Hará más frío el sábado?",
+       "¿El lunes hará calor o frío?"
+      ],
+      "medium": [
+       "¿Dónde es posible que haya lluvia ligera en la víspera del sábado?",
+       "¿En qué día se intensificarán las lluvias a partir de la tarde?",
+       "¿Qué día se espera que sea el más invernal?"
+      ],
+      "hard": [
+       "¿Qué se espera que ocurra con las temperaturas y el nivel de humedad el sábado?",
+       "¿En qué zonas hay temor de crecidas en los arroyos?",
+       "¿En qué día se espera el final del episodio de lluvias?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-25-onthisday-1",
@@ -206,7 +637,115 @@
    ],
    "verified": true,
    "date": "2026-12-25",
-   "ts": 1798152528
+   "ts": 1798152528,
+   "tr": {
+    "en": {
+     "title": "Today in history: Begin met Sadat in Egypt, and the James Webb telescope went into space",
+     "easy": "On December 25, 1977 Begin met Sadat. They met in Egypt. Begin was the Prime Minister of Israel. Sadat was the President of Egypt. In 2021 they launched a large telescope into space. Its name is James Webb.",
+     "medium": "On December 25, 1977, 49 years ago, Prime Minister Menachem Begin met Egyptian President Anwar Sadat in Egypt. On December 25, 2021, the James Webb Space Telescope was launched from French Guiana on board an Ariane 5 rocket. The telescope was the sole cargo on the flight, and weighed about 6,500 kilograms. About 27 minutes after the launch it separated from the final stage of the rocket. NASA described the launch as perfect. The telescope was placed into orbit at a point in space called L2, and within about 29 days entered orbit around it.",
+     "hard": "On 25 December 1977, 49 years ago, Prime Minister Menachem Begin met with Egyptian President Anwar Sadat in Egypt. On this day, in 2021, the James Webb Space Telescope was launched from the space center of French Guiana, in Kourou. The launch, which was the 256th Ariane flight, took place at 9:20 in the morning local time, aboard an Ariane 5 rocket. The telescope was the only payload on the flight and weighed about 6,500 kilograms, and it was then the most expensive payload carried by an Ariane rocket. About 27 minutes after the launch it separated from the final stage of the rocket, and deployed itself in space. Within about 29 days a maneuver was performed that placed it into orbit around a point in space named L2, a point in the system of the sun and the earth. Afterward came five months of cooling the instruments, including NIRCam and MIRI, and calibrating the mirrors, including observation of a single star in the constellation Ursa Major. NASA described the launch as perfect and flawless. Earlier the launch was delayed due to a check of a communication fault between the telescope and the rocket, and due to a bad weather forecast. Even earlier, on 22 November 2021, it was reported about a retaining strap that loosened during assembly, but it was determined that no damage was caused to the payload.",
+     "questions": [
+      "What do you remember from the meeting between Begin and Sadat or from those days?",
+      "Do you like to look at the stars at night? What did you see?",
+      "Which scientific discovery seems most impressive to you?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did Begin meet with Sadat?",
+       "Was the meeting in Egypt?",
+       "Is James Webb a telescope?"
+      ],
+      "medium": [
+       "Who met with Begin in the year 1977?",
+       "Where was the James Webb telescope launched?",
+       "How much did the telescope weigh?"
+      ],
+      "hard": [
+       "At what time was the telescope launched according to local time?",
+       "How many minutes after the launch did it separate from the final stage of the rocket?",
+       "Why was the launch delayed beforehand?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Этот день в истории: Бегин встретился с Садатом в Египте, а телескоп Джеймс Уэбб отправился в космос",
+     "easy": "25 декабря 1977 года Бегин встретился с Садатом. Они встретились в Египте. Бегин был премьер-министром Израиля. Садат был президентом Египта. В 2021 году в космос запустили большой телескоп. Он называется Джеймс Уэбб.",
+     "medium": "25 декабря 1977 года, 49 лет назад, премьер-министр Менахем Бегин встретился с президентом Египта Анваром Садатом в Египте. 25 декабря 2021 года космический телескоп Джеймс Уэбб был запущен из Французской Гвианы на ракете-носителе Ариан 5. Телескоп был единственным грузом в полете и весил около 6500 килограммов. Примерно через 27 минут после запуска он отделился от последней ступени ракеты. НАСА охарактеризовало запуск как безупречный. Телескоп был выведен на орбиту в точку в пространстве под названием L2 и примерно через 29 дней вышел на орбиту вокруг нее.",
+     "hard": "25 декабря 1977 года, 49 лет назад, премьер-министр Менахем Бегин встретился с президентом Египта Анваром Садатом в Египте. В этот же день в 2021 году космический телескоп «Джеймс Уэбб» был запущен из космического центра во Французской Гвиане, в Куру. Запуск, который был 256-м полетом ракеты «Ариан», состоялся в 9:20 утра по местному времени на ракете-носителе «Ариан-5». Телескоп был единственным полезным грузом в полете и весил около 6500 килограммов, на тот момент это был самый дорогой груз, перевозимый ракетой «Ариан». Примерно через 27 минут после запуска он отделился от последней ступени ракеты и раскрылся в космосе. Примерно через 29 дней был выполнен маневр, выведший его на орбиту вокруг точки в космосе под названием L2, точки в системе Солнца и Земли. Затем последовало пять месяцев охлаждения приборов, включая NIRCam и MIRI, и калибровки зеркал, включая наблюдение за одной звездой в созвездии Большой Медведицы. НАСА охарактеризовало запуск как идеальный и безупречный. Ранее запуск откладывался из-за проверки неполадок связи между телескопом и ракетой, а также из-за плохого прогноза погоды. Еще раньше, 22 ноября 2021 года, сообщалось об ослаблении крепежного ремня во время сборки, но было установлено, что груз не пострадал.",
+     "questions": [
+      "Что вы помните о встрече Бегина с Садатом или о тех днях?",
+      "Любите ли вы смотреть на звезды по ночам? Что вы видели?",
+      "Какое научное открытие кажется вам самым впечатляющим?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Встречался ли Бегин с Садатом?",
+       "Была ли встреча в Египте?",
+       "Является ли «Джеймс Уэбб» телескопом?"
+      ],
+      "medium": [
+       "Кто встретился с Бегином в 1977 году?",
+       "Где был запущен телескоп «Джеймс Уэбб»?",
+       "Сколько весил телескоп?"
+      ],
+      "hard": [
+       "В какое время был запущен телескоп по местному времени?",
+       "Через сколько минут после запуска он отделился от последней ступени ракеты?",
+       "Почему запуск был отложен ранее?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Efemérides: Begin se reunió con Sadat en Egipto, y el telescopio James Webb salió al espacio",
+     "easy": "El 25 de diciembre de 1977 Begin se reunió con Sadat. Se reunieron en Egipto. Begin era primer ministro de Israel. Sadat era presidente de Egipto. En 2021 lanzaron un telescopio grande al espacio. Se llama James Webb.",
+     "medium": "El 25 de diciembre de 1977, hace 49 años, el primer ministro Menajem Begin se reunió con el presidente de Egipto Anwar Sadat en Egipto. El 25 de diciembre de 2021 fue lanzado el telescopio espacial James Webb desde Guayana Francesa a bordo de un cohete del tipo Ariane 5. El telescopio fue la única carga en el vuelo y pesó unos 6,500 kilogramos. Unos 27 minutos después del lanzamiento se separó de la última etapa del cohete. La NASA describió el lanzamiento como perfecto. El telescopio fue colocado en órbita hacia un punto en el espacio llamado L2, y en unos 29 días entró en órbita a su alrededor.",
+     "hard": "El 25 de diciembre de 1977, hace 49 años, el primer ministro Menajem Beguin se reunió con el presidente de Egipto Anwar Sadat en Egipto. En este día, en 2021, el telescopio espacial James Webb fue lanzado desde el centro espacial de la Guayana Francesa, en Kuru. El lanzamiento, que fue el vuelo número 256 de Ariane, se llevó a cabo a las 9:20 de la mañana hora local, a bordo de un cohete del tipo Ariane 5. El telescopio era la única carga útil en el vuelo y pesaba unos 6,500 kilogramos, siendo entonces la carga útil más cara que había transportado un cohete Ariane. Unos 27 minutos después del lanzamiento se separó de la última etapa del cohete y se abrió en el espacio. En unos 29 días se realizó una maniobra que lo introdujo en una órbita alrededor de un punto en el espacio llamado L2, un punto en el sistema del Sol y la Tierra. Luego vinieron cinco meses de enfriamiento de los instrumentos, entre ellos NIRCam y MIRI, y de calibración de los espejos, incluyendo la observación de una estrella en la constelación de la Osa Mayor. La NASA describió el lanzamiento como perfecto e impecable. Anteriormente, el lanzamiento se había pospuesto debido a la revisión de un fallo de comunicación entre el telescopio y el cohete, y debido a un pronóstico meteorológico malo. Aún antes, el 22 de noviembre de 2021, se informó sobre una correa de sujeción que se había soltado durante el ensamblaje, pero se determinó que no se causó ningún daño a la carga útil.",
+     "questions": [
+      "¿Qué recuerdan ustedes del encuentro entre Beguin y Sadat o de aquellos días?",
+      "¿Les gusta a ustedes mirar las estrellas por la noche? ¿Qué vieron?",
+      "¿Qué descubrimiento científico les parece a ustedes el más impresionante?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se reunió Beguin con Sadat?",
+       "¿Fue la reunión en Egipto?",
+       "¿Es el James Webb un telescopio?"
+      ],
+      "medium": [
+       "¿Quién se reunió con Beguin en el año 1977?",
+       "¿Dónde fue lanzado el telescopio James Webb?",
+       "¿Cuánto pesaba el telescopio?"
+      ],
+      "hard": [
+       "¿A qué hora fue lanzado el telescopio según la hora local?",
+       "¿Cuántos minutos después del lanzamiento se separó de la última etapa del cohete?",
+       "¿Por qué se pospuso el lanzamiento antes?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-25-birthdays-1",
@@ -257,7 +796,115 @@
    "people": [
     "הוגו ברגמן",
     "האמפרי בוגארט"
-   ]
+   ],
+   "tr": {
+    "en": {
+     "title": "Born on 25 December: Hugo Bergmann and Humphrey Bogart",
+     "easy": "On 25 December two famous people were born. Hugo Bergmann was born in 1883 in Prague. He was a philosopher and arrived in Jerusalem. Humphrey Bogart was born in 1899 in New York. He was a movie actor. He acted in the movie Casablanca.",
+     "medium": "On 25 December 1883 Hugo Bergmann was born in Prague, a philosopher who immigrated to the Land of Israel in 1920 and resided in Jerusalem. He managed the National Library between 1920 and 1935 and won the Israel Prize twice. Bergmann was also a professor at the Hebrew University. On 25 December 1899 Humphrey Bogart was born in Washington Heights in Manhattan, New York, a movie actor who became famous in detective and gangster roles, including in the movie Casablanca, in which he played Rick. His nickname was Bogie. For his role in the movie \"The African Queen\" he won an Oscar. Bergmann passed away in the year 1975, and Bogart in the year 1957.",
+     "hard": "On 25 December 1883 Hugo Bergmann was born in Prague, a philosopher who was a childhood friend of the writer Franz Kafka at school. He immigrated to the Land of Israel in 1920 with his wife and resided in Rehavia in Jerusalem. Between 1920 and 1935 he managed the National Library, and brought Gershom Scholem from Germany to head the Judaica department. Bergmann was a professor at the Hebrew University, and established together with Martin Buber Brit Shalom, an organization that advocated for the co-existence of Jews and Arabs. He won the Israel Prize twice, in 1954 and in 1974, and also the Tchernichovsky Prize for translation. In 1967 he received the Worthy of Jerusalem decoration. He passed away in the year 1975. On 25 December 1899 Humphrey Bogart was born in New York, who was called by everyone \"Bogie\". He became famous in gangster and detective roles in film noir movies, including \"The Maltese Falcon\" and Casablanca, in which he played Rick. The movie \"The Petrified Forest\" from the year 1936 made him a star. For his role in the movie \"The African Queen\" from the year 1951 he won an Oscar, and in the year 1960 he received a star on the Hollywood Walk of Fame. In 1999 he was chosen by the American Film Institute as the greatest male star of classic American cinema. He was married four times, and the fourth was Lauren Bacall. Bogart was also a good chess player. He passed away in the year 1957.",
+     "questions": [
+      "Which old movie do you remember especially, and with which actor?",
+      "Do you remember a place in Jerusalem that you loved? What did you love about it?",
+      "Which library or book was important to you in the past?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was Hugo Bergmann born in Prague?",
+       "Was Bogart an actor?",
+       "Was Bogart born in New York or in Jerusalem?"
+      ],
+      "medium": [
+       "Where was Hugo Bergmann born?",
+       "Which institution did Bergmann manage between 1920 and 1935?",
+       "In which famous movie did Humphrey Bogart star?"
+      ],
+      "hard": [
+       "Who was Hugo Bergmann's childhood friend at school?",
+       "In which years did Bergmann win the Israel Prize?",
+       "Who was Bogart's fourth wife?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Родились 25 декабря: Хуго Бергман и Хамфри Богарт",
+     "easy": "25 декабря родились два известных человека. Хуго Бергман родился в 1883 году в Праге. Он был философом и прибыл в Иерусалим. Хамфри Богарт родился в 1899 году в Нью-Йорке. Он был киноактером. Он играл в фильме «Касабланка».",
+     "medium": "25 декабря 1883 года в Праге родился Хуго Бергман, философ, репатриировавшийся в Эрец-Исраэль в 1920 году и живший в Иерусалиме. Он руководил Национальной библиотекой с 1920 по 1935 год и дважды удостаивался Премии Израиля. Бергман также был профессором Еврейского университета. 25 декабря 1899 года в Вашингтон-Хайтс на Манхэттене, в Нью-Йорке, родился Хамфри Богарт, киноактер, прославившийся ролями детективов и гангстеров, в том числе в фильме «Касабланка», где он сыграл Рика. Его прозвище было Боги. За свою роль в фильме «Африканская королева» он получил «Оскар». Бергман скончался в 1975 году, а Богарт — в 1957 году.",
+     "hard": "25 декабря 1883 года в Праге родился Хуго Бергман, философ, который в школьные годы был товарищем писателя Франца Кафки. Он репатриировался в Эрец-Исраэль в 1920 году с женой и жил в районе Рехавия в Иерусалиме. С 1920 по 1935 год он руководил Национальной библиотекой и привез из Германии Гершома Шолема, чтобы тот возглавил отдел иудаики. Бергман был профессором Еврейского университета и вместе с Мартином Бубером основал «Брит Шалом» — организацию, выступавшую за сосуществование евреев и арабов. Он дважды удостаивался Премии Израиля, в 1954 и 1974 годах, а также премии Черниховского за перевод. В 1967 году он получил звание почетного гражданина Иерусалима. Он скончался в 1975 году. 25 декабря 1899 года в Нью-Йорке родился Хамфри Богарт, которого все называли «Боги». Он прославился ролями гангстеров и детективов в фильмах нуар, в том числе в «Мальтийском соколе» и «Касабланке», где он сыграл Рика. Фильм «Окаменелый лес» 1936 года сделал его звездой. За свою роль в фильме «Африканская королева» 1951 года он получил «Оскар», а в 1960 году получил звезду на Аллее славы в Голливуде. В 1999 году Американский институт киноискусства назвал его величайшей мужской звездой классического американского кино. Он был женат четыре раза, четвертой его женой была Лорен Бэколл. Богарт также был хорошим шахматистом. Он скончался в 1957 году.",
+     "questions": [
+      "Какой старый фильм вы особенно помните и с каким актером?",
+      "Помните ли вы какое-нибудь место в Иерусалиме, которое вы любили? Что вам в нем нравилось?",
+      "Какая библиотека или книга были важны для вас в прошлом?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Родился ли Хуго Бергман в Праге?",
+       "Был ли Богарт актером?",
+       "Богарт родился в Нью-Йорке или в Иерусалиме?"
+      ],
+      "medium": [
+       "Где родился Хуго Бергман?",
+       "Каким учреждением руководил Бергман с 1920 по 1935 год?",
+       "В каком знаменитом фильме играл Хамфри Богарт?"
+      ],
+      "hard": [
+       "Кто был школьным другом детства Хьюго Бергмана?",
+       "В какие годы Бергман получил Премию Израиля?",
+       "Кто был четвертой женой Богарта?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Nacidos el 25 de diciembre: Hugo Bergmann y Humphrey Bogart",
+     "easy": "El 25 de diciembre nacieron dos personas famosas. Hugo Bergmann nació en 1883 en Praga. Él era filósofo y llegó a Jerusalén. Humphrey Bogart nació en 1899 en Nueva York. Él era actor de cine. Él actuó en la película Casablanca.",
+     "medium": "El 25 de diciembre de 1883 nació en Praga Hugo Bergmann, un filósofo que emigró a Eretz Israel en 1920 y residió en Jerusalén. Dirigió la Biblioteca Nacional entre 1920 y 1935 y ganó el Premio Israel dos veces. Bergmann también fue profesor en la Universidad Hebrea. El 25 de diciembre de 1899 nació en Washington Heights en Manhattan, Nueva York, Humphrey Bogart, un actor de cine que se hizo famoso en papeles de detectives y gánsteres, entre ellos en la película Casablanca, donde interpretó a Rick. Su apodo era Bogie. Por su papel en la película \"La reina de África\" ganó un Óscar. Bergmann falleció en el año 1975, y Bogart en el año 1957.",
+     "hard": "El 25 de diciembre de 1883 nació en Praga Hugo Bergmann, un filósofo que fue compañero de infancia del escritor Franz Kafka en la escuela. Emigró a Eretz Israel en 1920 con su esposa y residió en Rejabiya en Jerusalén. Entre 1920 y 1935 dirigió la Biblioteca Nacional, y trajo de Alemania a Gershom Scholem para que estuviera al frente del departamento de judaica. Bergmann fue profesor en la Universidad Hebrea, y fundó junto con Martin Buber el Brit Shalom, una organización que abogaba por la coexistencia de judíos y árabes. Ganó el Premio Israel dos veces, en 1954 y en 1974, y también el Premio Tchernichovsky por traducción. En 1967 recibió el título de ciudadano de honor de Jerusalén. Falleció en el año 1975. El 25 de diciembre de 1899 nació en Nueva York Humphrey Bogart, a quien todos llamaban \"Bogie\". Se hizo famoso en papeles de gánsteres y detectives en películas de cine negro, entre ellas \"El halcón maltés\" y Casablanca, donde interpretó a Rick. La película \"El bosque petrificado\" del año 1936 lo convirtió en estrella. Por su papel en la película \"La reina de África\" del año 1951 ganó un Óscar, y en el año 1960 recibió una estrella en el Paseo de la Fama de Hollywood. En 1999 fue elegido por el American Film Institute como la mayor estrella masculina del cine clásico estadounidense. Se casó cuatro veces, y la cuarta fue con Lauren Bacall. Bogart también era un buen jugador de ajedrez. Falleció en el año 1957.",
+     "questions": [
+      "¿Qué película vieja recuerdan ustedes especialmente, y con qué actor?",
+      "¿Recuerdan ustedes algún lugar en Jerusalén que les gustara? ¿Qué les gustaba de él?",
+      "¿Qué biblioteca o libro fue importante para ustedes en el pasado?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Nació Hugo Bergmann en Praga?",
+       "¿Era Bogart actor?",
+       "¿Nació Bogart en Nueva York o en Jerusalén?"
+      ],
+      "medium": [
+       "¿Dónde nació Hugo Bergmann?",
+       "¿Qué institución dirigió Bergmann entre 1920 y 1935?",
+       "¿En qué película famosa actuó Humphrey Bogart?"
+      ],
+      "hard": [
+       "¿Quién era el amigo de la infancia de Hugo Bergman en la escuela?",
+       "¿En qué años ganó Bergman el Premio de Israel?",
+       "¿Quién fue la cuarta esposa de Bogart?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-25-culture-1",
@@ -296,7 +943,115 @@
    ],
    "verified": true,
    "date": "2026-12-25",
-   "ts": 1798152528
+   "ts": 1798152528,
+   "tr": {
+    "en": {
+     "title": "A new book reveals what goes on behind the scenes of exhibitions in Israel",
+     "easy": "A new book about exhibitions has been published. The book was written by Galit Gaon. She is a curator and design researcher. The book tells how an exhibition is built. It has 21 chapters. It will be launched in Tel Aviv on December 28.",
+     "medium": "A new book, \"The Joy of the Unforeseen - Tools for Contemporary Curation\", reveals the thinking processes behind exhibitions. It was written by Galit Gaon, a curator and design researcher, and it deals with the question of what turns a collection of objects into an exhibition and who decides what will be displayed. Gaon broadens the concept of curation beyond museums and galleries. The research at its core lasted three years, and documented about 2,000 design exhibitions that took place in Israel, in which many serve as case studies to describe the working methods and choices of curators. The book has 21 chapters, and each of them can be read in any order. The book will be launched on December 28 in Tel Aviv.",
+     "hard": "A new book, \"The Joy of the Unforeseen - Tools for Contemporary Curation\", reveals what is not seen in the museum: how curators think and make decisions. The book was written by Galit Gaon, a curator and design researcher, who heads the Shenkar Research Center for Design in Israel, and is the founder and head of the program for design curation and museology studies at Shenkar. According to the report, she initiated and curated hundreds of exhibitions. The book deals with the question of what turns a collection of objects into an exhibition, who decides what will be displayed and what remains behind the scenes, the dilemmas of curators and creating a story through objects, and responsibility towards visitors, and also includes examples from the Israeli design world. The research at its core lasted three years, with the support of the Shenkar Research Fund, and documented about 2,000 design exhibitions that took place in Israel, many of which serve as case studies to describe the working methods and choices of curators in Israel. The book has 21 chapters, and Gaon notes that they can be read in any order. The book will be launched on December 28 in Tel Aviv, marking a decade for the program. At the Shenkar Center, an archive of tens of thousands of design items is also kept, from the late 19th century to the present day, most of which are digitally accessible.",
+     "questions": [
+      "Do you remember an exhibition you visited? What did you see?",
+      "If you were curating an exhibition, what objects would you display?",
+      "Which old object from the home of the past do you remember the most?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Has a new book about exhibitions been published?",
+       "Did Galit Gaon write it?",
+       "Does the book have 21 chapters or 12 chapters?"
+      ],
+      "medium": [
+       "Who wrote the book?",
+       "How many chapters are in the book?",
+       "When will the launch event be held?"
+      ],
+      "hard": [
+       "How many years did the research at the base of the book last?",
+       "Roughly how many design exhibitions were documented in the research?",
+       "What is the name of the book?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Новая книга раскрывает то, что происходит за кулисами выставок в Израиле",
+     "easy": "Вышла новая книга о выставках. Книга написана Галит Гаон. Она куратор и исследователь дизайна. Книга рассказывает, как строят выставку. В ней 21 глава. Она будет представлена в Тель-Авиве 28 декабря.",
+     "medium": "Новая книга «Радость непредвиденного — инструменты для современного кураторства» раскрывает мыслительные процессы, стоящие за выставками. Она написана Галит Гаон, куратором и исследователем дизайна, и посвящена вопросу о том, что превращает коллекцию предметов в выставку и кто решает, что будет выставлено. Гаон расширяет понятие кураторства за пределы музеев и галерей. Исследование, лежащее в его основе, длилось три года и задокументировало около 2 000 выставок дизайна, проходивших в Израиле, многие из которых служат примерами для описания методов работы и выбора кураторов. В книге 21 глава, и каждую из них можно читать в любом порядке. Книга будет представлена 28 декабря в Тель-Авиве.",
+     "hard": "Новая книга «Радость непредвиденного — инструменты для современного кураторства» раскрывает то, чего не видят в музее: как кураторы мыслит и принимают решения. Книга написана Галит Гаон, куратором и исследователем дизайна, которая возглавляет Центр исследований дизайна в Израиле при колледже Шенкар, а также является основателем и руководителем программы изучения кураторства дизайна и музееведения в Шенкаре. Согласно сообщению, она инициировала и курировала сотни выставок. Книга посвящена вопросу о том, что превращает коллекцию предметов в выставку, кто решает, что будет выставлено и что остается за кураторами, дилеммам кураторов и созданию истории с помощью предметов, а также ответственности перед посетителями, и включает в себя примеры из мира израильского дизайна. Исследование, лежащее в его основе, длилось три года при поддержке исследовательского фонда Шенкара и задокументировало около 2 000 выставок дизайна, проходивших в Израиле, многие из которых служат примерами для описания методов работы и выбора кураторов в Израиле. В книге 21 глава, и Гаон отмечает, что их можно читать в любом порядке. Книга будет представлена 28 декабря в Тель-Авиве в ознаменование десятилетия программы. В Центре Шенкар также хранится архив из десятков тысяч предметов дизайна с конца 19 века до наших дней, большинство из которых доступны в цифровом виде.",
+     "questions": [
+      "Вы помните выставку, которую вы посетили? Что вы увидели?",
+      "Если бы вы курировали выставку, какие предметы вы бы представили?",
+      "Какой старый предмет из дома прошлых лет вы помните лучше всего?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Вышла ли новая книга о выставках?",
+       "Написала ли ее Галит Гаон?",
+       "В книге 21 глава или 12 глав?"
+      ],
+      "medium": [
+       "Кто написала книгу?",
+       "Сколько глав в книге?",
+       "Когда состоится церемония запуска?"
+      ],
+      "hard": [
+       "Сколько лет длилось исследование, лежащее в основе книги?",
+       "Примерно сколько выставок дизайна было задокументировано в исследовании?",
+       "Как называется книга?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Un nuevo libro revela lo que hay detrás de escena de las exposiciones en Israel",
+     "easy": "Ha salido un nuevo libro sobre exposiciones. El libro fue escrito por Galit Gaon. Ella es curadora e investigadora de diseño. El libro cuenta cómo se construye una exposición. Tiene 21 capítulos. Se lanzará en Tel Aviv el 28 de diciembre.",
+     "medium": "Un nuevo libro, \"La alegría de lo desconocido de antemano: herramientas para la curaduría contemporánea\", revela los procesos de pensamiento detrás de las exposiciones. Fue escrito por Galit Gaon, curadora e investigadora de diseño, y trata sobre la pregunta de qué convierte una colección de objetos en una exposición y quién decide qué se exhibirá. Gaon amplía el concepto de curaduría más allá de los museos y las galerías. La investigación en su base duró tres años y documentó cerca de 2,000 exposiciones de diseño que se llevaron a cabo en Israel, en las cuales muchas sirven como estudios de caso para describir los métodos de trabajo y las elecciones de los curadores. El libro tiene 21 capítulos, y cada uno de ellos se puede leer en cualquier orden. El libro se lanzará el 28 de diciembre en Tel Aviv.",
+     "hard": "Un nuevo libro, \"La alegría de lo desconocido de antemano: herramientas para la curaduría contemporánea\", revela lo que no se ve en el museo: cómo piensan los curadores y toman decisiones. El libro fue escrito por Galit Gaon, curadora e investigadora de diseño, quien está al frente del Centro Shenkar para la Investigación del Diseño en Israel, y fundadora y directora del programa de estudios de curaduría de diseño y museología en Shenkar. Según el informe, ella inició y curó cientos de exposiciones. El libro trata sobre la pregunta de qué convierte una colección de objetos en una exposición, quién decide qué se exhibirá y qué queda detrás de escena, sobre los dilemas de los curadores y la creación de una historia a través de objetos, y sobre la responsabilidad hacia los visitantes, e incluye también ejemplos del mundo del diseño israelí. La investigación en su base duró tres años, con el apoyo del fondo de investigación de Shenkar, y documentó cerca de 2,000 exposiciones de diseño que se llevaron a cabo en Israel, muchas de las cuales sirven como estudios de caso para describir los métodos de trabajo y las elecciones de los curadores en Israel. El libro tiene 21 capítulos, y Gaon señala que se pueden leer en cualquier orden. El libro se lanzará el 28 de diciembre en Tel Aviv, para marcar una década del programa. En el centro Shenkar también se conserva un archivo de decenas de miles de elementos de diseño, desde finales del siglo 19 hasta nuestros días, la mayoría de los cuales están accesibles digitalmente.",
+     "questions": [
+      "¿Recuerdan alguna exposición que hayan visitado? ¿Qué vieron?",
+      "Si ustedes fueran curadores de una exposición, ¿qué objetos presentarían?",
+      "¿Qué objeto viejo de la casa de antes recuerdan más?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Salió un libro nuevo sobre exposiciones?",
+       "¿Lo escribió Galit Gaon?",
+       "¿El libro tiene 21 capítulos o 12 capítulos?"
+      ],
+      "medium": [
+       "¿Quién escribió el libro?",
+       "¿Cuántos capítulos tiene el libro?",
+       "¿Cuándo se llevará a cabo el evento de lanzamiento?"
+      ],
+      "hard": [
+       "¿Cuántos años duró la investigación en la que se basa el libro?",
+       "¿Aproximadamente cuántas exposiciones de diseño se documentaron en la investigación?",
+       "¿Cómo se llama el libro?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-24-israel-1",
