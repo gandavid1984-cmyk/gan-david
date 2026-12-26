@@ -46,7 +46,114 @@
    ],
    "verified": true,
    "date": "2026-12-27",
-   "ts": 1798325086
+   "ts": 1798325086,
+   "tr": {
+    "en": {
+     "title": "Gadi Eisenkot and Benjamin Netanyahu met for an update meeting",
+     "easy": "Prime Minister Gadi Eisenkot met with Netanyahu.\nNetanyahu is the leader of the opposition.\nThe meeting was on Friday.\nIt lasted an hour and a half.\nThe military secretary was there the entire time.\nEisenkot talked about his visit to the United States.",
+     "medium": "On Friday, Prime Minister Gadi Eisenkot and opposition leader Benjamin Netanyahu met for a security update meeting. The meeting lasted about an hour and a half, and the prime minister's military secretary attended it the entire time. Eisenkot recently returned from a visit to the United States, where he met with President Donald Trump in Florida. The day before, he updated the coalition parties and cabinet members on the agreements reached and the gaps that remained. According to the report, political issues were not discussed in the meeting with Netanyahu. This is the second meeting between the two since the government was sworn in.",
+     "hard": "On Friday, Prime Minister Gadi Eisenkot and opposition leader Benjamin Netanyahu met for a security update meeting, which lasted about an hour and a half. The prime minister's military secretary attended it the entire time. The meeting followed Eisenkot's diplomatic visit to the United States and his meeting with President Donald Trump in Florida. The day before, Eisenkot updated the coalition parties and the members of the Ministerial Committee for National Security on the agreements reached and the gaps that remained with Washington. According to the report, among the topics raised in the meeting were Iran and the issues discussed at the summit, as well as the future of American security aid to Israel and the renewal of talks with Syria. Eisenkot said after his meeting with Trump that he would clarify with Netanyahu what exactly was agreed upon regarding the aid issue. It was also reported that political issues were not discussed. This week, Likud attacked Eisenkot against the backdrop of things Trump said about territories in Syria, and said that \"his thunderous silence is a very grave matter.\" The meeting is a continuation of a handover meeting held about two weeks ago, the day after the government was sworn in, which lasted about two hours. The report did not mention any additional attendees at the meeting. The Prime Minister's Office and the Leader of the Opposition's Office did not issue a statement about the meeting itself.",
+     "questions": [
+      "Eisenkot and Netanyahu hold different roles. What do you think is important for there to be between them when they meet?",
+      "Do you think it is right that the prime minister also updates the opposition? Explain.",
+      "What important meeting did you participate in during your life, and what do you remember from it?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was the meeting on Friday?",
+       "Did the meeting last an hour and a half?",
+       "Who is the leader of the opposition: Netanyahu or Eisenkot?"
+      ],
+      "medium": [
+       "Who attended the meeting the entire time?",
+       "How long did the meeting last?",
+       "From which visit did Eisenkot return?"
+      ],
+      "hard": [
+       "Who did Eisenkot meet in Florida, and what did he update the day before?",
+       "What two additional issues formed the background to the meeting?",
+       "When was the previous handover meeting held and how long did it last?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Гади Айзенкот и Биньямин Нетаньяху встретились для ознакомительной встречи",
+     "easy": "Премьер-министр Гади Айзенкот встретился с Нетаньяху.\nНетаньяху является лидером оппозиции.\nВстреча состоялась в пятницу.\nОна продолжалась полтора часа.\nВоенный секретарь находился там все время.\nАйзенкот рассказал о своем визите в Соединенные Штаты.",
+     "medium": "В пятницу премьер-министр Гади Айзенкот и лидер оппозиции Биньямин Нетаньяху встретились для встречи по вопросам безопасности. Встреча продолжалась около полутора часов, и военный секретарь премьер-министра присутствовал на ней на протяжении всего времени. Айзенкот недавно вернулся из визита в Соединенные Штаты, в ходе которого он встретился с президентом Дональдом Трампом во Флориде. Днем ранее он проинформировал партии коалиции и членов кабинета министров о достигнутых договоренностях и оставшихся разногласиях. Согласно сообщению, на встрече с Нетаньяху политические темы не обсуждались. Это вторая встреча между ними после приведения правительства к присяге.",
+     "hard": "В пятницу премьер-министр Гади Айзенкот и лидер оппозиции Биньямин Нетаньяху встретились для встречи по вопросам безопасности, которая продолжалась около полутора часов. Военный секретарь премьер-министра присутствовал на ней все время. Встреча последовала за дипломатическим визитом Айзенкота в Соединенные Штаты и его встречей с президентом Дональдом Трампом во Флориде. Днем ранее Айзенкот проинформировал партии коалиции и членов военно-политического кабинета о достигнутых договоренностях и оставшихся разногласиях с Вашингтоном. Согласно сообщению, среди тем, поднятых на встрече, были Иран и вопросы, обсуждавшиеся на саммите, а также будущее американской помощи в сфере безопасности Израилю и возобновление переговоров с Сирией. Айзенкот заявил после встречи с Трампом, что выяснит у Нетаньяху, что именно было согласовано по вопросу помощи. Также сообщается, что политические темы не обсуждались. На этой неделе в партии «Ликуд» подвергли критике Айзенкота на фоне высказываний Трампа о территориях в Сирии, заявив, что «его оглушительное молчание — это крайне серьезная вещь». Встреча является продолжением ознакомительной встречи, которая состоялась около двух недель назад, на следующий день после приведения правительства к присяге, и продолжалась около двух часов. В сообщении не упоминались другие присутствовавшие на встрече лица. Из канцелярии премьер-министра и канцелярии лидера оппозиции не поступало заявлений по поводу самой встречи.",
+     "questions": [
+      "Айзенкот и Нетаньяху занимают разные должности. Как вы считаете, что важно между ними, когда они встречаются?",
+      "Как вы думаете, правильно ли, что премьер-министр информирует также оппозицию? Обоснуйте.",
+      "В какой важной встрече вы участвовали в своей жизни, и что вам из нее запомнилось?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Была ли встреча в пятницу?",
+       "Продолжалась ли встреча полтора часа?",
+       "Кто является лидером оппозиции: Нетаньяху или Айзенкот?"
+      ],
+      "medium": [
+       "Кто присутствовал на встрече все время?",
+       "Сколько времени продолжалась встреча?",
+       "Из какого визита вернулся Айзенкот?"
+      ],
+      "hard": [
+       "С кем встретился Айзенкот во Флориде и о чем проинформировал днем ранее?",
+       "Какие еще две темы были на заднем плане встречи?",
+       "Когда состоялась предыдущая ознакомительная встреча и сколько времени она продолжалась?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Gadi Eisenkot y Benjamín Netanyahu se reunieron para una reunión de actualización",
+     "easy": "El primer ministro Gadi Eisenkot se reunió con Netanyahu.\nNetanyahu es el líder de la oposición.\nLa reunión fue el viernes.\nDuró una hora y media.\nEl secretario militar estuvo allí todo el tiempo.\nEisenkot habló sobre su visita a Estados Unidos.",
+     "medium": "El viernes se reunieron el primer ministro Gadi Eisenkot y el líder de la oposición Benjamín Netanyahu para una reunión de actualización de seguridad. La reunión duró aproximadamente una hora y media, y el secretario militar del primer ministro estuvo presente en ella durante todo el tiempo. Eisenkot regresó recientemente de una visita a Estados Unidos, en la que se reunió con el presidente Donald Trump en Florida. El día anterior informó a los partidos de la coalición y a los miembros del gabinete sobre los acuerdos alcanzados y las brechas restantes. Según el informe, en la reunión con Netanyahu no se discutieron temas políticos. Esta es la segunda reunión entre ambos desde la investidura del gobierno.",
+     "hard": "El viernes se reunieron el primer ministro Gadi Eisenkot y el líder de la oposición Benjamín Netanyahu para una reunión de actualización de seguridad, que duró aproximadamente una hora y media. El secretario militar del primer ministro estuvo presente en ella durante todo el tiempo. La reunión se produjo tras la visita diplomática de Eisenkot a Estados Unidos y su reunión con el presidente Donald Trump en Florida. El día anterior, Eisenkot informó a los partidos de la coalición y a los miembros del gabinete político-de seguridad sobre los acuerdos alcanzados y las brechas restantes con Washington. Según el informe, entre los temas que surgieron en la reunión estuvieron Irán y los asuntos discutidos en la cumbre, así como el futuro de la ayuda de seguridad estadounidense a Israel y la renovación de las conversaciones con Siria. Eisenkot dijo después de su reunión con Trump que verificaría con Netanyahu qué se acordó exactamente sobre el tema de la ayuda. También se informó que no se discutieron temas políticos. Esta semana, en el Likud atacaron a Eisenkot a raíz de las declaraciones hechas por Trump sobre los territorios en Siria, y dijeron que \"su silencio estruendoso es algo sumamente grave\". La reunión es la continuación de una reunión de traspaso que se celebró hace unas dos semanas, un día después de la investidura del gobierno, y duró unas dos horas. En el informe no se mencionó a otros asistentes en la reunión. Desde la oficina del primer ministro y la oficina del líder de la oposición no se emitió ninguna declaración sobre la reunión en sí.",
+     "questions": [
+      "Eisenkot y Netanyahu están en diferentes cargos. ¿Qué creen ustedes que es importante que haya entre ellos cuando se reúnen?",
+      "¿Les parece correcto a ustedes que el primer ministro también informe a la oposición? Expliquen su respuesta.",
+      "¿En qué reunión importante participaron ustedes en su vida, y qué recuerdan de ella?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿La reunión fue el viernes?",
+       "¿La reunión duró una hora y media?",
+       "¿Quién es el líder de la oposición: Netanyahu o Eisenkot?"
+      ],
+      "medium": [
+       "¿Quién estuvo presente en la reunión durante todo el tiempo?",
+       "¿Cuánto tiempo duró la reunión?",
+       "¿De qué visita regresó Eisenkot?"
+      ],
+      "hard": [
+       "¿Con quién se reunió Eisenkot en Florida, y sobre qué informó el día anterior?",
+       "¿Qué otros dos temas estuvieron como antecedentes de la reunión?",
+       "¿Cuándo se celebró la reunión de traspaso anterior y cuánto tiempo duró?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-27-world-1",
@@ -85,7 +192,114 @@
    ],
    "verified": true,
    "date": "2026-12-27",
-   "ts": 1798325086
+   "ts": 1798325086,
+   "tr": {
+    "en": {
+     "title": "The world celebrated Christmas: Celebrations returned to Bethlehem",
+     "easy": "Around the world, people celebrated Christmas.\nIn Bethlehem, thousands of people gathered.\nThey watched a parade of youth bands.\nThe square was decorated with balloons and lights.\nIn the United States, there was a lot of snow.\nMany passengers got stuck at airports.",
+     "medium": "About 2 billion Christians around the world celebrated Christmas. In Bethlehem, thousands of people gathered in Manger Square and around the Church of the Nativity, and watched a parade of youth bands with drums and flutes. The square was decorated with balloons and colorful lights. Midnight masses were held in churches around the world, and children in many countries waited for Santa Claus and the opening of gifts in the morning. The Latin Patriarch led a procession from Jerusalem to Bethlehem, and said that an atmosphere of joy prevails this year. In recent years, the celebrations in the city were canceled or reduced, and this year they returned. In the United States, snow and rain delayed many flights and stranded passengers at airports.",
+     "hard": "About two billion Christians around the world celebrated Christmas. In Bethlehem, thousands of people gathered in Manger Square and around the Church of the Nativity, and watched a procession of youth marching bands with drums and flutes. The square was decorated with balloons and colorful lights. Latin Patriarch Pierbattista Pizzaballa led a procession from Jerusalem to Bethlehem, telling the crowd that this year there is an atmosphere of joy and holiday. In recent years, celebrations in the city were canceled or scaled down. A 22-year-old resident of the town of Beit Jala said that this year there are many more decorations and celebrations. About 80 percent of Bethlehem's residents depend on tourism-related businesses, and foreign tourists are returning, but in much smaller numbers than in previous years. At the Union Berlin stadium, about 28,000 people gathered for the 24th annual sing-along event. In the United States, more than 121 million people were expected to travel around the holiday, and on Thursday, more than 3,000 delays and about 500 flight cancellations were reported, mainly in New York and Boston. Sherry Carr and her husband from Virginia, whose flight was canceled and rerouted to Atlanta, humorously said that a bad day at the airport is still better than a good day at work. In the Midwest, more than 30 centimeters of snow fell in some places.",
+     "questions": [
+      "How did you celebrate holidays in your childhood? What do you remember?",
+      "Do you think it is important that celebrations return to the city after a difficult period? Explain.",
+      "What is your favorite holiday custom in particular?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did thousands of people gather in Bethlehem?",
+       "Was there snow in the United States?",
+       "Was the square decorated with balloons or flowers?"
+      ],
+      "medium": [
+       "Who watched the procession in Bethlehem?",
+       "Who led a procession from Jerusalem to Bethlehem?",
+       "What caused the flight delays in the United States?"
+      ],
+      "hard": [
+       "How many people gathered at the Union Berlin stadium?",
+       "What percentage of Bethlehem residents depend on tourism?",
+       "Where was the flight of the couple from Virginia rerouted?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Мир отпраздновал Рождество: празднества вернулись в Вифлеем",
+     "easy": "В мире отпраздновали Рождество.\nВ Вифлееме собрались тысячи людей.\nОни наблюдали за шествием молодежных оркестров.\nПлощадь была украшена воздушными шарами и огнями.\nВ Соединенных Штатах было много снега.\nМногие пассажиры застряли в аэропортах.",
+     "medium": "Около двух миллиардов христиан по всему миру отпраздновали Рождество. В Вифлееме тысячи людей собрались на Рождественской площади и вокруг церкви Рождества Христова и наблюдали за шествием молодежных оркестров с барабанами и флейтами. Площадь была украшена воздушными шарами и разноцветными огнями. В церквях по всему миру прошли полуночные мессы, а дети во многих странах ждали Санта-Клауса и открытия подарков утром. Латинский патриарх возглавил шествие из Иерусалима в Вифлеем и сказал, что в этом году царит атмосфера радости. В последние годы празднества в городе отменялись или сокращались, а в этом году они вернулись. В Соединенных Штатах снег и дождь задержали множество рейсов и заставили пассажиров застрять в аэропортах.",
+     "hard": "Около 2 миллиардов христиан по всему миру отметили праздник Рождества. В Вифлееме тысячи людей собрались на площади Рождества и вокруг церкви Рождества и наблюдали за шествием молодежных оркестров с барабанами и флейтами. Площадь была украшена воздушными шарами и разноцветными огнями. Латинский патриарх Пьербаттиста Пиццабалла возглавил шествие из Иерусалима в Вифлеем и сказал собравшимся, что в этом году царит атмосфера радости и праздника. В последние годы празднования в городе отменялись или сокращались. 22-летняя жительница городка Бейт-Джала рассказала, что в этом году гораздо больше украшений и празднований. Около 80 процентов жителей Вифлеема зависят от бизнеса, связанного с туризмом, и иностранные туристы возвращаются, но в гораздо меньших количествах, чем в предыдущие годы. На стадионе клуба «Унион» в Берлине собрались около 28 тысяч человек на 24-е ежегодное мероприятие совместного пения. В Соединенных Штатах более 121 миллиона человек планировали поездки вокруг праздника, и в четверг сообщалось о более чем 3 000 задержек и примерно 500 отмен рейсов, в основном в Нью-Йорке и Бостоне. Шери Карр и ее муж из Вирджинии, чей рейс был отменен и перенаправлен в Атланту, пошутили, что плохой день в аэропорту все равно лучше, чем хороший день на работе. На Среднем Западе в некоторых местах выпало более 30 сантиметров снега.",
+     "questions": [
+      "Как у вас праздновали праздники в вашем детстве? Что вам запомнилось?",
+      "Как по вашему мнению, важно ли, что праздники возвращаются в город после трудного периода? Обоснуйте.",
+      "Какой праздничный обычай вы любите особенно?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Собрались ли тысячи людей в Вифлееме?",
+       "Шел ли снег в Соединенных Штатах?",
+       "Была ли площадь украшена воздушными шарами или цветами?"
+      ],
+      "medium": [
+       "Кто наблюдал за шествием в Вифлееме?",
+       "Кто возглавил шествие из Иерусалима в Вифлеем?",
+       "Что стало причиной задержки рейсов в Соединенных Штатах?"
+      ],
+      "hard": [
+       "Сколько человек собрались на стадионе клуба «Унион» в Берлине?",
+       "Какой процент жителей Вифлеема зависит от туризма?",
+       "Куда был перенаправлен рейс супругов из Вирджинии?"
+      ]
+     }
+    },
+    "es": {
+     "title": "El mundo celebró la Navidad: las celebraciones regresaron a Belén",
+     "easy": "En el mundo celebraron la Navidad.\nEn Belén se reunieron miles de personas.\nVieron un desfile de bandas juveniles.\nLa plaza fue decorada con globos y luces.\nEn Estados Unidos hubo mucha nieve.\nMuchos pasajeros quedaron atrapados en los aeropuertos.",
+     "medium": "Cerca de dos mil millones de cristianos en el mundo celebraron la Navidad. En Belén se reunieron miles de personas en la Plaza del Pesebre y en los alrededores de la Iglesia de la Natividad, y presenciaron un desfile de bandas juveniles con tambores y flautas. La plaza fue decorada con globos y luces de colores. En las iglesias de todo el mundo se celebraron misas de medianoche, y los niños en muchos países esperaron a Papá Noel y la apertura de regalos por la mañana. El patriarca latino encabezó una procesión desde Jerusalén hasta Belén, y dijo que este año reina una atmósfera de alegría. En los últimos años las celebraciones en la ciudad fueron canceladas o reducidas, y este año regresaron. En Estados Unidos, la nieve y la lluvia retrasaron muchos vuelos y dejaron a los pasajeros varados en los aeropuertos.",
+     "hard": "Alrededor de dos mil millones de cristianos en el mundo celebraron la Navidad. En Belén, miles de personas se reunieron en la Plaza de la Natividad y alrededor de la Iglesia de la Natividad y observaron una procesión de orquestas juveniles con tambores y flautas. La plaza estaba decorada con globos y luces de colores. El Patriarca Latino Pierbattista Fitzvala encabezó una procesión desde Jerusalén hasta Belén, diciendo a la multitud que este año hay una atmósfera de alegría y celebración. En los últimos años las celebraciones en la ciudad han sido canceladas o reducidas. Un residente de 22 años de la ciudad de Beit Jala dijo que este año hay muchas más decoraciones y celebraciones. Alrededor del 80 por ciento de los residentes de Belén dependen de negocios relacionados con el turismo, y los turistas extranjeros están regresando, pero en cantidades mucho menores que en años anteriores. Unas 28.000 personas se reunieron en el estadio del Unión Berlín para el 24º evento anual de canto público. En Estados Unidos, se esperaba que más de 121 millones de personas viajaran durante el feriado, y el jueves se reportaron más de 3.000 retrasos y alrededor de 500 cancelaciones de vuelos, principalmente en Nueva York y Boston. Sherry Carr y su esposo de Virginia, cuyo vuelo fue cancelado y desviado a Atlanta, dijeron con humor que un mal día en el aeropuerto es mejor que un buen día en el trabajo. En el Medio Oeste, cayeron más de 12 pulgadas de nieve en algunos lugares.",
+     "questions": [
+      "¿Cómo celebraban las festividades en su infancia? ¿Qué recuerdan?",
+      "¿Creen ustedes que es importante que las celebraciones regresen a la ciudad después de un período difícil? Justifiquen su respuesta.",
+      "¿Qué costumbre de festividad les gusta especialmente?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se reunieron miles de personas en Belén?",
+       "¿Hubo nieve en Estados Unidos?",
+       "¿La plaza fue decorada con globos o con flores?"
+      ],
+      "medium": [
+       "¿Quién vio el desfile en Belén?",
+       "¿Quién encabezó un desfile desde Jerusalén hasta Belén?",
+       "¿Qué causó el retraso de los vuelos en Estados Unidos?"
+      ],
+      "hard": [
+       "¿Cuántas personas se reunieron en el estadio del Unión Berlín?",
+       "¿Qué porcentaje de los habitantes de Belén dependen del turismo?",
+       "¿A dónde fue desviado el vuelo de la pareja de Virginia?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-27-weather-1",
@@ -128,7 +342,115 @@
    ],
    "verified": true,
    "date": "2026-12-27",
-   "ts": 1798325086
+   "ts": 1798325086,
+   "tr": {
+    "en": {
+     "title": "Winter is returning: A drop in temperatures and rain in the coming days",
+     "easy": "After warm days, the weather is changing.\nTemperatures are dropping.\nOn Sunday it will rain.\nOn Monday it will be cold and rainy.\nThere are also strong winds.\nOn Wednesday it will be dry.",
+     "medium": "After warmer-than-usual days, the weather is changing. Since the weekend, temperatures have dropped and humidity has risen, and on Saturday there were sprinkles, but in the mountains and inland it was still warmer than usual. On Sunday the cooling continues, and temperatures return to the seasonal norm. In the morning sprinkles are expected, and from the afternoon the rain intensifies, moving from the north to the center and the coastal plain. On Monday it will be colder than usual, with rains and strong winds and perhaps thunderstorms. On Tuesday the system weakens and the rains are local only. There is a concern of local flooding in coastal cities, and the forecast may change. On Wednesday the rain is expected to stop and the weather will stabilize.",
+     "hard": "After days warmer than usual for the season, the weather in the country is changing. On Saturday temperatures dropped and humidity rose, and there were sprinkles and light local rain, mainly in the north and the coastal plain, but in the mountains and inland it was still slightly warmer than usual. On Sunday the cooling continues, and temperatures return to the seasonal level. In the morning and noon sprinkles are expected, and from the afternoon the rains gradually intensify, from the north to the center and the coastal plain. At night the rain spreads to most of the country, and in the north thunderstorms are possible. On Monday, the most wintry day, it will be colder than usual. Intermittent rains will fall in the north and center, and local rain in the northern Negev. The winds are westerly to southwesterly and strong, and isolated thunderstorms are possible. On Tuesday the system weakens and intermittent local rains fall from northern Israel to the northern Negev, and on Wednesday the rain episode ends and the weather is mostly dry. The Meteorological Service issued a yellow aviation warning due to strong winds in the northern mountains, the Carmel, and the northern Samaria. There is a concern of local flooding in coastal plain cities and flash floods in streams in the eastern part of the country, the Judean Desert, the Dead Sea, and the south. The exact rainfall amounts are still uncertain, and the forecast may change, and it is recommended to follow updates.",
+     "questions": [
+      "How do you like wintry weather? What do you do on a rainy day?",
+      "What do you remember from rainy days in your childhood?",
+      "What do you prepare to eat when it is cold outside?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Will it rain on Sunday?",
+       "Will it be cold on Monday?",
+       "Will it be dry on Wednesday?"
+      ],
+      "medium": [
+       "What happened to the temperatures since the weekend?",
+       "From which area does the rain start on Sunday?",
+       "On which day is the rain expected to stop?"
+      ],
+      "hard": [
+       "Which day is the stormiest in the system, and what winds are expected on it?",
+       "What warning did the Meteorological Service issue and to which areas?",
+       "What is the concern in the coastal plain cities and in the streams in the east of the country?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Зима возвращается: понижение температуры и дождь в ближайшие дни",
+     "easy": "После теплых дней погода меняется.\nТемпература падает.\nВ воскресенье пойдет дождь.\nВ понедельник будет холодно и дождливо.\nДуют также сильные ветры.\nВ среду будет сухо.",
+     "medium": "После дней, которые были теплее обычного, погода меняется. С конца недели температура понизилась, а влажность повысилась, и в субботу моросило, но в горах и во внутренних районах страны все еще было теплее обычного. В воскресенье похолодание продолжается, и температура возвращается к нормальным для этого сезона значениям. Утром ожидается морось, а со второй половины дня дождь усилится, распространяясь с севера на центр и прибрежную равнину. В понедельник будет холоднее обычного, с дождями, сильными ветрами и, возможно, грозами. Во вторник система ослабевает, и дожди будут только местными. Существует опасность локальных затоплений в прибрежных городах, и прогноз может измениться. В среду дождь должен прекратиться, и погода стабилизируется.",
+     "hard": "После дней, бывших теплее обычного для этого сезона, погода в стране меняется. В субботу температура понизилась, влажность повысилась, наблюдались морось и легкий местный дождь, главным образом на севере и в прибрежной равнине, однако в горах и во внутренних районах страны все еще было немного теплее обычного. В воскресенье похолодание продолжается, и температура возвращается к сезонным значениям. Утром и в полдень ожидается морось, а со второй половины дня дожди постепенно усиливаются, распространяясь с севера на центр и прибрежную равнину. Ночью дождь охватит большую часть страны, а на севере возможны грозы. В понедельник, самый зимний день, будет холоднее обычного. Пройдут дожди временами на севере и в центре, а в северной части Негева — местный дождь. Ветры западные и юго-западные, сильные, возможны отдельные грозы. во вторник система ослабевает, и идут дожди местами с перерывами от севера страны до севера Негева, а в среду период дождей заканчивается, и погода будет преимущественно сухой. Метеорологическая служба опубликовала желтое предупреждение для авиации из-за сильных ветров в горах севера, на Кармеле и на севере Самарии. Существует опасность локальных затоплений в городах прибрежной равнины и наводнений в руслах рек на востоке страны, в Иудейской пустыне, на Мертвом море и на юге. Точное количество осадков пока не определено, прогноз может измениться, и рекомендуется следить за обновлениями.",
+     "questions": [
+      "Какая зимняя погода вам нравится? Что вы делаете в дождливый день?",
+      "Что вы помните из дождливых дней вашего детства?",
+      "Что вы готовите поесть, когда на улице холодно?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Пойдет ли дождь в воскресенье?",
+       "Будет ли холодно в понедельник?",
+       "Будет ли сухо в среду?"
+      ],
+      "medium": [
+       "Что произошло с температурами с конца недели?",
+       "Из какого района начинается дождь в воскресенье?",
+       "В какой день ожидается прекращение дождя?"
+      ],
+      "hard": [
+       "Какой день является самым дождливым в этой системе и какие ветры в нем ожидаются?",
+       "Какое предупреждение опубликовала Метеорологическая служба и для каких районов?",
+       "Чего опасаются в городах прибрежной равнины и в ручьях на востоке страны?"
+      ]
+     }
+    },
+    "es": {
+     "title": "El invierno regresa: bajada de las temperaturas y lluvia en los próximos días",
+     "easy": "Después de unos días cálidos, el tiempo cambia.\nLas temperaturas bajan.\nEl domingo lloverá.\nEl lunes hará frío y estará lluvioso.\nTambién hay vientos fuertes.\nEl miércoles estará seco.",
+     "medium": "Después de unos días más cálidos de lo habitual, el tiempo cambia. Desde el fin de semana las temperaturas bajaron y la humedad subió, y el sábado hubo lloviznas, pero en las montañas y en el interior del país todavía hacía más calor de lo habitual. El domingo continúa el enfriamiento, y las temperaturas vuelven al nivel normal para la estación. Por la mañana se esperan lloviznas, y a partir de la tarde la lluvia se intensifica, desde el norte hasta el centro y la llanura costera. El lunes hará más frío de lo habitual, con lluvias y vientos fuertes y quizás tormentas eléctricas. El martes el sistema se debilita y las lluvias son solamente locales. Hay temor de inundaciones locales en las ciudades de la costa, y el pronóstico puede cambiar. El miércoles se espera que la lluvia pare y el tiempo se estabilice.",
+     "hard": "Después de unos días más cálidos de lo habitual para la estación, el tiempo en el país cambia. El sábado bajaron las temperaturas y la humedad subió, y hubo lloviznas y lluvia local ligera, principalmente en el norte y en la llanura costera, pero en las montañas y en el interior del país todavía hacía un poco más de calor de lo habitual. El domingo continúa el enfriamiento, y las temperaturas vuelven al nivel estacional. Por la mañana y al mediodía se esperan lloviznas, y a partir de la tarde las lluvias se intensifican gradualmente, desde el norte hasta el centro y la llanura costera. Por la noche la lluvia se extiende a la mayor parte del país, y en el norte puede haber tormentas eléctricas. El lunes, el día más invernal, hará más frío de lo habitual. Lloverá de forma intermitente en el norte y en el centro, y en el norte del Néguev habrá lluvia local. Los vientos serán de oeste a suroeste y fuertes, y puede haber tormentas eléctricas aisladas. El martes el sistema se debilita y caen lluvias locales intermitentes desde el norte del país y hasta el norte del Néguev, y el miércoles termina el episodio de lluvia y el tiempo estará mayormente seco. El Servicio Meteorológico publicó una advertencia amarilla para la aviación debido a los vientos fuertes en las montañas del norte, en el Carmelo y en el norte de Samaria. Hay temor de inundaciones locales en las ciudades de la llanura costera y de crecidas repentinas en los arroyos en el este del país, en el desierto de Judea, en el mar Muerto y en el sur. Las cantidades exactas de lluvia todavía no son seguras, y el pronóstico puede cambiar, y se recomienda seguir las actualizaciones.",
+     "questions": [
+      "¿Cómo les gusta el tiempo invernal? ¿Qué hacen en un día lluvioso?",
+      "¿Qué recuerdan de los días de lluvia en su infancia?",
+      "¿Qué preparan para comer cuando hace frío afuera?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Lloverá el domingo?",
+       "¿Hará frío el lunes?",
+       "¿Estará seco el miércoles?"
+      ],
+      "medium": [
+       "¿Qué pasó con las temperaturas desde el fin de semana?",
+       "¿De qué zona empieza la lluvia el domingo?",
+       "¿Qué día se prevé que pare la lluvia?"
+      ],
+      "hard": [
+       "¿Qué día es el más invernal del sistema, y qué vientos se esperan en él?",
+       "¿Qué advertencia publicó el Servicio Meteorológico y para qué zonas?",
+       "¿Cuál es el temor en las ciudades de la llanura costera y en los arroyos del este del país?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-25-israel-1",
