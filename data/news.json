@@ -42,7 +42,115 @@
    ],
    "verified": true,
    "date": "2026-12-28",
-   "ts": 1798411800
+   "ts": 1798411800,
+   "tr": {
+    "en": {
+     "title": "The United States and France are working to renew talks between Israel and Syria",
+     "easy": "Israel and Syria might talk again.\nThe United States and France are trying to help with this.\nThe talks are expected to be held in Paris.\nThis is supposed to happen in January.\nSyria wants a security arrangement.\nIn Israel there is a concern about a withdrawal.",
+     "medium": "According to diplomatic sources, the United States and France are working to renew security talks between Israel and Syria, and the talks are expected to be held in Paris as early as January. A senior delegation is expected to arrive from the United States, including Tom Barak, the United States ambassador to Turkey. To date, 2 rounds of talks have already been held in Paris, and a mechanism for security coordination with American mediation was established. In Damascus they are asking for a security arrangement and not normalization, and additional countries, including Azerbaijan, offered to host the talks. The Prime Minister's Office stated that the details of the dialogue have not yet been discussed.",
+     "hard": "The United States and France are working to renew in January the security talks between Israel and Syria, and the talks are expected to be held in Paris. According to diplomatic sources, a senior delegation is expected to arrive from the United States, including Tom Barak, the United States ambassador to Turkey. 2 rounds of talks have already been held in Paris, and in them it was agreed on a mechanism for security coordination with American mediation, which operates partially. Additional countries, including Azerbaijan, offered to host the talks. According to a diplomatic source from the region, in Damascus they are asking for a security arrangement and not normalization: a gradual Israeli withdrawal from the territories captured 2 years ago, with American guarantees, and demilitarization of the areas adjacent to the border. According to him, in Damascus there are no illusions that the Golan Heights will come up for the table right now, but Syria is not giving up its right to it in future arrangements. On the other hand, an Israeli security source warns against a withdrawal, because of the activity of militias in southern Syria, and notes that the presence in Mount Hermon is required to prevent terrorism. The talks come about a week after the meeting of Prime Minister Gadi Eisenkot with President Trump, in which Eisenkot said that a dialogue will be opened, and Trump said that Israel is on Syrian land and will return it. The Prime Minister's Office stated that the details of the dialogue have not yet been discussed.",
+     "questions": [
+      "What do you remember from talks between Israel and neighboring countries over the years?",
+      "In your opinion, is it better to conduct such talks quietly or openly? Why?",
+      "What in your opinion is important for talks between countries to succeed?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Are the talks expected to be held in Paris?",
+       "Are the talks supposed to be held in January?",
+       "Are the United States and France trying to help?"
+      ],
+      "medium": [
+       "Who is working to renew the talks between Israel and Syria?",
+       "Where are the talks expected to be held?",
+       "What are they asking in Damascus: a security arrangement or normalization?"
+      ],
+      "hard": [
+       "How many rounds of talks have already been held in Paris?",
+       "Who is the American ambassador expected to arrive at the talks, and in which country does he serve?",
+       "What did an Israeli security source say about a withdrawal, and what was the reason he gave?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Соединенные Штаты и Франция добиваются возобновления переговоров между Израилем и Сирией",
+     "easy": "Израиль и Сирия, возможно, снова проведут переговоры.\nСоединенные Штаты и Франция пытаются в этом помочь.\nПереговоры планируется провести в Париже.\nЭто должно произойти в январе.\nВ Сирии хотят соглашения по безопасности.\nВ Израиле опасаются отступления.",
+     "medium": "По словам дипломатических источников, Соединенные Штаты и Франция работают над возобновлением переговоров по безопасности между Израилем и Сирией, и ожидается, что переговоры пройдут в Париже уже в январе. Со стороны Соединенных Штатов ожидается прибытие высокопоставленной делегации, в которую войдет Том Барк, посол Соединенных Штатов в Турции. К сегодняшнему дню в Париже уже было проведено два раунда переговоров, и при посредничестве США был установлен механизм координации в сфере безопасности. В Даמשке требуют соглашения по безопасности, а не нормализации, а другие страны, включая Азербайджан, предложили принять у себя переговоры. В канцелярии премьер-министра сообщили, что детали диалога еще не обсуждались.",
+     "hard": "Соединенные Штаты и Франция работают над возобновлением в январе переговоров по безопасности между Израилем и Сирией, и ожидается, что переговоры пройдут в Париже. По данным дипломатических источников, со стороны Соединенных Штатов ожидается прибытие высокопоставленной делегации, в которую войдет Том Барк, посол Соединенных Штатов в Турции. В Париже уже состоялись два раунда переговоров, на которых была достигнута договоренность о механизме координации по безопасности при посредничестве США, который действует частично. Другие страны, включая Азербайджан, предложили принять у себя переговоры. По словам дипломатического источника из региона, в Дамаске требуют соглашения по безопасности, а не нормализации: поэтапного отступления Израиля с территорий, захваченных два года назад, под американские гарантии и демилитаризации территорий, прилегающих к границе. По его словам, в Дамаске нет иллюзий по поводу того, что Голанские высоты поднимутся сейчас на обсуждение, но Сирия не отказывается от своих прав на них в будущих соглашениях. С другой стороны, израильский источник в сфере безопасности предостерегает от отступления из-за деятельности ополчений на юге Сирии и отмечает, что присутствие на Хермоне необходимо для предотвращения терроризма. Переговоры проходят примерно через неделю после встречи премьер-министра Гади Айзенкота с президентом Трампом, на которой Айзенкот заявил, что будет открыт диалог, а Трамп сказал, что Израиль находится на сирийской земле и вернет ее. В канцелярии премьер-министра сообщили, что детали диалога еще не обсуждались.",
+     "questions": [
+      "Что вы помните о переговорах между Израилем и соседними странами на протяжении прошлых лет?",
+      "По вашему мнению, предпочтительнее вести такие переговоры в тишине или открыто? Почему?",
+      "Что, по вашему мнению, важно для успеха переговоров между странами?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Ожидается ли проведение переговоров в Париже?",
+       "Должны ли переговоры пройти в январе?",
+       "Пытаются ли Соединенные Штаты и Франция помочь?"
+      ],
+      "medium": [
+       "Кто добивается возобновления переговоров между Израилем и Сирией?",
+       "Где планируется провести переговоры?",
+       "Чего требуют в Дамаске: соглашения по безопасности или нормализации?"
+      ],
+      "hard": [
+       "Сколько раундов переговоров уже прошло в Париже?",
+       "Кто американский посол, который должен прибыть на переговоры, и в какой стране он служит?",
+       "Что сказал израильский источник в сфере безопасности об отступлении и какова была названная им причина?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Estados Unidos y Francia trabajan para renovar las conversaciones entre Israel y Siria",
+     "easy": "Israel y Siria tal vez hablen de nuevo.\nEstados Unidos y Francia intentan ayudar con esto.\nSe espera que las conversaciones se celebren en París.\nSe supone que esto sucederá en enero.\nEn Siria quieren un acuerdo de seguridad.\nEn Israel hay temor por una retirada.",
+     "medium": "Según fuentes diplomáticas, Estados Unidos y Francia trabajan para renovar las conversaciones de seguridad entre Israel y Siria, y se espera que las conversaciones se celebren en París ya en el mes de enero. Por parte de Estados Unidos se espera que llegue una delegación de alto nivel, que incluye a Tom Barak, embajador de Estados Unidos en Turquía. Hasta hoy ya se han celebrado en París dos rondas de conversaciones, y se fijó un mecanismo para la coordinación de seguridad con mediación estadounidense. En Damasco piden un acuerdo de seguridad y no normalización, y otros países, entre ellos Azerbaiyán, ofrecieron albergar las conversaciones. En la oficina del primer ministro se informó que los detalles del diálogo aún no se han discutido.",
+     "hard": "Estados Unidos y Francia trabajan para renovar en el mes de enero las conversaciones de seguridad entre Israel y Siria, y se espera que las conversaciones se celebren en París. Según fuentes diplomáticas, por parte de Estados Unidos se espera que llegue una delegación de alto nivel, que incluye a Tom Barak, embajador de Estados Unidos en Turquía. En París ya se han celebrado dos rondas de conversaciones, en las cuales se acordó un mecanismo para la coordinación de seguridad con mediación estadounidense, que opera de manera parcial. Otros países, entre ellos Azerbaiyán, ofrecieron albergar las conversaciones. Según un diplomático de la región, en Damasco piden un acuerdo de seguridad y no normalización: una retirada israelí gradual de los territorios capturados hace dos años, bajo garantías estadounidenses, y la desmilitarización de los territorios adyacentes a la frontera. Según indicó, en Damasco no hay ilusiones de que los Altos del Golán se pongan ahora sobre la mesa, pero Siria no renuncia a su derecho sobre ellos en futuros acuerdos. Por otro lado, un funcionario de seguridad israelí advierte contra una retirada, debido a la actividad de milicias en el sur de Siria, y señala que la presencia en el monte Hermón es necesaria para prevenir el terrorismo. Las conversaciones llegan aproximadamente una semana después de la reunión del primer ministro Gadi Eisenkot con el presidente Trump, en la que Eisenkot dijo que se abrirá un diálogo, y Trump dijo que Israel se encuentra en suelo sirio y lo devolverá. En la oficina del primer ministro se informó que los detalles del diálogo aún no se han discutido.",
+     "questions": [
+      "¿Qué recuerdan ustedes de las conversaciones entre Israel y los países vecinos a lo largo de los años?",
+      "¿A su juicio, es preferible llevar a cabo tales conversaciones en silencio o abiertamente? ¿Por qué?",
+      "¿Qué consideran ustedes que es importante para que las conversaciones entre países tengan éxito?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se espera que las conversaciones se celebren en París?",
+       "¿Se supone que las conversaciones se celebren en el mes de enero?",
+       "¿Intentan Estados Unidos y Francia ayudar?"
+      ],
+      "medium": [
+       "¿Quién trabaja para la renovación de las conversaciones entre Israel y Siria?",
+       "¿Dónde se espera que se celebren las conversaciones?",
+       "¿Qué piden en Damasco: un acuerdo de seguridad o normalización?"
+      ],
+      "hard": [
+       "¿Cuántas rondas de conversaciones ya se han celebrado en París?",
+       "¿Quién es el embajador estadounidense que se espera que llegue a las conversaciones, y en qué país ejerce?",
+       "¿Qué dijo un funcionario de seguridad israelí sobre una retirada, y cuál es la razón que entregó?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-28-israel-2",
@@ -81,7 +189,115 @@
    ],
    "verified": true,
    "date": "2026-12-28",
-   "ts": 1798411800
+   "ts": 1798411800,
+   "tr": {
+    "en": {
+     "title": "Rumors about a withdrawal in Syria: Prime Minister and Deputy Minister deny",
+     "easy": "Over the weekend rumors about a withdrawal spread.\nIt was said that Israel will withdraw from border areas in Syria.\nIn the government they said there is no such discussion.\nPrime Minister Eisenkot denied this.\nIn Likud they think that a withdrawal is dangerous.",
+     "medium": "Over the weekend calls spread to members of the Druze community to demonstrate, claiming that Israel is about to withdraw from security areas along the border with Syria. Deputy Minister Kamil Abu Rokon wrote that these are baseless rumors, and that the Prime Minister confirmed to him that no discussion on the subject took place. Prime Minister Gadi Eisenkot wrote on the X network that the calls are false, and that the subject of the Druze in Syria did not come up in his visit to the United States. In Likud they said that a withdrawal from the security strip in Syria will expose Israel to threats. The response of the representatives of the Druze community was not provided.",
+     "hard": "Over the weekend, calls spread for members of the Druze community to demonstrate, with the aim of preventing the \"abandonment\" of their brothers in Syria, claiming that Israel is about to withdraw from security zones along the border. It was not stated who is behind the calls. Deputy Minister Kamil Abu Rokon wrote that these are baseless rumors intended to sow confusion and fear, and that the Prime Minister confirmed to him that no discussion whatsoever took place regarding a withdrawal. He stated that the commitment to protecting the Druze is steadfast, and he called not to assist in spreading lies. Prime Minister Gadi Eisenkot wrote on the X network, in response to Abu Rokon's words, that the calls are false, and that the issue of the Druze in Syria did not come up at all during his visit to the United States and his conversation with President Trump. He added that in visits he conducted in the defense establishment, he emphasized the commitment to the members of the community. These things were said following Eisenkot and Trump's meeting at Mar-a-Lago. In Likud they said that Eisenkot's silence in the face of Trump's words, who said that Israel will return territory to Syria, is a very serious matter, and that the security belt is vital and that a withdrawal will expose Israel to threats of invasion and terror. The response of the representatives of the Druze community was not given.",
+     "questions": [
+      "How do you feel when rumors spread? What do you do to check if they are true?",
+      "What do you remember about the Druze in Israel, from holidays or meetings?",
+      "In your opinion, why is it important to check information before passing it on? Explain."
+     ],
+     "qlevels": {
+      "easy": [
+       "Did the government say there is no discussion on withdrawal?",
+       "Did Prime Minister Eisenkot deny the rumors?",
+       "Do they think in Likud that withdrawal is dangerous?"
+      ],
+      "medium": [
+       "To whom were the calls to demonstrate addressed?",
+       "What did Deputy Minister Kamil Abu Rokon write about the rumors?",
+       "What did Prime Minister Eisenkot write on the X network?"
+      ],
+      "hard": [
+       "What was the goal of the calls to demonstrate, according to the article?",
+       "What did they say in Likud about withdrawal from the security belt?",
+       "What thing did President Trump say that Likud related to?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Слухи об отступлении в Сирии: премьер-министр и заместитель министра опровергают",
+     "easy": "В конце недели распространились слухи об отступлении.\nБыло сказано, что Израиль отступит из приграничных районов в Сирии.\nВ правительстве заявили, что такого обсуждения не ведется.\nПремьер-министр Айзенкот это опроверг.\nВ партии «Ликуד» считают, что отступление опасно.",
+     "medium": "В конце недели распространились призывы к членам друзской общины выйти на демонстрации под предлогом того, что Израиль собирается отступить из зон безопасности вдоль границы с Сирией. Заместитель министра Камиль Абу Рокун написал, что речь идет о безосновательных слухах и что премьер-министр подтвердил ему, что никаких обсуждений по этому поводу не проводилось. Премьер-министр Гади Айзенкот написал в сети X, что призывы являются ложными и что вопрос друзов в Сирии не поднимался во время его визита в Соединенные Штаты. В партии «Ликуד» заявили, что отступление из зоны безопасности в Сирии подвергнет Израиль угрозам. Ответ представителей друзской общины не поступал.",
+     "hard": "В конце недели распространились призывы к представителям друзской общины выйти на демонстрацию с целью предотвратить «оставление на произвол судьбы» их братьев в Сирии, на том основании, что Израиль собирается отступить из зон безопасности вдоль границы. Не было указано, кто стоит за этими призывами. Заместитель министра Камиль Абу Рокун написал, что речь идет о лишенных всяких оснований слухах, призванных посеять замешательство и страх, и что премьер-министр подтвердил ему, что никакого обсуждения темы отступления не велось. По его словам, приверженность защите друзов непоколебима, и он призвал не помогать распространению лжи. Премьер-министр Гади Айзенкот написал в сети X в ответ на слова Абу Рокуна, что призывы являются ложными и что тема друзов в Сирии вовсе не поднималась во время его визита в Соединенные Штаты и в его беседе с президентом Трампом. Он добавил, что во время визитов, которые он нанес в систему безопасности, он подчеркнул приверженность членам общины. Это было сказано после встречи Айзенкота и Трампа в Мар-а-Лаго. В партии «Ликуд» заявили, что молчание Айзенкота перед лицом слов Трампа, который сказал, что Израиль вернет территорию Сирии, является крайне серьезным делом, и что полоса безопасности жизненно важна, а отступление подвергнет Израиль угрозам вторжения и террора. Ответ представителей друзской общины не был получен.",
+     "questions": [
+      "Как вы себя чувствуете, когда распространяются слухи? Что вы делаете, чтобы проверить, верны ли они?",
+      "Что вы помните о друзах в Израиле, о праздниках или встречах?",
+      "По вашему мнению, почему важно проверять информацию перед тем, как передавать ее дальше? Обоснуйте."
+     ],
+     "qlevels": {
+      "easy": [
+       "Сказали ли в правительстве, что обсуждения отступления нет?",
+       "Опроверг ли премьер-министр Айзенкот слухи?",
+       "Считают ли в «Ликуде», что отступление опасно?"
+      ],
+      "medium": [
+       "К кому были обращены призывы выйти на демонстрацию?",
+       "Что написал заместитель министра Камиль Абу Рокун о слухах?",
+       "Что написал премьер-министр Гади Айзенкот в сети X?"
+      ],
+      "hard": [
+       "Какова была цель призывов выйти на демонстрацию, согласно статье?",
+       "Что сказали в «Ликуде» об отступлении из полосы безопасности?",
+       "Какую вещь, сказанную президентом Трампом, прокомментировали в «Ликуде»?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Rumores sobre una retirada en Siria: el primer ministro y un viceministro los desmienten",
+     "easy": "Durante el fin de semana se difundieron rumores sobre una retirada.\nSe dijo que Israel se retirará de zonas fronterizas en Siria.\nEn el gobierno dijeron que no hay tal discusión.\nEl primer ministro Gadi Eisenkot lo desmintió.\nEn el Likud piensan que una retirada es peligrosa.",
+     "medium": "Durante el fin de semana se difundieron llamados a los miembros de la comunidad drusa para manifestarse, bajo el argumento de que Israel está a punto de retirarse de zonas de seguridad a lo largo de la frontera con Siria. El viceministro Kamil Abu Rokon escribió que se trata de rumores sin fundamento, y que el primer ministro le confirmó que no se ha llevado a cabo ninguna discusión sobre el tema. El primer ministro Gadi Eisenkot escribió en la red X que los llamados son falsos, y que el tema de los drusos en Siria no surgió en su visita a Estados Unidos. En el Likud dijeron que una retirada de la franja de seguridad en Siria expondrá a Israel a amenazas. La respuesta de los representantes de la comunidad drusa no fue entregada.",
+     "hard": "En el fin de semana se extendieron llamados a los בני העדה הדרוזית para manifestarse, con el objetivo de evitar el \"abandono\" de sus hermanos en Siria, bajo el argumento de que Israel está a punto de retirarse de las zonas de seguridad a lo largo de la frontera. No se indicó quién está detrás de los llamados. El viceministro Kamil Abu Rokon escribió que se trata de rumores infundados destinados a sembrar confusión y miedo, y que el primer ministro le confirmó que no se llevó a cabo ninguna discusión sobre el tema de una retirada. Según dijo, el compromiso con la defensa de los drusos es firme, y pidió no ayudar en la difusión de mentiras. El primer ministro Gadi Eisenkot escribió en la red X, en respuesta a las palabras de Abu Rokon, que los llamados son falsos y que el tema de los drusos en Siria no surgió en absoluto en su visita a Estados Unidos y en su conversación con el presidente Trump. Agregó que en las visitas que realizó al sistema de defensa enfatizó el compromiso con los miembros de la comunidad. Las cosas se dijeron después de la reunión de Eisenkot y Trump en Mar-a-Lago. En el Likud dijeron que el silencio de Eisenkot frente a las palabras de Trump, quien dijo que Israel devolverá territorio a Siria, es algo muy grave, y que la franja de seguridad es vital y que una retirada expondrá a Israel a amenazas de invasión y terrorismo. La respuesta de los representantes de la comunidad drusa no fue entregada.",
+     "questions": [
+      "¿Cómo se sienten ustedes cuando se extienden rumores? ¿Qué hacen para verificar si son ciertos?",
+      "¿Qué recuerdan ustedes de los drusos en Israel, de festividades o encuentros?",
+      "En opinión de ustedes, ¿por qué es importante verificar la información antes de transmitirla? Expliquen."
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Dijeron en el gobierno que no hay discusión sobre una retirada?",
+       "¿El primer ministro Eisenkot desmintió los rumores?",
+       "¿En el Likud piensan que una retirada es peligrosa?"
+      ],
+      "medium": [
+       "¿A quiénes se dirigieron los llamados a manifestarse?",
+       "¿Qué escribió el viceministro Kamil Abu Rokon sobre los rumores?",
+       "¿Qué escribió el primer ministro Eisenkot en la red X?"
+      ],
+      "hard": [
+       "¿Cuál fue el objetivo de los llamados a manifestarse, según la noticia?",
+       "¿Qué dijeron en el Likud sobre una retirada de la franja de seguridad?",
+       "¿Qué cosa dijo el presidente Trump a la cual se refirieron en el Likud?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-28-world-1",
@@ -120,7 +336,114 @@
    ],
    "verified": true,
    "date": "2026-12-28",
-   "ts": 1798411800
+   "ts": 1798411800,
+   "tr": {
+    "en": {
+     "title": "The race for the White House in 2028 has already begun, and there is no clear favorite",
+     "easy": "The elections in the United States will be in the year 2028.\nThere is no leading candidate yet.\nSeveral people are considering running.\nVice President Vance is one of them.\nSecretary of State Rubio is also mentioned.\nThe Democrats are still looking for a candidate.",
+     "medium": "Two years before the United States presidential elections, the race is already starting, and in both parties there is still no clear favorite. Alexandria Ocasio-Cortez decided not to run, and Bernie Sanders announced he will not run again. Among the Republicans, Vice President J.D. Vance and Secretary of State Marco Rubio are mentioned, who has not yet announced he will run. Among the Democrats, Kamala Harris, who said she will decide in the first half of 2027, and Senator Jon Ossoff are mentioned, among others. The Democrats won the midterm elections in November, and first candidates from the party are expected to announce in January or February 2027.",
+     "hard": "Two years before the United States presidential elections, the race is already starting, and in both parties there is still no clear favorite. The Democrats won the midterm elections in November and won 260 out of 435 seats in the House of Representatives and 56 out of 100 Senate seats. Among the Republicans, Vice President J.D. Vance is mentioned first. In a poll of young conservatives he came in first with 44 percent, compared to 84 percent in a poll conducted a year earlier. Secretary of State Marco Rubio rose in this poll from 5 percent to 30, and he said in the past that he will not run if Vance runs. Among the Democrats, Kamala Harris is mentioned, who said she will decide in the first half of 2027, and in one newspaper's poll 54 percent said she should not run again. Senator Jon Ossoff, who in February will be 40, and a series of governors are also mentioned. According to reports, Pete Buttigieg, who has been running a campaign for two years already, may be the first Democrat to announce, through a book coming out in January. Alexandria Ocasio-Cortez decided not to run, and Bernie Sanders, 85, announced he will not run again. In another poll 59 percent of Democrats preferred a candidate under the age of 50. First candidates from the party are expected to announce in January or February 2027.",
+     "questions": [
+      "Which American president do you remember especially, and why?",
+      "What do you think is important for a leader of a large country to have? Explain.",
+      "Do you follow elections around the world? What interests you in them?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Will the elections in the United States be in the year 2028?",
+       "Is there already a leading and clear candidate?",
+       "Is Vance the Vice President or Secretary of State?"
+      ],
+      "medium": [
+       "When will the United States presidential election take place?",
+       "Who are the two Republicans mentioned in the article?",
+       "Who said she would decide in the first half of 2027?"
+      ],
+      "hard": [
+       "What percentage did Vance receive in the conservative youth poll, and how much did he receive a year earlier?",
+       "What was Bernie Sanders' age, and did he announce he would run?",
+       "What percentage of Democrats said in the poll that they prefer a candidate under the age of 50?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Гонка за Белый дом в 2028 уже началась, и явного фаворита нет",
+     "easy": "Выборы в Соединенных Штатах пройдут в 2028 году.\nВедущего кандидата пока нет.\nНесколько человек рассматривают возможность участия.\nВице-президент Вэнс — один из них.\nТакже упоминается госсекретарь Марко Рубио.\nДемократы все еще ищут кандидата.",
+     "medium": "За два года до выборов президента Соединенных Штатов гонка уже начинается, и в обеих партиях до сих пор нет явного фаворита. Александрия Окасио-Кортес решила не участвовать, а Берни Сандерс объявил, что больше не будет баллотироваться. У республиканцев упоминаются вице-президент Джей Ди Вэнс и госсекретарь Марко Рубио, который еще не объявлял, что будет баллотироваться. У демократов упоминаются, среди прочих, Камала Харрис, которая сказала, что примет решение в первой половине 2027 года, и сенатор Джон Оссоф. Демократы победили на промежуточных выборах в ноябре, и первые кандидаты от партии, как ожидается, объявят о своем участии в январе или феврале 2027 года.",
+     "hard": "За два года до выборов президента Соединенных Штатов гонка уже начинается, и в обеих партиях до сих пор нет явного фаворита. Демократы победили на промежуточных выборах в ноябре и завоевали 260 из 435 мест в Палате представителей и 56 из 100 мест в Сенате. У республиканцев первым упоминается вице-президент Джей Ди Вэнс. В опросе молодых консерваторов он вышел на первое место с 44 процентами по сравнению с 84 процентами в опросе, проведенном годом ранее. Госсекретарь Марко Рубио поднялся в этом опросе с 5 процентов до 30, и он ранее говорил, что не будет баллотироваться, если будет баллотироваться Вэнс. У демократов упоминаются Камала Харрис, которая сказала, что примет решение в первой половине 2027 года, причем в опросе одной из газет 54 процента заявили, что ей не стоит баллотироваться снова. Также упоминаются сенатор Джон Оссоф, которому в феврале исполнится 40 лет, и череда губернаторов. Согласно сообщениям, Пит Бутиджич, который ведет кампанию уже два года, может стать первым демократом, который объявит об участии с помощью книги, выходящей в январе. Александрия Окасио-Кортес решила не участвовать, а Берни Сандерс в возрасте 85 лет объявил, что больше не будет баллотироваться. В другом опросе 59 процентов демократов предпочли кандидата моложе 50 лет. Первые кандидаты от партии, как ожидается, объявят о своем участии в январе или феврале 2027 года.",
+     "questions": [
+      "Какого американского президента вы помните особенно хорошо и почему?",
+      "Что, по вашему мнению, важно иметь лидеру большой страны? Обоснуйте.",
+      "Следите ли вы за выборами в мире? Что вас в них интересует?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Будут ли выборы в Соединенных Штатах в 2028 году?",
+       "Есть ли уже ведущий и ясный кандидат?",
+       "Вэнс — это вице-президент или госсекретарь?"
+      ],
+      "medium": [
+       "Когда пройдут выборы президента Соединенных Штатов Америки?",
+       "Кто эти два республиканца, упомянутые в статье?",
+       "Кто сказала, что примет решение в первой половине 2027 года?"
+      ],
+      "hard": [
+       "Сколько процентов набрал Вэнс на опросе консервативной молодежи и сколько получил годом ранее?",
+       "Каков был возраст Берни Сандерса и объявил ли он, что будет баллотироваться?",
+       "Сколько процентов демократов ответили в опросе, что предпочитают кандидата моложе 50 лет?"
+      ]
+     }
+    },
+    "es": {
+     "title": "La carrera hacia la Casa Blanca en 2028 ya comenzó y no hay un favorito claro",
+     "easy": "Las elecciones en Estados Unidos serán en el año 2028.\nAún no hay un candidato líder.\nVarias personas están considerando postularse.\nEl vicepresidente Vance es uno de ellos.\nTambién se menciona al secretario de Estado Marco Rubio.\nLos demócratas todavía buscan un candidato.",
+     "medium": "Dos años antes de las elecciones a la presidencia de Estados Unidos, la carrera ya comienza, y en ambos partidos todavía no hay un favorito claro. Alexandria Ocasio-Cortez decidió no postularse, y Bernie Sanders anunció que no competirá de nuevo. Entre los republicanos se menciona al vicepresidente J. D. Vance y al secretario de Estado Marco Rubio, quien aún no ha anunciado que se postulará. Entre los demócratas se menciona, entre otros, a Kamala Harris, quien dijo que decidirá en la primera mitad de 2027, y al senador Jon Ossoff. Los demócratas ganaron las elecciones de mitad de mandato en noviembre, y se espera que los primeros candidatos del partido anuncien [su candidatura] en enero o febrero de 2027.",
+     "hard": "Dos años antes de las elecciones a la presidencia de Estados Unidos, la carrera ya comienza, y en ambos partidos todavía no hay un favorito claro. Los demócratas ganaron las elecciones de mitad de mandato en noviembre y obtuvieron 260 de los 435 escaños en la Cámara de Representantes y 56 de los 100 escaños del Senado. Entre los republicanos se menciona primero al vicepresidente J. D. Vance. En una encuesta de jóvenes conservadores llegó primero con el 44 por ciento, frente al 84 por ciento en una encuesta realizada el año anterior. El secretario de Estado Marco Rubio subió en esta encuesta del 5 por ciento al 30, y él dijo en el pasado que no se postularía si Vance se postula. Entre los demócratas se menciona a Kamala Harris, quien dijo que decidirá en la primera mitad de 2027, y en la encuesta de un periódico el 54 por ciento dijo que no conviene que se postule de nuevo. Se menciona también al senador Jon Ossoff, quien en febrero cumplirá 40 años, y a una serie de gobernadores. Según los reportes, Pete Buttigieg, que dirige una campaña desde hace dos años, podría ser el primer demócrata en anunciar [su candidatura], a través de un libro que saldrá en enero. Alexandria Ocasio-Cortez decidió no postularse, y Bernie Sanders, de 85 años, anunció que no competirá de nuevo. En otra encuesta, el 59 por ciento de los demócratas prefirió un candidato menor de 50 años. Se espera que los primeros candidatos del partido anuncien [su candidatura] en enero o febrero de 2027.",
+     "questions": [
+      "¿Qué presidente estadounidense recuerdan ustedes especialmente, y por qué?",
+      "¿Qué consideran ustedes que es importante que tenga el líder de un país grande? Expliquen.",
+      "¿Siguen ustedes las elecciones en el mundo? ¿Qué les interesa de ellas?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Serán las elecciones en Estados Unidos en el año 2028?",
+       "¿Ya hay un candidato líder y claro?",
+       "¿Vance es el vicepresidente o el secretario de Estado?"
+      ],
+      "medium": [
+       "¿Cuándo se celebrarán las elecciones presidenciales de Estados Unidos?",
+       "¿Quiénes son los dos republicanos mencionados en el artículo?",
+       "¿Quién dijo que decidirá en la primera mitad de 2027?"
+      ],
+      "hard": [
+       "¿Qué porcentaje obtuvo Vance en la encuesta de jóvenes conservadores y cuánto obtuvo el año anterior?",
+       "¿Cuál era la edad de Bernie Sanders y anunció si se postulará?",
+       "¿Qué porcentaje de los demócratas dijo en la encuesta que prefiere a un candidato menor de 50 años?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-28-weather-1",
@@ -159,7 +482,115 @@
    ],
    "verified": true,
    "date": "2026-12-28",
-   "ts": 1798411800
+   "ts": 1798411800,
+   "tr": {
+    "en": {
+     "title": "Storm on the way: heavy rain, snow on Mount Hermon, and a stormy sea on Monday",
+     "easy": "On Monday it will be cold and rainy.\nHeavy rains will fall in the north.\nSnow will fall on Mount Hermon.\nThe sea will be stormy.\nThe sea is dangerous for swimming.\nOn Thursday there will be a break from the rain.",
+     "medium": "On Monday a significant cooling is expected, and temperatures will be lower than usual for the season. In the morning heavy rains will fall in the north, with lightning and strong winds, and in the center intermittent rain will fall until noon. In the afternoon the rain will intensify and spread to the center and the Negev. In the northern Golan Heights and the Galilee 60 to 70 millimeters of rain are expected. Snow will fall on Mount Hermon, and the sea will be stormy and dangerous for swimming, with waves of about 2.5 meters. On Tuesday local rains will continue, and on Wednesday light rains will fall until noon. On Thursday there will be a break.",
+     "hard": "On Monday a significant cooling is expected, and temperatures will be lower than usual for the season throughout the country. In the morning heavy rains will fall in the north, with lightning, isolated thunderstorms and strong winds, and in the center intermittent rain will fall until noon. From noon the rain will intensify and spread to the center and the Negev, and in the south local sandstorms are possible. In the northern Golan Heights and the Galilee 60 to 70 millimeters of rain are expected, and on Mount Hermon up to about 100 millimeters. In the Carmel and the northern Sharon 35 to 50 millimeters are expected in the morning and afternoon of Monday. In the Shephelah, between Ashdod and the Jerusalem hills, 60 to 70 millimeters are expected. Snow will fall on Mount Hermon, about 25 centimeters in the upper level of the cable car and up to half a meter in the high areas. The sea will be stormy and dangerous for swimming, with waves of about 2.5 meters. A yellow alert was issued for local urban flooding in the northern coastal plain, the Carmel and the northern Sharon, and there is a fear of floods in the streams of the east and the south. On Tuesday local rains will continue, and on Wednesday light rains will fall until noon. On Thursday there will be a break in the rain and temperatures will rise slightly. The amount of precipitation since the beginning of the season is expected to be higher by about 40 percent than the multi-year average.",
+     "questions": [
+      "How do you like rainy days? What do you do on them?",
+      "What do you remember from a particularly rainy winter?",
+      "In your opinion, what is important to do before such a stormy day? Explain."
+     ],
+     "qlevels": {
+      "easy": [
+       "Will it be cold and rainy on Monday?",
+       "Will snow fall on Mount Hermon?",
+       "Will the sea be calm or stormy?"
+      ],
+      "medium": [
+       "When is the cooling expected?",
+       "Where will heavy rains fall in the morning?",
+       "What is the condition of the sea on Monday?"
+      ],
+      "hard": [
+       "How many millimeters of rain are expected on Mount Hermon?",
+       "What is the expected wave height in the sea on Monday?",
+       "By what percentage is the amount of precipitation since the beginning of the season higher than the average?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Буря на подходе: сильный дождь, снег на Хермоне и штормящее море в понедельник",
+     "easy": "В понедельник будет холодно и дождливо.\nНа севере пройдут сильные дожди.\nНа Хермоне выпадет снег.\nМоре будет штормить.\nМоре опасно для купания.\nВ четверг будет перерыв в дождях.",
+     "medium": "В понедельник ожидается значительное похолодание, и температуры будут ниже сезонной нормы. Утром на севере пройдут сильные дожди с молниями и сильным ветром, а в центре дожди будут идти временами до полудня. Во второй половине дня дождь усилится и распространится на центр и Негев. На севере Голанских высот и в Галилее ожидается от 60 до 70 миллиметров осадков. На Хермоне выпадет снег, а море будет штормовым и опасным для купания, с волнами высотой около 2.5 метра. Во вторник продолжатся локальные дожди, а в среду до полудня пройдут слабые дожди. В четверг будет перерыв.",
+     "hard": "В понедельник ожидается значительное похолодание, и температуры будут ниже сезонной нормы по всей стране. Утром на севере пройдут сильные дожди с молниями, отдельными грозами и сильным ветром, а в центре дождь будет идти временами до полудня. С полудня дождь усилится и распространится на центр и Негев, а на юге возможны локальные песчаные бури. На севере Голанских высот и в Галилее ожидается от 60 до 70 миллиметров осадков, а на Хермоне — до примерно 100 миллиметров. На Кармеле и севере Шарона ожидается от 35 до 50 миллиметров утром и в первой половине дня понедельника. В районе Шфела, между Ашдодом и иерусалимскимигорьями, ожидается от 60 до 70 миллиметров. На Хермоне выпадет снег: около 25 сантиметров на верхнем уровне канатной дороги и до полуметра в высотных районах. Море будет штормовым и опасным для купания, с волнами высотой около 2.5 метра. Было опубликовано желтое предупреждение о локальных городских затоплениях на северном прибрежном равниннении, на Кармеле и севере Шарона, а также существует опасность наводнений в ручьях востока и юга. Во вторник продолжатся локальные дожди, а в среду до полудня пройдут слабые дожди. В четверг будет перерыв в дождях, и температуры немного повысятся. Количество осадков с начала сезона ожидается примерно на 40 процентов выше многолетней нормы.",
+     "questions": [
+      "Как вы любите дождливые дни? Что вы в них делаете?",
+      "Что вы помните об особенно дождливой зиме?",
+      "По вашему мнению, что важно сделать перед таким штормовым днем? Обоснуйте."
+     ],
+     "qlevels": {
+      "easy": [
+       "Будет ли в понедельник холодно и дождливо?",
+       "Выпадет ли снег на Хермоне?",
+       "Будет ли море спокойным или штормящим?"
+      ],
+      "medium": [
+       "Когда ожидается похолодание?",
+       "Где утром пройдут сильные дожди?",
+       "Какова ситуация на море в понедельник?"
+      ],
+      "hard": [
+       "Сколько миллиметров осадков ожидается на Хермоне?",
+       "Какова ожидаемая высота волн на море в понедельник?",
+       "На сколько процентов количество осадков с начала сезона выше нормы?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Tormenta en camino: lluvia fuerte, nieve en el Hermon y mar tempestuoso el lunes",
+     "easy": "El lunes hará frío y lluvia.\nEn el norte caerán lluvias fuertes.\nEn el Hermon caerá nieve.\nEl mar estará tempestuoso.\nEl mar es peligroso para nadar.\nEl jueves habrá una tregua de la lluvia.",
+     "medium": "Para el lunes se espera un enfriamiento notable y las temperaturas serán más bajas de lo habitual para la temporada. Por la mañana caerán lluvias fuertes en el norte, con relámpagos y vientos fuertes, y en el centro lloverá de forma intermitente hasta el mediodía. Por la tarde la lluvia se intensificará y se extenderá al centro y al Néguev. En el norte de los Altos del Golán y en Galilea se esperan entre 60 y 70 milímetros de lluvia. En el Hermon caerá nieve y el mar estará tempestuoso y peligroso para nadar, con olas de unos 2.5 metros. El martes continuarán las lluvias locales y el miércoles lloverá de forma ligera hasta el mediodía. El jueves habrá una tregua.",
+     "hard": "Para el lunes se espera un enfriamiento notable y las temperaturas serán más bajas de lo habitual para la temporada en todo el país. Por la mañana caerán lluvias fuertes en el norte, con relámpagos, tormentas eléctricas aisladas y vientos fuertes, y en el centro lloverá de forma intermitente hasta el mediodía. A partir del mediodía la lluvia se intensificará y se extenderá al centro y al Néguev, y en el sur podría haber tormentas de arena locales. En el norte de los Altos del Golán y en Galilea se esperan entre 60 y 70 milímetros de lluvia, y en el Hermon hasta unos 100 milímetros. En el Carmelo y en el norte de Sharon se esperan entre 35 y 50 milímetros por la mañana y al mediodía del lunes. En la Sefela, entre Asdod y las colinas de Jerusalén, se esperan entre 60 y 70 milímetros. En el Hermon caerá nieve, unos 25 centímetros en el nivel superior del teleférico y hasta medio metro en las zonas altas. El mar estará tempestuoso y peligroso para nadar, con olas de unos 2.5 metros. Se publicó una alerta amarilla por inundaciones urbanas locales en el norte de la llanura costera, en el Carmelo y en el norte de Sharon, y existe temor de riadas en los arroyos del este y del sur. El martes continuarán las lluvias locales y el miércoles lloverá de forma ligera hasta el mediodía. El jueves habrá una tregua en la lluvia y las temperaturas subirán ligeramente. Se espera que la cantidad de precipitaciones desde el comienzo de la temporada sea un 40 por ciento más alta que el promedio multianual.",
+     "questions": [
+      "¿Cómo les gustan los días lluviosos? ¿Qué hacen en ellos?",
+      "¿Qué recuerdan de un invierno especialmente lluvioso?",
+      "En opinión de ustedes, ¿qué es importante hacer antes de un día tan tempestuoso? Justifiquen."
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Hará frío y lluvia el lunes?",
+       "¿Caerá nieve en el Hermon?",
+       "¿El mar estará tranquilo o tempestuoso?"
+      ],
+      "medium": [
+       "¿Cuándo se espera el enfriamiento?",
+       "¿Dónde caerán lluvias fuertes por la mañana?",
+       "¿Cuál es el estado del mar el lunes?"
+      ],
+      "hard": [
+       "¿Cuántos milímetros de lluvia se esperan en el Hermon?",
+       "¿Cuál es la altura de las olas prevista en el mar el lunes?",
+       "¿En qué porcentaje es más alta la cantidad de precipitaciones desde el comienzo de la temporada que el promedio?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-28-sport-1",
@@ -198,7 +629,115 @@
    ],
    "verified": true,
    "date": "2026-12-28",
-   "ts": 1798411800
+   "ts": 1798411800,
+   "tr": {
+    "en": {
+     "title": "Surprise in the State Cup: the champion Hapoel Be'er Sheva was eliminated",
+     "easy": "There was a big surprise in the State Cup.\nBnei Sakhnin beat Hapoel Be'er Sheva.\nThe result was 2:1.\nBe'er Sheva is the champion.\nIt was eliminated from the cup.",
+     "medium": "Bnei Sakhnin eliminated the champion, Hapoel Be'er Sheva, from the State Cup, with a 2:1 victory. Be'er Sheva led in the 43 minute with a goal by Jevon East. Sakhnin equalized in the 48 minute with a shot from outside the box by Ahmad Salman, and in the 92 minute, right before the end, Layth Khleif scored the winning goal. The defeat came a few days after a 3:1 loss to Hapoel Ramat Gan in the league. In four days Be'er Sheva will meet Maccabi Tel Aviv in the league, and a defeat there will increase the gap from the team at the top to 11 points.",
+     "hard": "Bnei Sakhnin knocked out the champion, Hapoel Be'er Sheva, from an early stage of the State Cup, with a 2:1 victory in a dramatic match, meaning Sakhnin scored two goals against one goal by Be'er Sheva. Be'er Sheva took the lead in the 43rd minute with a goal by Javair Elves, which was the first goal in the match, and in the first half it seemed they were in control. In the second half Sakhnin played better: in the 48th minute Ahmad Salman equalized with a shot from outside the box, and in the 92nd minute, right before the final whistle of the entire match, Louai Halaf scored the winning goal and decided the encounter. With this, Sakhnin advanced to the next stage in the cup, and the elimination was considered a surprise, because Be'er Sheva is the champion. This was a match in round 8 of the cup. The 92nd minute is a minute in the extra time added to the end of the match. At the beginning of December the two teams met in the league and finished in a draw. The loss adds to a difficult week for Be'er Sheva, which lost shortly before in the league 3:1 to Hapoel Ramat Gan. In four days the team will meet Maccabi Tel Aviv in the league, and a loss in this match will increase the gap from the team at the summit to 11 points.",
+     "questions": [
+      "Do you like watching football matches? Which team do you support?",
+      "What do you remember from a football match you were at or saw?",
+      "In your opinion, why are surprises in sport so exciting? Explain."
+     ],
+     "qlevels": {
+      "easy": [
+       "Did Bnei Sakhnin beat Hapoel Be'er Sheva?",
+       "Was the result two to one?",
+       "Is Hapoel Be'er Sheva the champion?"
+      ],
+      "medium": [
+       "Who knocked the champion out of the State Cup?",
+       "What was the result?",
+       "In what minute was the winning goal scored?"
+      ],
+      "hard": [
+       "Who scored the first goal for Be'er Sheva and in what minute?",
+       "Who equalized in the 48th minute and how?",
+       "Against whom will Be'er Sheva play in the league in four days?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Сюрприз в Кубке страны: чемпион «Хапоэль» (Беэр-Шева) выбыл",
+     "easy": "В Кубке страны произошел большой сюрприз.\n«Бней-Сахнин» победил «Хапоэль» (Беэр-Шева).\nСчет был два один.\nБеэр-Шева — чемпион.\nОна выбыла из Кубка.",
+     "medium": "«Бней-Сахнин» выбил чемпиона, «Хапоэль» (Беэр-Шева), из Кубка страны, одержав победу со счетом 2:1. Беэр-Шева вела в счете на 43-й минуте благодаря голу Джабона Иста. Сахнин сравняла счет на 48-й минуте ударом из-за пределов штрафной площадки в исполнении Ахмеда Салмана, а на 92-й минуте, за мгновение до окончания матча, Луай Халаф забил победный гол. Поражение последовало спустя считанные дни после поражения со счетом 3:1 от «Хапоэля» (Рамат-Ган) в лиге. Через четыре дня Беэр-Шева встретится в лиге с «Маккаби» (Тель-Авив), и поражение там увеличит отрыв от команды, находящейся на вершине таблицы, до 11 очков.",
+     "hard": "«Бней-Сахнин» выбила чемпионку, «Хапоэль» (Беэр-Шева), из борьбы на ранней стадии Кубка страны, победив со счетом 2:1 в драматичном матче, то есть «Сахнин» забила два гола против одного гола «Беэр-Шевы». «Беэр-Шева» вышла вперед на 43-й минутe благодаря голу Джавона Иста, который стал первым голом в матче, и в первом тайме казалось, что она доминирует. Во втором тайме «Сахнин» играла лучше: на 48-й минутe Ахмад Салман сравнял счет ударом из-за пределов штрафной, а на 92-й минутe, за мгновение до финального свистка всего матча, Луай Халаиф забил победный гол и решил исход встречи. Благодаря этому «Сахнин» вышла в следующий этап Кубка, а вылет команды был воспринят как сюрприз, поскольку «Беэр-Шева» является чемпионкой. Это был матч в рамках 1/8 финала Кубка. 92-я минута — это минута в компенсированное время, добавляемое к концу матча. В начале декабря обе команды встречались в лиге и сыграли вничью. Это поражение дополняет тяжелую неделю «Беэр-Шевы», которая незадолго до этого проиграла в лиге со счетом 3:1 «Хапоэлю» из Рамат-Гана. Через четыре дня команда встретится в лиге с «Маккаби» (Тель-Авив), и поражение в этой игре увеличит отрыв от команды на вершине таблицы до 11 очков.",
+     "questions": [
+      "Любите ли вы смотреть футбольные матчи? Какую команду вы поддерживаете?",
+      "Что вы помните из футбольного матча, на котором вы побывали или который видели?",
+      "Как вы думаете, почему сюрпризы в спорте вызывают столько эмоций? Обоснуйте свой ответ."
+     ],
+     "qlevels": {
+      "easy": [
+       "Победила ли «Бней-Сахнин» «Хапоэль» (Беэр-Шева)?",
+       "Был ли результат два один?",
+       "Является ли «Хапоэль» (Беэр-Шева) чемпионкой?"
+      ],
+      "medium": [
+       "Кто выбил чемпионку из Кубка страны?",
+       "Каким был результат?",
+       "На какой минуте был забит победный гол?"
+      ],
+      "hard": [
+       "Кто забил первый гол «Беэр-Шевы» и на какой минуте?",
+       "Кто сравнял счет на 48-й минуте и как?",
+       "С кем «Беэр-Шева» сыграет в лиге через четыре дня?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Sorpresa en la Copa del Estado: la campeona Hapoel Beer Sheva fue eliminada",
+     "easy": "En la Copa del Estado hubo una gran sorpresa.\nBnei Sakhnin venció al Hapoel Beer Sheva.\nEl resultado fue dos a uno.\nBeer Sheva es la campeona.\nFue eliminada de la copa.",
+     "medium": "Bnei Sakhnin eliminó a la campeona, el Hapoel Beer Sheva, de la Copa del Estado, con una victoria de 2:1. Beer Sheva se adelantó en el minuto 43 con un gol de Jevon East. Sakhnin empató en el minuto 48 con un disparo desde fuera del área de Ahmad Salman, y en el minuto 92, justo antes del final, Loi Chalaf marcó el gol de la victoria. La derrota llegó pocos días después de una derrota por 3:1 ante el Hapoel Ramat Gan en la liga. En cuatro días, Beer Sheva se enfrentará en la liga al Maccabi Tel Aviv, y una derrota allí aumentará la brecha con el equipo en la cima a 11 puntos.",
+     "hard": "Bnei Sakhnin eliminó a la campeona, Hapoel Be'er Sheva, de una fase temprana de la Copa del Estado, con una victoria por 2:1 en un partido dramático, es decir, Sakhnin marcó dos goles frente a un gol de Be'er Sheva. Be'er Sheva tomó la ventaja en el minuto 43 con un gol de Javair Elitim, que fue el primer gol del partido, y en la primera mitad parecía que dominaba. En la segunda mitad, Sakhnin jugó mejor: en el minuto 48, Ahmed Salman empató con un disparo desde fuera del área, y en el minuto 92, justo antes del pitido final de todo el encuentro, Loui Halaf marcó el gol de la victoria y decidió el partido. Con esto, Sakhnin avanzó a la siguiente ronda de la copa, y la eliminación se consideró una sorpresa, ya que Be'er Sheva es la campeona. Este fue un partido de la ronda octava de la copa. El minuto 92 es un minuto en el tiempo añadido que se suma al final del partido. A principios de diciembre, ambos equipos se enfrentaron en la liga y empataron. La derrota se suma a una semana difícil para Be'er Sheva, que poco antes perdió en la liga 3:1 ante Hapoel Ramat Gan. En cuatro días, el equipo se enfrentará en la liga al Maccabi Tel Aviv, y una derrota en este partido aumentará la brecha con el equipo en la cima a 11 puntos.",
+     "questions": [
+      "¿Les gusta ver partidos de fútbol? ¿A qué equipo apoyan?",
+      "¿Qué recuerdan de un partido de fútbol al que hayan ido o que hayan visto?",
+      "En su opinión, ¿por qué las sorpresas en el deporte son tan emocionantes? Expliquen su respuesta."
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Bnei Sakhnin le ganó al Hapoel Be'er Sheva?",
+       "¿Fue el resultado dos a uno?",
+       "¿Es el Hapoel Be'er Sheva el campeón?"
+      ],
+      "medium": [
+       "¿Quién eliminó al campeón de la Copa del Estado?",
+       "¿Cuál fue el resultado?",
+       "¿En qué minuto se marcó el gol de la victoria?"
+      ],
+      "hard": [
+       "¿Quién marcó el primer gol de Be'er Sheva y en qué minuto?",
+       "¿Quién empató en el minuto 48 y cómo?",
+       "¿Contra quién jugará Be'er Sheva en la liga dentro de cuatro días?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-28-tech-1",
@@ -237,7 +776,115 @@
    ],
    "verified": true,
    "date": "2026-12-28",
-   "ts": 1798411800
+   "ts": 1798411800,
+   "tr": {
+    "en": {
+     "title": "More than 100 Hebrew apps were found with severe security issues",
+     "easy": "A cyber company checked Hebrew apps.\nThe apps were built using artificial intelligence.\nSecurity issues were found in them.\nIn some of them personal details were exposed.\nThe researchers passed the findings to the National Cyber Directorate.",
+     "medium": "The Israeli cyber company Claroty checked 3,410 apps collected from October until December 24 that include Hebrew text, among them apps built using artificial intelligence tools by inexperienced users. In 108 of them severe security flaws were found, for example a login mechanism that looks real but does not protect the data. In 82 apps exposed passwords or access codes were found, and in 16 apps personal details were exposed to anyone who opened them in a browser. The researchers passed most of the findings to the National Cyber Directorate and to some of the organizations.",
+     "hard": "The Israeli cyber company Claroty checked 3,410 apps on the internet that include Hebrew text, collected from October until December 24. These are apps built using artificial intelligence tools, sometimes by users without experience. In 108 of them severe security flaws were found. In 96 of them there is a login mechanism that looks real, but the authentication is performed in the browser and not on the server, and therefore it is possible to bypass it. In 82 apps exposed passwords or access codes were found, and 16 exposed personal details to anyone who opened them in a browser. In files without identification 140 identity card numbers and 100 passport numbers were counted. The examples include an organizational phone book, an attendance system, a field work management tool, a school tracking app, and parent and transportation lists. In 34 apps values saved in the browser were loaded or compared. The researchers passed most of the findings to the National Cyber Directorate and to some of the organizations. According to Asaf Aprozper, co-founder at Claroty, the platforms must check the app before publishing it, and a warning that can be skipped is not enough. On December 24 the researchers contacted the platform companies asking for a response, and their responses were not published. The researchers note that the sampling was not uniform, and therefore there is no official safety comparison here between the platforms.",
+     "questions": [
+      "Do you use apps on your phone? Which ones?",
+      "What do you do to keep your personal details safe on your phone?",
+      "In your opinion, who needs to worry about the security of an app: the person who built it or the person who uses it? Explain."
+     ],
+     "qlevels": {
+      "easy": [
+       "Did a cyber company check Hebrew apps?",
+       "Were security issues found in the apps?",
+       "Who checked the apps: a cyber company or a bank?"
+      ],
+      "medium": [
+       "Which company performed the test?",
+       "How many applications were found with severe security flaws?",
+       "Where did the researchers transfer most of the findings?"
+      ],
+      "hard": [
+       "How many applications were tested, and in what period were they collected?",
+       "How many identity card numbers were counted in files without identification?",
+       "What did Asaf Afrozpar say the platforms need to do?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Более чем в ста приложениях на иврите были обнаружены серьезные проблемы безопасности",
+     "easy": "Киберкомпания проверила приложения на иврите.\nПриложения были созданы с помощью искусственного интеллекта.\nВ них были обнаружены проблемы безопасности.\nВ некоторых из них были раскрыты личные данные.\nИсследователи передали полученные данные в Национальное кибернетическое управление.",
+     "medium": "Израильская киберкомпания Clarock проверила 3410 приложений, собранных с октября по 24 декабря и содержащих текст на иврите, в том числе приложения, созданные с помощью инструментов искусственного интеллекта неопытными пользователями. В 108 из них были обнаружены серьезные уязвимости безопасности, например механизм входа, который выглядит настоящим, но не защищает информацию. В 82 приложениях были обнаружены незащищенные пароли или коды доступа, а в 16 приложениях личные данные были раскрыты всем, кто открыл их в браузере. Исследователи передали большую часть результатов в Национальное кибернетическое управление и некоторым организациям.",
+     "hard": "Израильская киберкомпания Clarock проверила 3410 приложений в интернете, содержащих текст на иврите, собранных с октября по 24 декабря. Речь идет о приложениях, созданных с помощью инструментов искусственного интеллекта, иногда пользователями без опыта. В 108 из них были обнаружены серьезные уязвимости безопасности. В 96 из них имеется механизм входа, который выглядит настоящим, но проверка подлинности выполняется в браузере, а не на сервере, и поэтому его можно обойти. В 82 приложениях были обнаружены незащищенные пароли или коды доступа, а 16 раскрыли личные данные любому, кто открыл их в браузере. В файлах без идентификации были подсчитаны 140 номеров удостоверений личности и 100 номеров паспортов. Примеры включают корпоративную телефонную книгу, систему учета посещаемости, инструмент для управления полевыми работами, приложение для школьного мониторинга и списки родителей и перевозок. В 34 приложениях были загружены или сопоставлены значения, сохраненные в браузере. Исследователи передали большую часть результатов в Национальное кибернетическое управление и некоторым организациям. По словам Асафа Афрозфера, соучредителя Clarock, платформы должны проверять приложение перед его публикацией, и предупреждения, которое можно пропустить, недостаточно. 24 декабря исследователи обратились к компаниям-платформам с просьбой о комментарии, и их ответы не были опубликованы. Исследователи отмечают, что выборка была неравномерной, поэтому здесь нет официального сравнения безопасности между платформами.",
+     "questions": [
+      "Пользуетесь ли вы приложениями в телефоне? Какими?",
+      "Что вы делаете для того, чтобы защитить свои личные данные в телефоне?",
+      "Как вы думаете, кто должен заботиться о безопасности приложения: тот, кто его создал, или тот, кто им пользуется? Обоснуйте свой ответ."
+     ],
+     "qlevels": {
+      "easy": [
+       "Проверяла ли киберкомпания приложения на иврите?",
+       "Были ли обнаружены в приложениях проблемы безопасности?",
+       "Кто проверял приложения: киберкомпания или банк?"
+      ],
+      "medium": [
+       "Какая компания провела проверку?",
+       "Сколько приложений было обнаружено с серьезными нарушениями безопасности?",
+       "Куда исследователи передали большинство выводов?"
+      ],
+      "hard": [
+       "Сколько приложений было проверено и за какой период они были собраны?",
+       "Сколько номеров удостоверений личности было насчитано в файлах без опознавания?",
+       "Что, по словам Асафа Апрозпера, должны делать платформы?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Más de cien aplicaciones en hebreo fueron encontradas con graves problemas de seguridad",
+     "easy": "Una empresa de ciberseguridad revisó aplicaciones en hebreo.\nLas aplicaciones fueron construidas con la ayuda de inteligencia artificial.\nSe encontraron en ellas problemas de seguridad.\nEn algunas de ellas se expusieron datos personales.\nLos investigadores entregaron los hallazgos al Sistema Nacional de Ciberseguridad.",
+     "medium": "La empresa de ciberseguridad israelí Claroty examinó 3.410 aplicaciones recopiladas desde octubre hasta el 24 de diciembre que incluyen texto en hebreo, entre ellas aplicaciones construidas con herramientas de inteligencia artificial por usuarios inexperimentados. En 108 de ellas se encontraron graves fallas de seguridad, por ejemplo un mecanismo de inicio de sesión que parece real pero no protege la información. En 82 aplicaciones se encontraron contraseñas o códigos de acceso expuestos, y en 16 aplicaciones se expusieron datos personales a cualquiera que las abriera en un navegador. Los investigadores entregaron la mayoría de los hallazgos al Sistema Nacional de Ciberseguridad y a algunas de las organizaciones.",
+     "hard": "La empresa de ciberseguridad israelí Claroty examinó 3.410 aplicaciones en internet que incluyen texto en hebreo, recopiladas desde octubre hasta el 24 de diciembre. Se trata de aplicaciones construidas con la ayuda de herramientas de inteligencia artificial, a veces por usuarios sin experiencia. En 108 de ellas se encontraron graves fallas de seguridad. En 96 de ellas hay un mecanismo de inicio de sesión que parece real, pero la autenticación se realiza en el navegador y no en el servidor, por lo que es posible eludirlo. En 82 aplicaciones se encontraron contraseñas o códigos de acceso expuestos, y 16 expusieron datos personales a cualquiera que las abriera en el navegador. En los archivos sin identificación se contaron 140 números de documentos de identidad y 100 números de pasaporte. Los ejemplos incluyen una guía telefónica corporativa, un sistema de asistencia, una herramienta de gestión de trabajos de campo, una aplicación de seguimiento escolar y listas de padres y transporte. En 34 aplicaciones se cargaron o compararon valores guardados en el navegador. Los investigadores entregaron la mayoría de los hallazgos al Sistema Nacional de Ciberseguridad y a algunas de las organizaciones. Según Asaf Afrozfer, cofundador de Claroty, las plataformas deben revisar la aplicación antes de su publicación, y una advertencia que se puede omitir no es suficiente. El 24 de diciembre, los investigadores se dirigieron a las empresas de las plataformas pidiendo una respuesta, y sus respuestas no fueron publicadas. Los investigadores señalan que el muestreo no fue uniforme, por lo que no hay aquí una comparación oficial de seguridad entre las plataformas.",
+     "questions": [
+      "¿Usan aplicaciones en el teléfono? ¿Cuáles?",
+      "¿Qué hacen para proteger sus datos personales en el teléfono?",
+      "En su opinión, ¿quién debe encargarse de la seguridad de una aplicación: quien la construyó o quien la usa? Expliquen su respuesta."
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Revisó una empresa de ciberseguridad aplicaciones en hebreo?",
+       "¿Se encontraron problemas de seguridad en las aplicaciones?",
+       "¿Quién revisó las aplicaciones: una empresa de ciberseguridad o un banco?"
+      ],
+      "medium": [
+       "¿Qué empresa realizó la prueba?",
+       "¿Cuántas aplicaciones se encontraron con fallas graves de seguridad?",
+       "¿A dónde transfirieron los investigadores la mayoría de los hallazgos?"
+      ],
+      "hard": [
+       "¿Cuántas aplicaciones se analizaron y en qué período se recopilaron?",
+       "¿Cuántos números de documentos de identidad se contaron en los archivos sin identificación?",
+       "¿Qué dijo Asaf Afrozfer que las plataformas deberían hacer?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-28-health-1",
@@ -276,7 +923,115 @@
    ],
    "verified": true,
    "date": "2026-12-28",
-   "ts": 1798411800
+   "ts": 1798411800,
+   "tr": {
+    "en": {
+     "title": "Interesting information: What is hidden in the gut of 100-year-olds",
+     "easy": "In recent weeks, an interesting study was published.\nThe researchers tested people aged one hundred and older.\nThey tested the bacteria in their gut.\nSpecial differences were found in them.\nThere is no proof that the bacteria lengthen life.",
+     "medium": "In recent weeks, a study was published in the journal Cell Metabolism, led by Prof. Amir Zarrinpar from California, which examined what is different in the gut of people aged one hundred and older. The researchers compared three groups: young people, adults, and people aged one hundred and older, and found bacteria in the centenarians that break down bile acids in a way that may help maintain proper metabolism. When old mice were given a bacterium with the relevant gene, an improvement in insulin sensitivity occurred. The researchers emphasize that there is no proof that the bacteria lengthen life, and the treatment was not tested in humans.",
+     "hard": "In recent weeks, a study led by Prof. Amir Zarrinpar from the University of California, San Diego, was published in the journal Cell Metabolism, which examined what is different in the gut of people aged one hundred and older. The researchers reanalyzed data from a study conducted in Japan: 48 young people, 107 adults, and 125 people aged one hundred and older were tested regarding bile acids. In a genetic analysis of the gut bacteria, 44 young people, 110 adults, and 154 people aged one hundred and older were tested. A bacterial gene related to the breakdown of bile acids was found in the centenarians, and it is more common in them than in adults. In an experiment on mice, 12 mice aged 82 weeks received an engineered bacterium with the gene. About 20 weeks later, an improvement in insulin sensitivity was found, and subsequently weight loss and an increase in muscle mass. The researchers emphasize that there is no proof that the bacteria lengthen life, and the treatment was not tested in humans. The human data show a correlation only, and the experiment was conducted on males only. In the control group, 11 mice received a bacterium without the gene. Prof. Rob Knight also participated in the study. Zarrinpar is among the founders of a company in the field and holds shares in it. Prof. Nama Geva-Zatorsky from the Technion said that not everything that changes in the microbiome with age is for the worse.",
+     "questions": [
+      "What do you do to keep your health?",
+      "What do you remember from family members who lived to a very old age?",
+      "In your opinion, what is the secret to a long and healthy life? Explain."
+     ],
+     "qlevels": {
+      "easy": [
+       "Did the researchers test people aged one hundred and older?",
+       "Did they test the bacteria in the gut?",
+       "Is there proof that the bacteria lengthen life?"
+      ],
+      "medium": [
+       "What people were tested in the study?",
+       "What was tested in them?",
+       "What happened to the mice that received the bacterium?"
+      ],
+      "hard": [
+       "In which journal was the study published?",
+       "How many people aged one hundred and older were tested in the bile acid analysis?",
+       "What caveats do the researchers note?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Интересная информация: что скрывается в кишечнике людей в возрасте 100 лет",
+     "easy": "В последние недели было опубликовано интересное исследование.\nИсследователи обследовали людей в возрасте ста лет и старше.\nОни проверили бактерии в их кишечнике.\nВ них были обнаружены особые различия.\nНет доказательств того, что бактерии продлевают жизнь.",
+     "medium": "В последние недели в журнале Cell Metabolism было опубликовано исследование под руководством проф. Амира Заринфарца из Калифорнии, в котором проверялось, чем отличается кишечник людей в возрасте ста лет и старше. Исследователи сравнили три группы: молодых, пожилых и людей в возрасте ста лет и старше, и обнаружили у столетних бактерии, расщепляющие желчные кислоты способом, который, возможно, помогает поддерживать нормальный обмен веществ. Когда старым мышам дали бактерию с соответствующим геном, улучшилась чувствительность к инсулину. Исследователи подчеркивают, что нет доказательств того, что бактерии продлевают жизнь, и лечение не проверялось на людях.",
+     "hard": "В последние недели в журнале Cell Metabolism было опубликовано исследование под руководством проф. Амира Заринфар из Университета Калифорнии в Сан-Диего, которое изучало, чем отличается кишечник людей в возрасте сто лет и старше. Исследователи проанализировали заново данные исследования, проведенного в Японии: было обследовано 48 молодых людей, 107 пожилых людей и 125 людей в возрасте сто лет и старше на предмет желчных кислот. При генетическом анализе кишечных бактерий было обследовано 44 молодых человека, 110 пожилых людей и 154 человека в возрасте сто лет и старше. У столетних людей был обнаружен бактериальный ген, связанный с расщеплением желчных кислот, и он встречается у них чаще, чем у пожилых людей. В эксперименте на мышах 12 мышей в возрасте 82 недель получили генно-модифицированную бактерию с этим геном. Примерно 20 недель спустя было обнаружено улучшение чувствительности к инсулину, а в дальнейшем — снижение веса и увеличение мышечной массы. Исследователи подчеркивают, что нет доказательств того, что бактерии продлевают жизнь, и лечение не проверялось на людях. Данные о людях показывают лишь связь, и эксперимент проводился исключительно на самцах. В контрольной группе 11 мышей получили бактерию без гена. Проф. Роб Найт также участвовал в исследовании. Заринфар является одним из основателей компании в этой сфере и владеет в ней акциями. Проф. Наама Гева-Заторски из Техниона сказала, что не все, что меняется в микробиоме с возрастом, происходит к худшему.",
+     "questions": [
+      "Что вы делаете, чтобы сохранить свое здоровье?",
+      "Что вы помните о членах семьи, которые дожили до очень преклонного возраста?",
+      "По вашему мнению, в чем секрет долгой и здоровой жизни? Обоснуйте."
+     ],
+     "qlevels": {
+      "easy": [
+       "Проверяли ли исследователи людей в возрасте сто лет и старше?",
+       "Проверяли ли бактерии в кишечнике?",
+       "Есть ли доказательства того, что бактерии продлевают жизнь?"
+      ],
+      "medium": [
+       "Какие люди были обследованы в исследовании?",
+       "Что у них проверяли?",
+       "Что произошло с мышами, которые получили бактерию?"
+      ],
+      "hard": [
+       "В каком научном журнале было опубликовано исследование?",
+       "Сколько людей в возрасте сто лет и старше были обследованы при анализе желчных кислот?",
+       "Какие оговорки отмечают исследователи?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Información interesante: qué se esconde en el intestino de las personas de 100 años",
+     "easy": "En las últimas semanas se publicó una investigación interesante.\nLos investigadores examinaron a personas de cien años o más.\nExaminaron las bacterias en sus intestinos.\nSe encontraron en ellas diferencias especiales.\nNo hay pruebas de que las bacterias alargar la vida.",
+     "medium": "En las últimas semanas se publicó en la revista Cell Metabolism una investigación, encabezada por el prof. Amir Zarrinpar de California, que examinó qué hay de diferente en el intestino de personas de cien años o más. Los investigadores compararon entre tres grupos: jóvenes, adultos y personas de cien años o más, y encontraron en las personas de cien años bacterias que descomponen ácidos biliares de una manera que quizás ayuda a mantener un metabolismo normal. Cuando dieron a ratones viejos una bacteria con el gen relevante, hubo una mejora en la sensibilidad a la insulina. Los investigadores enfatizan que no hay pruebas de que las bacterias alargar la vida, y el tratamiento no fue probado en seres humanos.",
+     "hard": "En las últimas semanas se publicó en la revista Cell Metabolism una investigación encabezada por el prof. Amir Zarrinpar de la Universidad de California en San Diego, que examinó qué hay de diferente en el intestino de personas de cien años o más. Los investigadores volvieron a analizar datos de una investigación realizada en Japón: 48 jóvenes, 107 adultos y 125 personas de cien años o más fueron examinados con respecto a los ácidos biliares. En un análisis genético de las bacterias intestinales se examinaron 44 jóvenes, 110 adultos y 154 personas de cien años o más. Se encontró en las personas de cien años un gen bacteriano relacionado con la descomposición de ácidos biliares, y es más común en ellas que en los adultos. En un experimento en ratones, 12 ratones de 82 semanas de edad recibieron una bacteria modificada genéticamente con el gen. Unas 20 semanas después se encontró una mejora en la sensibilidad a la insulina, y posteriormente una pérdida de peso y un aumento en la masa muscular. Los investigadores enfatizan que no hay pruebas de que las bacterias alargar la vida, y el tratamiento no fue probado en seres humanos. Los datos humanos muestran solo una relación, y el experimento se realizó únicamente en machos. En el grupo de control 11 ratones recibieron la bacteria sin el gen. El prof. Rob Knight también participó en la investigación. Zarrinpar es uno de los fundadores de una empresa en el campo y posee acciones en ella. La prof. Naama Geva-Zatorsky del Technion dijo que no todo lo que cambia en el microbioma con la edad es para mal.",
+     "questions": [
+      "¿Qué hacen ustedes para cuidar su salud?",
+      "¿Qué recuerdan ustedes de familiares que vivieron hasta una edad muy avanzada?",
+      "En opinión de ustedes, ¿cuál es el secreto para una vida larga y saludable? Justifiquen."
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Examinaron los investigadores a personas de cien años o más?",
+       "¿Examinaron las bacterias en el intestino?",
+       "¿Hay pruebas de que las bacterias alargar la vida?"
+      ],
+      "medium": [
+       "¿Qué personas fueron examinadas en la investigación?",
+       "¿Qué se examinó en ellas?",
+       "¿Qué les pasó a los ratones que recibieron la bacteria?"
+      ],
+      "hard": [
+       "¿En qué revista se publicó la investigación?",
+       "¿Cuántas personas de cien años o más fueron examinadas en el análisis de los ácidos biliares?",
+       "¿Qué salvedades señalan los investigadores?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-27-israel-1",
