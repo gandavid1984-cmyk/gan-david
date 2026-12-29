@@ -46,7 +46,115 @@
    ],
    "verified": true,
    "date": "2026-12-29",
-   "ts": 1798498200
+   "ts": 1798498200,
+   "tr": {
+    "en": {
+     "title": "The government is setting up an inter-ministerial team to address violence and incitement",
+     "easy": "Prime Minister Gadi Eisenkot convened a discussion.\nThe topic was violence and incitement.\nAt the end of the discussion, he ordered the establishment of a special team.\nMinister Yoram Cohen will head the team.\nThe police will explain to parents the meaning of a criminal record.\nThe document states: the right to protest is a fundamental right.",
+     "medium": "Prime Minister Gadi Eisenkot directed the establishment of an inter-ministerial team to deal with violence and incitement. The directive was given at the end of a discussion held at the Kirya in Tel Aviv, led by the National Security Council, and attended by ministers, the head of the Shin Bet, the Police Commissioner, and the Attorney General. Deputy Prime Minister, Minister Yoram Cohen, will head the team. At the same time, the police are preparing to distribute an explanatory document to parents of minors who were interrogated about the meaning of opening a criminal file. The document states that the right to protest is a fundamental right, and that the authorities prefer, as far as possible, non-criminal handling of minors. Responses from the coalition and the opposition were not provided.",
+     "hard": "Prime Minister Gadi Eisenkot directed on Sunday the establishment of an inter-ministerial team to address violence and incitement. The directive was given at the end of a discussion held in the evening at the Kirya in Tel Aviv, led by the National Security Council, on the situational assessment in the internal arena. The discussion was attended by, among others, the Minister of Public Security, the Minister of Justice, the Minister of Communications, the Minister of Education, the head of the National Security Council, the head of the Shin Bet, the Police Commissioner, the Attorney General, and the Cabinet Secretary. According to the report, there was an understanding that this is a broad national issue that the government must address. Deputy Prime Minister, Minister Yoram Cohen, will head the team. At the same time, the police are preparing to distribute explanatory documents to parents of minors who were interrogated or will be interrogated in the future. According to police data, more than half of the suspects in public disturbances across the country since December 10 are minors. The document states that the right to protest is a fundamental right, and that the authorities prefer, as far as possible, non-criminal handling of minors, but stone-throwing, assault, and arson are not protest, but serious criminal offenses. It is also clarified that even a closed file remains in the police registry, and that an investigation may have implications for recruitment into the IDF and employment in public bodies. Responses from the coalition and the opposition were not provided.",
+     "questions": [
+      "In your opinion, how can anger or disagreement be expressed without hurting others?",
+      "Do you remember a time when people argued fiercely and made up in the end? How did it happen?",
+      "In your opinion, what could help parents talk with teenagers about protests?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is Eisenkot the Prime Minister?",
+       "Will Minister Yoram Cohen head the team?",
+       "Will the police explain to parents or to neighbors?"
+      ],
+      "medium": [
+       "Who directed the establishment of the team?",
+       "Where did the discussion take place?",
+       "What are the police preparing to distribute to parents?"
+      ],
+      "hard": [
+       "Who will head the team?",
+       "From what date are more than half of the suspects minors?",
+       "What is written about a closed file?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Правительство создает межведомственную группу для борьбы с насилием и подстрекательством",
+     "easy": "Премьер-министр Гади Айзенкот созвал совещание.\nТема — насилие и подстрекательство.\nПо окончании совещания он поручил создать специальную группу.\nВозглавит группу министр Йорам Коэн.\nПолиция объяснит родителям значение уголовного дела.\nВ документе написано: право на протест — это базовое право.",
+     "medium": "Премьер-министр Гади Айзенкот поручил создать межведомственную группу для борьбы с насилием и подстрекательством. Указание было отдано по итогам совещания, состоявшегося в Кирие в Тель-Авиве под руководством Совета национальной безопасности, в котором приняли участие министры, глава ШАБАКа, генеральный инспектор полиции и юридический советник правительства. Возглавит группу вице-премьер, министр Йорам Коэн. Параллельно полиция готовится разослать родителям несовершеннолетних, прошедших допрос, пояснительный документ о значении открытия уголовного дела. В документе написано, что право на демонстрации является базовым правом, и что власти предпочитают, по возможности, некриминальное разбирательство в отношении несовершеннолетних. Реакции коалиции и оппозиции не поступало.",
+     "hard": "Премьер-министр Гади Айзенкот поручил в воскресенье создать межведомственную группу для борьбы с насилием и подстрекательством. Указание было отдано по итогам вечернего совещания в Кирие в Тель-Авиве под руководством Совета национальной безопасности, посвященного ситуации на внутренней арене. В совещании приняли участие, среди прочих, министр внутренней безопасности, министр юстиции, министр связи, министр просвещения, глава Совета национальной безопасности, глава ШАБАКа, генеральный инспектор полиции, юридический советник правительства и секретарь правительства. Согласно сообщению, было достигнуто понимание того, что речь идет о вопросе широкого национального масштаба, которым правительство обязано заняться. Возглавит группу вице-премьер, министр Йорам Коэн. Параллельно полиция готовится распространить пояснительные документы среди родителей несовершеннолетних, которые были допрошены или будут допрошены в будущем. По данным полиции, более половины подозреваемых в нарушениях порядка по всей стране с 10 декабря являются несовершеннолетними. В документе написано, что право на демонстрации является базовым правом, и что власти предпочитают, по возможности, некриминальное разбирательство в отношении несовершеннолетних, однако бросание камней, нападения и поджоги — это не протест, а серьезные уголовные преступления. Также разъясняется, что даже закрытое дело остается в полицейском учете, и что расследование может иметь последствия для призыва в Армию обороны Израиля и для трудоустройства в государственных учреждениях. Реакции коалиции и оппозиции не поступало.",
+     "questions": [
+      "Как по вашему мнению можно выразить гнев или разногласия, не нанося вреда другим?",
+      "Помните ли вы случай, когда люди остро спорили, а в конце помирились? Как это произошло?",
+      "Что, по вашему мнению, может помочь родителям поговорить с подростками об идущих демонстрациях?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Айзенкот — премьер-министр?",
+       "Возглавит ли группу министр Йорам Коэн?",
+       "Полиция объяснит родителям или соседям?"
+      ],
+      "medium": [
+       "Кто поручил создать группу?",
+       "Где проходило совещание?",
+       "Что полиция готовится распространить среди родителей?"
+      ],
+      "hard": [
+       "Кто возглавит группу?",
+       "С какой даты более половины подозреваемых являются несовершеннолетними?",
+       "Что написано о закрытом деле?"
+      ]
+     }
+    },
+    "es": {
+     "title": "El gobierno crea un equipo interministerial para abordar la violencia y la incitación",
+     "easy": "El primer ministro Gadi Eisenkot convocó una reunión.\nEl tema fue la violencia y la incitación.\nAl final de la reunión, ordenó la creación de un equipo especial.\nAl frente del equipo estará el ministro Yoram Cohen.\nLa policía explicará a los padres el significado de un expediente penal.\nEn el documento está escrito: el derecho a la protesta es un derecho fundamental.",
+     "medium": "El primer ministro Gadi Eisenkot ordenó crear un equipo interministerial que se encargue de la violencia y la incitación. La directiva se dio al término de una reunión celebrada en el Kirya en Tel Aviv, bajo el liderazgo del Consejo de Seguridad Nacional, en la que participaron ministros, el jefe del Shin Bet, el comisario general de la policía y la fiscal general del Estado. Al frente del equipo estará el vice primer ministro, el ministro Yoram Cohen. En paralelo, la policía se prepara para distribuir a los padres de menores que fueron investigados un documento explicativo sobre el significado de la apertura de un expediente penal. En el documento se escribió que el derecho a manifestarse es un derecho fundamental, y que las autoridades prefieren, en la medida de lo posible, un trato no penal a los menores. No se entregaron respuestas de la coalición y la oposición.",
+     "hard": "El primer ministro Gadi Eisenkot ordenó el domingo crear un equipo interministerial que se encargue de la violencia y la incitación. La directiva se dio al término de una reunión celebrada por la tarde en el Kirya en Tel Aviv, bajo el liderazgo del Consejo de Seguridad Nacional, sobre la situación de la escena interna. En la reunión participaron, entre otros, el ministro de Seguridad Pública, el ministro de Justicia, la ministra de Comunicaciones, la ministra de Educación, el jefe del Consejo de Seguridad Nacional, el jefe del Shin Bet, el comisario general de la policía, la fiscal general del Estado y el secretario del Gobierno. Según el reporte, hubo un entendimiento de que se trata de un tema de amplia escala nacional, que el gobierno debe atender. Al frente del equipo estará el vice primer ministro, el ministro Yoram Cohen. En paralelo, la policía se prepara para distribuir documentos explicativos a los padres de menores que fueron investigados o sean investigados en el futuro. Según datos de la policía, más de la mitad de los sospechosos de alteración del orden público en todo el país desde el 10 de diciembre son menores. En el documento se escribió que el derecho a manifestarse es un derecho fundamental, y que las autoridades prefieren, en la medida de lo posible, un trato no penal a los menores, pero el lanzamiento de piedras, la agresión y el incendio provocado no son una protesta sino delitos penales graves. Además se aclara que también un expediente que se cierra permanece en el registro policial, y que la investigación puede tener consecuencias sobre el reclutamiento a las Fuerzas de Defensa de Israel y sobre la contratación en organismos públicos. No se entregaron respuestas de la coalición y de la oposición.",
+     "questions": [
+      "¿Cómo creen ustedes que se puede expresar ira o desacuerdo sin dañar a otros?",
+      "¿Recuerdan ustedes algún caso en el que personas discutieron fuertemente y al final se reconciliaron? ¿Cómo pasó eso?",
+      "¿Qué, según ustedes, puede ayudar a los padres a hablar con los jóvenes sobre las manifestaciones?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Es Eisenkot el primer ministro?",
+       "¿Estará al frente del equipo el ministro Yoram Cohen?",
+       "¿La policía le explicará a los padres o a los vecinos?"
+      ],
+      "medium": [
+       "¿Quién ordenó crear el equipo?",
+       "¿Dónde se celebró la reunión?",
+       "¿Qué se prepara la policía para distribuir a los padres?"
+      ],
+      "hard": [
+       "¿Quién estará al frente del equipo?",
+       "¿Desde qué fecha más de la mitad de los sospechosos son menores?",
+       "¿Qué se escribió sobre un expediente que se cerró?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-29-israel-2",
@@ -89,7 +197,115 @@
    ],
    "verified": true,
    "date": "2026-12-29",
-   "ts": 1798498200
+   "ts": 1798498200,
+   "tr": {
+    "en": {
+     "title": "The National Labor Federation threatens a strike in public transportation on January 10",
+     "easy": "The National Labor Federation is threatening a strike.\nIt is a strike in public transportation.\nIt will begin on January 10.\nDrivers want a wage of 85 shekels per hour.\nThey also want protection from violence.",
+     "medium": "The National Labor Federation is threatening to shut down public transportation on January 10, 2027. The threat came after a meeting with Uri Appelbaum, the new director general of the Ministry of Transport, which, according to the federation, ended without any response to the drivers' distress, and the organization announced that it is continuing to prepare for a strike. The drivers are demanding a wage increase to 85 shekels per hour, improvements in working and resting conditions, and action against violence toward them, including completing protective shielding and continuing funding for the security unit. Sasi Sade, deputy director general of the federation, said they left the meeting in shock. A response from the Ministry of Transport was not provided.",
+     "hard": "The National Labor Federation is threatening to shut down public transportation on January 10, 2027. In other words, drivers may stop working that day, and passengers will be left without service. The threat came after a meeting with Uri Appelbaum, the new director general of the Ministry of Transport. According to representatives of the federation, the meeting ended without solutions to the drivers' distress, and the organization announced that it is continuing to prepare for a strike. Sasi Sade, deputy director general of the federation, said: \"We came out in shock, we expected solutions but that did not happen.\" The drivers are demanding 3 things. The 1st is raising wages to 85 shekels per hour. The 2nd is improving working and rest conditions. The 3rd is addressing violence against drivers, which includes completing protective shielding and continuing funding for the security unit. The report did not include a response from the Ministry of Transport, the Ministry of Finance, or the public transportation companies, and it was not specified whether the strike will apply to all lines. Already on December 23, the National Labor Federation declared a labor dispute in public transportation, in a letter sent in the name of Sasi Sade. According to the letter, the dispute stems from a worsening of violent incidents against drivers. In addition to personal safety for drivers, the federation demanded an improvement in wages and conditions, recognition of seniority, protection of rights, and narrowing wage gaps, so that drivers remain on regular routes.",
+     "questions": [
+      "Do you travel by public transportation? What do you like about riding the bus?",
+      "What was riding the bus like when you were young?",
+      "In your opinion, what is important to do so that drivers feel safe at work?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is the National Labor Federation threatening a strike?",
+       "Will the strike start on January 10 or on February 10?",
+       "Do the drivers also want protection from violence?"
+      ],
+      "medium": [
+       "Who is threatening to shut down public transportation?",
+       "On what date might the strike start?",
+       "What hourly wage are the drivers demanding?"
+      ],
+      "hard": [
+       "Who is Uri Appelbaum?",
+       "What was said about the response of the Ministry of Transport?",
+       "Which 3 things are the drivers demanding?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Национальная гидра профсоюзов угрожает забастовкой на общественном транспорте 10 января",
+     "easy": "Национальная гидра профсоюзов угрожает забастовкой.\nЭто забастовка на общественном транспорте.\nОна начнется 10 января.\nВодители хотят зарплату в 85 шекелей в час.\nОни также хотят защиту от насилия.",
+     "medium": "Национальная гидра профсоюзов угрожает остановить общественный транспорт 10 января 2027 года. Угроза прозвучала после встречи с Ури Афельбумом, новым генеральным директором министерства транспорта, которая, по заявлению гидры профсоюзов, завершилась без ответа на проблемы водителей, и организация объявила, что продолжает подготовку к забастовке. Водители требуют повышения зарплаты до 85 шекелей в час, улучшения условий труда и отдыха, а также борьбы с насилием против них, включая завершение укрепления транспорта и продолжение финансирования подразделения охраны. Шаши Шаде, заместитель генерального директора гидры профсоюзов, сказал, что они вышли со встречи в шоке. Реакция министерства транспорта не поступала.",
+     "hard": "Профсоюз «Гистадрут леумит» угрожает остановить работу общественного транспорта 10 января 2027 года. Это означает, что водители могут прекратить работу в этот день, и пассажиры останутся без транспорта. Угроза прозвучала после встречи с Ури Апельбаумом, новым генеральным директором Министерства транспорта. По словам представителей профсоюза, встреча закончилась без ответов на проблемы водителей, и организация объявила, что продолжает готовиться к забастовке. Шаши Саде, заместитель генерального директора профсоюза, сказал: «Мы вышли в шоке, мы ожидали решений, но этого не произошло». Водители требуют 3 вещи. Первое — повышение зарплаты до 85 шекелей в час. Второе — улучшение условий труда и отдыха. Третье — решение проблемы насилия в отношении водителей, включая завершение установки защитных экранов и продолжение финансирования службы безопасности. В сообщении не приводится реакция Министерства транспорта, Министерства финансов или компаний общественного транспорта, и не уточняется, затронет ли забастовка все маршруты. Ещё 23 декабря «Гистадрут леумит» объявил о трудовом конфликте в сфере общественного транспорта в письме, отправленном от имени Шаши Саде. Согласно письму, конфликт вызван участившимися случаями насилия в отношении водителей. Помимо личной безопасности водителей, профсоюз потребовал повышения заработной платы и улучшения условий труда, признания трудового стажа, соблюдения прав и сокращения разрыва в зарплатах, чтобы водители оставались работать на постоянных маршрутах.",
+     "questions": [
+      "Пользуетесь ли вы общественным транспортом? Что вам нравится в поездках на автобусе?",
+      "Как выглядела поездка на автобусе, когда вы были молодыми?",
+      "Как вы считаете, что важно сделать, чтобы водители чувствовали себя на работе в безопасности?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Угрожает ли «Гистадрут леумит» забастовкой?",
+       "Забастовка начнется 10 января или 10 февраля?",
+       "Хотят ли водители также защиты от насилия?"
+      ],
+      "medium": [
+       "Кто угрожает остановить работу общественного транспорта?",
+       "Какого числа может начаться забастовка?",
+       "Какую почасовую оплату требуют водители?"
+      ],
+      "hard": [
+       "Кто такой Ури Апельбаум?",
+       "Что было сказано об ответе Министерства транспорта?",
+       "Какие 3 вещи требуют водители?"
+      ]
+     }
+    },
+    "es": {
+     "title": "La Histadrut Nacional amenaza con una huelga en el transporte público el 10 de enero",
+     "easy": "La Histadrut Nacional amenaza con una huelga.\nEs una huelga en el transporte público.\nComenzará el 10 de enero.\nLos conductores quieren un salario de 85 shéquels por hora.\nTambién quieren protección contra la violencia.",
+     "medium": "La Histadrut Nacional amenaza con paralizar el transporte público el 10 de enero de 2027. La amenaza se escuchó tras una reunión con Uri Apelbaum, el nuevo director general del Ministerio de Transporte, que terminó según la Histadrut sin respuesta a las dificultades de los conductores, y la organización anunció que continúa preparándose para la huelga. Los conductores exigen un aumento salarial a 85 shéquels por hora, una mejora en las condiciones de trabajo y descanso y atención a la violencia en su contra, incluida la finalización del blindaje y la continuación del financiamiento de la unidad de seguridad. Sassi Sade, el director general adjunto de la Histadrut, dijo que salieron de la reunión en estado de shock. No se entregó una respuesta del Ministerio de Transporte.",
+     "hard": "La Histadrut Leumit amenaza con paralizar el transporte público el 10 de enero de 2027. Es decir, los conductores podrían dejar de trabajar ese mismo día, y los pasajeros se quedarán sin servicio. La amenaza se escucha tras una reunión con Uri Apelbaum, el nuevo director general del Ministerio de Transporte. Según los representantes de la Histadrut, la reunión terminó sin respuesta a los apuros de los conductores, y la organización anunció que sigue preparándose para la huelga. Shashi Sadeh, el adjunto al director general de la Histadrut, dijo: \"Salimos en shock, esperábamos soluciones pero no sucedió así\". Los conductores exigen tres cosas. La primera es el aumento del salario a 85 shéquels por hora. La segunda es una mejora en las condiciones de trabajo y de descanso. La tercera es el trato a la violencia hacia los conductores, que incluye completar la protección y continuar financiando la unidad de seguridad. En el informe no se entregó una respuesta del Ministerio de Transporte, del Ministerio de Hacienda o de las empresas de transporte público, y no se detalló si la huelga aplicará a todas las líneas. Ya el 23 de diciembre la Histadrut Leumit declaró un conflicto laboral en el transporte público, en una carta enviada en nombre de Shashi Sadeh. Según la carta, el conflicto surge por el empeoramiento en los incidentes de violencia hacia los conductores. Además de seguridad personal para los conductores, la Histadrut exigió una mejora en el salario y en las condiciones, reconocimiento de la antigüedad, preservación de derechos y reducción de las brechas salariales, para que los conductores se queden en las líneas fijas.",
+     "questions": [
+      "¿Viajan ustedes en transporte público? ¿Qué les gusta del viaje en autobús?",
+      "¿Cómo era un viaje en autobús cuando ustedes eran jóvenes?",
+      "¿Qué creen ustedes que es importante hacer para que los conductores se sientan seguros en el trabajo?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Amenaza la Histadrut Leumit con una huelga?",
+       "¿La huelga comenzará el 10 de enero o el 10 de febrero?",
+       "¿Quieren los conductores también protección contra la violencia?"
+      ],
+      "medium": [
+       "¿Quién amenaza con paralizar el transporte público?",
+       "¿En qué fecha podría comenzar la huelga?",
+       "¿Qué salario por hora exigen los conductores?"
+      ],
+      "hard": [
+       "¿Quién es Uri Apelbaum?",
+       "¿Qué se dijo sobre la respuesta del Ministerio de Transporte?",
+       "¿Qué tres cosas exigen los conductores?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-29-world-1",
@@ -128,7 +344,115 @@
    ],
    "verified": true,
    "date": "2026-12-29",
-   "ts": 1798498200
+   "ts": 1798498200,
+   "tr": {
+    "en": {
+     "title": "Chemistry professor elected president of Serbia, student movement candidate",
+     "easy": "Presidential elections were held in Serbia.\nA 65-year-old chemistry professor won.\nHis name is Radomir Saicic.\nHe is the candidate of the student movement.\nThe students' protest began in November 2024.\nThe term of office is 5 years.",
+     "medium": "Presidential elections were held in Serbia, and the winner is Radomir Saicic, 65 years old, a chemistry professor at the University of Belgrade. He was the candidate of the student movement, which began its protest in November 2024. According to the CRTA organization, which monitors the elections, he received 83.7% of the votes, and the student movement speaks of 86.6%. The election commission has not yet published official results. In 2nd place, with about 9%, came outgoing interior minister Ivica Dacic. The term of office will last 5 years, and Saicic said he would see it as a failure if Serbia does not make significant progress toward joining the European Union.",
+     "hard": "Presidential elections were held in Serbia, and the winner is Radomir Saicic, 65 years old, a chemistry professor at the University of Belgrade and a member of the Serbian Academy of Sciences and Arts. He was the candidate of the student movement, which began its protest in November 2024, after the disaster of the roof collapse at the train station in Novi Sad, in which 16 people were killed. According to the CRTA organization, which monitors the elections, Saicic received 83.7% of the votes, and the student movement speaks of 86.6%. The election commission has not yet published official results. In 2nd place, with about 9%, came outgoing interior minister Ivica Dacic. Voter turnout, according to estimates, was 33.2%, less than half of the turnout in the parliamentary elections in October, in which the student movement won 140 of the 250 seats. The term of office will last 5 years. Saicic said he would see it as a failure if Serbia does not make significant progress toward joining the European Union, and that he opposes joining sanctions against Russia because of dependence on Russian gas. He will not change Belgrade's position regarding the independence of Kosovo, which Serbia refuses to recognize. The student movement selected Dejan Soskic, the former governor of the central bank, as candidate for prime minister, and the government is expected to take office next month.",
+     "questions": [
+      "Have you ever visited Eastern Europe or heard about Serbia?",
+      "What do you think: is a person with a scientific background, like a professor, suited to be president? Why?",
+      "Do you remember a time when young people managed to change something in the community or in the country?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Were the elections in Serbia?",
+       "Is the elected person a chemistry professor?",
+       "Is the elected person 65 or 50 years old?"
+      ],
+      "medium": [
+       "Who won the elections?",
+       "In which month and year did the student protest begin?",
+       "How long will the term last?"
+      ],
+      "hard": [
+       "What percentage did Sajčić receive according to CRTA?",
+       "What was the voter turnout according to estimates?",
+       "Who was chosen as the candidate for prime minister?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Профессор химии избран президентом Сербии — кандидат от студенческого движения",
+     "easy": "В Сербии прошли президентские выборы.\nПобедил 65-летний профессор химии.\nЕго зовут Радомир Саичич.\nОн кандидат от студенческого движения.\nПротесты студентов начались в ноябре 2024 года.\nСрок полномочий — 5 лет.",
+     "medium": "В Сербии прошли президентские выборы, и победителем стал Радомир Саичич, 65 лет, профессор химии Белградского университета. Он был кандидатом от студенческого движения, которое начало свои протесты в ноябре 2024 года. По данным организации CRTA, наблюдающей за выборами, он получил 83.7% голосов, а студенческое движение говорит о 86.6%. Избирательная комиссия пока не опубликовала официальные результаты. На 2 месте, с примерно 9%, оказался уходящий министр внутренних дел Ивица Дачич. Срок полномочий продлится 5 лет, и Саичич заявил, что сочтет неудачей, если Сербия существенно не продвинется на пути к вступлению в Европейский союз.",
+     "hard": "В Сербии прошли президентские выборы, и победителем стал Радомир Саичич, 65 лет, профессор химии Белградского университета и член Сербской академии наук и искусств. Он был кандидатом от студенческого движения, которое начало свои протесты в ноябре 2024 года, после трагедии с обрушением навеса на железнодорожном вокзале в Нови-Саде, где погибли 16 человек. По данным организации CRTA, наблюдающей за выборами, Саичич получил 83.7% голосов, а студенческое движение говорит о 86.6%. Избирательная комиссия пока не опубликовала официальные результаты. На 2 месте, с примерно 9%, оказался уходящий министр внутренних дел Ивица Дачич. Явка избирателей, по оценкам, составила 33.2%, что меньше половины явки на парламентских выборах в октябре, где студенческое движение получило 140 из 250 мест. Срок полномочий продлится 5 лет. Саичич заявил, что сочтет неудачей, если Сербия существенно не продвинется на пути к вступлению в Европейский союз, и что он выступает против присоединения к санкциям против России из-за зависимости от российского газа. Он не станет менять позицию Белграда относительно независимости Косово, которую Сербия отказывается признавать. Студенческое движение выдвинуло Деяна Шошкича, бывшего главу центрального банка, кандидатом на пост премьер-министра, и ожидается, что правительство вступит в должность в следующем месяце.",
+     "questions": [
+      "Доводилось ли вам бывать в Восточной Европе или слышать о Сербии?",
+      "Как вы считаете: подходит ли человек из научной среды, например профессор, на роль президента? Почему?",
+      "Помните ли вы случай, когда молодежи удалось что-то изменить в обществе или в стране?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Выборы проходили в Сербии?",
+       "Избранный кандидат — профессор химии?",
+       "Избранному кандидату 65 лет или 50 лет?"
+      ],
+      "medium": [
+       "Кто победил на выборах?",
+       "В каком месяце и каком году начался студенческий протест?",
+       "Сколько времени продлится срок полномочий?"
+      ],
+      "hard": [
+       "Сколько процентов получил Саичич по данным CRTA?",
+       "Какой была явка избирателей по оценкам?",
+       "Кто был выбран кандидатом на пост премьер-министра?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Un profesor de química fue elegido presidente de Serbia, candidato del movimiento de los estudiantes",
+     "easy": "En Serbia se celebraron elecciones presidenciales.\nGana un profesor de química de 65 años.\nSu nombre es Radomir Sajčić.\nÉl es candidato del movimiento de los estudiantes.\nLa protesta de los estudiantes comenzó en noviembre de 2024.\nEl mandato es de cinco años.",
+     "medium": "En Serbia se celebraron elecciones presidenciales, y el ganador es Radomir Sajčić, de 65 años, profesor de química en la Universidad de Belgrado. Él fue candidato del movimiento de los estudiantes, que comenzó su protesta en noviembre de 2024. Según la organización CRTA, que hace seguimiento a las elecciones, él obtuvo el 83.7% de los votos, y el movimiento de los estudiantes habla del 86.6%. La comisión electoral aún no ha publicado resultados oficiales. En el segundo lugar, con cerca del 9%, quedó el ministro del Interior saliente Ivica Dačić. El mandato durará cinco años, y Sajčić dijo que verá como un fracaso si Serbia no avanza significativamente hacia la adhesión a la Unión Europea.",
+     "hard": "En Serbia se celebraron elecciones presidenciales, y el ganador es Radomir Sajčić, de 65 años, profesor de química en la Universidad de Belgrado y miembro de la Academia Serbia de Ciencias y Artes. Él fue candidato del movimiento de los estudiantes, que comenzó su protesta en noviembre de 2024, tras el desastre del colapso del techo en la estación de trenes en Novi Sad, en el que murieron 16 personas. Según la organización CRTA, que hace seguimiento a las elecciones, Sajčić obtuvo el 83.7% de los votos, y el movimiento de los estudiantes habla del 86.6%. La comisión electoral aún no ha publicado resultados oficiales. En el segundo lugar, con cerca del 9%, quedó el ministro del Interior saliente Ivica Dačić. La tasa de participación, según estimaciones, fue del 33.2%, menos de la mitad de su tasa en las elecciones al parlamento en octubre, en las cuales el movimiento de los estudiantes ganó 140 de 250 escaños. El mandato durará cinco años. Sajčić dijo que verá como un fracaso si Serbia no avanza significativamente hacia la adhesión a la Unión Europea, y que se opone a la adhesión a las sanciones contra Rusia debido a la dependencia del gas ruso. Él no cambiará la postura de Belgrado respecto a la independencia de Kosovo, que Serbia se niega a reconocer. El movimiento de los estudiantes eligió a Dejan Šoškić, exgobernador del banco central, como candidato a primer ministro, y se espera que el gobierno asuma su cargo el próximo mes.",
+     "questions": [
+      "¿Les ha tocado a ustedes visitar Europa del Este o escuchar sobre Serbia?",
+      "¿Qué opinan ustedes: una persona con antecedentes científicos, como un profesor, ¿es apta para ser presidente? ¿Por qué?",
+      "¿Recuerdan ustedes algún caso en el que los jóvenes lograron cambiar algo en la comunidad o en el país?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Fueron las elecciones en Serbia?",
+       "¿El elegido es profesor de química?",
+       "¿El elegido tiene 65 años o 50 años?"
+      ],
+      "medium": [
+       "¿Quién ganó las elecciones?",
+       "¿En qué mes y año empezó la protesta de los estudiantes?",
+       "¿Cuánto tiempo durará el mandato?"
+      ],
+      "hard": [
+       "¿Cuántos porcentajes obtuvo Sajić según CRTA?",
+       "¿Cuál fue la tasa de participación según las estimaciones?",
+       "¿Quién fue elegido como candidato a primer ministro?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-29-weather-1",
@@ -167,7 +491,115 @@
    ],
    "verified": true,
    "date": "2026-12-29",
-   "ts": 1798498200
+   "ts": 1798498200,
+   "tr": {
+    "en": {
+     "title": "Winter is back: Rain in the coming days and snow on Mount Hermon",
+     "easy": "On Monday, winter returned.\nHeavy rain fell in the north and the center.\nSnow fell on Mount Hermon.\nToday, too, it will rain in the north and the center.\nSnow will continue to fall on Mount Hermon.\nOn Thursday, temperatures will be normal.",
+     "medium": "After dry days and an especially warm Saturday, winter returned on Monday with a drop in temperatures, heavy rain, thunderstorms, and winds. In Tirat Carmel there were street floods, snow fell on Mount Hermon, and the waves in the sea reached a height of up to 4.5 meters. On Tuesday, today, local rain is expected in the north and center, and light rain in the northern Negev. Local flooding is possible in the southern coastal plain, and temperatures will remain lower than normal. On Wednesday there will be local rain, mostly light, until noon, and on Thursday it will warm up and temperatures will return to normal for the season.",
+     "hard": "After dry days and an especially warm weekend, winter returned on Monday with a noticeable drop in temperatures, heavy rains, thunderstorms, and strong westerly winds. At the Technion in Haifa, 23 millimeters were measured in 1 hour and 33 millimeters since morning, and in Tirat Carmel drains were blocked and there were street floods. Snow fell on Mount Hermon and several centimeters accumulated, and the visitors' cable car did not operate. Waves in the Mediterranean Sea reached a height of up to 4.5 meters, and a red warning was issued for swimming in the sea. On Tuesday, today, local rain is expected in the north and center, light rain in the northern Negev, and a concern of local flooding in the southern coastal plain. On Mount Hermon snow will continue, and temperatures will be lower than normal. On Wednesday there will be local rains, mostly light, from the north to the northern Negev until noon, and a slight rise in temperatures. On Thursday light rain will still fall, mainly in the coastal plain, and temperatures will return to normal for the season. Total rain in the weather system: 60 to 70 millimeters in the northern Golan and Galilee, and up to about 100 millimeters on Mount Hermon. Another focus of 60 to 70 millimeters is expected in the Shfela and the southern coastal plain, in the area between Ashdod and the Jerusalem hills. On Monday strong winds blew in most parts of the country, and in the south local sandstorms are possible.",
+     "questions": [
+      "What do you like to do on a rainy day?",
+      "What memory do you have from winter days in your childhood?",
+      "Do you think it is a good idea to stay home when there are floods? Why?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did snow fall on Mount Hermon?",
+       "Is rain expected in the north and center today?",
+       "On Thursday, will temperatures be normal or very low?"
+      ],
+      "medium": [
+       "On which day did winter return?",
+       "Where is rain expected today?",
+       "What happened in Tirat Carmel?"
+      ],
+      "hard": [
+       "How many millimeters were measured at the Technion in Haifa in 1 hour?",
+       "Up to what height did the waves in the Mediterranean Sea reach?",
+       "How much rain is expected on Mount Hermon in total?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Зима вернулась: дождь в ближайшие дни и снег на Хермоне",
+     "easy": "В понедельник зима вернулась.\nШёл сильный дождь на севере и в центре.\nНа Хермоне выпал снег.\nСегодня тоже пойдёт дождь на севере и в центре.\nНа Хермоне продолжит идти снег.\nВ четверг температура вернётся к норме.",
+     "medium": "После сухих дней и особенно тёплой субботы в понедельник вернулась зима — с похолоданием, сильным дождём, грозами и ветром. В Тират-Кармеле затопило улицы, на Хермоне выпал снег, а волны на море достигали высоты до 4.5 метров. Во вторник, сегодня, ожидаются кратковременные дожди на севере и в центре и лёгкий дождь на севере Негева. Возможны локальные затопления на южной прибрежной равнине, и температура останется ниже обычной. В среду кратковременные дожди, в основном небольшие, продолжатся до полудня, а в четверг потеплеет, и температура вернётся к норме для этого сезона.",
+     "hard": "После сухих дней и особенно тёплых выходных в понедельник вернулась зима с заметным похолоданием, сильными дождями, грозами и мощными западными ветрами. В Технионе в Хайфе было зафиксировано 23 миллиметра осадков за 1 час и 33 миллиметра с утра, а в Тират-Кармеле засорились ливнестоки и затопило улицы. На Хермоне выпал снег, намело несколько сантиметров, и фуникулёр для посетителей не работал. Волны в Средиземном море достигали высоты до 4.5 метров, и было выпущено «красное» предупреждение о запрете на купание в море. Во вторник, сегодня, ожидаются кратковременные дожди на севере и в центре, лёгкий дождь на севере Негева и опасения локальных затоплений на южной прибрежной равнине. На Хермоне продолжится снег, а температура будет ниже обычной. В среду ожидаются кратковременные дожди, большей частью слабые, от севера до северного Негева до полудня, и лёгкое повышение температуры. В четверг всё ещё будут идти небольшие дожди, в основном на прибрежной равнине, и температура вернётся к норме для сезона. Всего осадков за время этой непогоды: от 60 до 70 миллиметров на севере Голан и в Галилее и примерно до 100 миллиметров на Хермоне. Ещё один очаг в 60–70 миллиметров ожидается в Шфеле и на южной прибрежной равнине, в районе между Ашдодом и Иерусалимскими горами. В понедельник сильные ветры дули в большинстве районов страны, а на юге возможны локальные песчаные бури.",
+     "questions": [
+      "Что вы любите делать в дождливый день?",
+      "Какие воспоминания о зимних днях детства у вас есть?",
+      "Как вы считаете, стоит ли оставаться дома при затоплениях? Почему?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Выпал ли снег на Хермоне?",
+       "Ожидается ли сегодня дождь на севере и в центре?",
+       "В четверг температура будет обычной или очень низкой?"
+      ],
+      "medium": [
+       "В какой день вернулась зима?",
+       "Где сегодня ожидается дождь?",
+       "Что произошло в Тират-Кармеле?"
+      ],
+      "hard": [
+       "Сколько миллиметров осадков было зафиксировано в Технионе в Хайфе за 1 час?",
+       "До какой высоты доходили волны в Средиземном море?",
+       "Сколько осадков в общей сложности ожидается на Хермоне?"
+      ]
+     }
+    },
+    "es": {
+     "title": "El invierno ha vuelto: lluvia en los próximos días y nieve en el Hermón",
+     "easy": "El lunes volvió el invierno.\nLlovió fuertemente en el norte y en el centro.\nEn el Hermón nevó.\nTambién hoy lloverá en el norte y en el centro.\nEn el Hermón seguirá nevando.\nEl jueves las temperaturas serán normales.",
+     "medium": "Después de días secos y un sábado especialmente cálido, el invierno volvió el lunes con un descenso de las temperaturas, lluvia fuerte, tormentas y vientos. En Tirat Karmel hubo inundaciones en las calles, en el Hermón nevó y las olas en el mar alcanzaron una altura de hasta 4.5 metros. El martes, hoy, se esperan lluvias locales en el norte y en el centro, y lluvia ligera en el norte del Néguev. Puede haber inundaciones locales en la llanura costera del sur, y las temperaturas se mantendrán por debajo de lo normal. El miércoles habrá lluvias locales, principalmente ligeras, hasta el mediodía, y el jueves habrá un calentamiento y las temperaturas volverán a ser normales para la temporada.",
+     "hard": "Después de días secos y un fin de semana especialmente cálido, el invierno volvió el lunes con un enfriamiento notable, lluvias intensas, tormentas y vientos occidentales fuertes. En el Technion de Haifa se midieron 23 milímetros en una hora y 33 milímetros desde la mañana, y en Tirat Karmel se taparon los desagües y hubo inundaciones en las calles. En el Hermón nevó y se acumularon varios centímetros, y el teleférico de visitantes no funcionó. Las olas en el mar Mediterráneo alcanzaron una altura de hasta 4.5 metros, y se emitió una advertencia roja para bañarse en el mar. El martes, hoy, se esperan lluvias locales en el norte y en el centro, lluvia ligera en el norte del Néguev y temor a inundaciones locales en la llanura costera del sur. En el Hermón continuará la nieve, y las temperaturas serán inferiores a lo normal. El miércoles habrá lluvias locales, en su mayoría ligeras, desde el norte hasta el norte del Néguev hasta el mediodía, y un ligero aumento en las temperaturas. El jueves todavía lloverá ligeramente, principalmente en la llanura costera, y las temperaturas volverán a ser normales para la temporada. El total de lluvia en el sistema: 60 a 70 milímetros en el norte del Golán y en Galilea, y hasta unos 100 milímetros en el Hermón. Otro foco de 60 a 70 milímetros se espera en la Sefela y en la llanura costera del sur, en la zona entre Asdod y las colinas de Jerusalén. El lunes soplaron vientos fuertes en la mayoría de las zonas del país, y en el sur puede haber tormentas de arena locales.",
+     "questions": [
+      "¿Qué les gusta hacer en un día lluvioso?",
+      "¿Qué recuerdo tienen de los días de invierno de su infancia?",
+      "¿Creen que conviene quedarse en casa cuando hay inundaciones? ¿Por qué?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Nevó en el Hermón?",
+       "¿Se espera hoy lluvia en el norte y en el centro?",
+       "¿El jueves las temperaturas serán normales o muy bajas?"
+      ],
+      "medium": [
+       "¿Qué día volvió el invierno?",
+       "¿Dónde se espera lluvia hoy?",
+       "¿Qué pasó en Tirat Karmel?"
+      ],
+      "hard": [
+       "¿Cuántos milímetros se midieron en el Technion de Haifa en una hora?",
+       "¿Hasta qué altura llegaron las olas en el mar Mediterráneo?",
+       "¿Cuánta lluvia se espera en el Hermón en total?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-29-onthisday-1",
@@ -210,7 +642,114 @@
    ],
    "verified": true,
    "date": "2026-12-29",
-   "ts": 1798498200
+   "ts": 1798498200,
+   "tr": {
+    "en": {
+     "title": "Today in history: December 29, 1913 – Filming begins on a feature-length film in California",
+     "easy": "On December 29, 1913, they started filming a movie.\nIt was a feature-length film.\nIt was filmed in California.\nThe director was Cecil DeMille.\nThe name of the movie is The Squaw Man.",
+     "medium": "On December 29, 1913, filming began in Hollywood on the movie The Squaw Man, which is considered the first feature-length film filmed in California. Cecil B. DeMille directed it along with Oscar Apfel, and it was his first movie as a director. The cinematographer was Alfredo Gandolfi. Short films had already been filmed in Hollywood before it. The film was based on a 1905 play, and filming lasted until January 20, 1914. Their office and studio were located in a barn at the corner of Selma and Vine streets, which is today part of a museum. The movie was released to theaters on February 12, 1914, and was 74 minutes long.",
+     "hard": "On December 29, 1913, filming began in Hollywood on the movie The Squaw Man, considered the first feature-length film shot in California. Short films had already been shot in Hollywood before it. The film was directed by Cecil B. DeMille and Oscar Apfel, and it was DeMille's first film as a director. At first, DeMille traveled to Flagstaff, Arizona, to film, but in the end the production was moved to Los Angeles. The office and studio were located in a barn at the corner of Selma and Vine streets, which is now part of the Hollywood Heritage Museum. Harbor shots were filmed in San Pedro, snow scenes were filmed on Mount Palomar, and a Western saloon set was built in the San Fernando Valley. The film was based on a 1905 play, and filming lasted until January 20, 1914. The budget was 40,000 dollars. The only screen credit was \"Picturized by\" with the names of DeMille and Apfel, and the company that produced the film, Jesse L. Lasky, produced its first film here. Open-range cattle scenes were filmed at Keen Camp near Idyllwild. The cinematographer was Alfredo Gandolfi and the editor was Mamie Wagner. The film was released on February 12, 1914, ran for 74 minutes, and DeMille later directed 2 more versions of the same story, in 1918 and in 1931.",
+     "questions": [
+      "Do you remember the first movie you saw in the cinema? Where was it?",
+      "Which actor or actress from the old movies did you especially like? Why?",
+      "What do you think is lovely about old movies, compared to movies today?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did filming begin in 1913?",
+       "Was the director Cecil DeMille?",
+       "Was the film shot in California or in New York?"
+      ],
+      "medium": [
+       "When did filming begin?",
+       "Who directed the film along with Oscar Apfel?",
+       "When was the film released?"
+      ],
+      "hard": [
+       "Where did DeMille travel first to film?",
+       "How many minutes did the film run?",
+       "In which years did DeMille direct additional versions of the story?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Этот день в истории: 29 декабря 1913 года — в Калифорнии начинают снимать полнометражный художественный фильм",
+     "easy": "29 декабря 1913 года начали снимать фильм.\nЭто был полнометражный художественный фильм.\nЕго снимали в Калифорнии.\nРежиссёром был Сесил Демилль.\nНазвание фильма — The Squaw Man.",
+     "medium": "29 декабря 1913 года в Голливуде начали снимать фильм The Squaw Man, который считается первым полнометражным художественным фильмом, снятым в Калифорнии. Сесил Б. Демилль режиссировал его вместе с Оскаром Апфелем, и это была его первая работа в качестве режиссёра. Оператором был Альфредо Гандольфи. Короткометражные фильмы в Голливуде снимали и до этого. Фильм был основан на пьесе 1905 года, а съёмки продолжались до 20 января 1914 года. Их офис и студия располагались в амбаре на углу улиц Сельма и Вайн, который сегодня является частью музея. Фильм вышел на экраны 12 февраля 1914 года и длился 74 минуты.",
+     "hard": "29 декабря 1913 года в Голливуде начали снимать фильм The Squaw Man, который считается первым полнометражным художественным фильмом, снятым в Калифорнии. Короткометражные фильмы снимали в Голливуде и до него. Режиссёрами фильма были Сесил Б. Демилль и Оскар Апфель, и это был первый фильм Демилля в качестве режиссёра. Сначала Демилль отправился на съёмки во Флагстафф в Аризоне, но в итоге производство перенесли в Лос-Анджелес. Офис и студия размещались в амбаре на углу улиц Селма и Вайн, который сегодня является частью музея «Голливуд Херитидж». Съёмки порта проходили в Сан-Педро, сцены со снегом снимали на горе Паломар, а в долине Сан-Фернандо построили декорацию вестерн-салуна. Фильм был основан на спектакле 1905 года, и съёмки продолжались до 20 января 1914 года. Бюджет составил 40,000 долларов. Единственным указанием авторства на экране было «Picturized by» с именами Демилля и Апфеля, а компания, выпустившая фильм, «Джесси Л. Ласки», сняла в нём свою первую картину. Съёмки скота на открытой местности проходили в Кейн-Кэмпе возле Айдлвайлда. Оператором был Альфредо Гандольфи, а монтажёром — Мэми Вагнер. Фильм вышел на экраны 12 февраля 1914 года, длился 74 минуты, и позже Демилль снял ещё 2 версии этой же истории — в 1918 и в 1931 годах.",
+     "questions": [
+      "Помните ли вы первый фильм, который посмотрели в кинотеатре? Где это было?",
+      "Какого актёра или актрису из старых фильмов вы особенно любили? Почему?",
+      "Что, по вашему мнению, прекрасно в старых фильмах по сравнению с сегодняшними?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Съёмки начались в 1913 году?",
+       "Был ли режиссёром Сесил Демилль?",
+       "Фильм снимали в Калифорнии или в Нью-Йорке?"
+      ],
+      "medium": [
+       "Когда начались съёмки?",
+       "Кто был режиссёром фильма вместе с Оскаром Апфелем?",
+       "Когда фильм вышел на экраны?"
+      ],
+      "hard": [
+       "Куда Демилль сначала поехал снимать?",
+       "Сколько минут длился фильм?",
+       "В какие годы де Милль режиссировал дополнительные версии истории?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Hoy en la historia: 29 de diciembre de 1913 – Se comienza a filmar una película de ficción larga en California",
+     "easy": "El 29 de diciembre de 1913 empezaron a filmar una película.\nEra una película de ficción larga.\nFue filmada en California.\nEl director fue Cecil DeMille.\nEl nombre de la película es The Squaw Man.",
+     "medium": "El 29 de diciembre de 1913 comenzaron a filmar en Hollywood la película The Squaw Man, considerada la primera película de ficción larga filmada en California. Cecil B. DeMille la dirigió junto con Oscar Apfel, y este fue su primer filme como director. El camarógrafo fue Alfredo Gandolfi. Ya se habían filmado películas cortas en Hollywood antes. La película se basó en una obra de teatro de 1905, y el rodaje continuó hasta el 20 de enero de 1914. Su oficina y estudio se ubicaban en un granero en la esquina de las calles Selma y Vine, que hoy es parte de un museo. La película se estrenó el 12 de febrero de 1914 y duró 74 minutos.",
+     "hard": "El 29 de diciembre de 1913 comenzaron a rodar en Hollywood la película The Squaw Man, considerada el primer largometraje filmado en California. Ya se habían filmado cortometrajes en Hollywood antes. La película fue dirigida por Cecil B. DeMille y Oscar Apfel, y este fue el primer trabajo de DeMille como director. Al principio, DeMille viajó a Flagstaff, en Arizona, para rodar, pero al final la producción se trasladó a Los Ángeles. La oficina y el estudio se ubicaban en un granero en la esquina de las calles Selma y Vine, que hoy forma parte del Museo del Patrimonio de Hollywood. Las tomas del puerto se realizaron en San Pedro, las escenas de nieve se filmaron en el monte Palomar, y en el valle de San Fernando se construyó un set de un salón del oeste. La película se basó en una obra de teatro de 1905, y el rodaje continuó hasta el 20 de enero de 1914. El presupuesto fue de 40,000 dólares. El único crédito en pantalla fue «Picturized by» con los nombres de DeMille y Apfel, y la compañía que produjo la película, Jesse L. Lasky, produjo en ella su primera película. Las tomas de ganado en campo abierto se realizaron en Keen Camp, cerca de Idyllwild. El camarógrafo fue Alfredo Gandolfi y la montajista fue Mamie Wagner. La película se estrenó el 12 de febrero de 1914, duró 74 minutos, y DeMille dirigió más tarde otras dos versiones de la misma historia, en 1918 y en 1931.",
+     "questions": [
+      "¿Recuerdan alguna primera película que vieron en el cine? ¿Dónde fue?",
+      "¿Qué actor o actriz de las películas antiguas les gustó especialmente? ¿Por qué?",
+      "¿Qué creen que es lindo en las películas antiguas, en comparación con las películas de hoy?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿El rodaje comenzó en 1913?",
+       "¿El director fue Cecil DeMille?",
+       "¿La película se filmó en California o en Nueva York?"
+      ],
+      "medium": [
+       "¿Cuándo comenzó el rodaje?",
+       "¿Quién dirigió la película junto con Oscar Apfel?",
+       "¿Cuándo se estrenó la película?"
+      ],
+      "hard": [
+       "¿A dónde viajó DeMille al principio para rodar?",
+       "¿Cuántos minutos duró la película?",
+       "¿En qué años dirigió DeMille versiones adicionales de la historia?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-29-birthdays-1",
@@ -256,7 +795,115 @@
    "ts": 1798498200,
    "people": [
     "גלי עטרי"
-   ]
+   ],
+   "tr": {
+    "en": {
+     "title": "Born on December 29: Gali Atari, the singer who won the Eurovision",
+     "easy": "Gali Atari was born on December 29, 1953.\nShe was born in Rehovot.\nShe is an Israeli singer.\nIn 1979 she sang \"Hallelujah\".\nThe song won the Eurovision in Jerusalem.",
+     "medium": "The singer Gali Atari was born on December 29, 1953, in Rehovot, under the name Avigail Atari, to parents who immigrated from Yemen. Her sisters are the singer and actress Yona Atari and the radio and television host Shosh Atari, and she grew up in the Hadassim Youth Village. At age 15, she auditioned for the musician David Krivoshei. At age 17, in 1970, she recorded a Hebrew song that became a hit, and represented Israel at an international song festival in Japan. In 1979, she joined the band \"Milk and Honey\", and the song \"Hallelujah\" won the Eurovision, which was held that year in Jerusalem. Later she released solo albums, and in 1992 she was chosen as female singer of the year by the Reshet Gimmel radio station.",
+     "hard": "The singer Gali Atari was born on December 29, 1953, in Rehovot, under the name Avigail Atari, to parents who immigrated from Yemen. Her sisters are Yona Atari, a singer and actress, and Shosh Atari, a radio and television host. She grew up in the Hadassim Youth Village. At age 15, she auditioned for the musician David Krivoshei, and at age 17, in 1970, she recorded a Hebrew song that became a hit, and represented Israel at an international song festival in Japan. In 1979, she joined the band \"Milk and Honey\", and the song \"Hallelujah\" won the Eurovision, which was held that year in Jerusalem. The song \"Ferris Wheel\" was chosen as Song of the Year for 1980. More than 30,000 people bought the 1986 solo album \"Middle of September\", and the 1988 album \"One Step Before the River\" sold more than 80,000 copies. In 1992, she was chosen as female singer of the year by the Reshet Gimmel radio station. In 1975, she won 2nd place at the Hasidic Song Festival, and in 1978, 3rd place at the Hebrew Song Festival. In 1991, she released a first greatest hits album, which sold more than 20,000 copies. In 1981, she released a rock album called \"Take Me Home\", and in 2003, the song \"What You Love\" became a celebratory song at Bat Mitzvah ceremonies. In 2019, she sang \"Hallelujah\" as a solo artist, together with former Eurovision participants.",
+     "questions": [
+      "Which song by Gali Atari do you love the most? Where did you hear it?",
+      "Do you remember where you were when the song won the Eurovision?",
+      "Which Israeli song brings back memories for you? Why?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was Gali Atari born in Rehovot?",
+       "Is she a singer?",
+       "Was the Eurovision in Jerusalem or in Haifa?"
+      ],
+      "medium": [
+       "Where was Gali Atari born?",
+       "What was the name of the band she joined in 1979?",
+       "Which song won the Eurovision?"
+      ],
+      "hard": [
+       "What was her name at birth?",
+       "What is the name of her sister who is a singer and actress?",
+       "How many copies were sold of the album \"One Step Before the River\"?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Родилась 29 декабря: Гали Атари, певица, победившая на Евровидении",
+     "easy": "Гали Атари родилась 29 декабря 1953 года.\nОна родилась в Реховоте.\nОна израильская певица.\nВ 1979 году она пела «Аллилуйя».\nПесня победила на Евровидении в Иерусалиме.",
+     "medium": "Певица Гали Атари родилась 29 декабря 1953 года в Реховоте под именем Абигайль Атари в семье родителей, эмигрировавших из Йемена. Ее сестры — певица и актриса Йона Атари и радио- и телеведущая Шош Атари, а выросла она в молодежной деревне Хадасим. В возрасте 15 лет прошла прослушивание у музыканта Давида Кривоши. В возрасте 17 лет, в 1970 году, записала песню на иврите, ставшую хитом, и представляла Израиль на международном фестивале песни в Японии. В 1979 году присоединилась к группе «Халав у-дваш», и песня «Аллилуйя» победила на Евровидении, которое проходило в том же году в Иерусалиме. Позже она выпустила сольные альбомы, а в 1992 году была выбрана певицей года радиостанции «Решет Гимель».",
+     "hard": "Певица Гали Атари родилась 29 декабря 1953 года в Реховоте под именем Абигайль Атари в семье родителей, эмигрировавших из Йемена. Ее сестры — Йона Атари, певица и актриса, и Шош Атари, радио- и телеведущая. Она выросла в молодежной деревне Хадасим. В возрасте 15 лет прошла прослушивание у музыканта Давида Кривоши, а в возрасте 17 лет, в 1970 году, записала песню на иврите, ставшую хитом, и представляла Израиль на международном фестивале песни в Японии. В 1979 году присоединилась к группе «Халав у-дваш», и песня «Аллилуйя» победила на Евровидении, которое проходило в том же году в Иерусалиме. Песня «Галгаль анк» была выбрана песней года 1980 года. Сольный альбом «Эмца септембер» 1986 года купили более 30,000 человек, а альбом «Цаэд эхад лифней ха-наар» 1988 года был продан тиражом более 80,000 экземпляров. В 1992 году она была выбрана певицей года радиостанции «Решет Гимель». В 1975 году заняла второе место на Фестивале хасидской песни, а в 1978 году — третье место на Фестивале израильской песни. В 1991 году выпустила свой первый сборник хитов, который был продан тиражом более 20,000 экземпляров. В 1981 году выпустила рок-альбом под названием «Ках оти хабайтэ», а в 2003 году песня «Ма ше-ат охэвет» стала праздничной песней на церемониях бат-мицвы. В 2019 году исполнила «Аллилуйя» как солистка вместе с бывшими участниками Евровидения.",
+     "questions": [
+      "Какую песню Гали Атари вы любите больше всего? Где вы ее слышали?",
+      "Вы помните, где вы были, когда песня победила на «Евровидении»?",
+      "Какая израильская песня пробуждает в вас воспоминания? Почему?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Гали Атари родилась в Реховоте?",
+       "Она певица?",
+       "«Евровидение» проходило в Иерусалиме или в Хайфе?"
+      ],
+      "medium": [
+       "Где родилась Гали Атари?",
+       "Как называлась группа, к которой она присоединилась в 1979 году?",
+       "Какая песня победила на «Евровидении»?"
+      ],
+      "hard": [
+       "Как её звали при рождении?",
+       "Как зовут её сестру, которая работает певицей и актрисой?",
+       "Сколько копий альбома «На один шаг до реки» было продано?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Nacida el 29 de diciembre: Gali Atari, la cantante que ganó en Eurovisión",
+     "easy": "Gali Atari nació el 29 de diciembre de 1953.\nNació en Rejovot.\nEs una cantante israelí.\nEn 1979 cantó «Hallelujah».\nLa canción ganó en Eurovisión en Jerusalén.",
+     "medium": "La cantante Gali Atari nació el 29 de diciembre de 1953 en Rejovot, con el nombre de Abigail Atari, de padres que emigraron de Yemen. Sus hermanas son la cantante y actriz Yona Atari y la presentadora de radio y televisión Shosh Atari, y creció en la aldea juvenil Hadasim. A los 15 años hizo una audición ante el músico David Krivoshe. A los 17 años, en 1970, grabó una canción en hebreo que se convirtió en éxito, y representó a Israel en un festival internacional de la canción en Japón. En 1979 se unió al grupo «Halev VeDavar», y la canción «Hallelujah» ganó en Eurovisión, que se celebró ese año en Jerusalén. Más adelante lanzó álbumes como solista, y en 1992 fue elegida cantante del año de la emisora de radio Red Bet.",
+     "hard": "La cantante Gali Atari nació el 29 de diciembre de 1953 en Rejovot, con el nombre de Abigail Atari, de padres que emigraron de Yemen. Sus hermanas son Yona Atari, cantante y actriz, y Shosh Atari, presentadora de radio y televisión. Creció en la aldea juvenil Hadasim. A los 15 años hizo una audición ante el músico David Krivoshe, y a los 17 años, en 1970, grabó una canción en hebreo que se convirtió en éxito, y representó a Israel en un festival internacional de la canción en Japón. En 1979 se unió al grupo «Halev VeDavar», y la canción «Hallelujah» ganó en Eurovisión, celebrada ese año en Jerusalén. La canción «Galgal Anek» fue elegida canción del año de 1980. Su álbum como solista «Emtza September» de 1986 fue comprado por más de 30,000 personas, y el álbum «Tzaad Ehad Lifnei HaNahar» de 1988 se vendió en más de 80,000 copias. En 1992 fue elegida cantante del año de la emisora de radio Red Bet. En 1975 ganó el segundo puesto en el Festival de la Canción Jasídica, y en 1978 el tercer puesto en el Festival de la Canción Hebrea. En 1991 lanzó su primer álbum de éxitos, que se vendió en más de 20,000 copias. En 1981 lanzó un álbum de rock titulado «Kaj Oti HaBaita», y en 2003 la canción «Ma SheAt Ohevet» se convirtió en una canción de celebración en ceremonias de bat mitzvá. En 2019 cantó «Hallelujah» como solista, junto con ex participantes de Eurovisión.",
+     "questions": [
+      "¿Qué canción de Gali Atari les gusta más? ¿Dónde la escucharon?",
+      "¿Recuerdan dónde estaban cuando la canción ganó en Eurovisión?",
+      "¿Qué canción israelí les despierta recuerdos? ¿Por qué?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Gali Atari nació en Rejovot?",
+       "¿Es cantante?",
+       "¿Eurovisión fue en Jerusalén o en Haifa?"
+      ],
+      "medium": [
+       "¿Dónde nació Gali Atari?",
+       "¿Cómo se llamó el grupo al que se unió en 1979?",
+       "¿Qué canción ganó en Eurovisión?"
+      ],
+      "hard": [
+       "¿Cómo se llamaba al nacer?",
+       "¿Cómo se llama su hermana que es cantante y actriz?",
+       "¿Cuántas copias se vendieron del álbum \"Un paso antes del río\"?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-29-parasha-1",
@@ -296,7 +943,115 @@
    "verified": true,
    "date": "2026-12-29",
    "ts": 1798498200,
-   "shabbat": "2027-01-02"
+   "shabbat": "2027-01-02",
+   "tr": {
+    "en": {
+     "title": "Torah portion of the week: Shemot",
+     "easy": "Pharaoh enslaved the Israelites in Egypt.\nThe midwives Shiphrah and Puah saved babies.\n1 baby was placed in a basket on the Nile.\nPharaoh's daughter found him and named him Moses.\nMoses fled to Midian.\nThere he saw a burning bush.",
+     "medium": "The Torah portion of Shemot opens the Book of Exodus. Pharaoh places taskmasters over the Israelites and decrees that newborn boys must be killed. The midwives Shiphrah and Puah are God-fearing and do not carry out the decree. A baby from the family of Levi is placed in a papyrus basket on the Nile, and his sister watches from afar. Pharaoh's daughter finds him and adopts him, and names him Moses. When he grows up, he flees to Midian and marries Zipporah, daughter of Jethro. At Mount Horeb he sees a burning bush, and God sends him to bring Israel out of Egypt. His brother Aaron joins him.",
+     "hard": "The Torah portion of Shemot opens the Book of Exodus and tells of the Israelites in Egypt. Pharaoh places taskmasters over them, and they build the cities of Pithom and Raamses. When he commands to kill newborn boys, the midwives Shiphrah and Puah are God-fearing and keep the boys alive, and God grants them houses. According to a Midrash, there were women who gave birth to 6 children in 1 birth. A baby from the family of Levi is hidden for 3 months, and then placed in a papyrus basket on the Nile, and his sister watches from afar. Pharaoh's daughter finds him, takes pity on him and adopts him, and names him Moses, \"because I drew him out of the water.\" When he grows up, he flees to Midian and marries Zipporah, daughter of Jethro. At Mount Horeb he sees a burning bush, and a voice calls to him: \"Moses, Moses,\" and he answers: \"Here I am.\" When he asks what the name of the sender is, he is told: \"I Am That I Am.\" Moses claims that he is not a man of words, and his brother Aaron will speak in his place. At the end of the Torah portion Pharaoh makes the work heavier, and Moses asks: \"Why have you brought trouble upon this people?\" According to a Midrash, the opening \"These are the names\" teaches that God counts Israel by their names, just as He counts the host of heaven.",
+     "questions": [
+      "Which character in the Torah portion impresses you more than all the others, and why?",
+      "What do you remember from the story of Moses in the basket on the Nile, from childhood or from your studies?",
+      "In your opinion, what made Shiphrah and Puah not carry out Pharaoh's decree?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was Moses placed in a basket on the Nile?",
+       "Did Pharaoh's daughter find the baby?",
+       "Did Moses flee to Midian or to Rome?"
+      ],
+      "medium": [
+       "Where was the baby placed?",
+       "What did Pharaoh's daughter name the baby?",
+       "Who married Moses in Midian?"
+      ],
+      "hard": [
+       "How many months was the baby hidden?",
+       "What name was told to Moses when he asked what the name of the sender was?",
+       "What did Moses ask at the end of the Torah portion?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Недельная глава: Шмот",
+     "easy": "Фараон поработил сынов Израиля в Египте.\nПовитухи Шифра и Пуа спасали младенцев.\nОдного младенца положили в корзину на реке Нил.\nДочь фараона нашла его и назвала его Моше.\nМоше убежал в Мидьян.\nТам он увидел горящий куст.",
+     "medium": "Глава «Шмот» открывает книгу Шмот. Фараон ставит над сынами Израиля надсмотрщиков и приказывает убивать новорождённых мальчиков. Повитухи Шифра и Пуа боятся Бога и не исполняют этот указ. Младенца из семьи Леви кладут в тростниковую корзинку на Ниле, а его сестра наблюдает издали. Дочь фараона находит его, усыновляет и называет его Моше. Когда он вырастает, он убегает в Мидьян и женится на Ципоре, дочери Итро. На горе Хорев он видит горящий куст, и Бог посылает его вывести Израиль из Египта. Его брат Аарон присоединяется к нему.",
+     "hard": "Глава «Шмот» открывает книгу Шмот и рассказывает о сынах Израиля в Египте. Фараон ставит над ними надсмотрщиков, и они строят города Питом и Раамсес. Когда он приказывает убивать новорождённых мальчиков, повитухи Шифра и Пуа боятся Бога и сохраняют мальчикам жизнь, и Бог дарует им семьи. Согласно мидрашу, были женщины, которые рожали по 6 детей за одни роды. Младенца из семьи Леви прячут 3 месяца, а затем кладут в тростниковую корзинку на Ниле, и его сестра наблюдает издали. Дочь фараона находит его, жалеет, усыновляет и называет его Моше, «потому что из воды я вынула его». Когда он вырастает, он убегает в Мидьян и женится на Ципоре, дочери Итро. На горе Хорев он видит горящий куст, и голос зовёт его: «Моше, Моше», а он отвечает: «Вот я». Когда он спрашивает, как имя Пославшего, ему говорят: «Я Тот, Кто Я есть». Моше утверждает, что он не красноречив, и вместо него будет говорить его брат Аарон. В конце главы фараон делает работу ещё тяжелее, и Моше спрашивает: «Зачем Ты причинил зло этому народу?». Согласно мидрашу, начало главы «Вот имена» учит нас тому, что Бог перечисляет сынов Израиля по именам точно так же, как пересчитывает всё небесное воинство.",
+     "questions": [
+      "Какой персонаж из этой главы впечатляет вас больше всего и почему?",
+      "Что вы помните из истории о Моше в корзинке на Ниле — из детства или из учёбы?",
+      "Как вы думаете, что побудило Шифру и Пуа не подчиниться приказу фараона?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Был ли Моше положен в корзину на Ниле?",
+       "Нашла ли дочь фараона младенца?",
+       "Моше убежал в Мидьян или в Рим?"
+      ],
+      "medium": [
+       "Куда положили младенца?",
+       "Как дочь фараона назвала младенца?",
+       "Кто вышла замуж за Моше в Мидьяне?"
+      ],
+      "hard": [
+       "Сколько месяцев прятали младенца?",
+       "Какое имя было названо Моше, когда он спросил, как зовут Пославшего его?",
+       "О чём спросил Моше в конце главы?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Porción semanal: Shemot",
+     "easy": "Faraón esclavizó a los hijos de Israel en Egipto.\nLas parteras Shifrá y Puá salvaron a los bebés.\nUn bebé fue colocado en una cesta sobre el río Nilo.\nLa hija de Faraón lo encontró y lo llamó Moisés.\nMoisés huyó a Madián.\nAllí vio una zarza ardiendo.",
+     "medium": "La porción Shemot abre el libro de Shemot. Faraón pone capataces sobre los hijos de Israel y decreta que se debe matar a los varones que nazcan. Las parteras Shifrá y Puá temen a Dios y no cumplen la orden. Un bebé de la familia de Leví es colocado en una cesta de juncos sobre el río Nilo, y su hermana observa desde lejos. La hija de Faraón lo encuentra y lo adopta, y lo llama Moisés. Cuando es adulto, huye a Madián y se casa con Tziporá, hija de Itró. En el monte Horeb ve una zarza ardiendo, y Dios lo envía a sacar a Israel de Egipto. Su hermano Aarón se une a él.",
+     "hard": "La porción Shemot abre el libro de Shemot y cuenta sobre los hijos de Israel en Egipto. Faraón pone sobre ellos capataces, y ellos construyen las ciudades de Pitom y Ramsés. Cuando ordena matar a los varones que nazcan, las parteras Shifrá y Puá temen a Dios y dejan con vida a los varones, y Dios les concede casas. Según el Midrash, hubo mujeres que dieron a luz seis hijos en un solo parto. Un bebé de la familia de Leví es ocultado durante tres meses, y luego es colocado en una cesta de juncos sobre el río Nilo, y su hermana observa desde lejos. La hija de Faraón lo encuentra, se compadece de él, lo adopta y lo llama Moisés, \"porque de las aguas lo saqué\". Cuando es adulto, huye a Madián y se casa con Tziporá, hija de Itró. En el monte Horeb ve una zarza ardiendo, y una voz lo llama: \"Moisés, Moisés\", y él responde: \"Heme aquí\". Cuando pregunta cuál es el nombre del enviado, se le dice: \"Yo soy el que soy\". Moisés argumenta que no es un hombre de palabras, y su hermano Aarón hablará en su lugar. Al final de la porción, Faraón endurece el trabajo, y Moisés pregunta: \"¿Por qué has maltratado a este pueblo?\". Según el Midrash, la apertura \"Estos son los nombres\" enseña que Dios cuenta a Israel por sus nombres, tal como cuenta al ejército de los cielos.",
+     "questions": [
+      "¿Qué personaje de la porción les impresiona más que todos, y por qué?",
+      "¿Qué recuerdan de la historia de Moisés en la cesta sobre el río Nilo, de la infancia o de los estudios?",
+      "¿Qué creen que hizo que Shifrá y Puá no cumplieran la orden de Faraón?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Fue colocado Moisés en una cesta sobre el río Nilo?",
+       "¿Encontró la hija de Faraón al bebé?",
+       "¿Moisés huyó a Madián o a Roma?"
+      ],
+      "medium": [
+       "¿Dónde fue colocado el bebé?",
+       "¿Cómo llamó la hija de Faraón al bebé?",
+       "¿Quién se casó con Moisés en Madián?"
+      ],
+      "hard": [
+       "¿Cuántos meses estuvo oculto el bebé?",
+       "¿Qué nombre se le dijo a Moisés cuando preguntó cuál es el nombre del enviado?",
+       "¿Qué preguntó Moisés al final de la porción?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-28-israel-1",
