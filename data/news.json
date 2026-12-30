@@ -42,7 +42,115 @@
    ],
    "verified": true,
    "date": "2026-12-31",
-   "ts": 1798670927
+   "ts": 1798670927,
+   "tr": {
+    "en": {
+     "title": "The Prime Minister visited the ISA headquarters: \"I have trust in the ISA Director\"",
+     "easy": "The Prime Minister visited the ISA headquarters.\nThe ISA Director is David Zini.\nThey held a working meeting.\nThe Prime Minister said he has trust in Zini.\nZini said that the ISA operates according to the law.",
+     "medium": "Prime Minister Gadi Eisenkot visited the Israel Security Agency headquarters on Tuesday, a day after the new government was sworn in. He held a working meeting with ISA Director David Zini, and afterwards participated in intelligence and operational briefings together with Deputy Prime Minister Yoram Cohen and the heads of divisions in the organization. Eisenkot said: \"I have trust in the ISA Director and in the ISA as a professional, state-oriented organization\". According to him, attempts to involve security bodies in internal disputes are undesirable, no matter which side they come from. Zini replied that the Service has always operated and will always operate with state-oriented responsibility and according to the law.",
+     "hard": "Prime Minister Gadi Eisenkot visited the Israel Security Agency headquarters on Tuesday, a day after the new government was sworn in. At the start of the visit, he held a working meeting with ISA Director David Zini, and afterwards participated in a series of intelligence and operational briefings together with Deputy Prime Minister, Minister Yoram Cohen, and the heads of divisions in the organization. In addition, new technological capabilities developed by the Service were presented to him. In his remarks, Eisenkot said: \"I have trust in the ISA Director and in the ISA as a professional, state-oriented organization, which will fulfill its mission to thwart terrorism and to safeguard the rules of democratic governance\". He added that attempts to involve security bodies in internal disputes are undesirable, no matter which side they come from. Eisenkot shared that he has known the Service for close to 40 years. Zini replied that \"the Service has always operated and will always operate with state-oriented responsibility and according to the law\", and that the ISA \"does not have tanks, we have people\". According to him, thousands of terrorist attacks were thwarted in the past year. In recent days, the media raised names of candidates to replace Zini, but Eisenkot said after his meeting with President Trump that he has no intention of firing him: \"David is an excellent field commander\".",
+     "questions": [
+      "What do you think is important to have in a security organization that works for everyone?",
+      "Do you remember a visit by a leader to your workplace or to someone you know? How was it?",
+      "What, in your opinion, helps people at work feel that they are believed in?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did the Prime Minister visit the ISA headquarters?",
+       "Did the Prime Minister say he has trust in the ISA Director?",
+       "Did Zini say that the ISA operates according to the law?"
+      ],
+      "medium": [
+       "Who visited the Israel Security Agency headquarters?",
+       "With whom did the Prime Minister hold a working meeting?",
+       "What did Zini say about the way the Service operates?"
+      ],
+      "hard": [
+       "How long, according to Eisenkot, has he known the Service?",
+       "What did Zini say about the tanks and the people of the ISA?",
+       "What did Eisenkot say about attempts to involve security bodies in internal disputes?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Премьер-министр посетил штаб-квартиру ШАБАКа: «У меня есть доверие к главе ШАБАКа»",
+     "easy": "Премьер-министр посетил штаб-квартиру ШАБАКа.\nГлава ШАБАКа — Давид Зини.\nОни провели рабочую встречу.\nПремьер-министр сказал, что у него есть доверие к Зини.\nЗини сказал, что ШАБАК действует по закону.",
+     "medium": "Премьер-министр Гади Айзенкот посетил во вторник штаб-квартиру Общей службы безопасности, через сутки после приведения к присяге нового правительства. Он провел рабочую встречу с главой ШАБАКа Давидом Зини, а затем принял участие в разведывательных и оперативных брифингах вместе с заместителем премьер-министра Йорамом Коэном и главами департаментов организации. Айзенкот сказал: «У меня есть доверие к главе ШАБАКа и к ШАБАК как к профессиональной государственной организации». По его словам, попытки вовлечь структуры безопасности во внутренние разногласия нежелательны, независимо от того, с какой стороны они исходят. Зини ответил, что Служба действовала и всегда будет действовать в государственных интересах и по закону.",
+     "hard": "Премьер-министр Гади Айзенкот посетил во вторник штаб-квартиру Общей службы безопасности, через сутки после приведения к присяге нового правительства. В начале визита он провел рабочую встречу с главой ШАБАКа Давидом Зини, а затем принял участие в череде разведывательных и оперативных брифингов вместе с заместителем премьер-министра, министром Йорамом Коэном и главами департаментов организации. Кроме того, ему были представлены новые технологические возможности, разработанные Службой. В своем выступлении Айзенкот сказал: «У меня есть доверие к главе ШАБАКа и к ШАБАК как к профессиональной государственной организации, которая выполнит свое предназначение по предотвращению террора и защите основ демократического режима». Он добавил, что попытки вовлечь структуры безопасности во внутренние разногласия нежелательны, независимо от того, с какой стороны они исходят. Айзенкот рассказал, что знаком со Службой около 40 лет. Зини ответил, что «Служба действовала и всегда будет действовать в государственных интересах и по закону», и что у ШАБАКа «нет танков, у нас есть люди». По его словам, в уходящем году были предотвращены тысячи терактов. В СМИ в последние дни поднимались имена кандидатов на замену Зини, но Айзенкот заявил после встречи с президентом Трампом, что у него нет намерения увольнять его: «Давид — отличный полевой командир».",
+     "questions": [
+      "Что, по вашему мнению, важно иметь в структуре безопасности, которая действует на благо всех?",
+      "Помните ли вы визит лидера на ваше место работы или кого-то из знакомых? Как это было?",
+      "Что, по вашему мнению, помогает людям на работе чувствовать, что в них верят?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Посетил ли премьер-министр штаб-квартиру ШАБАКа?",
+       "Сказал ли премьер-министр, что у него есть доверие к главе ШАБАКа?",
+       "Сказал ли Зини, что ШАБАК действует по закону?"
+      ],
+      "medium": [
+       "Кто побывал в штаб-квартире Службы общей безопасности?",
+       "С кем премьер-министр провел рабочую встречу?",
+       "Что сказал Зини о методе работы службы?"
+      ],
+      "hard": [
+       "Как долго, по словам Айзенкота, он знаком со службой?",
+       "Что сказал Зини о танках и о людях ШАБАКа?",
+       "Что сказал Айзенкот о попытках вовлечь структуры безопасности во внутренние споры?"
+      ]
+     }
+    },
+    "es": {
+     "title": "El primer ministro visitó la sede del Shin Bet: \"Tengo confianza en el jefe del Shin Bet\"",
+     "easy": "El primer ministro visitó la sede del Shin Bet.\nEl jefe del Shin Bet es David Zini.\nMantuvieron una reunión de trabajo.\nEl primer ministro dijo que tiene confianza en Zini.\nZini dijo que el Shin Bet actúa según la ley.",
+     "medium": "El primer ministro Gadi Eisenkot visitó el martes la sede del Servicio de Seguridad General, un día después de que prestara juramento el nuevo gobierno. Mantuvo una reunión de trabajo con el jefe del Shin Bet David Zini, y después participó en revisiones de inteligencia y operativas junto con el vice primer ministro Yoram Cohen y los jefes de departamento de la organización. Eisenkot dijo: \"Tengo confianza en el jefe del Shin Bet y en el Shin Bet como organización profesional y estatal\". Según él, los intentos de involucrar a los organismos de seguridad en disputas internas no son deseables, sin importar de qué lado provengan. Zini respondió que el servicio ha actuado y actuará siempre con carácter estatal y conforme a la ley.",
+     "hard": "El primer ministro Gadi Eisenkot visitó el martes la sede del Servicio de Seguridad General, un día después de que prestara juramento el nuevo gobierno. Al comienzo de la visita mantuvo una reunión de trabajo con el jefe del Shin Bet David Zini, y después participó en una serie de revisiones de inteligencia y operativas junto con el vice primer ministro, el ministro Yoram Cohen, y los jefes de departamento de la organización. Además se le presentaron nuevas capacidades tecnológicas desarrolladas por el servicio. En sus palabras, Eisenkot dijo: \"Tengo confianza en el jefe del Shin Bet y en el Shin Bet como organización profesional y estatal, que cumplirá su misión de frustrar el terrorismo y preservar las reglas del gobierno democrático\". Añadió que los intentos de involucrar a los organismos de seguridad en disputas internas no son deseables, sin importar de qué lado provengan. Eisenkot contó que conoce el servicio desde hace cerca de 40 años. Zini respondió que \"el servicio ha actuado y actuará siempre con carácter estatal y conforme a la ley\", y que el Shin Bet \"no tiene tanques, tenemos personas\". Según él, en el último año se frustraron miles de atentados. En los medios de comunicación se mencionaron en los últimos días nombres de candidatos para reemplazar a Zini, pero Eisenkot dijo tras su reunión con el presidente Trump que no tiene la intención de despedido: \"David es un excelente comandante de campo\".",
+     "questions": [
+      "¿Qué consideran ustedes que es importante que haya en una organización de seguridad que actúa para todos?",
+      "¿Recuerdan ustedes alguna visita de un líder a su lugar de trabajo o al de alguien conocido? ¿Cómo fue?",
+      "¿Qué creen ustedes que ayuda a las personas en el trabajo a sentir que confían en ellas?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Visitó el primer ministro la sede del Shin Bet?",
+       "¿Dijo el primer ministro que tiene confianza en el jefe del Shin Bet?",
+       "¿Dijo Zini que el Shin Bet actúa según la ley?"
+      ],
+      "medium": [
+       "¿Quién visitó la sede del Servicio de Seguridad General?",
+       "¿Con quién mantuvo el primer ministro una reunión de trabajo?",
+       "¿Qué dijo Zini sobre el modo de actuación del servicio?"
+      ],
+      "hard": [
+       "¿Cuánto tiempo, según Eisenkot, conoce él el servicio?",
+       "¿Qué dijo Zini sobre los tanques y sobre las personas del Shin Bet?",
+       "¿Qué dijo Eisenkot sobre los intentos de involucrar a los organismos de seguridad en disputas internas?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-31-israel-2",
@@ -85,7 +193,115 @@
    ],
    "verified": true,
    "date": "2026-12-31",
-   "ts": 1798670927
+   "ts": 1798670927,
+   "tr": {
+    "en": {
+     "title": "The Finance Committee approved an addition of 2.6 billion shekels for security",
+     "easy": "The Finance Committee approved changes to the budget.\nMoney was added to security.\nThe money came from a cut across all ministries.\nThe police and the fire department were angry about the cut.\nThe Minister of Finance promised to return the money.",
+     "medium": "The Knesset Finance Committee, headed by MK Yitzhak Pindrus, approved changes to the state budget for 2026. Their main point is an addition of 2.6 billion shekels to the defense budget, to be funded by an across-the-board cut in all government ministries. The police, the Prison Service, and the fire department expressed anger over the cut in their budget. According to the committee chairman, the Minister of Finance committed that the money cut will be returned to the ministries in the 2027 budget. Opposition representatives said they do not believe the promise. The breakdown of the uses of the defense budget, which is classified, will be delivered to them in a joint committee of the Finance Committee and the Foreign Affairs and Defense Committee.",
+     "hard": "The Knesset Finance Committee, headed by MK Yitzhak Pindrus, approved on Tuesday evening, after a stormy debate, a series of changes to the 2026 state budget. Their main component is an addition of 2.6 billion shekels to the defense budget, which will be financed by a horizontal cut in the budgets of all government ministries. According to Ministry of Finance representatives, the Ministry of Defense has a budget gap of over 17 billion shekels. The police, the Israel Prison Service, and the Fire and Rescue Services warned that the cut will harm their functioning. MK Bezalel Smotrich, former Minister of Finance, said that there is no need for a cut if the order increasing the rate of National Insurance contributions is extended. The Ministry of Finance replied that the order has not yet been approved and that the coming year will open with a continuation budget. The committee chairman stated that the Minister of Finance has committed to returning the money to the ministries in the 2027 budget, but opposition members said they do not believe the promise. Also approved were 247 million shekels of coalition funds, about 290 million shekels for a commitment to a one-time security grant for local authorities in Judea and Samaria and for indemnifying authorities in the Gaza envelope, and 100 million shekels for infrastructure and public institutions in Arab society localities through the Ministry of Construction and Housing. The opposition claimed that the transfers to Arab society are also coalition funds, and government representatives replied that in their opinion this is not the case.",
+     "questions": [
+      "How do you think public money should be divided between different needs?",
+      "Do you remember a case where you were promised something would be returned, and the promise was kept?",
+      "What would you want the state to invest more in?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did the Finance Committee approve changes to the budget?",
+       "Did the money for defense come from a cut across all ministries?",
+       "Were the police and the fire department angry about the cut?"
+      ],
+      "medium": [
+       "Which committee approved the changes?",
+       "How much extra money will the defense budget receive?",
+       "Who promised to return the money to the ministries?"
+      ],
+      "hard": [
+       "Who heads the Finance Committee?",
+       "What is the budget gap in the Ministry of Defense according to Ministry of Finance representatives?",
+       "What did the Ministry of Finance reply regarding the National Insurance order?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Финансовая комиссия утвердила прибавку в размере 2.6 миллиарда шекелей на безопасность",
+     "easy": "Финансовая комиссия утвердила изменения в бюджете.\nДобавили деньги на безопасность.\nДеньги поступили за счет сокращения во всех министерствах.\nПолиция и пожарная служба были рассержены сокращением.\nМинистр финансов пообещала вернуть деньги.",
+     "medium": "Финансовая комиссия Кнессета под председательством депутата Ицхака Пиндруса утвердила изменения в государственном бюджете на 2026 год. Их основная часть — прибавка в размере 2.6 миллиарда шекелей к оборонному бюджету, которая будет профинансирована за счет общего сокращения во всех министерствах правительства. Полиция, Управление тюрем и пожарная служба выразили гнев по поводу сокращения их бюджета. По словам председателя комиссии, министр финансов обязалась, что сокращенные деньги будут возвращены министерствам в бюджете 2027 года. Представители оппозиции заявили, что они не верят этому обещанию. Детали использования оборонного бюджета, который является секретным, будут переданы на совместном заседании Финансовой комиссии и Комиссии по иностранным делам и безопасности.",
+     "hard": "Финансовая комиссия Кнессета под председательством депутата Кнессета Ицхака Пиндруса утвердила вечером во вторник, после бурного обсуждения, ряд изменений в государственный бюджет на 2026 год. Главное из них — добавление 2.6 миллиарда шекелей к оборонному бюджету, которое будет финансироваться за счет всеобщего сокращения бюджетов всех министерств правительства. По данным представителей министерства финансов, в министерстве обороны имеется бюджетный дефицит в размере более 17 миллиардов шекелей. Полиция, Управление тюрем и служба пожаротушения и спасения предупредили, что сокращение нанесет ущерб их работе. Депутат Кнессета Бецалель Смотрич, бывший министр финансов, заявил, что в сокращении нет необходимости, если будет продлен указ, увеличивающий ставку взносов национального страхования. Минфин ответил, что указ еще не утвержден и что следующий год начнется с бюджета продолжения. Председатель комиссии сообщил, что министр финансов обязалась вернуть деньги министерствам в бюджете на 2027 год, но члены оппозиции заявили, что не верят этому обещанию. Были также утверждены 247 миллионов шекелей коалиционных средств, около 290 миллионов шекелей на обязательство по единовременному пособию по безопасности для властей в Иудее и Самарии и на компенсацию властям в районе Отеф-Аза, и 100 миллионов шекелей на инфраструктуру и общественные учреждения в населенных пунктах арабского сектора через министерство строительства и жилищного хозяйства. Оппозиция утверждала, что переводы арабскому сектору — это тоже коалиционные деньги, а представители правительства ответили, что, по их мнению, это не так.",
+     "questions": [
+      "Как, по вашему мнению, следует распределять государственные деньги между различными потребностями?",
+      "Помните ли вы случай, когда вам обещали что-то вернуть, и обещание было выполнено?",
+      "Во что вы бы хотели, чтобы государство инвестировало больше?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Утвердила ли Финансовая комиссия изменения в бюджете?",
+       "Приходят ли деньги на безопасность за счет сокращений во всех министерствах?",
+       "Сердились ли полиция и пожарная служба на сокращения?"
+      ],
+      "medium": [
+       "Какая комиссия утвердила изменения?",
+       "Сколько дополнительных денег получит оборонный бюджет?",
+       "Кто пообещал вернуть деньги министерствам?"
+      ],
+      "hard": [
+       "Кто возглавляет финансовую комиссию?",
+       "Каков бюджетный разрыв в министерстве обороны по мнению представителей министерства финансов?",
+       "Что ответило министерство финансов на предписание Битуах Леуми?"
+      ]
+     }
+    },
+    "es": {
+     "title": "La Comisión de Finanzas aprobó una adición de 2.600 millones de séquels para la seguridad",
+     "easy": "La Comisión de Finanzas aprobó cambios en el presupuesto.\nAñadieron dinero para la seguridad.\nEl dinero provino de un recorte en todos los ministerios.\nLa policía y los bomberos se enojaron por el recorte.\nLa ministra de Hacienda prometió devolver el dinero.",
+     "medium": "La Comisión de Finanzas de la Knéset, encabezada por el diputado Yitzhak Pindrus, aprobó cambios en el presupuesto del Estado para el año 2026. Lo principal de ellos es una adición de 2.600 millones de séquels al presupuesto de seguridad, que se financiará mediante un recorte transversal en todos los ministerios del gobierno. La policía, el Servicio de Prisiones y los bomberos expresaron su enojo por el recorte en su presupuesto. Según el presidente de la comisión, la ministra de Hacienda se comprometió a que el dinero recortado sea devuelto a los ministerios en el presupuesto de 2027. Los representantes de la oposición dijeron que no creen en la promesa. El detalle de los usos en el presupuesto de seguridad, que es clasificado, será entregado en una comisión conjunta de la Comisión de Finanzas y la Comisión de Asuntos Exteriores y Defensa.",
+     "hard": "La comisión de finanzas de la Knéset, encabezada por el diputado Yitzhak Pindrus, aprobó en la noche del martes, tras un debate acalorado, una serie de cambios en el presupuesto del Estado para el año 2026. Su esencia principal es una adición de 2.6 mil millones de séquels al presupuesto de defensa, que se financiará mediante un recorte transversal en los presupuestos de todos los ministerios gubernamentales. Según los representantes del Ministerio de Hacienda, en el Ministerio de Defensa hay una brecha presupuestaria de más de 17 mil millones de séquels. La policía, el servicio penitenciario y el sistema de bomberos y rescate advirtieron que el recorte dañará su funcionamiento. El diputado Bezalel Smotrich, exministro de hacienda, dijo que no hay necesidad de recorte si se prorroga la orden que aumenta la tasa de cotización del seguro nacional. El Ministerio de Hacienda respondió que la orden aún no ha sido aprobada y que el próximo año se abrirá con un presupuesto de continuidad. El presidente de la comisión informó que la ministra de hacienda se comprometió a devolver el dinero a los ministerios en el presupuesto de 2027, pero los miembros de la oposición dijeron que no creen en la promesa. Asimismo, se aprobaron 247 millones de séquels de fondos de coalición, unos 290 millones de séquels para el compromiso de una subvención de defensa única para las autoridades en Judea y Samaria y para la compensación a las autoridades en la franja de Gaza, y 100 millones de séquels para infraestructuras e instituciones públicas en las localidades de la sociedad árabe a través del Ministerio de Vivienda y Construcción. La oposición argumentó que también las transferencias a la sociedad árabe son fondos de coalición, y los representantes del gobierno respondieron que, en su opinión, no es así.",
+     "questions": [
+      "¿Cómo creen que conviene repartir el dinero público entre diferentes necesidades?",
+      "¿Recuerdan algún caso en el que les prometieron devolver algo, y la promesa se cumplió?",
+      "¿En qué les gustaría que el Estado invierta más?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Aprobó la comisión de finanzas cambios en el presupuesto?",
+       "¿El dinero para la defensa proviene de un recorte en todos los ministerios?",
+       "¿Se enojaron la policía y los bomberos por el recorte?"
+      ],
+      "medium": [
+       "¿Qué comisión aprobó los cambios?",
+       "¿Cuánto dinero adicional recibirá el presupuesto de defensa?",
+       "¿Quién prometió devolver el dinero a los ministerios?"
+      ],
+      "hard": [
+       "¿Quién está al frente de la comisión de finanzas?",
+       "¿Cuál es la brecha presupuestaria en el Ministerio de Defensa según los representantes del Ministerio de Hacienda?",
+       "¿Qué respondió el Ministerio de Hacienda a la orden del Instituto Nacional de Seguros Sociales?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-31-world-1",
@@ -124,7 +340,115 @@
    ],
    "verified": true,
    "date": "2026-12-31",
-   "ts": 1798670927
+   "ts": 1798670927,
+   "tr": {
+    "en": {
+     "title": "An 11-year-old boy was crowned as the spiritual Buddhist leader of Mongolia",
+     "easy": "A new spiritual leader was crowned in Mongolia.\nHe is an 11-year-old boy.\nHe was born in the United States.\nThe ceremony was on Mongolia's Independence Day.\nThe Dalai Lama blessed the choice.",
+     "medium": "On Tuesday, the country's Independence Day, a coronation ceremony for the new Buddhist spiritual leader was held in Mongolia. He is an 11-year-old boy born in the United States and known by the name A. Altanar. He has a twin brother, his father is a mathematics professor, and his mother heads a gold mining corporation. He sat on the Lion Throne in a monastery in the capital Ulaanbaatar, wearing a red and gold robe, and the ceremony was broadcast live nationwide. The Dalai Lama blessed the choice. China is furious, because Beijing views him as an enemy. The boy said: \"I will strive to be worthy of the trust you have placed in me.\"",
+     "hard": "On Tuesday, the country's Independence Day, a coronation ceremony for the senior Buddhist spiritual leader, a role originating in the 17th century, was held in Mongolia. The crowned person is an 11-year-old boy, A. Altanar, born in 2015 in the United States and has a twin brother. His father is a mathematics professor and his mother heads a gold mining corporation. The choice was publicly announced in March 2023, in a ceremony held in India. His predecessor passed away in 2012, and the search began from a list of about 80 thousand boys born in Ulaanbaatar in 2014 and 2015. The list was narrowed down to 11 candidates, and in a test, the boy chose the rosary and bell used by his predecessor. He sat on the Lion Throne in a monastery in the capital, and the ceremony was broadcast live. Representatives of the Mongolian government did not attend. 115 years have passed since his eighth predecessor was crowned as the ruler of Mongolia at the Declaration of Independence, and an 80-year-old woman traveled more than 400 kilometers to reach the ceremony. The Dalai Lama, 91, who fled Tibet in 1959, blessed the choice, while China's Foreign Ministry spokesperson called on Mongolia to resist \"interference by external forces.\" The Dalai Lama's representative in Mongolia denied that there were political considerations. Almost 90% of Mongolia's exports are directed to China.",
+     "questions": [
+      "How do you think a boy chosen for such a big role feels?",
+      "Do you remember a ceremony or big celebration you participated in? How was it?",
+      "How do you think one can maintain an old tradition while at the same time letting a child be a child?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is the new leader a boy?",
+       "Was he born in the United States?",
+       "Did the Dalai Lama bless the choice?"
+      ],
+      "medium": [
+       "How old is the new leader?",
+       "On which day was the ceremony held?",
+       "Who congratulated on the election?"
+      ],
+      "hard": [
+       "In what year did his predecessor pass away?",
+       "How many candidates remained on the list after the reduction?",
+       "What did the child choose in the test?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "11-летний мальчик провозглашен духовным лидером буддистов Монголии",
+     "easy": "В Монголии короновали нового духовного лидера.\nОн 11-летний мальчик.\nОн родился в США.\n Церемония прошла в День независимости Монголии.\nДалай-лама приветствовал этот выбор.",
+     "medium": "В Монголии во вторник, в День независимости страны, состоялась церемония интронизации нового духовного лидера буддистов. Это 11-летний мальчик, родившийся в США и известный как А. Алтанар. У него есть брат-близнец, его отец — профессор математики, а мать возглавляет корпорацию по добыче золота. Он воссел на львиный трон в монастыре в столице Улан-Баторе, одетый в красно-золотую мантию, и церемония транслировалась в прямом эфире по всей стране. Далай-лама приветствовал этот выбор. В Китае в ярости, так как в Пекине его считают врагом. Мальчик сказал: «Я постараюсь быть достойным доверия, которое вы мне оказали».",
+     "hard": "В Монголии во вторник, в День независимости страны, состоялась церемония интронизации высшего духовного лидера буддистов — должности, происходящей из 17-го века. Коронованный — 11-летний мальчик А. Алтанар, родившийся в 2015 году в США и имеющий брата-близнеца. Его отец — профессор математики, а мать возглавляет корпорацию по добыче золота. Выбор был публично объявлен в марте 2023 года на церемонии, прошедшей в Индии. Его предшественник скончался в 2012 году, и поиски начались со списка из примерно 80 тысяч мальчиков, родившихся в Улан-Баторе в 2014 и 2015 годах. Список был сокращен до 11 кандидатов, и во время испытания мальчик выбрал четки и колокольчик, принадлежавшие его предшественнику. Он воссел на львиный трон в монастыре в столице, и церемония транслировалась в прямом эфире. Представители правительства Монголии не прибыли. Прошло 115 лет с тех пор, как его восьмой предшественник был коронован правителем Монголии при провозглашении независимости, и 80-летняя женщина проехала более 400 километров, чтобы добраться до церемонии. Далай-лама, которому 91 год и который бежал из Тибета в 1959 году, приветствовал этот выбор, в то время как представительница министерства иностранных дел Китая призвала Монголию противостоять «вмешательству внешних сил». Представитель Далай-лама в Монголии опроверг наличие политических соображений. Почти 90% экспорта Монголии направляется в Китай.",
+     "questions": [
+      "Как вы думаете, что чувствует ребенок, выбранный на столь великую роль?",
+      "Помните ли вы какую-либо церемонию или большой праздник, в котором вы участвовали? Как это было?",
+      "Как, по вашему мнению, можно сохранить старую традицию и в то же время позволить ребенку оставаться ребенком?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Является ли новый лидер ребенком?",
+       "Родился ли он в Соединенных Штатах?",
+       "Приветствовал ли Далай-лама этот выбор?"
+      ],
+      "medium": [
+       "Сколько лет новому лидеру?",
+       "В какой день проходила церемония?",
+       "Кто поздравил с избранием?"
+      ],
+      "hard": [
+       "В каком году скончался его предшественник на посту?",
+       "Сколько кандидатов осталось в списке после сокращения?",
+       "Что выбрал ребенок на испытании?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Un niño de 11 años fue coronado como el líder espiritual budista de Mongolia",
+     "easy": "En Mongolia coronaron a un nuevo líder espiritual.\nEs un niño de 11 años.\nNació en Estados Unidos.\nLa ceremonia fue en el Día de la Independencia de Mongolia.\nEl Dalai Lama felicitó la elección.",
+     "medium": "En Mongolia se celebró el martes, el Día de la Independencia del país, una ceremonia de coronación del nuevo líder espiritual budista. Es un niño de 11 años nacido en Estados Unidos y conocido como A. Altannar. Tiene un hermano mellizo, su padre es profesor de matemáticas y su madre encabeza un consorcio de extracción de oro. Se sentó en el trono del león en un monasterio de la capital Ulán Bator, vestido con una túnica roja y dorada, y la ceremonia fue transmitida en vivo en todo el país. El Dalai Lama felicitó la elección. En China están furiosos, porque en Pekín lo ven como un enemigo. El niño dijo: \"Intentaré ser digno de la confianza que han depositado en mí\".",
+     "hard": "En Mongolia se celebró el martes, el Día de la Independencia del país, una ceremonia de coronación del alto líder espiritual budista, un cargo cuyo origen se remonta al siglo 17. El coronado es un niño de 11 años, A. Altannar, nacido en 2015 en Estados Unidos y que tiene un hermano mellizo. Su padre es profesor de matemáticas y su madre encabeza un consorcio de extracción de oro. La elección fue anunciada públicamente en marzo de 2023, en una ceremonia celebrada en la India. Su predecesor falleció en 2012, y la búsqueda comenzó en una lista de unos 80 mil niños nacidos en Ulán Bator en 2014 y en 2015. La lista se redujo a 11 candidatos, y en una prueba el niño eligió el rosario y la campana que había utilizado su predecesor. Se sentó en el trono del león en un monasterio de la capital, y la ceremonia fue transmitida en vivo. Los representantes del gobierno de Mongolia no asistieron. Han pasado 115 años desde que su octavo predecesor fue coronado como gobernante de Mongolia en la declaración de independencia, y una mujer de 80 años viajó más de 400 kilómetros para llegar a la ceremonia. El Dalai Lama, de 91 años, quien huyó del Tíbet en 1959, felicitó la elección, mientras que la portavoz del Ministerio de Relaciones Exteriores de China instó a Mongolia a oponerse a \"la injerencia de fuerzas externas\". El representante del Dalai Lama en Mongolia desmintió que hubiera consideraciones políticas. Casi el 90% de las exportaciones de Mongolia se destinan a China.",
+     "questions": [
+      "¿Qué creen que siente un niño elegido para un cargo tan grande?",
+      "¿Recuerdan alguna ceremonia o gran celebración en la que hayan participado? ¿Cómo fue?",
+      "¿Cómo creen que se puede mantener una vieja tradición y al mismo tiempo dejar que un niño sea un niño?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Es el nuevo líder un niño?",
+       "¿Nació en Estados Unidos?",
+       "¿Felicitó el Dalái Lama por la elección?"
+      ],
+      "medium": [
+       "¿Qué edad tiene el nuevo líder?",
+       "¿Qué día se celebró la ceremonia?",
+       "¿Quién felicitó por la elección?"
+      ],
+      "hard": [
+       "¿En qué año falleció su predecesor en el cargo?",
+       "¿Cuántos candidatos quedaron en la lista después de la reducción?",
+       "¿Qué eligió el niño en la prueba?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-31-weather-1",
@@ -163,7 +487,115 @@
    ],
    "verified": true,
    "date": "2026-12-31",
-   "ts": 1798670927
+   "ts": 1798670927,
+   "tr": {
+    "en": {
+     "title": "Weather: The rain is weakening, New Year's Eve is dry and the weekend is warming up",
+     "easy": "The storm is ending.\nThe rain is weakening from the afternoon.\nNew Year's Eve will be dry.\nIt will be warmer over the weekend.\nLake Kinneret rose by another 3 centimeters.",
+     "medium": "The winter system is coming to an end, and the rain is weakening from the afternoon. In the morning, local rains will still fall from the north to the northern Negev. New Year's Eve will be dry. A gradual warming is expected over the weekend, with pleasant days for trips and cold nights. The cumulative amount since the beginning of the season is expected to reach about 140% of the average. A first sign of a new system is emerging towards Wednesday, January 6, but the forecast may change. Regarding January, the Meteorological Service forecasts a wetter than average month. The level of Lake Kinneret rose in the past day by 3 centimeters.",
+     "hard": "The winter system is coming to an end, and the rain is weakening from the afternoon. In the morning, local rains will still fall from the north to the northern Negev, with a concern for flooding in the southern coastal plain. The amount of rain since the beginning of the season is expected to reach about 140% of the multi-year average. New Year's Eve will be dry, and a gradual warming is expected over the weekend, with pleasant days for trips and cold nights. A first sign of a new system is emerging towards Wednesday, January 6, but the forecast may change. Regarding the month of January, the director of the Meteorological Service, Dr. Amir Givati, said that long-term models point to a wetter than average month, whereas the Ministry of Agriculture forecasts precipitation close to the average. The level of Lake Kinneret rose in the past day by 3 centimeters and since the beginning of winter by 18 centimeters, and it stands at 213.57 meters below sea level, 57 centimeters above the lower red line. The Ministry of Agriculture forecasts precipitation of 90% to 95% of the average in the north and 100% to 105% in the central mountains and the northern Negev, and temperatures higher than the average by half a degree to a degree and a half. Dr. Eyal Ziegel said that about 90 additional centimeters will be required for the level to remain above the red line until next winter.",
+     "questions": [
+      "How do you like to spend a rainy day?",
+      "What do you remember from a rainy winter in the past?",
+      "How do you mark New Year's Eve, if at all?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is the rain weakening?",
+       "Will New Year's Eve be dry?",
+       "Did the level of Lake Kinneret rise?"
+      ],
+      "medium": [
+       "When does the rain weaken?",
+       "What is expected over the weekend?",
+       "By how many centimeters did the level of Lake Kinneret rise in the past day?"
+      ],
+      "hard": [
+       "To what percentage of the average is the amount of rain since the beginning of the season expected to reach?",
+       "Who said that long-term models point to a rainy January?",
+       "How many centimeters above the lower red line does the level of Lake Kinneret stand?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Погода: дождь ослабевает, новогодняя ночь будет сухой, а в конце недели теплеет",
+     "easy": "Буря заканчивается.\nДождь ослабевает с полудня.\nНовогодняя ночь будет сухой.\nВ конце недели будет теплее.\nУровень Кинерета поднялся еще на 3 сантиметра.",
+     "medium": "Зимний циклон завершает свой путь, и дождь ослабевает с полудня. Утром еще шли локальные дожди от севера до севера Негева. Новогодняя ночь будет сухой. В конце недели ожидается постепенное потепление, с приятными днями для прогулок и холодными ночами. Совокупное количество осадков с начала сезона, как ожидается, достигнет примерно 140% от среднего многолетнего показателя. Первый признак нового циклона намечается к среде, 6 января, но прогноз может измениться. Что касается января, Метеорологическая служба прогнозирует месяц более дождливый, чем в среднем. Уровень Кинерета за последние сутки поднялся на 3 сантиметра.",
+     "hard": "Зимний циклон завершает свой путь, и дождь ослабевает с полудня. Утром еще шли локальные дожди от севера до севера Негева, с опасением затоплений на южной прибрежной равнине. Количество осадков с начала сезона, как ожидается, достигнет примерно 140% от среднего многолетнего показателя. Новогодняя ночь будет сухой, а в конце недели ожидается постепенное потепление, с приятными днями для прогулок и холодными ночами. Первый признак нового циклона намечается к среде, 6 января, но прогноз может измениться. Что касается месяца январь, директор Метеорологической службы доктор Амир Гивати сказал, что долгосрочные модели указывают на более дождливый месяц, чем в среднем, в то время как Министерство сельского хозяйства прогнозирует количество осадков, близкое к среднему. Уровень Кинерета поднялся за последние сутки на 3 сантиметра, а с начала зимы — на 18 сантиметров, и он составляет 213.57 метра ниже уровня моря, на 57 сантиметров выше нижней красной линии. Министерство сельского хозяйства прогнозирует количество осадков от 90% до 95% от среднего на севере и от 100% до 105% в горах Центрального округа и на севере Негева, а температуры — выше средних на полградуса-полтора. Доктор Эяль Зигель сказал, что потребуется еще около 90 сантиметров, чтобы уровень оставался выше красной линии до следующей зимы.",
+     "questions": [
+      "Как вы любите проводить время в дождливый день?",
+      "Что вам запомнилось из дождливой зимы в прошлом?",
+      "Как вы отмечаете новогоднюю ночь по гражданскому календарю, если отмечаете вообще?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Ослабевает ли дождь?",
+       "Будет ли новогодняя ночь сухой?",
+       "Поднялся ли уровень Кинерета?"
+      ],
+      "medium": [
+       "Когда дождь ослабевает?",
+       "Что ожидается в конце недели?",
+       "На сколько сантиметров поднялся уровень Кинерета за последние сутки?"
+      ],
+      "hard": [
+       "До какого процента от среднего показателя ожидается количество осадков с начала сезона?",
+       "Кто сказал, что долгосрочные модели указывают на дождливый январь?",
+       "На сколько сантиметров выше нижней красной линии находится уровень Кинерета?"
+      ]
+     }
+    },
+    "es": {
+     "title": "El tiempo: la lluvia se debilita, la noche de Año Nuevo será seca y el fin de semana se calienta",
+     "easy": "La tormenta termina.\nLa lluvia se debilita desde el mediodía.\nLa noche de Año Nuevo será seca.\nEl fin de semana hará más calor.\nEl mar de Galilea subió otros 3 centímetros.",
+     "medium": "El sistema invernal llega a su fin, y la lluvia se debilita desde el mediodía. Por la mañana aún lloverá de forma local desde el norte hasta el norte del Néguev. La noche de Año Nuevo será seca. Para el fin de semana se espera un calentamiento gradual, con días agradables para paseos y noches frías. Se espera que la cantidad acumulada desde el principio de la temporada alcance cerca del 140% del promedio. Un primer signo de un nuevo sistema se vislumbra hacia el miércoles, 6 de enero, pero el pronóstico puede cambiar. Respecto a enero, el Servicio Meteorológico pronostica un mes más lluvioso que el promedio. El nivel del mar de Galilea subió en las últimas 24 horas 3 centímetros.",
+     "hard": "El sistema invernal llega a su fin, y la lluvia se debilita desde el mediodía. Por la mañana aún lloverán lluvias locales desde el norte y hasta el norte del Néguev, con temor a inundaciones en la llanura costera del sur. Se espera que la cantidad de lluvia desde el principio de la temporada alcance cerca del 140% del promedio multianual. La noche de Año Nuevo será seca, y para el fin de semana se espera un calentamiento gradual, con días agradables para paseos y noches frías. Un primer signo de un nuevo sistema se vislumbra hacia el miércoles, 6 de enero, aunque el pronóstico puede cambiar. Respecto al mes de enero, el director del Servicio Meteorológico, el Dr. Amir Givati, dijo que los modelos a largo plazo señalan un mes más lluvioso que el promedio, mientras que el Ministerio de Agricultura pronostica precipitaciones cercanas al promedio. El nivel del mar de Galilea subió en las últimas 24 horas 3 centímetros y desde el principio del invierno 18 centímetros, y se encuentra a 213.57 metros bajo el nivel del mar, 57 centímetros por encima de la línea roja inferior. El Ministerio de Agricultura pronostica precipitaciones del 90% al 95% del promedio en el norte y del 100% al 105% en los montes del Centro y en el norte del Néguev, y temperaturas superiores al promedio entre medio grado y grado y medio. El Dr. Eyal Ziegel dijo que se necesitarán unos 90 centímetros adicionales para que el nivel permanezca por encima de la línea roja hasta el próximo invierno.",
+     "questions": [
+      "¿Cómo le gusta pasar el tiempo en un día lluvioso?",
+      "¿Qué recuerda de un invierno lluvioso del pasado?",
+      "¿Cómo celebra usted la Nochevieja del año civil, si es que lo hace?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se debilita la lluvia?",
+       "¿Será seca la noche de Año Nuevo?",
+       "¿Subió el nivel del mar de Galilea?"
+      ],
+      "medium": [
+       "¿Cuándo se debilita la lluvia?",
+       "¿Qué se espera para el fin de semana?",
+       "¿Cuántos centímetros subió el nivel del mar de Galilea en las últimas 24 horas?"
+      ],
+      "hard": [
+       "¿A qué porcentaje del promedio se espera que llegue la cantidad de lluvia desde el principio de la temporada?",
+       "¿Quién dijo que los modelos a largo plazo señalan un enero lluvioso?",
+       "¿Cuántos centímetros por encima de la línea roja inferior se encuentra el nivel del mar de Galilea?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-31-onthisday-1",
@@ -206,7 +638,114 @@
    ],
    "verified": true,
    "date": "2026-12-31",
-   "ts": 1798670927
+   "ts": 1798670927,
+   "tr": {
+    "en": {
+     "title": "Today in History: December 31 - Edison's bulb and the ball in Times Square",
+     "easy": "On December 31, 1879, a light bulb was demonstrated.\nEdison presented it to the public.\nThis happened in the town of Menlo Park.\nIn 1907, a ball dropped in Times Square.\nThis is how they celebrate the new year there.",
+     "medium": "On December 31, 1879, Thomas Edison presented to the public, in Menlo Park in the state of New Jersey, lighting using incandescent bulbs. That same year, carbon bulbs also went on sale. In 1907, the illuminated ball descended for the first time in Times Square in New York, on New Year's Eve. Also on that date, in 1878, Karl Benz submitted a patent application for a powerful and reliable gas engine, and the patent was approved the following year. In 1853, a dinner was held in south London inside a life-size model of an Iguanodon, a large dinosaur, and in 1995, the final \"Calvin and Hobbes\" comic strip was published.",
+     "hard": "On 31 December 1879, Thomas Edison presented lighting with incandescent light bulbs to the public in Menlo Park, New Jersey. In October of that year, a bulb with a carbon filament was demonstrated for the first time, and that same year it went on sale. In 1904, Alexander Just and Franz Hanaman, two Austro-Hungarians, invented a tungsten filament, which was more efficient and stronger than the carbon filament. Also on that date, a year earlier, in 1878, Karl Benz applied for a patent for a reliable two-stroke gas engine, and the patent was approved a year later, in 1879. In 1907, the lighted ball in Times Square in New York dropped for the first time, a custom that became a symbol of New Year's Eve. In 1853, a dinner was held in south London inside a life-sized model of an Iguanodon, a large dinosaur, created by Waterhouse Hawkins and Sir Richard Owen. On 31 December 1995, the last \"Calvin and Hobbes\" comic strip was published. In 1956, the premiere of Romanian television was broadcast in Bucharest, in 1961 Ireland's state television began its nationwide broadcasts, and in 1968 the Tupolev 144, the world's first supersonic civilian passenger aircraft, took off for the first time. To this day, Edison-style light bulbs are returning to fashion in the design of restaurants and homes.",
+     "questions": [
+      "How did they light a house when you were young, before there were electric light bulbs everywhere?",
+      "Which invention do you think changed everyday life the most?",
+      "How do you mark the end of the year, and what would you like to take with you into the new year?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did Edison present lighting to the public?",
+       "Did this happen in 1879?",
+       "Did the ball drop in Times Square in 1907?"
+      ],
+      "medium": [
+       "Who presented incandescent light bulb lighting to the public?",
+       "What dropped in Times Square in 1907?",
+       "What engine did Benz apply for a patent for?"
+      ],
+      "hard": [
+       "In which month was a bulb with a carbon filament first demonstrated?",
+       "In what year was a tungsten filament invented?",
+       "In what year was the last Calvin and Hobbes comic strip published?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Этот день в истории: 31 декабря — лампочка Эдисона и шар на Таймс-сквер",
+     "easy": "31 декабря 1879 года была продемонстрирована лампочка.\nЭдисон представил ее общественности.\nЭто произошло в городе Менло-Парк.\nВ 1907 году на Таймс-сквер упал шар.\nТак там празднуют Новый год.",
+     "medium": "31 декабря 1879 года Томас Эдисон представил общественности в Менло-Парке в штате Нью-Джерси освещение на лампах накаливания. В том же году угольные лампы поступили в продажу. В 1907 году в новогоднюю ночь на Таймс-сквер в Нью-Йорке впервые опустился освещенный шар. Также в эту дату, в 1878 году, Карл Бенц подал заявку на патент на мощный и надежный газовый двигатель, и патент был одобрен в следующем году. В 1853 году на юге Лондона состоялся обед внутри полноразмерной модели игуанодона, крупного динозавра, а в 1995 году был опубликован последний комикс о «Кальвине и Хоббсе».",
+     "hard": "31 декабря 1879 года Томас Эдисон представил публике в Менло-Парке в штате Нью-Джерси освещение на лампах накаливания. В октябре того же года впервые была продемонстрирована лампа с угольной нитью, и в том же году она поступила в продажу. В 1904 году Александр Юст и Франц Ханаман, два австро-венгра, изобрели вольфрамовую нить, которая была более эффективной и прочной, чем угольная нить. Еще в ту же дату, годом ранее, в 1878 году, Карл Бенц подал заявку на патент на надежный двухтактный газовый двигатель, и патент был одобрен годом позже, в 1879 году. В 1907 году в Нью-Йорке на Таймс-сквер впервые упал подсвеченный шар, обычай, который стал символом новогодней ночи. В 1853 году в южном Лондоне состоялся ужин внутри модели игуанодона в натуральную величину, крупного динозавра, созданного Уотерхаусом Хокинсом и сэром Ричардом Оуэном. 31 декабря 1995 года был опубликован последний комикс «Кельвин и Хоббс». В 1956 году в Бухаресте вышла в эфир премьера румынского телевидения, в 1961 году государственное телевидение Ирландии начало свое национальное вещание, а в 1968 году впервые взлетел Ту-144, первый в мире сверхзвуковой гражданский пассажирский самолет. По сей день светильники в стиле Эдисона возвращаются в моду в оформлении ресторанов и домов.",
+     "questions": [
+      "Как освещали дом, когда вы были молоды, до того как электрические лампочки появились повсюду?",
+      "Какое изобретение, по вашему мнению, больше всего изменило повседневную жизнь?",
+      "Как вы отмечаете конец года и что бы вы хотели взять с собой в новый год?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Представил ли Эдисон освещение публике?",
+       "Произошло ли это в 1879 году?",
+       "Упал ли шар на Таймс-сквер в 1907 году?"
+      ],
+      "medium": [
+       "Кто представил публике освещение на лампах накаливания?",
+       "Что упало на Таймс-сквер в 1907 году?",
+       "На какой двигатель Бенц подал заявку на патент?"
+      ],
+      "hard": [
+       "В каком месяце впервые была продемонстрирована лампа с угольной нитью?",
+       "В каком году изобрели вольфрамовую нить?",
+       "В каком году был опубликован последний комикс «Кельвин и Хоббс»?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Hoy en la historia: 31 de diciembre - La bombilla de Edison y la bola en Times Square",
+     "easy": "El 31 de diciembre de 1879 se demostró una bombilla.\nEdison la presentó al público.\nEsto ocurrió en la ciudad de Menlo Park.\nEn 1907 cayó una bola en Times Square.\nAsí celebran allí el Año Nuevo.",
+     "medium": "El 31 de diciembre de 1879, Thomas Edison presentó al público, en Menlo Park en el estado de Nueva Jersey, iluminación con bombillas incandescentes. En ese mismo año también salieron a la venta las bombillas de carbón. En 1907 descendió por primera vez la bola iluminada en Times Square en Nueva York, en la Nochevieja. También en la misma fecha, en 1878, Karl Benz presentó una solicitud de patente para un motor de gas potente y fiable, y la patente fue aprobada al año siguiente. En 1853 se celebró en el sur de Londres una cena dentro de un modelo a tamaño real de un Iguanodon, un gran dinosaurio, y en 1995 se publicó el último cómic de «Calvin y Hobbes».",
+     "hard": "El 31 de diciembre de 1879, Thomas Edison presentó al público, en Menlo Park, en el estado de Nueva Jersey, iluminación con bombillas incandescentes. En octubre de ese mismo año se demostró por primera vez una bombilla con un filamento de carbono, y ese mismo año salió a la venta. En 1904, Alexander Just y Franz Hanaman, dos austrohúngaros, inventaron un filamento de tungsteno, que era más eficiente y resistente que el filamento de carbono. También en la misma fecha, un año antes, en 1878, Karl Benz solicitó una patente para un motor de gas de dos tiempos fiable, y la patente fue aprobada un año después, en 1879. En 1907 descendió por primera vez la esfera luminosa en Times Square de Nueva York, una costumbre que se convirtió en símbolo de la Nochevieja. En 1853 se celebró en el sur de Londres una cena dentro de un modelo a tamaño real de un Iguanodon, un gran dinosaurio, creado por Waterhouse Hawkins y Sir Richard Owen. El 31 de diciembre de 1995 se publicó el último cómic de \"Calvin y Hobbes\". En 1956 se emitió en Bucarest el estreno de la televisión rumana, en 1961 la televisión estatal de Irlanda comenzó sus emisiones nacionales, y en 1968 despegó por primera vez el Túpolev Tu-144, el primer avión de pasajeros civil supersónico del mundo. Hasta hoy, las bombillas al estilo Edison vuelven a estar de moda en el diseño de restaurantes y hogares.",
+     "questions": [
+      "¿Cómo se iluminaba una casa cuando ustedes eran jóvenes, antes de que hubiera bombillas eléctricas en todas partes?",
+      "¿Qué invento creen ustedes que cambió más la vida cotidiana?",
+      "¿Cómo celebran ustedes el fin de año, y qué les gustaría llevarse con ustedes al año nuevo?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Presentó Edison iluminación al público?",
+       "¿Ocurrió esto en 1879?",
+       "¿Cayó la esfera en Times Square en 1907?"
+      ],
+      "medium": [
+       "¿Quién presentó iluminación con bombillas incandescentes al público?",
+       "¿Qué cayó en Times Square en 1907?",
+       "¿De qué motor solicitó Benz la patente?"
+      ],
+      "hard": [
+       "¿En qué mes se demostró por primera vez una bombilla con un filamento de carbono?",
+       "¿En qué año se inventó el filamento de tungsteno?",
+       "¿En qué año se publicó el último cómic de Calvin y Hobbes?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-31-birthdays-1",
@@ -252,7 +791,115 @@
    "ts": 1798670927,
    "people": [
     "סילבסטרה רבולטאס"
-   ]
+   ],
+   "tr": {
+    "en": {
+     "title": "Born on 31 December: Silvestre Revueltas, the Mexican composer of \"Sensemayá\"",
+     "easy": "Silvestre Revueltas was born on 31 December 1899.\nHe was born in Mexico.\nHe was a composer, violinist and conductor.\nHe wrote the piece Sensemayá.\nHe passed away in the year 1940.",
+     "medium": "Silvestre Revueltas was born on 31 December 1899 in the city of Santiago Papasquiaro in Mexico. He was a composer, violinist and conductor, and studied at the National Conservatory in Mexico City and the Chicago Musical College. His masterpiece is \"Sensemayá\" for orchestra, from 1938. He also wrote film music, including \"Redes\" from 1935. His brother Fermín was a painter and his sister Rosaura was an actress and dancer. In 1929, Carlos Chávez invited him to be assistant conductor of the National Orchestra of Mexico. Revueltas passed away in 1940, at the age of 40. His younger brother José was a well-known writer.",
+     "hard": "Silvestre Revueltas was born on 31 December 1899 in the city of Santiago Papasquiaro in the state of Durango in Mexico, thus born to one of the most creative families in the country: his brother Fermín was a painter, his sister Rosaura an actress and dancer, and his younger brother José a well-known writer. He studied at the National Conservatory in Mexico City, at the university in Texas and at the Chicago Musical College, and played the violin in concerts. In 1929, the composer Carlos Chávez invited him to be assistant conductor of the National Symphony Orchestra of Mexico, and he served in the position until 1935. His masterpiece, \"Sensemayá\" for orchestra, was written in 1938. He also wrote film music, including the film \"Redes\" from 1935, three string quartets in the years 1930 to 1931, and a 1936 ballet named \"The Little Traveling Frog\". In the film \"Let's Go with Pancho Villa\" he appeared briefly as a pianist in a bar, holding a sign asking not to shoot the pianist. In 1938, he wrote a song for voice and piano to words by the poet Langston Hughes, and was also a violin teacher. He married twice, in 1922 and in 1930, and his nephew Román Revueltas is a violinist and conductor. In 1976, his remains were transferred to the Rotunda of Illustrious Persons in Mexico City. Revueltas passed away in 1940 in Mexico City, at the age of 40.",
+     "questions": [
+      "What music did you love listening to in your youth?",
+      "Did you ever play a musical instrument, or sing in a choir?",
+      "Which film do you remember because of its music?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was Revueltas born in Mexico?",
+       "Was he a composer?",
+       "Did he write the piece Sensemayá?"
+      ],
+      "medium": [
+       "In what year was Revueltas born?",
+       "What was his brother Fermin?",
+       "Which work is considered his masterpiece?"
+      ],
+      "hard": [
+       "Who invited Revueltas to be an assistant conductor in 1929?",
+       "Until which year did he serve as assistant conductor?",
+       "What does he hold in the scene in the movie about Pancho Villa?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Родился 31 декабря: Сильвестре Ревуэльтас, мексиканский композитор «Сенсмая»",
+     "easy": "Сильвестре Ревуэльтас родился 31 декабря 1899 года.\nОн родился в Мексике.\nОн был композитором, скрипачом и дирижером.\nОн написал произведение «Сенсмая».\nОн скончался в 1940 году.",
+     "medium": "Сильвестре Ревуэльтас родился 31 декабря 1899 года в городе Сантьяго-Папаскьяро в Мексике. Он был композитором, скрипачом и дирижером, учился в Национальной консерватории в Мехико и в Музыкальном колледже в Чикаго. Его шедевр — «Сенсмая» для оркестра, 1938 года. Он также писал музыку для фильмов, среди них «Редс» 1935 года. Его брат Фермин был художником, а сестра Росура — актрисой и танцовщицей. В 1929 году Карлос Чавес пригласил его стать ассистентом дирижера в Национальном оркестре Мексики. Ревуэльтас скончался в 1940 году, в возрасте 40 лет. Его младший брат Хосе был известным писателем.",
+     "hard": "Сильвестре Ревуэльтас родился 31 декабря 1899 года в городе Сантьяго-Папаскьяро в штате Дуранго в Мексике, родившись таким образом в одной из самых творческих семей страны: его брат Фермин был художником, сестра Росура — актрисой и танцовщицей, а младший брат Хосе — известным писателем. Он учился в Национальной консерватории в Мехико, в университете в Техасе и в Музыкальном колледже в Чикаго, а также играл на скрипке на концертах. В 1929 году композитор Карлос Чавес пригласил его стать ассистентом дирижера в Национальном симфоническом оркестре Мексики, и он занимал эту должность до 1935 года. Его шедевр, «Сенсмая» для оркестра, был написан в 1938 году. Он также писал музыку для кино, включая фильм «Редс» 1935 года, три струнных квартета в период с 1930 по 1931 год и балет 1936 года под названием «Путешествующая лягушонок». В фильме «Пойдем с Панчо Вильей» он на мгновение появился в роли пианиста в баре, держа табличку с просьбой не стрелять в пианиста. В 1938 году он написал песню для голоса и фортепиано на стихи поэта Лэнгстона Хьюза, а также был преподавателем игры на скрипке. Он был женат дважды, в 1922 и 1930 годах, а его племянник Роман Ревуэльтас — скрипач и дирижер. В 1976 году его останки были перенесены в Ротонду выдающихся деятелей в Мехико. Ревуэльтас скончался в 1940 году в Мехико, в возрасте 40 лет.",
+     "questions": [
+      "Какую музыку вы любили слушать в молодости?",
+      "Играли ли вы когда-нибудь на музыкальном инструменте или пели в хоре?",
+      "Какой фильм запомнился вам благодаря своей музыке?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Родился ли Ревуэльтас в Мексике?",
+       "Был ли он композитором?",
+       "Написал ли он произведение «Сенсмая»?"
+      ],
+      "medium": [
+       "В каком году родился Ревуэльтас?",
+       "Кем был его брат Фермин?",
+       "Какое произведение считается его шедевром?"
+      ],
+      "hard": [
+       "Кто пригласил Ревуэласа вторым дирижером в 1929?",
+       "До какого года он работал вторым дирижером?",
+       "Что он держит в сцене в фильме о Панчо Вилье?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Nacido el 31 de diciembre: Silvestre Revueltas, el compositor mexicano de \"Sensemayá\"",
+     "easy": "Silvestre Revueltas nació el 31 de diciembre de 1899.\nNació en México.\nFue compositor, violinista y director de orquesta.\nEscribió la obra Sensemayá.\nFalleció en el año 1940.",
+     "medium": "Silvestre Revueltas nació el 31 de diciembre de 1899 en la ciudad de Santiago Papasquiaro en México. Fue compositor, violinista y director de orquesta, y estudió en el Conservatorio Nacional en Ciudad de México y en el Colegio de Música en Chicago. Su obra maestra es \"Sensemayá\" para orquesta, de 1938. También escribió música para películas, entre ellas \"Redes\" de 1935. Su hermano Fermín fue pintor y su hermana Rosaura fue actriz y bailarina. En 1929 lo invitó Carlos Chávez a ser director asistente en la Orquesta Nacional de México. Revueltas falleció en 1940, a la edad de 40 años. Su hermano menor José fue un escritor conocido.",
+     "hard": "Silvestre Revueltas nació el 31 de diciembre de 1899 en la ciudad de Santiago Papasquiaro en el estado de Durango en México, y así nació en una de las familias más creativas del país: su hermano Fermín fue pintor, su hermana Rosaura actriz y bailarina, y su hermano menor José un escritor conocido. Estudió en el Conservatorio Nacional en Ciudad de México, en la universidad en Texas y en el Colegio de Música en Chicago, y tocó el violín en conciertos. En 1929 lo invitó el compositor Carlos Chávez a ser director asistente en la Orquesta Sinfónica Nacional de México, y ocupó el cargo hasta 1935. Su obra maestra, \"Sensemayá\" para orquesta, fue escrita en 1938. También escribió música para el cine, entre ellas la película \"Redes\" de 1935, tres cuartetos de cuerda entre los años 1930 y 1931 y un ballet de 1936 titulado \"El renacuajo paseador\". En la película \"¡Vámonos con Pancho Villa!\" apareció un momento como pianista en un bar, sosteniendo un cartel que pide no disparar al pianista. En 1938 escribió una canción para voz y piano sobre letras del poeta Langston Hughes, y también fue profesor de violín. Se casó dos veces, en 1922 y en 1930, y su sobrino Román Revueltas es violinista y director de orquesta. En 1976 sus restos fueron trasladados a la Rotonda de las Personas Ilustres en Ciudad de México. Revueltas falleció en 1940 en Ciudad de México, a la edad de 40 años.",
+     "questions": [
+      "¿Qué música les gustaba escuchar a ustedes en su juventud?",
+      "¿Tocaron ustedes alguna vez un instrumento musical, o cantaron en un coro?",
+      "¿Qué película recuerdan ustedes debido a su música?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Nació Revueltas en México?",
+       "¿Fue él compositor?",
+       "¿Escribió él la obra Sensemayá?"
+      ],
+      "medium": [
+       "¿En qué año nació Revueltas?",
+       "¿Qué era su hermano Fermín?",
+       "¿Qué obra se considera su obra maestra?"
+      ],
+      "hard": [
+       "¿Quién contrató a Revueltas para ser director asistente en 1929?",
+       "¿Hasta qué año ejerció como director asistente?",
+       "¿Qué sostiene en la escena de la película sobre Pancho Villa?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-31-health-1",
@@ -291,7 +938,115 @@
    ],
    "verified": true,
    "date": "2026-12-31",
-   "ts": 1798670927
+   "ts": 1798670927,
+   "tr": {
+    "en": {
+     "title": "Interesting information: What sets apart 80-year-olds who remember like young people",
+     "easy": "Researchers tested 80-year-old people with excellent memory.\nTheir brains were found to have more young nerve cells.\nIn Alzheimer's patients, there are fewer such cells.\nThe study was published in the journal Nature.\nThis is not a treatment yet, just a finding.",
+     "medium": "Researchers, including Prof. Orly Lazarov from the University of Illinois at Chicago, tested people over age 80 whose memory is as sharp as that of young people. In the study published in the past year in the journal \"Nature\", tissue samples were tested from an area called the hippocampus, which is important for memory, from healthy young people, healthy seniors, and Alzheimer's patients. In Alzheimer's patients, fewer young nerve cells were found, and in the 80-year-olds with the excellent memory, more were found. According to Lazarov, there was twice the creation of new nerve cells in them. The researchers emphasize that this is a preliminary finding and there is no treatment from it yet.",
+     "hard": "In a study published in the past year in the scientific journal \"Nature\", researchers, including Prof. Orly Lazarov from the University of Illinois at Chicago, who received her doctorate from the Weizmann Institute, tested a special group: people over age 80 whose memory for everyday events is as sharp as that of young people. According to the article, less than 5% of the population reach age 80 with such sharpness. The researchers tested tissue samples taken after death from a brain area called the hippocampus, which is important for memory, and analyzed about 356 thousand cell nuclei. In Alzheimer's patients, a decrease in the number of young nerve cells was found, whereas in the 80-year-olds with the excellent memory, an increase was found. According to Lazarov, there was twice the creation of new nerve cells in them compared to other healthy adults. The researchers also tested a mechanism that determines which genes are open for use. In people at very early stages of the disease, a \"locking\" of genes was found in those brain areas, even before impairment in function. The researchers emphasize that the study tested only a single moment, in samples from people who passed away and in a relatively small number, and therefore there are no special recommendations yet. General health, nutrition, movement, and activity that challenges the brain are considered good help.",
+     "questions": [
+      "What do you do to keep your memory?",
+      "Which childhood memory is still vivid for you in detail?",
+      "What new thing would you like to learn, even now?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Did the researchers test 80-year-old people?",
+       "Is there already a treatment according to the study?",
+       "Was the study published in a scientific journal?"
+      ],
+      "medium": [
+       "Which brain area was tested in the study?",
+       "Who is the researcher that led the study?",
+       "What was found in the 80-year-olds with the excellent memory?"
+      ],
+      "hard": [
+       "How many cell nuclei were approximately analyzed?",
+       "What percentage of the population reach age 80 with such sharpness?",
+       "What caveats did the researchers mention?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Интересная информация: что отличает 80-летних, которые помнят все как молодые",
+     "easy": "Ученые обследовали 80-летних людей с отличной памятью.\nВ их мозге было обнаружено больше молодых нервных клеток.\nУ больных болезнью Альцгеймера таких клеток меньше.\nИсследование было опубликовано в журнале Nature.\nЭто пока не лечение, а лишь находка.",
+     "medium": "Ученые, в том числе проф. Орли Лазров из Иллинойского университета в Чикаго, обследовали людей старше 80 лет, чья память остра, как у молодых. В исследовании, опубликованном в прошлом году в журнале Nature, были изучены образцы тканей из области под названием гиппокамп, которая важна для памяти, — у здоровых молодых людей, здоровых пожилых людей и больных болезнью Альцгеймера. У больных болезнью Альцгеймера было обнаружено меньше молодых нервных клеток, а у 80-летних с прекрасной памятью — больше. По словам Лазров, у них наблюдалось в два раза больше образование новых нервных клеток. Ученые подчеркивают, что это предварительное открытие и лечения на его основе пока нет.",
+     "hard": "В исследовании, опубликованном в прошлом году в научном журнале Nature, ученые, среди которых была проф. Орли Лазров из Иллинойского университета в Чикаго, получившая докторскую степень в Институте Вейצмана, обследовали особую группу: людей старше 80 лет, память которых на повседневные события остра, как у молодых. Согласно статье, менее 5% населения доживают до 80 лет с такой остротой ума. Ученые исследовали образцы тканей, взятые после смерти из области мозга под названием гиппокамп, которая важна для памяти, и проанализировали около 356 тысяч клеточных ядер. У больных болезнью Альцгеймера было обнаружено сокращение числа молодых нервных клеток, в то время как у 80-летних с превосходной памятью было обнаружено увеличение. По словам Лазров, у них наблюдалось в два раза больше образование новых нервных клеток по сравнению с другими здоровыми взрослыми. Ученые также исследовали механизм, определяющий, какие гены открыты для использования. У людей на очень ранних стадиях болезни было обнаружено «замыкание» генов в этих областях мозга еще до нарушения функций. Ученые подчеркивают, что исследование изучало лишь один момент времени, на образцах умерших людей и в сравнительно небольшом количестве, поэтому никаких особых рекомендаций пока нет. Общее здоровье, питание, движение и деятельность, которая бросает вызов мозгу, считаются хорошим подспорьем.",
+     "questions": [
+      "Что вы делаете, чтобы сохранить свою память?",
+      "Какое детское воспоминание все еще живо в вашей памяти во всех деталях?",
+      "Чему новому вы хотели бы научиться, даже сейчас?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Проверяли ли ученые 80-летних людей?",
+       "Существует ли уже лечение на основе исследования?",
+       "Было ли исследование опубликовано в научном журнале?"
+      ],
+      "medium": [
+       "Какая область мозга проверялась в исследовании?",
+       "Какой исследователь руководил исследованием?",
+       "Что было обнаружено у 80-летних людей с превосходной памятью?"
+      ],
+      "hard": [
+       "Сколько примерно клеточных ядер было проанализировано?",
+       "Какой процент населения доживает до 80 лет с такой остротой ума?",
+       "Какие оговорки отметили ученые?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Información interesante: qué distingue a las personas de 80 años que recuerdan como jóvenes",
+     "easy": "Investigadores examinaron a personas de 80 años con memoria excelente.\nEn sus cerebros se encontraron más células nerviosas jóvenes.\nEn los enfermos de Alzheimer hay menos células de este tipo.\nLa investigación fue publicada en la revista Nature.\nEsto aún no es un tratamiento, sino solo un hallazgo.",
+     "medium": "Investigadores, entre ellos la prof. Orly Lazarov de la Universidad de Illinois en Chicago, examinaron a personas de más de 80 años cuya memoria es tan aguda como la de los jóvenes. En el estudio publicado en el último año en la revista \"Nature\" se examinaron muestras de tejido de una zona llamada hipocampo, que es importante para la memoria, también de jóvenes sanos, ancianos sanos y enfermos de Alzheimer. En los enfermos de Alzheimer se encontraron menos células nerviosas jóvenes, y en los de 80 años con memoria excelente se encontraron más. Según Lazarov, hubo en ellos el doble de creación de células nerviosas nuevas. Los investigadores enfatizan que este es un hallazgo preliminar y que todavía no hay un tratamiento basado en él.",
+     "hard": "En un estudio publicado en el último año en la revista científica \"Nature\", investigadores, entre ellos la prof. Orly Lazarov de la Universidad de Illinois en Chicago, que obtuvo su doctorado en el Instituto Weizmann, examinaron un grupo especial: personas de más de 80 años cuya memoria de eventos cotidianos es tan aguda como la de los jóvenes. Según el artículo, menos del 5% de la población llega a la edad de 80 años con tal agudeza. Los investigadores examinaron muestras de tejido tomadas después de la muerte de una zona en el cerebro llamada hipocampo, que es importante para la memoria, y analizaron unos 356 mil núcleos celulares. En los enfermos de Alzheimer se encontró una disminución en el número de células nerviosas jóvenes, mientras que en los de 80 años con la memoria excelente se encontró un aumento. Según Lazarov, hubo en ellos el doble de creación de células nerviosas nuevas en comparación con otros adultos sanos. Los investigadores también examinaron un mecanismo que determina qué genes están abiertos para su uso. En personas en etapas muy tempranas de la enfermedad se encontró un \"bloqueo\" de genes en esas áreas del cerebro, incluso antes de que hubiera daños en la función. Los investigadores enfatizan que el estudio examinó un solo momento, en muestras de personas que fallecieron y en un número relativamente pequeño, por lo que todavía no hay recomendaciones especiales. La salud general, la nutrición, el movimiento y la actividad que desafía al cerebro se consideran una buena ayuda.",
+     "questions": [
+      "¿Qué hacen ustedes para cuidar su memoria?",
+      "¿Qué recuerdo de la infancia sigue vivo en ustedes con detalle?",
+      "¿Qué cosa nueva les gustaría aprender, incluso ahora?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Examinaron los investigadores a personas de 80 años?",
+       "¿Ya existe un tratamiento según la investigación?",
+       "¿Fue publicada la investigación en una revista científica?"
+      ],
+      "medium": [
+       "¿Qué zona del cerebro fue examinada en la investigación?",
+       "¿Quién es la investigadora que encabezó la investigación?",
+       "¿Qué se encontró en las personas de 80 años con memoria excelente?"
+      ],
+      "hard": [
+       "¿Cuántos núcleos celulares aproximadamente fueron analizados?",
+       "¿Qué porcentaje de la población llega a la edad de 80 años con tal agudeza?",
+       "¿Qué salvedades señalaron los investigadores?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-30-israel-1",
