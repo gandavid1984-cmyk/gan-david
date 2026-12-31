@@ -46,7 +46,115 @@
    ],
    "verified": true,
    "date": "2027-01-01",
-   "ts": 1798758300
+   "ts": 1798758300,
+   "tr": {
+    "en": {
+     "title": "Minister Elazar Stern resigned from the Knesset, Liat Pollak-David will enter in his place",
+     "easy": "Minister Elazar Stern resigned from the Knesset.\nA new Knesset member will enter in his place.\nHer name is Liat Pollak-David.\nShe is 43 years old and lives in Tel Aviv-Jaffa.\nShe is married and a mother of three.\nShe is a foreign policy expert.",
+     "medium": "Minister of Agriculture Elazar Stern resigned from his membership in the Knesset. The person who will enter the Knesset in his place and be sworn in as a Knesset member is Liat Pollak-David from the Yashar party. Pollak-David, 43, is married and a mother of three, and lives in Tel Aviv-Jaffa. She is an international strategic consultant and a foreign policy expert. She is a co-founder of the \"Regional Security Coalition\" and a board member of the Israel-Gulf States Chamber of Commerce. In 2025, she won the \"Dvora Forum\" badge. The date of the swearing-in has not yet been published. Pollak-David has more than a decade of experience in consulting for governments, heads of state, and companies, and she was placed 25th on the party list.",
+     "hard": "Minister of Agriculture and Food Security Elazar Stern resigned from his membership in the Knesset, as part of what is called the Norwegian Law. Liat Pollak-David, who was placed 25th on the Yashar party list, will enter the Knesset in his place. She will be the 14th Knesset member to enter the 26th Knesset in this way, following 13 Knesset members who entered this way until today. Among the recent ones who entered this way: 24-year-old Shay Fischer from Yashar, who replaced Minister Yoram Cohen, and Mordan Zar Katznestein from The Democrats, who replaced Minister Golan. Pollak-David will be sworn in as a Knesset member in Stern's place. It was not reported what the fate of the Minister of Agriculture position will be. Pollak-David, 43, is married and a mother of three, and lives in Tel Aviv-Jaffa. She is an international strategic consultant and a foreign policy expert, with more than a decade of experience in consulting for governments, heads of state, and companies around the world. In the past she worked at Tony Blair's consulting firm and at KPMG. She is a co-founder of the \"Regional Security Coalition\", a board member of the Israel-Gulf States Chamber of Commerce, and won the \"Dvora Forum\" badge in 2025. The swearing-in date was not published, and no responses from Stern, Pollak-David, or the party were brought.",
+     "questions": [
+      "How do you feel when a new person enters a public office? Explain.",
+      "What experience do you think is important for a Knesset member? Why?",
+      "Have you known a woman who reached a public office? Tell about her."
+     ],
+     "qlevels": {
+      "easy": [
+       "Did Elazar Stern resign from the Knesset?",
+       "Does Liat Pollak-David live in Tel Aviv-Jaffa?",
+       "Is she 43 years old?"
+      ],
+      "medium": [
+       "Who will enter the Knesset in place of Elazar Stern?",
+       "In what year did Pollak-David win the \"Dvora Forum\" badge?",
+       "Which party is she from?"
+      ],
+      "hard": [
+       "In which place on the Yashar list was Pollak-David placed?",
+       "How many Knesset members entered the 26th Knesset via the Norwegian Law before that?",
+       "In which consulting companies did she work in the past?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Министр Эльазар Штерн ушел в отставку из Кнессета, Лиан Поляк-Давид войдет вместо него",
+     "easy": "Министр Эльазар Штерн ушел в отставку из Кнессета.\nВместо него войдет новый депутат Кнессета.\nЕе зовут Лиан Поляк-Давид.\nЕй 43 года, она проживает в Тель-Авиве-Яффо.\nОна замужем и мать троих детей.\nОна специалист по внешней политике.",
+     "medium": "Министр сельского хозяйства Эльазар Штерн подал в отставку с поста депутата Кнессета. Тем, кто войдет в Кнессет вместо него и принесет присягу в качестве депутата Кнессета, станет Лиан Поляк-Давид из партии «Яшар». Поляк-Давид 43 года, она замужем, мать троих детей, проживает в Тель-Авиве-Яффо. Она международный стратегический советник и специалист по внешней политике. Она является соучредителем организации «Коалиция за региональную безопасность» и членом правления Торговой палаты Израиль — страны Персидского залива. В 2025 году она была удостоена знака отличия от «Форума Дворы». Дата приведения к присяге еще не опубликована. У Поляк-Давид есть опыт работы более десяти лет в качестве советника правительств, глав государств и компаний, и она была поставлена на 25-е место в партийном списке.",
+     "hard": "Министр сельского хозяйства и продовольственной безопасности Эльазар Штерн подал в отставку с поста депутата Кнессета в рамках так называемого норвежского закона. Вместо него в Кнессет войдет Лиан Поляк-Давид, которая была поставлена на 25-е место в списке партии «Яшар». Она станет 14-м депутатом Кнессета, вошедшим в 26-й Кнессет таким путем, после 13 депутатов Кнессета, вошедших таким образом по сей день. Среди последних, вошедших таким путем: 24-летняя Ши Фишер из партии «Яшар», заменившая министра Йорама Коэна, и Мордан Зар Кацнештейн из партии «Демократы», заменившая министра Голана. Поляк-Давид будет приведена к присяге в качестве депутата Кнессета вместо Штерна. Не сообщается, какова будет судьба должности министра сельского хозяйства. Поляк-Давид 43 года, она замужем, мать троих детей, проживает в Тель-Авиве-Яффо. Она международный стратегический советник и специалист по внешней политике с опытом работы более десяти лет в консультировании правительств, глав государств и компаний по всему миру. Ранее она работала в консалтинговой компании Тони Блэра и в компании KPMG. Она является соучредителем организации «Коалиция за региональную безопасность», членом правления Торговой палаты Израиль — страны Персидского залива и в 2025 году была удостоена знака отличия от «Форума Дворы». Дата приведения к присяге не опубликована, и не были приведены комментарии Штерна, Поляк-Давид или партии.",
+     "questions": [
+      "Что вы чувствуете, когда новый человек вступает в общественную должность? Обоснуйте.",
+      "Какой опыт, по вашему мнению, важен для депутата Кнессета? Почему?",
+      "Знакомы ли вы с женщиной, которая достигла общественной должности? Расскажите о ней."
+     ],
+     "qlevels": {
+      "easy": [
+       "Ушел ли Эльазар Штерн в отставку из Кнессета?",
+       "Проживает ли Лиан Поляк-Давид в Тель-Авиве-Яффо?",
+       "Ей ли 43 года?"
+      ],
+      "medium": [
+       "Кто войдет в Кнессет вместо Эльазара Штерна?",
+       "В каком году Поляк-Давид была удостоена знака отличия от «Форума Дворы»?",
+       "Из какой она партии?"
+      ],
+      "hard": [
+       "На каком месте в списке партии «Яшар» была поставлена Поляк-Давид?",
+       "Сколько депутатов Кнессета вошли в 26-й Кнессет по норвежскому закону до этого?",
+       "В каких консалтинговых компаниях она работала ранее?"
+      ]
+     }
+    },
+    "es": {
+     "title": "El ministro Elazar Stern dimitió de la Knéset, Lian Polak-David entrará en su lugar",
+     "easy": "El ministro Elazar Stern dimitió de la Knéset.\nEn su lugar entrará una nueva diputada.\nSe llama Lian Polak-David.\nTiene 43 años y vive en Tel Aviv-Yafo.\nEstá casada y es madre de tres.\nEs experta en política exterior.",
+     "medium": "El ministro de Agricultura, Elazar Stern, dimitió de su cargo como miembro de la Knéset. Quien entrará en la Knéset en su lugar y jurará su cargo como diputada es Lian Polak-David, del partido Yashar!. Polak-David tiene 43 años, está casada y es madre de tres, y vive en Tel Aviv-Yafo. Es asesora estratégica internacional y experta en política exterior. Es socia fundadora de la \"Coalición para la Seguridad Regional\" y miembro de la junta directiva de la Cámara de Comercio Israel-Países del Golfo. En el año 2025 recibió la distinción del \"Foro Dvora\". La fecha de la jura aún no ha sido publicada. Polak-David tiene una experiencia de más de una década asesorando a gobiernos, jefes de estado y empresas, y fue situada en el puesto número 25 de la lista del partido.",
+     "hard": "El ministro de Agricultura y Seguridad Alimentaria, Elazar Stern, dimitió de su cargo como miembro de la Knéset, en el marco de lo que se denomina la Ley Noruega. En su lugar entrará en la Knéset Lian Polak-David, quien fue situada en el puesto número 25 de la lista del partido Yashar!. Ella será la diputada número 14 en entrar en la Knéset número 26 de esta manera, después de 13 diputados que entraron así hasta el día de hoy. Entre los últimos en entrar de esta manera: Shay Fisher, de 24 años, de Yashar!, quien reemplazó al ministro Yoram Cohen, y Mordan Zar Katzenstein, de Los Demócratas, quien reemplazó al ministro Golan. Polak-David jurará su cargo como diputada en el lugar de Stern. No se informó cuál será el destino del cargo de ministro de Agricultura. Polak-David tiene 43 años, está casada y es madre de tres, y vive en Tel Aviv-Yafo. Es asesora estratégica internacional y experta en política exterior, con una experiencia de más de una década asesorando a gobiernos, jefes de estado y empresas en todo el mundo. En el pasado trabajó en la empresa de asesoría de Tony Blair y en la empresa KPMG. Es socia fundadora de la \"Coalición para la Seguridad Regional\", miembro de la junta directiva de la Cámara de Comercio Israel-Países del Golfo, y recibió en el año 2025 la distinción del \"Foro Dvora\". La fecha de la jura no fue publicada, y no se presentaron reacciones de Stern, de Polak-David ni del partido.",
+     "questions": [
+      "¿Cómo se sienten ustedes cuando una persona nueva asume un cargo público? Justifiquen.",
+      "¿Qué experiencia consideran ustedes que es importante para una diputada? ¿Por qué?",
+      "¿Conocieron ustedes a una mujer que llegó a un cargo público? Cuéntennos sobre ella."
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Dimitió Elazar Stern de la Knéset?",
+       "¿Vive Lian Polak-David en Tel Aviv-Yafo?",
+       "¿Tiene ella 43 años?"
+      ],
+      "medium": [
+       "¿Quién entrará en la Knéset en lugar de Elazar Stern?",
+       "¿En qué año recibió Polak-David la distinción del \"Foro Dvora\"?",
+       "¿De qué partido es?"
+      ],
+      "hard": [
+       "¿En qué puesto de la lista de Yashar! fue situada Polak-David?",
+       "¿Cuántos diputados entraron en la Knéset número 26 mediante la Ley Noruega antes de eso?",
+       "¿En qué empresas de asesoría trabajó en el pasado?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2027-01-01-israel-2",
@@ -89,7 +197,115 @@
    ],
    "verified": true,
    "date": "2027-01-01",
-   "ts": 1798758300
+   "ts": 1798758300,
+   "tr": {
+    "en": {
+     "title": "Recommendation: The work grant will be paid every quarter, and owners of two apartments will also be eligible",
+     "easy": "The Tax Authority and the Ministry of Finance give recommendations.\nThe recommendations are about the work grant.\nThe grant is intended for workers with low income.\nToday it is paid once a year.\nThe recommendation: pay it every three months.\nOwners of two apartments will also be able to receive it.",
+     "medium": "A joint team of the Tax Authority and the Ministry of Finance recommended changing the work grant. The grant is paid to low-income salaried and self-employed workers, and it is intended to encourage work, reduce gaps, and decrease poverty. Today it is paid once a year, and the team recommends paying it every quarter. The eligible will receive the money for the previous quarter every quarter. It is also recommended to cancel the rule that denies the grant to anyone who owns more than one apartment, so that owners of two apartments will also be able to receive it. The recommendations were submitted to the head of the Tax Authority, and it has not yet been determined when they will take effect.",
+     "hard": "A joint team of the Tax Authority and the Budget Department at the Ministry of Finance submitted a series of recommendations to the Tax Authority Director for changing the work grant, also called negative income tax. The grant is paid to low-income employees and the self-employed, in order to encourage employment, narrow gaps and reduce poverty. To this day it is paid once a year. The team recommends paying it every quarter, and thus the time between work and receiving the benefit will shorten from 18 months to three months. It is also recommended to cancel the current rule that denies eligibility from anyone holding additional real estate beyond a single residential apartment. Instead, it is proposed that anyone whose current income from capital exceeds 120 thousand NIS a year will not be eligible, and thus owners of an additional apartment may also enter the circle of recipients. It is also proposed to have a uniform and simpler offset rule for additional incomes, and a one-time update of the qualifying income ranges. According to the team, simplifying the conditions will create clarity for the public, shortening the wait will strengthen the connection between work and reward, and canceling the real estate restriction will remove complications that do not correctly reflect the economic situation of the grant applicants. These are recommendations only, without amounts and without an entry-into-effect date, and responses from official bodies were not brought.",
+     "questions": [
+      "Have you ever received a benefit or grant? Tell us.",
+      "In your opinion, is payment every three months preferable to payment once a year? Why?",
+      "What do you think is important to help people with low income?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is the grant paid today once a year?",
+       "Is the recommendation to pay every three months?",
+       "Will owners of two apartments also be able to receive it?"
+      ],
+      "medium": [
+       "Who recommended changing the work grant?",
+       "How often do they recommend paying the grant?",
+       "To whom is the grant paid?"
+      ],
+      "hard": [
+       "What is the time between work and receiving the benefit today, and how much will it shorten?",
+       "What is proposed to replace the rule on additional real estate?",
+       "Have the recommendations already entered into effect?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Рекомендация: трудовая гранта будет выплачиваться каждый квартал, и владельцы двух квартир также будут иметь право",
+     "easy": "Налоговое управление и Министерство финансов дают рекомендации.\nРекомендации касаются трудового гранта.\nГрант предназначен для работников с низким доходом.\nСегодня его выплачивают один раз в год.\nРекомендация: выплачивать его каждые три месяца.\nВладельцы двух квартир тоже смогут его получить.",
+     "medium": "Совместная группа Налогового управления и Министерства финансов рекомендовала изменить трудовой грант. Грант выплачивается наемным работникам и индивидуальным предпринимателям с низким доходом, и он призван поощрять труд, сокращать разрывы и уменьшать бедность. Сегодня он выплачивается один раз в год, и группа рекомендует выплачивать его каждый квартал. Имеющие право на получение будут получать деньги за предыдущий квартал каждый квартал. Также рекомендуется отменить правило, лишающее гранта тех, кто владеет более чем одной квартирой, так что владельцы двух квартир тоже смогут его получить. Рекомендации были представлены директору Налогового управления, и еще не определено, когда они вступят в силу.",
+     "hard": "Совместная группа Налогового управления и бюджетного отдела Министерства финансов представила директору Налогового управления ряд рекомендаций по изменению трудового гранта, также известного как отрицательный подоходный налог. Грант выплачивается наемным работникам и индивидуальным предпринимателям с низким доходом в целях поощрения занятости, сокращения социального разрыва и уменьшения бедности. По сей день он выплачивается один раз в год. Группы рекомендует выплачивать его каждый квартал, и таким образом время между работой и получением выплаты сократится с 18 месяцев до трех месяцев. Также рекомендуется отменить текущее правило, которое лишает права на получение гранта тех, кто владеет дополнительной недвижимостью помимо одной жилой квартиры. Вместо этого предлагается, чтобы те, чей текущий доход от капитала превышает 120 тысяч шекелей в год, не имели права на получение, и таким образом владельцы дополнительной квартиры также могут попасть в круг получателей. Также предлагаются более простое и единое правило взаимозачета для дополнительных доходов и разовое обновление диапазонов доходов, дающих право на грант. По словам представителей группы, упрощение условий создаст ясность для общественности, сокращение периода ожидания укрепит связь между трудом и вознаграждением, а отмена ограничения на недвижимость устранит сложности, которые неверно отражают экономическое положение просителей гранта. Речь идет только о рекомендациях, без указания сумм и даты вступления в силу, а реакции официальных лиц не приводятся.",
+     "questions": [
+      "Получали ли вы когда-нибудь льготу или грант? Расскажите.",
+      "Как по вашему мнению, лучше ли выплачивать деньги каждые три месяца, чем один раз в год? Почему?",
+      "Что, по вашему мнению, важно для помощи людям с низким доходом?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Выплачивается ли сегодня грант один раз в год?",
+       "Рекомендуется ли производить выплаты каждые три месяца?",
+       "Смогут ли владельцы двух квартир тоже получить выплату?"
+      ],
+      "medium": [
+       "Кто порекомендовал изменить трудовой грант?",
+       "Как часто рекомендуется выплачивать грант?",
+       "Кому выплачивается грант?"
+      ],
+      "hard": [
+       "Каково время между работой и получением выплаты сегодня и насколько оно сократится?",
+       "Чем предлагается заменить правило о дополнительной недвижимости?",
+       "Вступили ли рекомендации в силу?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Recomendación: la subvención al trabajo se pagará cada trimestre, y también los propietarios de dos viviendas tendrán derecho",
+     "easy": "La Autoridad Fiscal y el Ministerio de Hacienda emiten recomendaciones.\nLas recomendaciones son sobre la subvención al trabajo.\nLa subvención está destinada a trabajadores con ingresos bajos.\nHoy se paga una vez al año.\nLa recomendación: pagarla cada tres meses.\nTambién los propietarios de dos viviendas podrán recibirla.",
+     "medium": "Un equipo conjunto de la Autoridad Fiscal y el Ministerio de Hacienda recomendó modificar la subvención al trabajo. La subvención se paga a empleados y autónomos con ingresos bajos, y su objetivo es fomentar el trabajo, reducir las brechas y disminuir la pobreza. Hoy se paga una vez al año, y el equipo recomienda pagarla cada trimestre. Quienes tengan derecho recibirán cada trimestre el dinero correspondiente al trimestre anterior. Se recomienda además cancelar la norma que priva de la subvención a quien posee más de una vivienda, de modo que también los propietarios de dos viviendas puedan recibirla. Las recomendaciones fueron presentadas al director de la Autoridad Fiscal, y todavía no se ha determinado cuándo entrarán en vigor.",
+     "hard": "Un equipo conjunto de la autoridad fiscal y de la división de presupuestos del ministerio de hacienda presentó al director de la autoridad fiscal una serie de recomendaciones para modificar la subvención laboral, llamada también impuesto sobre la renta negativo. La subvención se paga a empleados y autónomos con ingresos bajos, con el fin de fomentar el empleo, reducir las brechas y disminuir la pobreza. Hasta hoy se paga una vez al año. El equipo recomienda pagarla cada trimestre, y así el tiempo entre el trabajo y la recepción del beneficio se acortará de 18 meses a tres meses. Se recomienda además cancelar la regla actual que niega la elegibilidad a quien posee bienes raíces adicionales más allá de una sola vivienda. En su lugar se propone que quien tenga ingresos corrientes de capital superiores a 120 mil shéquels al año no sea elegible, y así también los propietarios de una vivienda adicional podrían entrar en el grupo de beneficiarios. Se proponen además una regla de compensación uniforme y más sencilla para ingresos adicionales, y una actualización única de los rangos de ingresos elegibles. Según el equipo, la simplificación de las condiciones creará claridad para el público, acortar la espera fortalecerá el vínculo entre el trabajo y la remuneración, y la cancelación de la limitación de bienes raíces eliminará complicaciones que no reflejan correctamente la situación económica de los solicitantes de la subvención. Se trata únicamente de recomendaciones, sin sumas y sin fecha de entrada en vigor, y no se presentaron reacciones de funcionarios oficiales.",
+     "questions": [
+      "¿Alguna vez recibieron un beneficio o una subvención? Cuéntennos.",
+      "¿Creen que el pago cada tres meses es preferible a un pago una vez al año? ¿Por qué?",
+      "¿Qué consideran que es importante para ayudar a las personas con ingresos bajos?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Hoy en día se paga la subvención una vez al año?",
+       "¿La recomendación es pagar cada tres meses?",
+       "¿También los propietarios de dos viviendas podrán recibirla?"
+      ],
+      "medium": [
+       "¿Quién recomendó cambiar la subvención laboral?",
+       "¿Cada cuánto tiempo se recomienda pagar la subvención?",
+       "¿A quién se le paga la subvención?"
+      ],
+      "hard": [
+       "¿Cuál es el tiempo entre el trabajo y la recepción del beneficio hoy, y cuánto se acortará?",
+       "¿Qué se propone para reemplazar la regla sobre bienes raíces adicionales?",
+       "¿Las recomendaciones ya han entrado en vigor?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2027-01-01-world-1",
@@ -132,7 +348,115 @@
    ],
    "verified": true,
    "date": "2027-01-01",
-   "ts": 1798758300
+   "ts": 1798758300,
+   "tr": {
+    "en": {
+     "title": "Storms instead of fireworks: New Year celebrations in Los Angeles canceled",
+     "easy": "New Year celebrations in Los Angeles canceled.\nExtreme weather is expected.\nThe Rose Parade in Pasadena postponed.\nThis is the first time in its history.\nThe parade was founded in 1890.\nThe organizers hope to hold it on Saturday.",
+     "medium": "New Year celebrations in Los Angeles and its surroundings were canceled due to forecasts for extreme weather in southern California. The fireworks show in Marina del Rey was canceled, as well as the traditional street party in Grand Park. The Rose Parade in Pasadena was postponed for the first time in its history. The parade was founded in 1890, and about 3,000 people watched the first parade. This year the 137th parade was supposed to be held, and the organizers hope to hold it on Saturday instead of Friday. Within a few days, an entire month's worth of rain may fall in parts of southern California. The storm is expected to reach its peak during the hours when New Year will be celebrated.",
+     "hard": "In the Los Angeles area, New Year events were canceled due to forecasts for a storm with heavy rain, strong winds and floods. In Marina del Rey, the fireworks show over the water was canceled, and in Grand Park in the city center the traditional street party was canceled. On Catalina Island, the New Year ball, which was supposed to take place for the 53rd time, was canceled, and the mass polar bear plunge on the shores of Santa Barbara will not take place. The Rose Parade in Pasadena, which was supposed to take place on Friday for the 137th time, was postponed for the first time in its history due to the weather. The parade was founded in 1890, and about 3,000 people watched the first parade. It has been canceled up to today four times: three times during World War II and once in 2021 due to COVID-19. Thousands of volunteers decorated the floats with fresh flowers, and on one float alone about 17 thousand roses are supposed to go in. The organizers hope to hold the parade on Saturday, but have not yet committed to it. The Rose Bowl game is expected to take place as planned on Friday afternoon. The authorities in the county issued evacuation orders for hundreds of properties, fearing floods and mudslides, and warned residents not to wait until they see mud or running water in the neighborhood.",
+     "questions": [
+      "Would you go out to celebrate in heavy rain? Why?",
+      "How did you once celebrate a holiday eve or New Year? Tell us.",
+      "What do you think is important when a large event is canceled?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was the parade in Pasadena postponed?",
+       "Is this the first time in its history?",
+       "Was the parade founded in 1890?"
+      ],
+      "medium": [
+       "Where does the Rose Parade take place?",
+       "How many people watched the first parade?",
+       "On which day do the organizers hope to hold it?"
+      ],
+      "hard": [
+       "How many times has the parade been canceled to date, and under what circumstances?",
+       "How many roses are supposed to go onto one stage?",
+       "Which event in Catalina was canceled, and on which time was it supposed to take place?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Штормы вместо фейерверков: празднования Нового года в Лос-Анджелесе отменены",
+     "easy": "Празднования Нового года в Лос-Анджелесе отменены.\nОжидается экстремальная погода.\nПарад роз в Пасадене отложен.\nЭто первый раз в его истории.\nПарад был основан в 1890 году.\nОрганизаторы надеются провести его в субботу.",
+     "medium": "Празднования Нового года в Лос-Анджелесе и его окрестностях отменены из-за прогнозов экстремальной погоды на юге Калифорнии. Фейерверк в Марина-дель-Рей был отменен, как и традиционная уличная вечеринка в Гранд-парке. Парад роз в Пасадене отложен впервые в своей истории. Парад был основан в 1890 году, и за первым парадом наблюдали около 3 000 человек. В этом году должен был пройти 137-й парад, и организаторы надеются провести его в субботу вместо пятницы. В течение считанных дней в некоторых частях юга Калифорнии может выпасть месячная норма осадков. Ожидается, что шторм достигнет своего пика в часы празднования Нового года.",
+     "hard": "В районе Лос-Анджелесе были отменены новогодние мероприятия из-за прогнозов шторма с сильным дождем, порывистым ветром и наводнениями. В Марина-дель-Рей был отменен фейерверк над водой, а в Гранд-парке в центре города была отменена традиционная уличная вечеринка. На острове Каталина был отменен новогодний бал, который должен был состояться в 53-й раз, а массовое купание на пляжах Санта-Барбары не состоится. Парад роз в Пасадене, который должен был пройти в пятницу в 137-й раз, был отложен впервые в своей истории из-за погоды. Парад был основан в 1890 году, и за первым парадом наблюдали около 3 000 человек. До сегодняшнего дня он отменялся четыре раза: три раза во время Второй мировой войны и один раз в 2021 году из-за коронавируса. Тысячи волонтеров украсили платформы свежими цветами, и на одной только этой платформе должно было разместиться около 17 тысяч роз. Организаторы надеются провести парад в субботу, но пока не взяли на себя такие обязательства. Матч Роуз Боул планируется провести по расписанию в пятницу после полудня. Власти округа выпустили приказы об эвакуации для сотен объектов недвижимости из-за опасений наводнений и оползней и предупредили жителей не ждать, пока они увидят грязь или текущую воду в своем районе.",
+     "questions": [
+      "Вышли бы вы праздновать под сильным дождем? Почему?",
+      "Как вы праздновали канун праздника или Новый год раньше? Расскажите.",
+      "Что, по вашему мнению, важно при отмене крупного мероприятия?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Был ли отложен парад в Пасадене?",
+       "Это первый раз в его истории?",
+       "Был ли парад основан в 1890 году?"
+      ],
+      "medium": [
+       "Где проходит парад роз?",
+       "Сколько людей наблюдало за первым парадом?",
+       "В какой день организаторы надеются его провести?"
+      ],
+      "hard": [
+       "Сколько раз парад отменялся до сегодняшнего дня и при каких обстоятельствах?",
+       "Сколько роз должно поместиться на одной сцене?",
+       "Какое мероприятие на Каталине было отменено и каким по счету оно должно было проводиться?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Tormentas en lugar de fuegos artificiales: se cancelaron las celebraciones de Año Nuevo en Los Ángeles",
+     "easy": "Se cancelaron las celebraciones de Año Nuevo en Los Ángeles.\nSe espera clima extremo.\nEl Desfile de las Rosas en Pasadena fue postergado.\nEs la primera vez en su historia.\nEl desfile fue fundado en el año 1890.\nLos organizadores esperan llevarlo a cabo el sábado.",
+     "medium": "Las celebraciones de Año Nuevo en Los Ángeles y sus alrededores fueron canceladas debido a pronósticos de clima extremo en el sur de California. El espectáculo de fuegos artificiales en Marina del Rey fue cancelado, así como la tradicional fiesta callejera en Grand Park. El Desfile de las Rosas en Pasadena fue postergado por primera vez en su historia. El desfile fue fundado en el año 1890, y en el primer desfile presenciaron unas 3.000 personas. Este año se iba a celebrar el desfile número 137, y los organizadores esperan llevarlo a cabo el sábado en lugar del viernes. En pocos días podría caer en partes del sur de California una cantidad de lluvia de todo un mes. Se espera que la tormenta llegue a su punto máximo durante las horas en que se celebrará el Año Nuevo.",
+     "hard": "En la zona de Los Ángeles se cancelaron los eventos de Año Nuevo debido a pronósticos de tormenta con lluvia fuerte, vientos intensos e inundaciones. En Marina del Rey se canceló el espectáculo de fuegos artificiales sobre el agua, y en Grand Park en el centro de la ciudad se canceló la tradicional fiesta callejera. En la Isla Catalina se canceló el baile de Año Nuevo, que iba a realizarse por vez número 53, y el chapuzón masivo en las playas de Santa Bárbara no se llevará a cabo. El Desfile de las Rosas en Pasadena, que iba a realizarse el viernes por vez número 137, fue postergado por primera vez en su historia debido al clima. El desfile fue fundado en el año 1890, y en el primer desfile presenciaron unas 3.000 personas. Ha sido cancelado hasta hoy cuatro veces: tres veces durante la Segunda Guerra Mundial y una vez en 2021 debido al coronavirus. Miles de voluntarios decoraron las carrozas con flores frescas, y solo en una carroza se supone que entrarán unas 17 mil rosas. Los organizadores esperan llevar a cabo el desfile el sábado, pero aún no se han comprometido a ello. El partido de fútbol Americano Rose Bowl se espera que se realice como estaba planeado el viernes por la tarde. Las autoridades del condado emitieron órdenes de evacuación para cientos de propiedades, por temor a inundaciones y deslizamientos de lodo, y advirtieron a los residentes que no esperen hasta ver lodo o agua corriendo en el vecindario.",
+     "questions": [
+      "¿Habrían salido a celebrar bajo lluvia intensa? ¿Por qué?",
+      "¿Cómo celebraron alguna vez una víspera de festivo o Año Nuevo? Cuéntennos.",
+      "¿Qué consideran que es importante cuando se cancela un evento grande?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿El desfile en Pasadena fue postergado?",
+       "¿Es esta la primera vez en su historia?",
+       "¿El desfile fue fundado en el año 1890?"
+      ],
+      "medium": [
+       "¿Dónde se realiza el Desfile de las Rosas?",
+       "¿Cuántas personas presenciaron el primer desfile?",
+       "¿En qué día esperan los organizadores llevarlo a cabo?"
+      ],
+      "hard": [
+       "¿Cuántas veces se ha cancelado el desfile hasta hoy y en qué circunstancias?",
+       "¿Cuántas rosas se supone que deben entrar en un escenario?",
+       "¿Qué evento en Catalina fue cancelado y enésima vez se iba a celebrar?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2027-01-01-weather-1",
@@ -175,7 +499,115 @@
    ],
    "verified": true,
    "date": "2027-01-01",
-   "ts": 1798758300
+   "ts": 1798758300,
+   "tr": {
+    "en": {
+     "title": "The forecast: The rain is weakening, a dry weekend and another winter system next week",
+     "easy": "The rain is weakening.\nThe weekend will be dry.\nIt will be a little warmer.\nA winter system will arrive next week.\n80 millimeters of rain were measured in Tel Aviv.\n30 millimeters fell in Gush Dan in one hour.",
+     "medium": "After several days of rain, the forecast heralds a change. The rains will make way for a dry weekend, with a slight warming and eastern winds in the northern mountains. Another winter system is expected next week. In Gush Dan, 30 millimeters of rain were measured in just one hour. Since the rain started on Monday, 86 millimeters were measured in Majdal Shams in the Golan Heights, which was the champion of the system, and 80 millimeters in Tel Aviv. In the Upper Galilee, 65 millimeters were measured, and in Haifa and the Western Galilee about 60. The rain continued to fall in the early morning hours, but gradually weakened.",
+     "hard": "After heavy rain, the forecast heralds a change. The rains will make way for a dry weekend, with a slight warming and eastern winds in the northern mountains, but another winter system is expected next week. In Gush Dan, 30 millimeters of rain were measured in just one hour. Since the rain started on Monday, 86 millimeters were measured in Majdal Shams in the Golan Heights, which was the champion of the system, and 80 millimeters in Tel Aviv. In the Upper Galilee, at the Mitzpe Horesh station, 65 millimeters were measured, and in Haifa and the Western Galilee about 60. The rain continued to fall in the early morning hours, but gradually weakened. The heat measurements published: in Tel Aviv and Lod 18 degrees, in Haifa and Tiberias 17, in Be'er Sheva 16, in Jerusalem and Safed 12, and in Eilat 20, without specifying whether it is maximum or minimum. In Beit She'an 18 degrees were measured, and in Ein Gedi and Mitzpe Ramon 13. According to Dr. Amir Givati from the Meteorological Service, the night was especially rainy in the center of the country and the southern coast, and the strongest intensities were measured in Gush Dan: in Tel Aviv and Ramat Gan 30 millimeters of rain fell in one hour. The rain is expected to weaken during the day, and the weekend will be without rain. No special warnings were published.",
+     "questions": [
+      "What kind of weather do you like in the winter? Why?",
+      "What do you like to do on a rainy day? Tell us.",
+      "What memory do you have of heavy rain?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Is the rain weakening?",
+       "Will the weekend be dry?",
+       "Will a winter system arrive next week?"
+      ],
+      "medium": [
+       "How many millimeters of rain were measured in Gush Dan in one hour?",
+       "Where was the most rain measured?",
+       "On which day did the rain start?"
+      ],
+      "hard": [
+       "How many millimeters were measured in Tel Aviv since the beginning of the system?",
+       "How many degrees were measured in Eilat?",
+       "What is expected next week?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Прогноз: дождь ослабевает, сухие выходные и еще одна зимняя система на следующей неделе",
+     "easy": "Дождь ослабевает.\nВыходные будут сухими.\nБудет немного теплее.\nНа следующей неделе придет зимняя система.\nВ Тель-Авиве замерено 80 миллиметров дождя.\nВ Гуш-Дан выпало 30 миллиметров за один час.",
+     "medium": "После нескольких дождливых дней прогноз обещает перемены. Дожди уступят место сухим выходным, с небольшим потеплением и восточными ветрами в горах севера. На следующей неделе ожидается еще одна зимняя система. В Гуш-Дан замерено 30 миллиметров дождя всего за один час. С начала дождя в понедельник замерено 86 миллиметров в Мадждаль-Шамсе на Голанских высотах, который стал рекордсменом системы, и 80 миллиметров в Тель-Авиве. В Верхней Галилее замерено 65 миллиметров, а в Хайфе и Западной Галилее около 60. Дождь продолжал идти ранними утренними часами, но постепенно ослабел.",
+     "hard": "После сильного дождя прогноз обещает перемены. Дожди уступят место сухим выходным, с небольшим потеплением и восточными ветрами в горах севера, но на следующей неделе ожидается еще одна зимняя система. В Гуш-Дан замерено 30 миллиметров дождя всего за один час. С начала дождя в понедельник замерено 86 миллиметров в Мадждаль-Шамсе на Голанских высотах, который стал рекордсменом системы, и 80 миллиметров в Тель-Авиве. В Верхней Галилее, на станции Мицпе-Харишим, замерено 65 миллиметров, а в Хайфе и Западной Галилее около 60. Дождь продолжал идти ранними утренними часами, но постепенно ослабел. Опубликованные измерения температуры: в Тель-Авиве и Лоде 18 градусов, в Хайфе и Тверии 17, в Беэр-Шеве 16, в Иерусалиме и Цфате 12, а в Эйлате 20, без уточнения, идет ли речь о максимуме или минимуме. В Бейт-Шеане замерено 18 градусов, а в Эйн-Геди и Мицпе-Рамоне 13. По словам доктора Амира Гевати из Метеорологической службы, ночь была особенно дождливой в центре страны и на южном побережье, а самые сильные интенсивности были замерены в Гуш-Дан: в Тель-Авиве и Рамат-Гане выпало 30 миллиметров дождя за один час. Ожидается, что дождь ослабеет в течение дня, и выходные пройдут без дождя. Особых предупреждений не публиковалось.",
+     "questions": [
+      "Какая погода вам нравится зимой? Почему?",
+      "Что вы любите делать в дождливый день? Расскажите.",
+      "Какое у вас есть воспоминание о сильном дожде?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Ослабевает ли дождь?",
+       "Будут ли выходные сухими?",
+       "Придет ли на следующей неделе зимняя система?"
+      ],
+      "medium": [
+       "Сколько миллиметров дождя замерено в Гуш-Дан за один час?",
+       "Где было замерено больше всего дождя?",
+       "В какой день начался дождь?"
+      ],
+      "hard": [
+       "Сколько миллиметров замерено в Тель-Авиве с начала системы?",
+       "Сколько градусов замерено в Эйлате?",
+       "Что ожидается на следующей неделе?"
+      ]
+     }
+    },
+    "es": {
+     "title": "El pronóstico: la lluvia se debilita, un fin de semana seco y otro sistema invernal la próxima semana",
+     "easy": "La lluvia se debilita.\nEl fin de semana será seco.\nHará un poco más de calor.\nLa próxima semana llegará un sistema invernal.\nEn Tel Aviv se midieron 80 milímetros de lluvia.\nEn Gush Dan cayeron 30 milímetros en una hora.",
+     "medium": "Después de varios días de lluvia, el pronóstico anuncia un cambio. Las lluvias darán paso a un fin de semana seco, con un leve calentamiento y vientos del este en las montañas del norte. La próxima semana se espera otro sistema invernal. En Gush Dan se midieron 30 milímetros de lluvia en una sola hora. Desde que comenzó la lluvia el lunes, se midieron 86 milímetros en Majdal Shams, en los Altos del Golán, que fue la líder del sistema, y 80 milímetros en Tel Aviv. En la Alta Galilea se midieron 65 milímetros, y en Haifa y el oeste de Galilea unos 60. La lluvia siguió cayendo en las primeras horas de la mañana, pero se debilitó gradualmente.",
+     "hard": "Después de una lluvia fuerte, el pronóstico anuncia un cambio. Las lluvias darán paso a un fin de semana seco, con un leve calentamiento y vientos del este en las montañas del norte, pero la próxima semana se espera otro sistema invernal. En Gush Dan se midieron 30 milímetros de lluvia en una sola hora. Desde que comenzó la lluvia el lunes, se midieron 86 milímetros en Majdal Shams, en los Altos del Golán, que fue la líder del sistema, y 80 milímetros en Tel Aviv. En la Alta Galilea, en la estación de Mitzpe Horesh, se midieron 65 milímetros, y en Haifa y el oeste de Galilea unos 60. La lluvia siguió cayendo en las primeras horas de la mañana, pero se debilitó gradualmente. Las mediciones de temperatura publicadas: en Tel Aviv y Lod 18 grados, en Haifa y Tiberíades 17, en Beerseba 16, en Jerusalén y Safed 12, y en Eilat 20, sin especificar si se trata del máximo o del mínimo. En Beit She'an se midieron 18 grados, y en Ein Gedi y Mitzpe Ramon 13. Según el Dr. Amir Givati, del Servicio Meteorológico, la noche fue especialmente lluviosa en el centro del país y en la costa sur, y las intensidades más fuertes se midieron en Gush Dan: en Tel Aviv y Ramat Gan cayeron 30 milímetros de lluvia en una hora. Se espera que la lluvia se debilite durante el día, y el fin de semana será sin lluvia. No se publicaron advertencias especiales.",
+     "questions": [
+      "¿Qué tipo de clima les gusta en invierno? ¿Por qué?",
+      "¿Qué les gusta hacer en un día lluvioso? Cuéntennos.",
+      "¿Qué recuerdo tienen de una lluvia fuerte?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se debilita la lluvia?",
+       "¿Será seco el fin de semana?",
+       "¿Llegará un sistema invernal la próxima semana?"
+      ],
+      "medium": [
+       "¿Cuántos milímetros de lluvia se midieron en Gush Dan en una hora?",
+       "¿Dónde se midió la mayor cantidad de lluvia?",
+       "¿En qué día comenzó la lluvia?"
+      ],
+      "hard": [
+       "¿Cuántos milímetros se midieron en Tel Aviv desde el inicio del sistema?",
+       "¿Cuántos grados se midieron en Eilat?",
+       "¿Qué se espera para la próxima semana?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2027-01-01-onthisday-1",
@@ -218,7 +650,115 @@
    ],
    "verified": true,
    "date": "2027-01-01",
-   "ts": 1798758300
+   "ts": 1798758300,
+   "tr": {
+    "en": {
+     "title": "Today 209 years ago: \"Frankenstein\" was first published",
+     "easy": "On January 1, 1818, a new book was published in London.\nIt was called \"Frankenstein\".\nThe book was written by Mary Shelley.\nShe was 20 years old.\nThe book was published without the author's name.\nOnly 500 copies were printed.",
+     "medium": "On January 1, 1818, the book \"Frankenstein; or, The Modern Prometheus\" was published in London. The book was written by the English author Mary Shelley, and she was then 20 years old. She started writing it in the summer of 1816 near Lake Geneva in Switzerland, at the age of 18, after a ghost story competition was proposed at the villa of the poet Byron. The book was published in three volumes, without the author's name, and only 500 copies of it were printed. It is considered the first science fiction work. On the same date, on January 1, 1773, the hymn \"Amazing Grace\" was heard for the first time in the town of Olney.",
+     "hard": "On 1 January 1818, 209 years ago, the book \"Frankenstein; or, The Modern Prometheus\" was published in London. The book was written by the English author Mary Wollstonecraft Shelley, and she was then 20 years old. She began writing it in the summer of 1816, at the age of 18, near Lake Geneva in Switzerland, at the villa of the poet Byron, where a ghost story competition was proposed. She finished writing in April or May 1817. The book was published in three volumes, the format called in 19th-century Britain a \"three-decker\", and it was dedicated to her father, William Godwin. The introduction was written by Percy Bysshe Shelley. The first edition was by the publisher Lackington, Hughes, Harding, Mavor & Jones in London, and it was anonymous, without the author's name, and only 500 copies were printed. The author's name appeared for the first time in a French translation from 1821, and in 1831 a revised edition was published under her name. On the same date, on 1 January 1773, the hymn \"Amazing Grace\" was heard for the first time in a sermon by John Newton in the town of Olney. Also on the same date, in 1801, Ceres was discovered, the first and largest body known in the asteroid belt, and in 1970 the beginning of \"Unix time\" was set in computers. The book is considered the first science fiction work.",
+     "questions": [
+      "Have you read or seen a movie about Frankenstein? What do you remember?",
+      "In your opinion, what is difficult about writing a book at a young age?",
+      "Which old book do you still love? Why?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was the book \"Frankenstein\" published in London?",
+       "Was Mary Shelley 20 years old?",
+       "Were only 500 copies printed?"
+      ],
+      "medium": [
+       "Who wrote the book?",
+       "Where did she start writing it?",
+       "How many volumes were there in the first edition?"
+      ],
+      "hard": [
+       "To whom was the book dedicated?",
+       "Who wrote the introduction?",
+       "In what year was a revised edition published under the author's name?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Сегодня 209 лет назад: впервые вышел в свет «Франкенштейн»",
+     "easy": "1 января 1818 года в Лондоне вышла новая книга.\nЕе назвали «Франкенштейн».\nКнигу написала Мэри Шелли.\nЕй было 20.\nКнига вышла без имени писательницы.\nБыло напечатано только 500 экземпляров.",
+     "medium": "1 января 1818 года в Лондоне вышла в свет книга «Франкенштейн, или Современный Прометей». Книгу написала английская писательница Мэри Шелли, и ей тогда было 20 лет. Она начала писать ее летом 1816 года возле Женевского озера в Швейцарии, в возрасте 18 лет, после того как было предложено устроить конкурс рассказов о призраках на вилле поэта Байрона. Книга вышла в трех томах, без имени писательницы, и было напечатано всего 500 ее экземпляров. Она считается первым произведением научно-фантастической литературы. В ту же дату, 1 января 1773 года, впервые прозвучал гимн «Омейзинг грейс» в поселке Олни.",
+     "hard": "1 января 1818 года, 209 лет назад, в Лондоне вышла в свет книга «Франкенштейн, или Современный Прометей». Книгу написала английская писательница Мэри Вулстонкрафт Шели, и тогда ей было 20 лет. Она начала писать ее летом 1816 года, в возрасте 18 лет, у озера Женева в Швейцарии, на вилле поэта Байрона, где был предложен конкурс рассказов о призраках. Завершила она работу в апреле или мае 1817 года. Книга вышла в трех томах, в формате, который в Великобритании XIX века назывался «трехэтажным», и она была посвящена ее вилле, Уильяму Годвину. Предисловие написал Перси Биши Шели. Первым издателем было лондонское издательство Lackington, Hughes, Harding, Mavor & Jones, и оно было анонимным, без имени писательницы, и было напечатано всего 500 экземпляров. Имя писательницы впервые появилось во французском переводе 1821 года, а в 1831 году вышло исправленное издание на ее имя. В ту же дату, 1 января 1773 года, впервые прозвучал гимн «О благодать» в проповеди Джона Ньютона в городке Олни. Также в ту же дату, в 1801 году, был открыт Церера, первый и самый крупный известный объект в поясе астероидов, а в 1970 году было установлено начало «эпохи Unix» на компьютерах. Книга считается первым произведением научной фантастики.",
+     "questions": [
+      "Читали ли вы или смотрели фильм о Франкенштейне? Что вам запомнилось?",
+      "Что, по вашему мнению, сложно в написании книги в юном возрасте?",
+      "Какую старую книгу вы все еще любите? Почему?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Вышла ли книга «Франкенштейн» в Лондоне?",
+       "Было ли Мэри Шели 20 лет?",
+       "Было ли напечатано всего 500 экземпляров?"
+      ],
+      "medium": [
+       "Кто написала книгу?",
+       "Где она начала ее писать?",
+       "Сколько томов было в первом издании?"
+      ],
+      "hard": [
+       "Кому была посвящена книга?",
+       "Кто написал предисловие?",
+       "В каком году вышло исправленное издание на имя писательницы?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Hoy hace 209 años: «Frankenstein» se publicó por primera vez",
+     "easy": "El 1 de enero de 1818 se publicó un nuevo libro en Londres.\nSe llamaba «Frankenstein».\nEl libro fue escrito por Mary Shelley.\nElla tenía 20 años.\nEl libro salió sin el nombre de la escritora.\nSe imprimieron solo 500 ejemplares.",
+     "medium": "El 1 de enero de 1818 se publicó en Londres el libro «Frankenstein, o el moderno Prometeo». El libro fue escrito por la escritora inglesa Mary Shelley, quien entonces tenía 20 años. Ella comenzó a escribirlo en el verano de 1816 cerca del lago Lemán en Suiza, a la edad de 18 años, después de que se propusiera un concurso de historias de fantasmas en la villa del poeta Byron. El libro salió en tres volúmenes, sin el nombre de la escritora, y se imprimieron de él solo 500 ejemplares. Es considerado la primera obra de ciencia ficción. En la misma fecha, el 1 de enero de 1773, se escuchó por primera vez el himno «Amazing Grace» en el pueblo de Olney.",
+     "hard": "El 1 de enero de 1818, hace 209 años, se publicó en Londres el libro \"Frankenstein, o el moderno Prometeo\". El libro fue escrito por la autora inglesa Mary Wollstonecraft Shelley, quien entonces tenía 20 años. Empezó a escribirlo en el verano de 1816, a la edad de 18 años, cerca del lago Lemán en Suiza, en la villa del poeta Byron, donde se propuso un concurso de historias de fantasmas. Terminó de escribirlo en abril o mayo de 1817. El libro se publicó en tres volúmenes, el formato llamado en la Gran Bretaña del siglo XIX \"de tres pisos\", y fue dedicado a su padre, William Godwin. El prólogo fue escrito por Percy Bysshe Shelley. La primera edición fue de la editorial Lackington, Hughes, Harding, Mayor y Jones en Londres, y fue anónima, sin el nombre de la autora, y solo se imprimieron 500 ejemplares. El nombre de la autora apareció por primera vez en una traducción al francés de 1821, y en 1831 se publicó una edición corregida a su nombre. En la misma fecha, el 1 de enero de 1773, se escuchó por primera vez el himno \"Amazing Grace\" en un sermón de John Newton en el pueblo de Olney. También en esa fecha, en 1801, fue descubierto Ceres, el primer y mayor cuerpo conocido en el cinturón de asteroides, y en 1970 se estableció el inicio del \"tiempo Unix\" en las computadoras. El libro es considerado la primera obra de ciencia ficción.",
+     "questions": [
+      "¿Han leído o visto alguna película sobre Frankenstein? ¿Qué recuerdan?",
+      "¿Qué creen que es difícil en escribir un libro a una edad temprana?",
+      "¿Qué libro antiguo todavía les gusta? ¿Por qué?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Se publicó el libro \"Frankenstein\" en Londres?",
+       "¿Tenía Mary Shelley 20 años?",
+       "¿Se imprimieron solo 500 ejemplares?"
+      ],
+      "medium": [
+       "¿Quién escribió el libro?",
+       "¿Dónde empezó a escribirlo?",
+       "¿Cuántos volúmenes hubo en la primera edición?"
+      ],
+      "hard": [
+       "¿A quién fue dedicado el libro?",
+       "¿Quién escribió el prólogo?",
+       "¿En qué año se publicó una edición corregida a nombre de la autora?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2027-01-01-birthdays-1",
@@ -269,7 +809,115 @@
     "צ'יונה סוגיהרה",
     "סאטיינדרה נאת' בוס"
    ],
-   "ts": 1798758300
+   "ts": 1798758300,
+   "tr": {
+    "en": {
+     "title": "Born on January 1: Chiune Sugihara and Satyendra Nath Bose",
+     "easy": "Two famous people were born on January 1.\nChiune Sugihara was born in Japan in 1900.\nHe was a diplomat.\nHe gave thousands of transit visas to Jews.\nSatyendra Bose was born in India in 1894.\nHe was a physicist.",
+     "medium": "Chiune Sugihara was born on January 1, 1900 in the Gifu Prefecture in Japan. He was a Japanese diplomat, vice-consul in the city of Kaunas in Lithuania. In the summer of 1940 he issued by hand more than 2,100 transit visas to Jews, and sometimes worked 18 to 20 hours a day. His name was given to a small planet, and in 2001 a park of 200 Japanese cherry trees was planted in Vilnius in his memory. Satyendra Nath Bose was born on January 1, 1894 in Calcutta, India. He was a physicist and mathematician. In 1924 he sent an important article to Einstein, and Einstein translated it into German and saw to its publication.",
+     "hard": "Chiune Sugihara was born on January 1, 1900 in the Gifu Prefecture in Japan. He was a Japanese diplomat, vice-consul in the city of Kaunas in Lithuania. Between July 18 and August 28, 1940 he issued by hand more than 2,100 transit visas to Jews, and sometimes worked 18 to 20 hours a day. He left his position on September 4, 1940, with the closing of the consulate. The number of people saved thanks to the visas is controversial, and estimates range from about 3,000 to about 10,000. His name was given to the small planet 25893 Sugihara, and in 2001 a park of 200 Japanese cherry trees was planted in Vilnius to mark 100 years since his birth. In 2020 Lithuania declared \"Chiune Sugihara Year\". Satyendra Nath Bose was born on January 1, 1894 in Calcutta, today Kolkata in India. He was a physicist and mathematician, and in 1924, when he was a lecturer at the University of Dhaka, he wrote an article about Planck's law and sent it to Einstein. Einstein translated it into German and saw to its publication, and thanks to this Bose worked for two years in laboratories in Europe. The particles called bosons were named after him, and in 1954 he received the Padma Vibhushan award from the government of India. The poet Rabindranath Tagore dedicated his only scientific book to him in 1937.",
+     "questions": [
+      "Which of the two did you know? What did you know about him?",
+      "What person helped others in a difficult time? Tell.",
+      "What in your opinion is needed to help many people?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Was Sugihara born in Japan?",
+       "Was he a diplomat?",
+       "Was Bose born in India?"
+      ],
+      "medium": [
+       "How many visas did Sugihara issue in the summer of 1940?",
+       "To which scientist did Bose send an article?",
+       "In which city in Lithuania did Sugihara serve?"
+      ],
+      "hard": [
+       "How many trees were planted in the park in Vilnius in memory of Sugihara?",
+       "In what year did Bose send the article to Einstein?",
+       "What award did Bose receive from the government of India in 1954?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Родились 1 января: Сюэна СУГИХАРА и Сатьендранат БОЗЕ",
+     "easy": "Два известных человека родились 1 января.\nСюэна Сугихара родился в Японии в 1900.\nОн был дипломатом.\nОн выдал тысячи транзитных виз евреям.\nСатьендранат Бозе родился в Индии в 1894.\nОн был физиком.",
+     "medium": "Сюэна Сугихара родился 1 января 1900 в префектуре Гифу в Японии. Он был японским дипломатом, вице-консулом в городе Каунас в Литве. Летом 1940 он вручную выписал более 2,100 транзитных виз евреям, порой работая по 18 до 20 часов в сутки. Его именем названа малая планета, а в 2001 в Вильнюсе был посажен парк из 200 деревьев японской вишни в его память. Сатьендранат Бозе родился 1 января 1894 в Калькутте в Индии. Он был физиком и математиком. В 1924 он отправил Эйнштейну важную статью, и Эйнштейн перевел ее на немецкий язык и позаботился о ее публикации.",
+     "hard": "Сюэна Сугихара родился 1 января 1900 в префектуре Гифу в Японии. Он был японским дипломатом, вице-консулом в городе Каунас в Литве. В период с 18 июля по 28 августа 1940 выписал вручную более 2,100 транзитных виз евреям, порой работая по 18 до 20 часов в сутки. Он оставил свою должность 4 сентября 1940, с закрытием консульства. Число людей, спасенных благодаря визам, является предметом споров, и оценки колеблются от примерно 3,000 до примерно 10,000. Его именем названа малая планета 25893 Сугихара, а в 2001 в Вильнюсе был посажен парк из 200 деревьев японской вишни в ознаменование 100 лет со дня его рождения. В 2020 Литва объявила «годом Сюэны Сугихары». Сатьендранат Бозе родился 1 января 1894 в Калькутте, ныне Колката в Индии. Он был физиком и математиком, и в 1924, будучи преподавателем в университете Дакки, написал статью о законе Планка и отправил ее Эйнштейну. Эйнштейн перевел ее на немецкий язык и позаботился о ее публикации, и благодаря этому Бозе два года проработал в лабораториях в Европе. Частицы, называемые бозонами, были названы в его честь, а в 1954 он получил от правительства Индии орден «Падма Вибхушан». Поэт Рабиндранат Тагор посвятил ему в 1937 свою единственную научную книгу.",
+     "questions": [
+      "Кого из двоих вы знали? Что вы о нем знали?",
+      "Какой человек помогал другим в трудное время? Расскажите.",
+      "Что, по вашему мнению, нужно, чтобы помогать многим людям?"
+     ],
+     "qlevels": {
+      "easy": [
+       "Родился ли Сугихара в Японии?",
+       "Был ли он дипломатом?",
+       "Родился ли Бозе в Индии?"
+      ],
+      "medium": [
+       "Сколько виз выдал Сугихара летом 1940?",
+       "Какому ученому Бозе отправил статью?",
+       "В каком городе в Литве служил Сугихара?"
+      ],
+      "hard": [
+       "Сколько деревьев было посажено в парке в Вильнюсе в память о Сугихаре?",
+       "В каком году Бозе отправил статью Эйнштейну?",
+       "Какую награду получил Бозе от правительства Индии в 1954?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Nacidos el 1 de enero: Chiune Sugihara y Satyendra Nath Bose",
+     "easy": "Dos personas famosas nacieron el 1 de enero.\nChiune Sugihara nació en Japón en 1900.\nÉl era diplomático.\nDio miles de visados de tránsito a judíos.\nSatyendra Bose nació en la India en 1894.\nÉl era físico.",
+     "medium": "Chiune Sugihara nació el 1 de enero de 1900 en la prefectura de Gifu en Japón. Fue un diplomático japonés, vicecónsul en la ciudad de Kaunas en Lituania. En el verano de 1940 emitió a mano más de 2100 visados de tránsito para judíos, y a veces trabajaba de 18 a 20 horas al día. Su nombre fue dado a un pequeño planeta, y en 2001 se plantó en Vilna un parque de 200 cerezos japoneses en su memoria. Satyendra Nath Bose nació el 1 de enero de 1894 en Calcuta en la India. Fue físico y matemático. En 1924 envió a Einstein un artículo importante, y Einstein lo tradujo al alemán y se encargó de publicarlo.",
+     "hard": "Chiune Sugihara nació el 1 de enero de 1900 en la prefectura de Gifu en Japón. Fue un diplomático japonés, vicecónsul en la ciudad de Kaunas en Lituania. Entre el 18 de julio y el 28 de agosto de 1940 emitió a mano más de 2100 visados de tránsito para judíos, y a veces trabajaba de 18 a 20 horas al día. Dejó su cargo el 4 de septiembre de 1940, con el cierre del consulado. El número de personas que se salvaron gracias a los visados es objeto de controversia, y las estimaciones oscilan entre unos 3000 y unos 10000. Su nombre fue dado al planeta menor 25893 Sugihara, y en 2001 se plantó en Vilna un parque de 200 cerezos japoneses para conmemorar el centenario de su nacimiento. En 2020 Lituania declaró el \"Año de Chiune Sugihara\". Satyendra Nath Bose nació el 1 de enero de 1894 en Calcuta, hoy Kolkata en la India. Fue físico y matemático, y en 1924, cuando era profesor en la Universidad de Daca, escribió un artículo sobre la ley de Planck y se lo envió a Einstein. Einstein lo tradujo al alemán y se encargó de publicarlo, y gracias a eso Bose trabajó dos años en laboratorios en Europa. Las partículas llamadas bosones llevan su nombre, y en 1954 recibió del gobierno de la India la condecoración \"Padma Vibhushan\". El poeta Rabindranath Tagore le dedicó en 1937 su único libro científico.",
+     "questions": [
+      "¿A cuál de los dos conocían? ¿Qué sabían sobre él?",
+      "¿Qué persona ayudó a otros en un momento difícil? Cuéntennos.",
+      "¿Qué creen que se necesita para ayudar a muchas personas?"
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Nació Sugihara en Japón?",
+       "¿Era diplomático?",
+       "¿Nació Bose en la India?"
+      ],
+      "medium": [
+       "¿Cuántos visados emitió Sugihara en el verano de 1940?",
+       "¿A qué científico le envió Bose un artículo?",
+       "¿En qué ciudad de Lituania sirvió Sugihara?"
+      ],
+      "hard": [
+       "¿Cuántos árboles se plantaron en el parque en Vilna en memoria de Sugihara?",
+       "¿En qué año envió Bose el artículo a Einstein?",
+       "¿Qué condecoración recibió Bose del gobierno de la India en 1954?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2027-01-01-culture-1",
@@ -308,7 +956,115 @@
    ],
    "verified": true,
    "date": "2027-01-01",
-   "ts": 1798758300
+   "ts": 1798758300,
+   "tr": {
+    "en": {
+     "title": "2026 Culture Ministry Prizes: Kobi Oshrat and Dorit Reuveni among the winners",
+     "easy": "The Ministry of Culture announced the winners of the prizes.\nKobi Oshrat won the prize named after Arik Einstein.\nHe is a composer and arranger.\nHe composed \"Hallelujah\".\nDorit Reuveni won the lifetime achievement award.\nMore than 70 creators won.",
+     "medium": "The Ministry of Culture announced the winners of its 2026 prizes. Kobi Oshrat won the Arik Einstein Prize for veteran artists in the field of Hebrew song, together with HaParvarim, Ori Harpaz, and Yossi Huri. The judges wrote that Oshrat composed and arranged hundreds of songs that accompanied generations of Israelis, combining popularity with quality. He is the composer of \"Hallelujah\". Dorit Reuveni will receive the Culture and Art Council lifetime achievement award, and Shosha Goren, Ora Morag, and Eli Shamir also won lifetime achievement awards. In total, more than 70 creators in music, literature, dance, and art won this year.",
+     "hard": "The Ministry of Culture announced on Thursday the winners of its 2026 prizes. Kobi Oshrat, the composer of \"Hallelujah\", won the Arik Einstein Prize for veteran artists in the field of Hebrew song, together with HaParvarim, Ori Harpaz, and Yossi Huri. The judges wrote that Oshrat composed and arranged hundreds of songs that accompanied generations of Israelis, combining popularity with quality. He is planning a show on 24 January at Beit HaHayal, with fellow artists who volunteered to participate. Dorit Reuveni, whose performances include \"Hayom Hayom\", \"HaIsh Min HaBik'a\", and \"Yesh Prachim\", will receive the Culture and Art Council lifetime achievement award. Additional lifetime achievement awards will be presented to Shosha Goren, Ora Morag, and Eli Shamir. In total, more than 70 creators in the fields of music, literature, dance, and art won this year. On Monday, the winners of the film prizes were also published. Culture Minister Gilad Kariv said that the culture world has undergone severe upheavals, and that he sees it as a duty to increase the culture budget in the coming years. The ministry's announcement, published on 31 December 2026, includes a full list of the winners of the Ministry of Culture 2026 prizes in music, literature, dance, art, and theater.",
+     "questions": [
+      "Which song by Kobi Oshrat or Dorit Reuveni do you remember? Tell about it.",
+      "Which Israeli song accompanied you in life? Why?",
+      "In your opinion, is it important to give prizes to veteran creators? Explain."
+     ],
+     "qlevels": {
+      "easy": [
+       "Did Kobi Oshrat win a prize?",
+       "Did he compose \"Hallelujah\"?",
+       "Did more than 70 creators win?"
+      ],
+      "medium": [
+       "After whom is the prize received by Kobi Oshrat named?",
+       "Who won the Culture and Art Council lifetime achievement award?",
+       "Who announced the winners?"
+      ],
+      "hard": [
+       "Who won the Hebrew song prize together with Kobi Oshrat?",
+       "When does Oshrat plan a show and at what venue?",
+       "Which three songs by Dorit Reuveni are mentioned?"
+      ]
+     }
+    },
+    "ru": {
+     "title": "Премии министерства культуры 2026: Коби Ошрат и Дорит Реувени среди лауреатов",
+     "easy": "Министерство культуры объявило имена лауреатов премий.\nКоби Ошрат получил премию имени Эрика Айнштейна.\nОн композитор и аранжировщик.\nОн написал музыку к песне «Аллилуйя».\nДорит Реувени получила премию за дело жизни.\nЛауреатами стали более 70 творческих работников.",
+     "medium": "Министерство культуры объявило лауреатов своих премий на 2026 год. Коби Ошрат получил премию имени Эрика Айнштейна для пожилых деятелей искусства в области еврейской песни вместе с дуэтом «Апарбим», Ури Харпазом и Йоси Хури. Судьи написали, что Ошрат сочинил и аранжировал сотни песен, которые сопровождали поколения израильтян, и сочетал популярность с качеством. Он является композитором песни «Аллилуйя». Дорит Реувени получит премию Совета по культуре иискусству за дело жизни, а Шоша Горнан, Ора Мораг и Эли Шамир также получили премии за дело жизни. В общей сложности в этом году лауреатами премий в области музыки, литературы, танца и искусства стали более 70 творческих работников.",
+     "hard": "Министерство культуры объявило в четверг лауреатов своих премий на 2026 год. Коби Ошрат, композитор песни «Аллилуйя», получил премию имени Эрика Айнштейна для пожилых деятелей искусства в области еврейской песни вместе с дуэтом «Апарбим», Ури Харпазом и Йоси Хури. Судьи написали, что Ошрат сочинил и аранжировал сотни песен, которые сопровождали поколения израильтян, и сочетал популярность с качеством. Он планирует концерт 24 января в «Бейт ха-Хаяль» с участием друзей-артистов, которые вызвались выступить. Дорит Реувени, в исполнении которой звучат песни «Айом айом», «ха-Иш мин ха-Бикаа» и «Еш прахим», получит премию Совета по культуре и искусству за дело жизни. Дополнительные премии за дело жизни будут вручены Шоше Горен, Оре Мораг и Эли Шамиру. В общей сложности в этом году лауреатами в областях музыки, литературы, танца и искусства стали более 70 творческих работников. В понедельник были также опубликованы имена лауреатов кинопремий. Министр культуры Гилад Карив сказал, что мир культуры пережил тяжелые потрясения, и что он считает своим долгом увеличить бюджет культуры в ближайшие годы. Сообщение министерства, опубликованное 31 декабря 2026 года, включает полный список лауреатов премий министерства культуры за 2026 год в области музыки, литературы, танца, искусства и театра.",
+     "questions": [
+      "Какую песню Коби Ошрата или Дорит Реувени вы помните? Расскажите.",
+      "Какая израильская песня сопровождала вас по жизни? Почему?",
+      "Считаете ли вы важным присуждать премии пожилым деятелям искусства? Обоснуйте."
+     ],
+     "qlevels": {
+      "easy": [
+       "Получил ли Коби Ошрат премию?",
+       "Написал ли он музыку к песне «Аллилуйя»?",
+       "Получили ли премии более 70 творческих работников?"
+      ],
+      "medium": [
+       "Имя кого носит премия, которую получил Коби Ошрат?",
+       "Кто получил премию Совета по культуре и искусству за дело жизни?",
+       "Кто объявил лауреатов?"
+      ],
+      "hard": [
+       "Кто получил премию в области еврейской песни вместе с Коби Ошратом?",
+       "Когда Ошрат планирует концерт и в каком месте?",
+       "Какие три песни Дорит Реувени упоминаются?"
+      ]
+     }
+    },
+    "es": {
+     "title": "Premios del Ministerio de Cultura 2026: Kobi Oshrat y Dorit Reuveni entre los galardonados",
+     "easy": "El Ministerio de Cultura anunció a los ganadores de los premios.\nKobi Oshrat ganó el premio en honor a Arik Einstein.\nÉl es compositor y arreglador.\nÉl compuso \"Aleluya\".\nDorit Reuveni ganó el premio a la trayectoria.\nMás de 70 creadores ganaron.",
+     "medium": "El Ministerio de Cultura anunció a los ganadores de sus premios para el año 2026. Kobi Oshrat ganó el premio en honor a Arik Einstein para artistas veteranos en el campo de la canción hebrea, junto con HaParvarim, Uri Harpaz y Yossi Huri. Los jueces escribieron que Oshrat compuso y arregló cientos de canciones que acompañaron a generaciones de israelíes, y combinó la popularidad con la calidad. Él es el compositor de \"Aleluya\". Dorit Reuveni recibirá el premio del Consejo de Cultura y Artes a la trayectoria, y también Shosha Goren, Ora Morag y Eli Shamir ganaron premios a la trayectoria. En total, más de 70 creadores en música, literatura, danza y arte ganaron este año.",
+     "hard": "El Ministerio de Cultura anunció el jueves a los ganadores de sus premios para el año 2026. Kobi Oshrat, el compositor de \"Aleluya\", ganó el premio en honor a Arik Einstein para artistas veteranos en el campo de la canción hebrea, junto con HaParvarim, Uri Harpaz y Yossi Huri. Los jueces escribieron que Oshrat compuso y arregló cientos de canciones que acompañaron a generaciones de israelíes, y combinó la popularidad con la calidad. Él planea un espectáculo el 24 de enero en Beit HaHayal, con artistas amigos que se ofrecieron como voluntarios para participar. Dorit Reuveni, cuyas interpretaciones incluyen \"Hayom Yom\", \"HaIsh Min HaBika\" y \"Yesh Prachim\", recibirá el premio del Consejo de Cultura y Artes a la trayectoria. Se otorgarán premios a la trayectoria adicionales a Shosha Goren, Ora Morag y Eli Shamir. En total, más de 70 creadores en los campos de la música, la literatura, la danza y el arte ganaron este año. El lunes también se publicaron los ganadores de los premios de cine. El ministro de Cultura, Gilad Kariv, dijo que el mundo de la cultura ha atravesado difíciles turbulencias y que considera un deber aumentar el presupuesto de cultura en los próximos años. El comunicado del ministerio, publicado el 31 de diciembre de 2026, incluye una lista completa de los ganadores de los premios del Ministerio de Cultura para el año 2026 en música, literatura, danza, arte y teatro.",
+     "questions": [
+      "¿Qué canción de Kobi Oshrat o de Dorit Reuveni recuerdan? Cuéntennos.",
+      "¿Qué canción israelí los acompañó en la vida? ¿Por qué?",
+      "¿Creen que es importante dar premios a creadores veteranos? Justifiquen su respuesta."
+     ],
+     "qlevels": {
+      "easy": [
+       "¿Ganó Kobi Oshrat un premio?",
+       "¿Compuso él \"Aleluya\"?",
+       "¿Ganaron más de 70 creadores?"
+      ],
+      "medium": [
+       "¿En honor a quién se llama el premio que recibió Kobi Oshrat?",
+       "¿Quién ganó el premio del Consejo de Cultura y Artes a la trayectoria?",
+       "¿Quién anunció a los ganadores?"
+      ],
+      "hard": [
+       "¿Quiénes ganaron el premio de la canción hebrea junto con Kobi Oshrat?",
+       "¿Cuándo planea Oshrat un espectáculo y en qué lugar?",
+       "¿Qué tres canciones de Dorit Reuveni se mencionan?"
+      ]
+     }
+    }
+   },
+   "audio": [
+    "easy",
+    "medium",
+    "hard"
+   ],
+   "audioTr": {
+    "en": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "ru": [
+     "easy",
+     "medium",
+     "hard"
+    ],
+    "es": [
+     "easy",
+     "medium",
+     "hard"
+    ]
+   }
   },
   {
    "id": "2026-12-31-israel-1",
