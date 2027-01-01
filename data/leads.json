@@ -1,8 +1,120 @@
 {
- "for_date": "2026-12-31",
- "generated_utc": "2026-12-31 01:36",
+ "for_date": "2027-01-01",
+ "generated_utc": "2027-01-01 01:50",
  "note": "מועמדים מ-Gemini — לא מקור ולא מאומתים. חובה לאמת כל מועמד מול מקור מאושר לפני כתיבה.",
  "requests": 2,
- "status": "error",
- "error": "HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+ "status": "ok",
+ "model": "gemini-3.5-flash-lite",
+ "tokens": {
+  "prompt": 335,
+  "output": 1348,
+  "total": 1683
+ },
+ "birthdays": [
+  {
+   "name_he": "חיים גורי",
+   "name_en": "Chaim Guri",
+   "year": 1923,
+   "field": "משורر, סופר ועיתונאי ישראלי"
+  },
+  {
+   "name_he": "אורי זוהר",
+   "name_en": "Uri Zohar",
+   "year": 1935,
+   "field": "במאי קולנוע, שחקן וקומיקאי ישראלי"
+  },
+  {
+   "name_he": "שושנה דמארי",
+   "name_en": "Shoshana Damari",
+   "year": 1923,
+   "field": "זמרת ושחקנית ישראלית, מלכת הזמר העברי"
+  },
+  {
+   "name_he": "פייר קוברטן",
+   "name_en": "Pierre de Coubertin",
+   "year": 1863,
+   "field": "מחדש המשחקים האולימפיים בעת החדשה"
+  },
+  {
+   "name_he": "ג'יי. די. סלינג'ר",
+   "name_en": "J. D. Salinger",
+   "year": 1919,
+   "field": "סופר אמריקאי, מחבר 'התפסן בשדה השיפון'"
+  },
+  {
+   "name_he": "מישל קלמנסו",
+   "name_en": "Michel Clemenceau",
+   "year": 1873,
+   "field": "פוליטיקאי צרפתי"
+  }
+ ],
+ "onthisday": [
+  {
+   "year": 1983,
+   "event_he": "רשת האינטרנט המודרנית נולדה רשמית עם מעבר פרוטוקול ה-TCP/IP.",
+   "search_en": "ARPANET TCP IP adoption January 1 1983"
+  },
+  {
+   "year": 1892,
+   "event_he": "אי האליס פתח את שעריו כמרכז לקליטת מהגרים בארה\"ב.",
+   "search_en": "Ellis Island opening January 1 1892"
+  },
+  {
+   "year": 1954,
+   "event_he": "שידור הטלוויזיה הצבעוני הראשון בארצות הברית בטכנולוגיית NTSC.",
+   "search_en": "first color broadcast NTSC January 1 1954"
+  },
+  {
+   "year": 1964,
+   "event_he": "הקמת רשות השידור בישראל באופן רשמי.",
+   "search_en": "Israel Broadcasting Authority establishment"
+  },
+  {
+   "year": 1937,
+   "event_he": "נחנך באופן רשמי היכל התרבות והמוזיקה 'מטרופוליטן אופרה' בבניין החדש בניו יורק.",
+   "search_en": "Metropolitan Opera history"
+  }
+ ],
+ "topics": {
+  "culture": [
+   {
+    "idea_he": "תערוכת אמנות חדשה במוזיאון ישראל המציגה יצירות נדירות של ציירים ישראליים ותיקים.",
+    "search_he": "מוזיאון ישראל תערוכה חדשה"
+   },
+   {
+    "idea_he": "מחווה מוזיקלית לשירי ארץ ישראל הישנה בתיאטרון הבימה.",
+    "search_he": "הבימה מופע מחווה זמר עברי"
+   }
+  ],
+  "food": [
+   {
+    "idea_he": "מתכונים חורפיים מסורתיים לחמין עדות שונים לחמם את הימים הקרים בבתי האבות.",
+    "search_he": "מתכונים לחמין מסורתי עדות ישראל"
+   },
+   {
+    "idea_he": "סיפורם של שפים ותיקים שממשיכים ליצור ולשמור על טעמי הילדות בישראל.",
+    "search_he": "אוכל נוסטלגי בישראל מתכונים"
+   }
+  ],
+  "community": [
+   {
+    "idea_he": "יוזמה מבורכת של בני נוער המגיעים לבקר ולשמוע סיפורי חיים של דור המייסדים.",
+    "search_he": "בני נוער מתנדבים בתי אבות סיפורי חיים"
+   },
+   {
+    "idea_he": "חוג סריגה משותף בקהילה שמייצר צעיפים ושמיכות למען נזקקים בחורף.",
+    "search_he": "התנדבות סריגה קשישים קהילה"
+   }
+  ],
+  "history": [
+   {
+    "idea_he": "סיפור הקמת היישובים הראשונים בעמק הירדן דרך ארכיונים ותמונות נדירות.",
+    "search_he": "ארכיון הציוני תמונות היסטוריות עמק הירדן"
+   },
+   {
+    "idea_he": "מבט נוסטלגי על ראשית הרדיו בישראל וקול ישראל ממרכז ירושלים.",
+    "search_he": "קול ישראל היסטוריה רדיו"
+   }
+  ]
+ }
 }
